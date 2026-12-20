@@ -3216,8 +3216,8 @@
     "firstSeen": "2026-12-20T06:16:38.739Z",
     "feed": "home",
     "title": "Shipowners look to Indian ports for safety as Iran steps up attacks",
-    "ok": false,
-    "barrier": "register",
+    "ok": true,
+    "barrier": null,
     "attempts": 1
   },
   "792291d3-82b2-4286-82ef-129d3ff0767f": {

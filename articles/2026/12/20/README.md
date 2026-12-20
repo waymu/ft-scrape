@@ -1,6 +1,6 @@
 # 2026-12-20
 
-12 articles · [December 2026](../README.md)
+13 articles · [December 2026](../README.md)
 
 - [Sovereign wealth funds review UK property investments ahead of new tax](2ba074c7-1482-4c4f-a9a8-9b54684b099a.md) · *world*
 - [Year in a word: P(doom)](79613771-f00b-4610-b659-63df6dae857a.md) · *home*
@@ -10,6 +10,7 @@
 - [India’s data centre backlash](5657c186-1397-478a-9a56-86d09ea0ecbf.md) · *world*
 - [Made in China: homegrown luxury brands challenge Europe’s old guard](4a77ed08-2961-45e9-9da5-51ab0013adcb.md) · *world*
 - [MoD to work with AI start-up to seek battlefield lessons from Ukraine](274e246e-6a94-4c5a-8bf6-eab10e9294cc.md) · *world*
+- [Shipowners look to Indian ports for safety as Iran steps up attacks](07ab6838-53b8-4cab-9712-bc8368fa07ff.md) · *home*
 - [National Theatre should try on Wall Street’s methods as well as its money](3156b623-130f-4dc9-ab7d-fd71545e9d05.md) · *world*
 - [Foie gras, turkey and politics: France gears up for divisive Christmas](25f78881-262a-4393-836e-08d777bb4e1b.md) · *home*
 - [Gratitude doesn’t have to be a platitude](c6c96241-599a-4dd7-ac33-cf2b481f24d3.md) · *home*
