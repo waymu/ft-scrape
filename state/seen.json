@@ -3291,5 +3291,13 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "19c4617a-9541-4b41-8fb8-5fffbc22fd95": {
+    "firstSeen": "2026-12-20T09:16:35.744Z",
+    "feed": "home",
+    "title": "Dozens injured in Israel as anti-government protests turn violent",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
