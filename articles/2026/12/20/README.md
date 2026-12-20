@@ -1,6 +1,6 @@
 # 2026-12-20
 
-15 articles · [December 2026](../README.md)
+16 articles · [December 2026](../README.md)
 
 - [Sovereign wealth funds review UK property investments ahead of new tax](2ba074c7-1482-4c4f-a9a8-9b54684b099a.md) · *world*
 - [Year in a word: P(doom)](79613771-f00b-4610-b659-63df6dae857a.md) · *home*
@@ -17,3 +17,4 @@
 - [Can social care in the Scottish Borders offer a model for Andy Burnham?](792291d3-82b2-4286-82ef-129d3ff0767f.md) · *world*
 - [Dozens injured in Israel as anti-government protests turn violent](19c4617a-9541-4b41-8fb8-5fffbc22fd95.md) · *home*
 - [Burnham seeks to heal rift with King over House of Lords abolition](5fbc4104-a691-45ed-ae7e-5d66e549d841.md) · *world*
+- [OpenAI faces harsher demands from lenders as doubts about its future grow](ca2618e0-3e14-4aa2-b29b-42dc787a4a4f.md) · *home*
