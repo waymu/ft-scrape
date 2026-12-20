@@ -1,8 +1,10 @@
 # 2026-12-20
 
-16 articles · [December 2026](../README.md)
+18 articles · [December 2026](../README.md)
 
+- [Sunday Number 176: US Puzzle](699185f3-bb81-433e-87ea-e114a0a5a619.md) · *ft*
 - [Sovereign wealth funds review UK property investments ahead of new tax](2ba074c7-1482-4c4f-a9a8-9b54684b099a.md) · *world*
+- [Hold the lobster salad: the politics of spending the boss’s dollar](81c2c5e0-97ad-4da8-a498-cedc184f7c59.md) · *ft*
 - [Year in a word: P(doom)](79613771-f00b-4610-b659-63df6dae857a.md) · *home*
 - [Only one-third of English schools have meaningful AI policies](ccaf2469-d9e3-477e-82ba-b4f7b3b4f6ee.md) · *world*
 - [Europe warned of threat to tax revenues from AI revolution](7be3e3f9-4015-4adf-b2e2-fb513081e4b8.md) · *world*
