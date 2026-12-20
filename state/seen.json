@@ -3187,5 +3187,109 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "79613771-f00b-4610-b659-63df6dae857a": {
+    "firstSeen": "2026-12-20T06:16:38.739Z",
+    "feed": "home",
+    "title": "Year in a word: P(doom)",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "c6c96241-599a-4dd7-ac33-cf2b481f24d3": {
+    "firstSeen": "2026-12-20T06:16:38.739Z",
+    "feed": "home",
+    "title": "Gratitude doesn’t have to be a platitude",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "25f78881-262a-4393-836e-08d777bb4e1b": {
+    "firstSeen": "2026-12-20T06:16:38.739Z",
+    "feed": "home",
+    "title": "Foie gras, turkey and politics: France gears up for divisive Christmas",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "07ab6838-53b8-4cab-9712-bc8368fa07ff": {
+    "firstSeen": "2026-12-20T06:16:38.739Z",
+    "feed": "home",
+    "title": "Shipowners look to Indian ports for safety as Iran steps up attacks",
+    "ok": false,
+    "barrier": "register",
+    "attempts": 1
+  },
+  "792291d3-82b2-4286-82ef-129d3ff0767f": {
+    "firstSeen": "2026-12-20T06:16:38.739Z",
+    "feed": "world",
+    "title": "Can social care in the Scottish Borders offer a model for Andy Burnham?",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "3156b623-130f-4dc9-ab7d-fd71545e9d05": {
+    "firstSeen": "2026-12-20T06:16:38.739Z",
+    "feed": "world",
+    "title": "National Theatre should try on Wall Street’s methods as well as its money",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "274e246e-6a94-4c5a-8bf6-eab10e9294cc": {
+    "firstSeen": "2026-12-20T06:16:38.739Z",
+    "feed": "world",
+    "title": "MoD to work with AI start-up to seek battlefield lessons from Ukraine",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "4a77ed08-2961-45e9-9da5-51ab0013adcb": {
+    "firstSeen": "2026-12-20T06:16:38.739Z",
+    "feed": "world",
+    "title": "Made in China: homegrown luxury brands challenge Europe’s old guard",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "5657c186-1397-478a-9a56-86d09ea0ecbf": {
+    "firstSeen": "2026-12-20T06:16:38.739Z",
+    "feed": "world",
+    "title": "India’s data centre backlash",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "85828544-660c-428b-b5a5-9d38202e6a82": {
+    "firstSeen": "2026-12-20T06:16:38.739Z",
+    "feed": "world",
+    "title": "Who wants to be Ukraine’s ambassador to Washington?",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "7be3e3f9-4015-4adf-b2e2-fb513081e4b8": {
+    "firstSeen": "2026-12-20T06:16:38.739Z",
+    "feed": "world",
+    "title": "Europe warned of threat to tax revenues from AI revolution",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "ccaf2469-d9e3-477e-82ba-b4f7b3b4f6ee": {
+    "firstSeen": "2026-12-20T06:16:38.739Z",
+    "feed": "world",
+    "title": "Only one-third of English schools have meaningful AI policies",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "2ba074c7-1482-4c4f-a9a8-9b54684b099a": {
+    "firstSeen": "2026-12-20T06:16:38.739Z",
+    "feed": "world",
+    "title": "Sovereign wealth funds review UK property investments ahead of new tax",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
