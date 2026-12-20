@@ -3403,5 +3403,13 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "eca8131b-dd44-40d0-ab55-0aacf6393432": {
+    "firstSeen": "2026-12-20T23:16:52.650Z",
+    "feed": "world",
+    "title": "FirstFT: OpenAI faces harsher demands from lenders",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }

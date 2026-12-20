@@ -1,6 +1,6 @@
 # 2026-12-20
 
-29 articles · [December 2026](../README.md)
+30 articles · [December 2026](../README.md)
 
 - [Sunday Number 176: US Puzzle](699185f3-bb81-433e-87ea-e114a0a5a619.md) · *ft*
 - [Sovereign wealth funds review UK property investments ahead of new tax](2ba074c7-1482-4c4f-a9a8-9b54684b099a.md) · *world*
@@ -31,3 +31,4 @@
 - [Spanish corporate chiefs face uncertain future under new PM](16bff084-e82d-4067-9b77-100f60549689.md) · *home*
 - [Hizbollah supporters mobilise in central Beirut, deepening government stand-off](bda7bfbd-bb32-4816-ab83-0f5774e9f28a.md) · *home*
 - [Is ‘Doomsday’ a big enough hit to save Disney’s ageing Avengers?](a9297b37-50b7-476b-9e6e-a853bba8138c.md) · *home*
+- [FirstFT: OpenAI faces harsher demands from lenders](eca8131b-dd44-40d0-ab55-0aacf6393432.md) · *world*
