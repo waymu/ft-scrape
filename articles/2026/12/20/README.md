@@ -1,6 +1,6 @@
 # 2026-12-20
 
-26 articles · [December 2026](../README.md)
+28 articles · [December 2026](../README.md)
 
 - [Sunday Number 176: US Puzzle](699185f3-bb81-433e-87ea-e114a0a5a619.md) · *ft*
 - [Sovereign wealth funds review UK property investments ahead of new tax](2ba074c7-1482-4c4f-a9a8-9b54684b099a.md) · *world*
@@ -28,3 +28,5 @@
 - [Record numbers of people fly home for Christmas](3c4f9218-718b-4077-9f1a-16b3df7413c0.md) · *companies*
 - [China’s AI industry is in a dark mood](24659e1c-618d-406c-94f8-df24e8de44bd.md) · *world*
 - [Serbians to get a new president for Christmas](a70180e3-e18c-4dba-b4a0-9d59f017a382.md) · *world*
+- [Spanish corporate chiefs face uncertain future under new PM](16bff084-e82d-4067-9b77-100f60549689.md) · *home*
+- [Hizbollah supporters mobilise in central Beirut, deepening government stand-off](bda7bfbd-bb32-4816-ab83-0f5774e9f28a.md) · *home*

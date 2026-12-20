@@ -3379,5 +3379,21 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "bda7bfbd-bb32-4816-ab83-0f5774e9f28a": {
+    "firstSeen": "2026-12-20T20:16:45.850Z",
+    "feed": "home",
+    "title": "Hizbollah supporters mobilise in central Beirut, deepening government stand-off",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "16bff084-e82d-4067-9b77-100f60549689": {
+    "firstSeen": "2026-12-20T20:16:45.850Z",
+    "feed": "home",
+    "title": "Spanish corporate chiefs face uncertain future under new PM",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
