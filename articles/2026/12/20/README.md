@@ -1,6 +1,6 @@
 # 2026-12-20
 
-22 articles · [December 2026](../README.md)
+23 articles · [December 2026](../README.md)
 
 - [Sunday Number 176: US Puzzle](699185f3-bb81-433e-87ea-e114a0a5a619.md) · *ft*
 - [Sovereign wealth funds review UK property investments ahead of new tax](2ba074c7-1482-4c4f-a9a8-9b54684b099a.md) · *world*
@@ -24,3 +24,4 @@
 - [The economics of Manchester United’s decline](b63daae0-adcd-47b0-85c7-ae3bd61925f7.md) · *home*
 - [US intelligence points to Russia in deadly Serbian blast](62bc5695-3346-4886-86ac-966604afb562.md) · *home*
 - [Moderna’s surge shows hope in the cancer fight](05f33e50-359a-494f-94b7-d859c858e266.md) · *companies*
+- [There are two affordability crises](a0e40c1a-fa00-434d-83e6-30b7b6156499.md) · *world*
