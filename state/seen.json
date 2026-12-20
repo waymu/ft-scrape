@@ -3355,5 +3355,13 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "24659e1c-618d-406c-94f8-df24e8de44bd": {
+    "firstSeen": "2026-12-20T18:16:49.082Z",
+    "feed": "world",
+    "title": "China’s AI industry is in a dark mood",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
