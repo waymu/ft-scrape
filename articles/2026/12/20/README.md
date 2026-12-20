@@ -1,6 +1,6 @@
 # 2026-12-20
 
-18 articles · [December 2026](../README.md)
+21 articles · [December 2026](../README.md)
 
 - [Sunday Number 176: US Puzzle](699185f3-bb81-433e-87ea-e114a0a5a619.md) · *ft*
 - [Sovereign wealth funds review UK property investments ahead of new tax](2ba074c7-1482-4c4f-a9a8-9b54684b099a.md) · *world*
@@ -20,3 +20,6 @@
 - [Dozens injured in Israel as anti-government protests turn violent](19c4617a-9541-4b41-8fb8-5fffbc22fd95.md) · *home*
 - [Burnham seeks to heal rift with King over House of Lords abolition](5fbc4104-a691-45ed-ae7e-5d66e549d841.md) · *world*
 - [OpenAI faces harsher demands from lenders as doubts about its future grow](ca2618e0-3e14-4aa2-b29b-42dc787a4a4f.md) · *home*
+- [Is the tech sell-off over?](3ddbd7f4-b1d8-4caa-b22e-88fc77e8cd07.md) · *world*
+- [The economics of Manchester United’s decline](b63daae0-adcd-47b0-85c7-ae3bd61925f7.md) · *home*
+- [US intelligence points to Russia in deadly Serbian blast](62bc5695-3346-4886-86ac-966604afb562.md) · *home*
