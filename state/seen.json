@@ -3611,5 +3611,13 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "621d9e30-1398-4878-bb28-896f7359279a": {
+    "firstSeen": "2026-12-21T10:16:52.726Z",
+    "feed": "world",
+    "title": "Anglo American shuts Chilean copper mine as pollution crisis deepens",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
