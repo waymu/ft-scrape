@@ -3747,5 +3747,21 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "d0337b2d-c50f-4ef7-a477-2f04a6c43d6e": {
+    "firstSeen": "2026-12-21T18:17:22.338Z",
+    "feed": "home",
+    "title": "Lebanon arrests top former officials over Beirut port blast",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "88969316-94c9-46b3-8f46-048ba145a61b": {
+    "firstSeen": "2026-12-21T18:17:22.338Z",
+    "feed": "markets",
+    "title": "Argentina taps China facility to ease debt repayment concerns",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
