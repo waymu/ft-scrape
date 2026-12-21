@@ -1,10 +1,21 @@
 # 2026-12-21
 
-37 articles · [December 2026](../README.md)
+49 articles · [December 2026](../README.md)
 
+- [FT Crossword: Number 18,564](f598fe98-c8c3-4a69-b33a-f22acdae6b61.md) · *ft*
 - [Has Australia’s economic luck finally run out?](e3e83639-086c-47c1-97d6-02b31f2eb291.md) · *home*
+- [Letter: Mainstream political failure led to AfD’s rise](ebeb66a6-7684-483a-ba4f-e58adbd1cd35.md) · *ft*
+- [Letter: The BBC needs a sustainable funding model](a16995eb-c0bc-4758-905a-c8beac469074.md) · *ft*
+- [Letter: Don’t divert charity funds](bb67dde7-2ce0-48e4-9881-bb64b258f04f.md) · *ft*
+- [Letter: HS2 offers a new terminal without the runway](0c6421a5-404a-487f-8768-72e933bb0273.md) · *ft*
+- [Letter: Brilliant jerks are not the only problem](db96577f-c941-4397-8624-6e24e1becd63.md) · *ft*
+- [Letter: Why Tesla shareholders should fear a merger](7f1aa2ff-2025-45f6-bcc1-6ef84caeef28.md) · *ft*
+- [Letter: Stratford is the answer to St Pancras congestion](29f63a4d-9b35-4d0e-b3f2-e37573f1f57d.md) · *ft*
+- [Letter: How Britain’s policies have undermined its stock market](cdd155b9-873f-4b1b-b42a-ae0c74aac5ba.md) · *ft*
 - [Singapore auctions Hermès handbags, jewellery and supercars seized from money launderers](9e4a959c-3067-44ae-a41c-13abfbbbb9a0.md) · *home*
+- [‘We are clearly in a new order’: Dettol maker Reckitt’s CEO on navigating global upheaval](99afeb7f-e43d-47a8-91aa-4a9b0b78d29c.md) · *ft*
 - [Israeli PM Eisenkot prepares to meet with US President Trump](cd77a621-da72-47e7-8016-5f85f890134b.md) · *world*
+- [How to Christmas-dress it](276e5639-f0df-439f-ae0a-f0b7ffd929c8.md) · *ft*
 - [Don’t ribbon-wrap the gift of a first home](326c7f32-e997-4eb7-84f1-c8de4ae17bca.md) · *world*
 - [Christmas style under the sun](7ceb57e0-041a-4e8f-88df-3a20eda22eec.md) · *world*
 - [Cristina Kirchner’s living ‘ghost’ haunts Argentina’s left](eae8a882-13b4-4cac-b6c2-022131b9f544.md) · *world*
@@ -13,6 +24,7 @@
 - [The new age of every nation for itself](89f2b611-a420-43ae-9972-32396f5e834e.md) · *home*
 - [Nscale’s $45bn data centre suffered partial collapse days before work halt](ac56e6f7-6a0a-4a51-a34d-f51168271509.md) · *home*
 - [Abramovich helped Kremlin build sanctions-busting network, say insiders](81145e9f-60c9-48e9-9015-5d350969cbbc.md) · *home*
+- [Transcript: Israeli PM Eisenkot prepares to meet with US President Trump](a3bde930-1324-4728-92c7-d339cec60b23.md) · *ft*
 - [MoD in talks to salvage UK’s £200mn battery facility with drone orders](1c6fe6b7-ab5d-4ce8-82ef-cb3a158e39a1.md) · *world*
 - [Sports venture founded by Tiger Woods and Rory McIlroy hits $1.2bn valuation](1b3dd071-ba29-4c85-953f-14eb67cf6485.md) · *companies*
 - [UK-US trade pact has ‘stalled’ in crucial areas, warns business group](ae8dfb0d-dee3-45bd-92de-3c9758e23d65.md) · *world*
