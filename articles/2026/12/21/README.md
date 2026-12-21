@@ -1,6 +1,6 @@
 # 2026-12-21
 
-20 articles · [December 2026](../README.md)
+22 articles · [December 2026](../README.md)
 
 - [Has Australia’s economic luck finally run out?](e3e83639-086c-47c1-97d6-02b31f2eb291.md) · *home*
 - [Singapore auctions Hermès handbags, jewellery and supercars seized from money launderers](9e4a959c-3067-44ae-a41c-13abfbbbb9a0.md) · *home*
@@ -22,3 +22,5 @@
 - [EU to review free trade agreements to root out hidden barriers](ee7e6b66-1ce8-4332-a127-f5903b5d11e0.md) · *home*
 - [Act now to avoid an AI sudden stop to the economy](9a13f226-2d90-4e5c-88bf-c7ed5d59f8e9.md) · *home*
 - [Will the New South continue to surge?](69229088-763a-4028-9b07-c438525f9126.md) · *world*
+- [Asset Management: the year that was](8fcf76a5-f697-480b-8a02-331c30464ddb.md) · *markets*
+- [Dealing with the stronger dollar](0f6086bf-9eaf-485a-9f51-38ca17e00553.md) · *opinion*
