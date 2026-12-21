@@ -1,6 +1,6 @@
 # 2026-12-21
 
-53 articles · [December 2026](../README.md)
+54 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,564](f598fe98-c8c3-4a69-b33a-f22acdae6b61.md) · *ft*
 - [Has Australia’s economic luck finally run out?](e3e83639-086c-47c1-97d6-02b31f2eb291.md) · *home*
@@ -55,3 +55,4 @@
 - [How should Democrats re-engage with the world?](6178c2c0-653e-4dc0-a6fb-823d6d183b8b.md) · *world*
 - [EU sends officials to aid Serbia arms factory blast inquiry](e071e6ed-fed5-46a8-8830-49ceb1013471.md) · *world*
 - [EU and UK approve plan to delay EV tariffs](3c932902-fe96-4f42-ae8c-053b21b58246.md) · *world*
+- [GTA6, Avengers and the search for the truth](9865cde4-c706-46a2-9011-479e690d2c2b.md) · *opinion*

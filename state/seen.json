@@ -3739,5 +3739,13 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "9865cde4-c706-46a2-9011-479e690d2c2b": {
+    "firstSeen": "2026-12-21T17:17:17.389Z",
+    "feed": "opinion",
+    "title": "GTA6, Avengers and the search for the truth",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
