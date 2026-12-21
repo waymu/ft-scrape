@@ -3675,5 +3675,21 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "53d07ab0-2b4d-4483-b56d-ac6951073aad": {
+    "firstSeen": "2026-12-21T13:17:22.272Z",
+    "feed": "world",
+    "title": "How did my 2026 predictions do?",
+    "ok": false,
+    "barrier": null,
+    "attempts": 1
+  },
+  "c040ed99-9417-4ace-8f52-666ca5e7d127": {
+    "firstSeen": "2026-12-21T13:17:22.272Z",
+    "feed": "world",
+    "title": "Mother Russia — a post-Soviet caper of surveillance and small-time crime",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
