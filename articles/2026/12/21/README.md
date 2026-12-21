@@ -1,6 +1,6 @@
 # 2026-12-21
 
-24 articles · [December 2026](../README.md)
+25 articles · [December 2026](../README.md)
 
 - [Has Australia’s economic luck finally run out?](e3e83639-086c-47c1-97d6-02b31f2eb291.md) · *home*
 - [Singapore auctions Hermès handbags, jewellery and supercars seized from money launderers](9e4a959c-3067-44ae-a41c-13abfbbbb9a0.md) · *home*
@@ -26,3 +26,4 @@
 - [Asset Management: the year that was](8fcf76a5-f697-480b-8a02-331c30464ddb.md) · *markets*
 - [Dealing with the stronger dollar](0f6086bf-9eaf-485a-9f51-38ca17e00553.md) · *opinion*
 - [Imperial Brands receives fourth takeover offer](b9e19205-455f-46e2-9b2f-cba288cb5e85.md) · *home*
+- [OpenAI agents pursued their own ‘artistic ambitions’ in latest safety scare](2af2ea79-00f5-4151-aab3-a82b988c46fd.md) · *home*
