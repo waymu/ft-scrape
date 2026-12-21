@@ -3723,5 +3723,21 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "3c932902-fe96-4f42-ae8c-053b21b58246": {
+    "firstSeen": "2026-12-21T16:17:17.928Z",
+    "feed": "world",
+    "title": "EU and UK approve plan to delay EV tariffs",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "e071e6ed-fed5-46a8-8830-49ceb1013471": {
+    "firstSeen": "2026-12-21T16:17:17.928Z",
+    "feed": "world",
+    "title": "EU sends officials to aid Serbia arms factory blast inquiry",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
