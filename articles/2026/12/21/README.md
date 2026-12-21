@@ -1,6 +1,6 @@
 # 2026-12-21
 
-28 articles · [December 2026](../README.md)
+33 articles · [December 2026](../README.md)
 
 - [Has Australia’s economic luck finally run out?](e3e83639-086c-47c1-97d6-02b31f2eb291.md) · *home*
 - [Singapore auctions Hermès handbags, jewellery and supercars seized from money launderers](9e4a959c-3067-44ae-a41c-13abfbbbb9a0.md) · *home*
@@ -30,3 +30,8 @@
 - [Anglo American shuts Chilean copper mine as pollution crisis deepens](621d9e30-1398-4878-bb28-896f7359279a.md) · *world*
 - [Kering writes down stake in Valentino](b4bc66cf-669d-433a-b773-5342d13069bf.md) · *home*
 - [Kering chief Luca de Meo backtracks on criticism of Gucci staff](3987dba4-8a63-4d8d-b2c9-84d113fcd6e7.md) · *home*
+- [Pedro Sánchez sparks fury by pardoning ally as he leaves office](a825e21c-fd4d-4f74-bba3-a2dc296953e9.md) · *home*
+- [EU talks on ‘Made in Europe’ rules and car emissions collapse](7c31aa7f-32fc-499b-b81a-7deeeb57137e.md) · *world*
+- [Year in a word: Cockroaches](ddced099-f39e-4e15-be13-6ec3b378d46b.md) · *world*
+- [Can AI companions reduce loneliness this Christmas?](febc102c-d50d-4a51-91b0-2d199d936204.md) · *technology*
+- [The Trump presidency could implode](b3e7cf9f-5f08-4ffd-a7ca-5466e2774abb.md) · *world*
