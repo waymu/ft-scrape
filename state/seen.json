@@ -3587,5 +3587,21 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "b9e19205-455f-46e2-9b2f-cba288cb5e85": {
+    "firstSeen": "2026-12-21T08:17:10.453Z",
+    "feed": "home",
+    "title": "Imperial Brands receives fourth takeover offer",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "3ea0ff6a-23e1-415e-9b4b-a48f07b3dfbf": {
+    "firstSeen": "2026-12-21T08:17:10.453Z",
+    "feed": "world",
+    "title": "FT journalists pick their favourite non-FT articles of 2026",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
