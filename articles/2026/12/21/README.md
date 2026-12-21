@@ -1,6 +1,6 @@
 # 2026-12-21
 
-57 articles · [December 2026](../README.md)
+59 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,564](f598fe98-c8c3-4a69-b33a-f22acdae6b61.md) · *ft*
 - [Has Australia’s economic luck finally run out?](e3e83639-086c-47c1-97d6-02b31f2eb291.md) · *home*
@@ -59,3 +59,5 @@
 - [Argentina taps China facility to ease debt repayment concerns](88969316-94c9-46b3-8f46-048ba145a61b.md) · *markets*
 - [Lebanon arrests top former officials over Beirut port blast](d0337b2d-c50f-4ef7-a477-2f04a6c43d6e.md) · *home*
 - [Do countries need their own AI models?](ecb46268-b4e5-4860-b894-d9be75f4414c.md) · *world*
+- [US lawmakers vote for sweeping controls on AI chip exports to China](e517cb5f-6522-4c66-af47-6707fc99d8ae.md) · *home*
+- [Elon Musk and SpaceX donation to Trump Accounts could top $20bn](f3c17260-3955-4ae3-96f8-0a94ab97c3f8.md) · *home*
