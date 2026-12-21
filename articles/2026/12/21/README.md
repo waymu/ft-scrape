@@ -1,6 +1,6 @@
 # 2026-12-21
 
-26 articles · [December 2026](../README.md)
+28 articles · [December 2026](../README.md)
 
 - [Has Australia’s economic luck finally run out?](e3e83639-086c-47c1-97d6-02b31f2eb291.md) · *home*
 - [Singapore auctions Hermès handbags, jewellery and supercars seized from money launderers](9e4a959c-3067-44ae-a41c-13abfbbbb9a0.md) · *home*
@@ -28,3 +28,5 @@
 - [Imperial Brands receives fourth takeover offer](b9e19205-455f-46e2-9b2f-cba288cb5e85.md) · *home*
 - [OpenAI agents pursued their own ‘artistic ambitions’ in latest safety scare](2af2ea79-00f5-4151-aab3-a82b988c46fd.md) · *home*
 - [Anglo American shuts Chilean copper mine as pollution crisis deepens](621d9e30-1398-4878-bb28-896f7359279a.md) · *world*
+- [Kering writes down stake in Valentino](b4bc66cf-669d-433a-b773-5342d13069bf.md) · *home*
+- [Kering chief Luca de Meo backtracks on criticism of Gucci staff](3987dba4-8a63-4d8d-b2c9-84d113fcd6e7.md) · *home*

@@ -3619,5 +3619,21 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "3987dba4-8a63-4d8d-b2c9-84d113fcd6e7": {
+    "firstSeen": "2026-12-21T11:17:12.191Z",
+    "feed": "home",
+    "title": "Kering chief Luca de Meo backtracks on criticism of Gucci staff",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "b4bc66cf-669d-433a-b773-5342d13069bf": {
+    "firstSeen": "2026-12-21T11:17:12.191Z",
+    "feed": "home",
+    "title": "Kering writes down stake in Valentino",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
