@@ -3707,5 +3707,21 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "6178c2c0-653e-4dc0-a6fb-823d6d183b8b": {
+    "firstSeen": "2026-12-21T15:17:15.507Z",
+    "feed": "world",
+    "title": "How should Democrats re-engage with the world?",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "3c9b4a31-4674-4016-bf16-2ef7fc9cd4bd": {
+    "firstSeen": "2026-12-21T15:17:15.507Z",
+    "feed": "world",
+    "title": "UK protests to Saudi Arabia after rape allegations against diplomats",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
