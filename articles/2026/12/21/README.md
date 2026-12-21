@@ -1,6 +1,6 @@
 # 2026-12-21
 
-34 articles · [December 2026](../README.md)
+37 articles · [December 2026](../README.md)
 
 - [Has Australia’s economic luck finally run out?](e3e83639-086c-47c1-97d6-02b31f2eb291.md) · *home*
 - [Singapore auctions Hermès handbags, jewellery and supercars seized from money launderers](9e4a959c-3067-44ae-a41c-13abfbbbb9a0.md) · *home*
@@ -36,3 +36,6 @@
 - [Can AI companions reduce loneliness this Christmas?](febc102c-d50d-4a51-91b0-2d199d936204.md) · *technology*
 - [The Trump presidency could implode](b3e7cf9f-5f08-4ffd-a7ca-5466e2774abb.md) · *world*
 - [Mother Russia — a post-Soviet caper of surveillance and small-time crime](c040ed99-9417-4ace-8f52-666ca5e7d127.md) · *world*
+- [How did my 2026 predictions do?](53d07ab0-2b4d-4483-b56d-ac6951073aad.md) · *world*
+- [The woeful role of AI in Britain’s 10-year plan](1f60edc8-3a9b-4632-b3f2-bb8ad04c146f.md) · *technology*
+- [European gas prices tumble as mild weather eases fears of supply crunch](95b375bd-b6f1-4fcb-be4f-50483e6d0e2f.md) · *home*

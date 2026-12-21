@@ -3680,7 +3680,7 @@
     "firstSeen": "2026-12-21T13:17:22.272Z",
     "feed": "world",
     "title": "How did my 2026 predictions do?",
-    "ok": false,
+    "ok": true,
     "barrier": null,
     "attempts": 1
   },
@@ -3688,6 +3688,22 @@
     "firstSeen": "2026-12-21T13:17:22.272Z",
     "feed": "world",
     "title": "Mother Russia — a post-Soviet caper of surveillance and small-time crime",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "95b375bd-b6f1-4fcb-be4f-50483e6d0e2f": {
+    "firstSeen": "2026-12-21T14:17:15.732Z",
+    "feed": "home",
+    "title": "European gas prices tumble as mild weather eases fears of supply crunch",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "1f60edc8-3a9b-4632-b3f2-bb8ad04c146f": {
+    "firstSeen": "2026-12-21T14:17:15.732Z",
+    "feed": "technology",
+    "title": "The woeful role of AI in Britain’s 10-year plan",
     "ok": true,
     "barrier": null,
     "attempts": 0
