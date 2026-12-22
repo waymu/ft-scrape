@@ -4115,5 +4115,45 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "ffb5afb3-c4b5-4b2f-9b0a-76632dc89c6e": {
+    "firstSeen": "2026-12-22T12:17:50.639Z",
+    "feed": "home",
+    "title": "Gucci staff vent anger over Demna’s Los Angeles move",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "7151c063-5106-466a-b450-fb6e15bdf00f": {
+    "firstSeen": "2026-12-22T12:17:50.639Z",
+    "feed": "home",
+    "title": "European bank stocks set for worst year since 2022",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "49e6962e-3fe0-4744-ab06-924bca5e447d": {
+    "firstSeen": "2026-12-22T12:17:50.639Z",
+    "feed": "world",
+    "title": "Northern Ireland nears budget deal after stand-off with London",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "28fdcd65-953c-4b02-83a1-b09dff576dea": {
+    "firstSeen": "2026-12-22T12:17:50.639Z",
+    "feed": "world",
+    "title": "Trump’s ‘most consequential accomplishment’: a new US judicial order",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "5c462534-0ad9-49cf-95c3-39d7362f2186": {
+    "firstSeen": "2026-12-22T12:17:50.639Z",
+    "feed": "technology",
+    "title": "SAP targets French AI start-up in biggest deal for 8 years",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }

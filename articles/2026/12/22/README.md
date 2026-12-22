@@ -1,6 +1,6 @@
 # 2026-12-22
 
-38 articles · [December 2026](../README.md)
+43 articles · [December 2026](../README.md)
 
 - [China is strengthening the plumbing for global use of the renminbi](f3d50c16-8f2e-46bc-b437-6c8cdcafb47d.md) · *world*
 - [AI could blow £110bn hole in UK public finances, think-tank warns](283b8b3e-0833-48b1-a02f-0b2a5678fe16.md) · *world*
@@ -40,3 +40,8 @@
 - [Reckitt shares slide on China social media advertising warning](ffdf4ef8-e13f-4deb-9bd4-d649ab12cce2.md) · *world*
 - [Italy’s left agrees platform to challenge Giorgia Meloni](281cd93e-bdb0-42d0-b5a6-8c69c3cad9ef.md) · *home*
 - [Chip stocks fall on US export curbs](e067585f-172f-41df-9175-4821b3e83215.md) · *world*
+- [European bank stocks set for worst year since 2022](7151c063-5106-466a-b450-fb6e15bdf00f.md) · *home*
+- [Donald Trump’s ‘most consequential accomplishment’: a new US judicial order](28fdcd65-953c-4b02-83a1-b09dff576dea.md) · *world*
+- [SAP targets French AI start-up in biggest deal for 8 years](5c462534-0ad9-49cf-95c3-39d7362f2186.md) · *technology*
+- [Gucci staff vent anger over Demna’s Los Angeles move](ffb5afb3-c4b5-4b2f-9b0a-76632dc89c6e.md) · *home*
+- [Northern Ireland nears budget deal after stand-off with London](49e6962e-3fe0-4744-ab06-924bca5e447d.md) · *world*
