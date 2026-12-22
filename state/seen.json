@@ -3827,5 +3827,21 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "eeeb63b5-ffcd-4fb1-9e59-ab2dc2bca602": {
+    "firstSeen": "2026-12-22T02:17:25.083Z",
+    "feed": "home",
+    "title": "Indian stocks reverse all of year’s losses on ‘anti-AI trade’",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "1acd8be5-a828-401e-8a68-53f19ecfdf81": {
+    "firstSeen": "2026-12-22T02:17:25.083Z",
+    "feed": "home",
+    "title": "India looks to increase foreign ownership in public sector banks",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
