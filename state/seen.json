@@ -4075,5 +4075,13 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "aa4fef74-3f1b-4d76-b2ba-b9b99f574492": {
+    "firstSeen": "2026-12-22T09:17:36.993Z",
+    "feed": "world",
+    "title": "UK public sector borrowing falls by £1.1bn in November",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
