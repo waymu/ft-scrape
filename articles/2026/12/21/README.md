@@ -1,6 +1,6 @@
 # 2026-12-21
 
-62 articles · [December 2026](../README.md)
+63 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,564](f598fe98-c8c3-4a69-b33a-f22acdae6b61.md) · *ft*
 - [Has Australia’s economic luck finally run out?](e3e83639-086c-47c1-97d6-02b31f2eb291.md) · *home*
@@ -50,6 +50,7 @@
 - [Mother Russia — a post-Soviet caper of surveillance and small-time crime](c040ed99-9417-4ace-8f52-666ca5e7d127.md) · *world*
 - [How did my 2026 predictions do?](53d07ab0-2b4d-4483-b56d-ac6951073aad.md) · *world*
 - [UK protests to Saudi Arabia after rape allegations against diplomats](3c9b4a31-4674-4016-bf16-2ef7fc9cd4bd.md) · *world*
+- [Maria Stuarda opera review — Donizetti’s tale of feuding queens descends into a shouting match](c6a6c11a-6aa4-40a7-9696-2abfb17bee0f.md) · *ft*
 - [The woeful role of AI in Britain’s 10-year plan](1f60edc8-3a9b-4632-b3f2-bb8ad04c146f.md) · *technology*
 - [European gas prices tumble as mild weather eases fears of supply crunch](95b375bd-b6f1-4fcb-be4f-50483e6d0e2f.md) · *home*
 - [How should Democrats re-engage with the world?](6178c2c0-653e-4dc0-a6fb-823d6d183b8b.md) · *world*
