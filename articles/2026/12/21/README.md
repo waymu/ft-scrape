@@ -1,6 +1,6 @@
 # 2026-12-21
 
-60 articles · [December 2026](../README.md)
+61 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,564](f598fe98-c8c3-4a69-b33a-f22acdae6b61.md) · *ft*
 - [Has Australia’s economic luck finally run out?](e3e83639-086c-47c1-97d6-02b31f2eb291.md) · *home*
@@ -62,3 +62,4 @@
 - [US lawmakers vote for sweeping controls on AI chip exports to China](e517cb5f-6522-4c66-af47-6707fc99d8ae.md) · *home*
 - [Elon Musk and SpaceX donation to Trump Accounts could top $20bn](f3c17260-3955-4ae3-96f8-0a94ab97c3f8.md) · *home*
 - [UN to appoint its first interim leader in more than 60 years](bc6036b8-57df-4bbb-a890-f940e60cfc40.md) · *home*
+- [Cambridge chancellor asked to step back after misconduct claims](24f7a13d-55b8-4702-830c-5ef0d595534b.md) · *world*

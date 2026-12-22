@@ -3795,5 +3795,37 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "13ca773c-6dc6-4209-ae0e-5a0e0204af36": {
+    "firstSeen": "2026-12-22T01:17:22.044Z",
+    "feed": "world",
+    "title": "Your doomscrolling is Big Tech’s profit-maxing secret weapon",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "283b8b3e-0833-48b1-a02f-0b2a5678fe16": {
+    "firstSeen": "2026-12-22T01:17:22.044Z",
+    "feed": "world",
+    "title": "AI could blow £110bn hole in UK public finances, think-tank warns",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "f3d50c16-8f2e-46bc-b437-6c8cdcafb47d": {
+    "firstSeen": "2026-12-22T01:17:22.044Z",
+    "feed": "world",
+    "title": "China is strengthening the plumbing for global use of the renminbi",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "24f7a13d-55b8-4702-830c-5ef0d595534b": {
+    "firstSeen": "2026-12-22T01:17:22.044Z",
+    "feed": "world",
+    "title": "Cambridge chancellor asked to step back after misconduct claims",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
