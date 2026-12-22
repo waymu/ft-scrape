@@ -1,6 +1,6 @@
 # 2026-12-22
 
-43 articles · [December 2026](../README.md)
+45 articles · [December 2026](../README.md)
 
 - [China is strengthening the plumbing for global use of the renminbi](f3d50c16-8f2e-46bc-b437-6c8cdcafb47d.md) · *world*
 - [AI could blow £110bn hole in UK public finances, think-tank warns](283b8b3e-0833-48b1-a02f-0b2a5678fe16.md) · *world*
@@ -45,3 +45,5 @@
 - [SAP targets French AI start-up in biggest deal for 8 years](5c462534-0ad9-49cf-95c3-39d7362f2186.md) · *technology*
 - [Gucci staff vent anger over Demna’s Los Angeles move](ffb5afb3-c4b5-4b2f-9b0a-76632dc89c6e.md) · *home*
 - [Northern Ireland nears budget deal after stand-off with London](49e6962e-3fe0-4744-ab06-924bca5e447d.md) · *world*
+- [The genius of being human](8c1acb10-939b-471f-b482-449c331efdc6.md) · *home*
+- [When markets complicate life for policymakers](03316b8a-8f30-417f-ad5f-610ff50f210f.md) · *world*
