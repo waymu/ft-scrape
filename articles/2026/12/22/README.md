@@ -1,6 +1,6 @@
 # 2026-12-22
 
-61 articles · [December 2026](../README.md)
+66 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,565](39545f10-4f0a-4f36-b2da-8d41307f8f15.md) · *ft*
 - [China is strengthening the plumbing for global use of the renminbi](f3d50c16-8f2e-46bc-b437-6c8cdcafb47d.md) · *world*
@@ -62,4 +62,9 @@
 - [Northern Ireland nears budget deal after stand-off with London](49e6962e-3fe0-4744-ab06-924bca5e447d.md) · *world*
 - [The genius of being human](8c1acb10-939b-471f-b482-449c331efdc6.md) · *home*
 - [When markets complicate life for policymakers](03316b8a-8f30-417f-ad5f-610ff50f210f.md) · *world*
+- [Three Iranians killed in drone strike in Iraq](29854c6c-72c0-421f-a583-62d4f7ea1e6f.md) · *world*
 - [Shareholders have a chance to prevent the next Nvidia-style scandal](b928b896-15cd-481e-b0c7-b13ecb2e5e30.md) · *companies*
+- [Gadi Eisenkot meets Donald Trump to reboot US-Israel relations](2820d963-14c3-4d0d-b3c6-99745a234e26.md) · *world*
+- [The twilight of a secretary-general — and the UN?](fb80eca0-df0d-4c52-9c37-a49ae3ea37ab.md) · *home*
+- [Volodymyr Zelenskyy names Ukraine’s new ambassadors to US and UK](bfce9957-44a5-4959-b0cc-a729047a0e97.md) · *world*
+- [University Challenge and the merits of a mental MOT](4ec9477b-6c39-4d4f-8a26-0b01c77c9ff7.md) · *world*

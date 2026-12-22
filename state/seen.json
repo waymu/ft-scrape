@@ -4179,5 +4179,45 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "fb80eca0-df0d-4c52-9c37-a49ae3ea37ab": {
+    "firstSeen": "2026-12-22T15:17:45.319Z",
+    "feed": "home",
+    "title": "The twilight of a secretary-general — and the UN?",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "4ec9477b-6c39-4d4f-8a26-0b01c77c9ff7": {
+    "firstSeen": "2026-12-22T15:17:45.319Z",
+    "feed": "world",
+    "title": "University Challenge and the merits of a mental MOT",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "bfce9957-44a5-4959-b0cc-a729047a0e97": {
+    "firstSeen": "2026-12-22T15:17:45.319Z",
+    "feed": "world",
+    "title": "Zelenskyy names Ukraine’s new ambassadors to US and UK",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "2820d963-14c3-4d0d-b3c6-99745a234e26": {
+    "firstSeen": "2026-12-22T15:17:45.319Z",
+    "feed": "world",
+    "title": "Eisenkot to meet Trump in first foreign trip as Israeli PM",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "29854c6c-72c0-421f-a583-62d4f7ea1e6f": {
+    "firstSeen": "2026-12-22T15:17:45.319Z",
+    "feed": "world",
+    "title": "Three Iranians killed in drone strike in Iraq",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
