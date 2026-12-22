@@ -1,6 +1,6 @@
 # 2026-12-22
 
-72 articles · [December 2026](../README.md)
+78 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,565](39545f10-4f0a-4f36-b2da-8d41307f8f15.md) · *ft*
 - [China is strengthening the plumbing for global use of the renminbi](f3d50c16-8f2e-46bc-b437-6c8cdcafb47d.md) · *world*
@@ -74,3 +74,9 @@
 - [Leonard Blavatnik buys Comcast chief’s stake in CNBC owner Versant](45c392a7-ef15-435b-a452-db8ef099d3dc.md) · *home*
 - [Britain’s grid operator likely to need more cash amid electricity strains](fc7767dd-7542-4e63-a154-b8c18dcee5a9.md) · *companies*
 - [Federal Reserve to deliver more tightening in first half of 2027](3ec697e2-95c8-4016-a637-7d7dc902af47.md) · *world*
+- [Burnham pledges ‘culture change’ campaign after rape case shocks Britain](1824a69a-2830-424c-9299-ce818cebeee2.md) · *world*
+- [A year of economic progress and pitfalls](4d9f40d8-ef93-4d9e-a6ae-c96d62836ba7.md) · *world*
+- [The good, the bad and the ugly in 2026](dac58685-6566-4512-bd41-4b8e249f5b81.md) · *world*
+- [Democrats vow to block Trump administration’s cut-price sale of Red Cross HQ](08d6c2f7-a5a5-47fa-bd1a-ffc2865f2af8.md) · *home*
+- [Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds](20bb3042-cc31-44fa-b5a6-cdc2c728fe46.md) · *world*
+- [Diego Maradona medical team sentenced to prison for role in footballer’s death](e443f5ba-ea74-4c92-9c3e-eb5efdc6cc8d.md) · *world*
