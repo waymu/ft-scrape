@@ -1,6 +1,6 @@
 # 2026-12-22
 
-68 articles · [December 2026](../README.md)
+72 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,565](39545f10-4f0a-4f36-b2da-8d41307f8f15.md) · *ft*
 - [China is strengthening the plumbing for global use of the renminbi](f3d50c16-8f2e-46bc-b437-6c8cdcafb47d.md) · *world*
@@ -70,3 +70,7 @@
 - [University Challenge and the merits of a mental MOT](4ec9477b-6c39-4d4f-8a26-0b01c77c9ff7.md) · *world*
 - [Spanish court upholds Andrea Orcel’s Santander payout claim](fed7d6e2-1430-43e2-ad55-8d33a3ba6c0a.md) · *home*
 - [Chile files criminal complaint against Anglo American staff over water pollution crisis](5d6399e7-f6b4-470f-8e94-94e1d90380b3.md) · *world*
+- [The crumbling of Iran’s axis of resistance](868b08c3-c8e7-4cce-98c1-7c36fdc42555.md) · *world*
+- [Leonard Blavatnik buys Comcast chief’s stake in CNBC owner Versant](45c392a7-ef15-435b-a452-db8ef099d3dc.md) · *home*
+- [Britain’s grid operator likely to need more cash amid electricity strains](fc7767dd-7542-4e63-a154-b8c18dcee5a9.md) · *companies*
+- [Federal Reserve to deliver more tightening in first half of 2027](3ec697e2-95c8-4016-a637-7d7dc902af47.md) · *world*

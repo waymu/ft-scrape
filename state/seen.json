@@ -4235,5 +4235,37 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "45c392a7-ef15-435b-a452-db8ef099d3dc": {
+    "firstSeen": "2026-12-22T17:17:48.488Z",
+    "feed": "home",
+    "title": "Leonard Blavatnik buys Comcast chief’s stake in CNBC owner Versant",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "3ec697e2-95c8-4016-a637-7d7dc902af47": {
+    "firstSeen": "2026-12-22T17:17:48.488Z",
+    "feed": "world",
+    "title": "Fed to deliver more tightening in first half of 2027",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "868b08c3-c8e7-4cce-98c1-7c36fdc42555": {
+    "firstSeen": "2026-12-22T17:17:48.488Z",
+    "feed": "world",
+    "title": "The crumbling of Iran’s axis of resistance",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "fc7767dd-7542-4e63-a154-b8c18dcee5a9": {
+    "firstSeen": "2026-12-22T17:17:48.488Z",
+    "feed": "companies",
+    "title": "Grid operator likely to need more cash amid electricity strains",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
