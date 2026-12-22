@@ -1,6 +1,6 @@
 # 2026-12-22
 
-36 articles · [December 2026](../README.md)
+38 articles · [December 2026](../README.md)
 
 - [China is strengthening the plumbing for global use of the renminbi](f3d50c16-8f2e-46bc-b437-6c8cdcafb47d.md) · *world*
 - [AI could blow £110bn hole in UK public finances, think-tank warns](283b8b3e-0833-48b1-a02f-0b2a5678fe16.md) · *world*
@@ -38,3 +38,5 @@
 - [UK public sector borrowing falls by £1.1bn in November](aa4fef74-3f1b-4d76-b2ba-b9b99f574492.md) · *world*
 - [HMRC reprimanded for data breach affecting 8.5mn people](4e1eb392-f647-40f2-bf91-380910eba245.md) · *world*
 - [Reckitt shares slide on China social media advertising warning](ffdf4ef8-e13f-4deb-9bd4-d649ab12cce2.md) · *world*
+- [Italy’s left agrees platform to challenge Giorgia Meloni](281cd93e-bdb0-42d0-b5a6-8c69c3cad9ef.md) · *home*
+- [Chip stocks fall on US export curbs](e067585f-172f-41df-9175-4821b3e83215.md) · *world*

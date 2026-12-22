@@ -4099,5 +4099,21 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "281cd93e-bdb0-42d0-b5a6-8c69c3cad9ef": {
+    "firstSeen": "2026-12-22T11:17:34.733Z",
+    "feed": "home",
+    "title": "Italy’s left agrees platform to challenge Meloni",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "e067585f-172f-41df-9175-4821b3e83215": {
+    "firstSeen": "2026-12-22T11:17:34.733Z",
+    "feed": "world",
+    "title": "Chip stocks fall on US export curbs",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
