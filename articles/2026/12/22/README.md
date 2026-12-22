@@ -1,6 +1,6 @@
 # 2026-12-22
 
-78 articles · [December 2026](../README.md)
+79 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,565](39545f10-4f0a-4f36-b2da-8d41307f8f15.md) · *ft*
 - [China is strengthening the plumbing for global use of the renminbi](f3d50c16-8f2e-46bc-b437-6c8cdcafb47d.md) · *world*
@@ -80,3 +80,4 @@
 - [Democrats vow to block Trump administration’s cut-price sale of Red Cross HQ](08d6c2f7-a5a5-47fa-bd1a-ffc2865f2af8.md) · *home*
 - [Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds](20bb3042-cc31-44fa-b5a6-cdc2c728fe46.md) · *world*
 - [Diego Maradona medical team sentenced to prison for role in footballer’s death](e443f5ba-ea74-4c92-9c3e-eb5efdc6cc8d.md) · *world*
+- [Hong Kong’s Jimmy Lai hospitalised](847f52a1-1279-4f2b-9168-0c8cfc1ab436.md) · *home*
