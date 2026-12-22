@@ -4219,5 +4219,21 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "fed7d6e2-1430-43e2-ad55-8d33a3ba6c0a": {
+    "firstSeen": "2026-12-22T16:17:35.068Z",
+    "feed": "home",
+    "title": "Spanish court upholds Andrea Orcel’s Santander payout claim",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "5d6399e7-f6b4-470f-8e94-94e1d90380b3": {
+    "firstSeen": "2026-12-22T16:17:35.068Z",
+    "feed": "world",
+    "title": "Chile files criminal complaint against Anglo staff over water pollution crisis",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }

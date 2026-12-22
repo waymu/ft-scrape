@@ -1,6 +1,6 @@
 # 2026-12-22
 
-66 articles · [December 2026](../README.md)
+68 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,565](39545f10-4f0a-4f36-b2da-8d41307f8f15.md) · *ft*
 - [China is strengthening the plumbing for global use of the renminbi](f3d50c16-8f2e-46bc-b437-6c8cdcafb47d.md) · *world*
@@ -68,3 +68,5 @@
 - [The twilight of a secretary-general — and the UN?](fb80eca0-df0d-4c52-9c37-a49ae3ea37ab.md) · *home*
 - [Volodymyr Zelenskyy names Ukraine’s new ambassadors to US and UK](bfce9957-44a5-4959-b0cc-a729047a0e97.md) · *world*
 - [University Challenge and the merits of a mental MOT](4ec9477b-6c39-4d4f-8a26-0b01c77c9ff7.md) · *world*
+- [Spanish court upholds Andrea Orcel’s Santander payout claim](fed7d6e2-1430-43e2-ad55-8d33a3ba6c0a.md) · *home*
+- [Chile files criminal complaint against Anglo American staff over water pollution crisis](5d6399e7-f6b4-470f-8e94-94e1d90380b3.md) · *world*
