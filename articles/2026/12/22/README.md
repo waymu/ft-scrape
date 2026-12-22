@@ -1,6 +1,6 @@
 # 2026-12-22
 
-30 articles · [December 2026](../README.md)
+33 articles · [December 2026](../README.md)
 
 - [China is strengthening the plumbing for global use of the renminbi](f3d50c16-8f2e-46bc-b437-6c8cdcafb47d.md) · *world*
 - [AI could blow £110bn hole in UK public finances, think-tank warns](283b8b3e-0833-48b1-a02f-0b2a5678fe16.md) · *world*
@@ -32,3 +32,6 @@
 - [Winter Wonderland is lost in translation](f014305f-e293-4045-ba1f-5061503c42b1.md) · *world*
 - [Carl Icahn’s empire brought low by billions in bad market bets](bf20a3c9-7750-4d10-bb80-55c00b4ad6a1.md) · *home*
 - [China summons its chipmakers over threat from new US export controls](c1b84838-575f-4ec2-a9f6-05d81f144bb2.md) · *home*
+- [ECB likely to raise rates again at start of the de Cos era](161a76ab-fa05-40d6-9e14-1113f9bdc4e5.md) · *world*
+- [Best of FT Alphaville’s 2026](b4288dd8-068e-4fd8-81e8-8454514d7d6f.md) · *world*
+- [The sell-off in bank stocks](2ce42294-ed17-47d3-8ca2-0f1abd4f2c45.md) · *world*
