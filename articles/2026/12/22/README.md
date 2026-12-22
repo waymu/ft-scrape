@@ -1,6 +1,6 @@
 # 2026-12-22
 
-60 articles · [December 2026](../README.md)
+61 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,565](39545f10-4f0a-4f36-b2da-8d41307f8f15.md) · *ft*
 - [China is strengthening the plumbing for global use of the renminbi](f3d50c16-8f2e-46bc-b437-6c8cdcafb47d.md) · *world*
@@ -62,3 +62,4 @@
 - [Northern Ireland nears budget deal after stand-off with London](49e6962e-3fe0-4744-ab06-924bca5e447d.md) · *world*
 - [The genius of being human](8c1acb10-939b-471f-b482-449c331efdc6.md) · *home*
 - [When markets complicate life for policymakers](03316b8a-8f30-417f-ad5f-610ff50f210f.md) · *world*
+- [Shareholders have a chance to prevent the next Nvidia-style scandal](b928b896-15cd-481e-b0c7-b13ecb2e5e30.md) · *companies*

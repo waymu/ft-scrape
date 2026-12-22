@@ -4171,5 +4171,13 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "b928b896-15cd-481e-b0c7-b13ecb2e5e30": {
+    "firstSeen": "2026-12-22T14:17:53.336Z",
+    "feed": "companies",
+    "title": "Shareholders have a chance to prevent the next Nvidia-style scandal",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
