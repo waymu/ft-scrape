@@ -4651,5 +4651,13 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "e9095e5c-0624-4aa4-88cc-e4b207265b6f": {
+    "firstSeen": "2026-12-23T15:14:25.190Z",
+    "feed": "home",
+    "title": "Russian strikes pummel Ukraine ahead of Trump’s Christmas truce",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
