@@ -4699,5 +4699,13 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "7524803d-93dc-415a-bceb-fb212f647abd": {
+    "firstSeen": "2026-12-23T18:14:24.891Z",
+    "feed": "home",
+    "title": "US new home sales fall to four-year low",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
