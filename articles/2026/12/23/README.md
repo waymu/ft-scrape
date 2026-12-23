@@ -1,6 +1,6 @@
 # 2026-12-23
 
-54 articles · [December 2026](../README.md)
+58 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,566](39118745-2f03-4f43-933f-d72b912329de.md) · *ft*
 - [Japan is exposed by its cyber-risk vulnerability](4f4224d9-14bb-47fb-9ea6-54d90b4f921f.md) · *world*
@@ -56,3 +56,7 @@
 - [Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast](a7d09468-8f83-47f5-993c-4f0d947a2294.md) · *home*
 - [Academics seek Zohran Mamdani’s help to rescue historic New York university](0a4dc592-f459-4bd8-b119-aceeee2603a9.md) · *world*
 - [Hizbollah blocks roads in Beirut as protests intensify](4ce136a0-2c9f-4519-9ffa-b7156afd94d0.md) · *world*
+- [We are already living in the sci-fi future](27f0c8a4-9d21-47f6-95e7-b50ca6344423.md) · *technology*
+- [Brussels moves to ‘reset’ ties with Israel](564fb416-f3cd-4a58-bb9c-b5724c8bea23.md) · *home*
+- [The art of being the right kind of horrible boss](bd5849a1-5339-449a-9f50-1ee3e31c20b0.md) · *companies*
+- [Altria and Japan Tobacco make final bid to buy Imperial Brands](a025b30b-49d4-401d-928b-99ee12a9ea49.md) · *home*

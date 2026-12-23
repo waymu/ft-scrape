@@ -4619,5 +4619,37 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "a025b30b-49d4-401d-928b-99ee12a9ea49": {
+    "firstSeen": "2026-12-23T14:14:25.817Z",
+    "feed": "home",
+    "title": "Altria makes final offer to buy Imperial Brands",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "564fb416-f3cd-4a58-bb9c-b5724c8bea23": {
+    "firstSeen": "2026-12-23T14:14:25.817Z",
+    "feed": "home",
+    "title": "Brussels moves to ‘reset’ ties with Israel",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "bd5849a1-5339-449a-9f50-1ee3e31c20b0": {
+    "firstSeen": "2026-12-23T14:14:25.817Z",
+    "feed": "companies",
+    "title": "The art of being the right kind of horrible boss",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "27f0c8a4-9d21-47f6-95e7-b50ca6344423": {
+    "firstSeen": "2026-12-23T14:14:25.817Z",
+    "feed": "technology",
+    "title": "We are already living in the sci-fi future",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
