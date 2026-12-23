@@ -4739,5 +4739,21 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "0a01cdfd-44d9-4841-9140-1c01a1ed4847": {
+    "firstSeen": "2026-12-23T23:14:35.756Z",
+    "feed": "world",
+    "title": "Brazil police foil group alleged to be plotting violence before Lula’s inauguration",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "fe807a48-1524-4a34-ac26-5714e8651567": {
+    "firstSeen": "2026-12-23T23:14:35.756Z",
+    "feed": "world",
+    "title": "Nigerian judges uphold ruling that voids opposition leader’s presidential bid",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
