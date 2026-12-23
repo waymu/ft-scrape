@@ -4347,5 +4347,21 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "493faa5e-5ad7-458f-98d6-a6fcc601a1db": {
+    "firstSeen": "2026-12-23T03:14:06.330Z",
+    "feed": "home",
+    "title": "Clint Eastwood, actor and director, 1930-2026",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "46bab41b-189d-4cfc-ad69-8959df37141f": {
+    "firstSeen": "2026-12-23T03:14:06.330Z",
+    "feed": "world",
+    "title": "Largest US grid operator fails to secure full power supply it targeted",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
