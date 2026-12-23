@@ -4384,7 +4384,7 @@
     "firstSeen": "2026-12-23T05:14:15.477Z",
     "feed": "home",
     "title": "Rheinmetall boss loses €4mn betting on his own company",
-    "ok": false,
+    "ok": true,
     "barrier": null,
     "attempts": 1
   },
@@ -4392,32 +4392,144 @@
     "firstSeen": "2026-12-23T05:14:15.477Z",
     "feed": "home",
     "title": "McKinsey curbs ‘mindless’ AI spending by consultants as costs soar",
-    "ok": false,
+    "ok": true,
     "barrier": null,
     "attempts": 1
   },
   "dfa70a36-81a8-4cef-8e94-4e3626e817fb": {
     "firstSeen": "2026-12-23T05:14:15.477Z",
-    "feed": "markets",
+    "feed": "world",
     "title": "Chinese investors pile back into US stocks",
-    "ok": false,
+    "ok": true,
     "barrier": null,
     "attempts": 1
   },
   "70c1f229-28e0-415c-964c-b3aa3f3a0acd": {
     "firstSeen": "2026-12-23T05:14:15.477Z",
-    "feed": "lex",
+    "feed": "companies",
     "title": "Imperial Brands is right to mount a spirited defence",
-    "ok": false,
+    "ok": true,
     "barrier": null,
     "attempts": 1
   },
   "13a7efad-7399-4046-8689-84f06bd76fa2": {
     "firstSeen": "2026-12-23T05:14:15.477Z",
-    "feed": "lex",
+    "feed": "companies",
     "title": "Marston’s could give shareholders a bigger splash of cash",
-    "ok": false,
+    "ok": true,
     "barrier": null,
     "attempts": 1
+  },
+  "0efebbc8-b889-4637-b25b-957761dfde03": {
+    "firstSeen": "2026-12-23T06:14:16.137Z",
+    "feed": "home",
+    "title": "Andreessen Horowitz has invested in ‘nudify’ apps and sex chatbots",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "68636b3b-2172-4769-a69f-285fe5175d4c": {
+    "firstSeen": "2026-12-23T06:14:16.137Z",
+    "feed": "world",
+    "title": "It’s December, and coats stay on the racks as warmer temperatures leave retailers cold",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "058e8205-8a60-49b9-9899-e2241c17ff43": {
+    "firstSeen": "2026-12-23T06:14:16.137Z",
+    "feed": "world",
+    "title": "Tell AI to keep it brief when suing bosses, judge tells litigants",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "832413b2-a53e-473d-9bb4-7c2a3516e61a": {
+    "firstSeen": "2026-12-23T06:14:16.137Z",
+    "feed": "world",
+    "title": "The growing prospect of a united Ireland",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "78481c11-e29e-4105-9258-9808deeb6d15": {
+    "firstSeen": "2026-12-23T06:14:16.137Z",
+    "feed": "world",
+    "title": "Britain’s most powerful woman: Louise Haigh",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "26a14a5e-391c-460f-9630-49f12b07bd8d": {
+    "firstSeen": "2026-12-23T06:14:16.137Z",
+    "feed": "world",
+    "title": "Energy supply shock from Iran war will cast ‘dark and long shadow’, warns IEA",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "b14798e9-1112-4816-87ae-30bb8eceffdb": {
+    "firstSeen": "2026-12-23T06:14:16.137Z",
+    "feed": "world",
+    "title": "AI transcription tool fails to ease police workload, watchdog finds",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "5b6a28fb-0b40-496f-937d-fbf9ced1f1d8": {
+    "firstSeen": "2026-12-23T06:14:16.137Z",
+    "feed": "world",
+    "title": "Year in a word: Blue wave",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "b3e850c6-d96e-4f9f-bb9b-fa7a5820a6ae": {
+    "firstSeen": "2026-12-23T06:14:16.137Z",
+    "feed": "world",
+    "title": "Fashion designer Cecilie Bahnsen’s perfect Copenhagen winter",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "631497f4-456b-4479-86b8-61c887aaebe4": {
+    "firstSeen": "2026-12-23T06:14:16.137Z",
+    "feed": "companies",
+    "title": "Capex is set to slow. That is a potential warning sign for earnings",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "b83667a6-6b94-46cc-86fc-3d5618a74d99": {
+    "firstSeen": "2026-12-23T06:14:16.137Z",
+    "feed": "companies",
+    "title": "Abu Dhabi AI start-up seeks valuation of $3bn",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "eb962b8c-4aff-4a61-b6ba-38376061ff4d": {
+    "firstSeen": "2026-12-23T06:14:16.137Z",
+    "feed": "companies",
+    "title": "Why it takes 36 months to build a Patriot interceptor",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "31fca14e-014f-48c2-b8bf-991e8835bded": {
+    "firstSeen": "2026-12-23T06:14:16.137Z",
+    "feed": "companies",
+    "title": "Lab equipment stocks soar on AI drug discovery bet",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "cd6f4b09-0501-459f-a6a9-6976b2c09c6e": {
+    "firstSeen": "2026-12-23T06:14:16.137Z",
+    "feed": "companies",
+    "title": "Was George Peabody the real life Ebenezer Scrooge?",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
