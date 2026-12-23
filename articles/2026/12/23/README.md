@@ -1,6 +1,6 @@
 # 2026-12-23
 
-29 articles · [December 2026](../README.md)
+30 articles · [December 2026](../README.md)
 
 - [Japan is exposed by its cyber-risk vulnerability](4f4224d9-14bb-47fb-9ea6-54d90b4f921f.md) · *world*
 - [PwC international executives rush to limit damage from Japan accounting fraud](f5970bd7-1b66-427c-8b71-086f508b6278.md) · *home*
@@ -31,3 +31,4 @@
 - [Bank of England to raise rates in February and then pause in a central scenario](18c39e5f-577e-4636-b65a-4c583ba0436a.md) · *world*
 - [Looking back at our 2026 predictions](7f96e45d-efb8-495e-a2c6-3e523a57a58a.md) · *world*
 - [Toyota makes more hybrids than petrol cars for first time](3c6ab2ff-3239-46b0-8071-4d15968aff02.md) · *world*
+- [Ministry of Defence admits review of fake C4 purchases excluded most contracts](e48c07b2-cc9e-49f2-8351-312f2fe1ba2f.md) · *world*
