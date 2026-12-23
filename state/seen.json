@@ -4571,5 +4571,21 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "a7d09468-8f83-47f5-993c-4f0d947a2294": {
+    "firstSeen": "2026-12-23T12:14:28.104Z",
+    "feed": "home",
+    "title": "Oil prices to fall in 2027 as Middle East exports return, forecast Wall Street banks",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "ce4a3982-07a0-4d68-9eed-19e109665276": {
+    "firstSeen": "2026-12-23T12:14:28.104Z",
+    "feed": "home",
+    "title": "PwC boss sparked concern by downing whiskey on stage with Jensen Huang",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
