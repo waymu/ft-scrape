@@ -4707,5 +4707,13 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "969f83e4-d13e-40aa-a983-566466e95b6f": {
+    "firstSeen": "2026-12-23T19:14:39.905Z",
+    "feed": "world",
+    "title": "Nissan turns to rivals Toyota and Honda in fight for survival",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }

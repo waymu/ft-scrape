@@ -1,6 +1,6 @@
 # 2026-12-23
 
-65 articles · [December 2026](../README.md)
+66 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,566](39118745-2f03-4f43-933f-d72b912329de.md) · *ft*
 - [Japan is exposed by its cyber-risk vulnerability](4f4224d9-14bb-47fb-9ea6-54d90b4f921f.md) · *world*
@@ -66,4 +66,5 @@
 - [Russian strikes pummel Ukraine ahead of Trump’s Christmas truce](e9095e5c-0624-4aa4-88cc-e4b207265b6f.md) · *home*
 - [The new AI hacking tools that are accelerating cyber attacks](c3549cb4-8db3-4606-9f3b-2c1c340e25f8.md) · *companies*
 - [High PCE inflation reinforces hawkish Fed stance](59e770d3-5796-426e-8d5a-384eb91b2446.md) · *world*
+- [Nissan turns to rivals Toyota and Honda in fight for survival](969f83e4-d13e-40aa-a983-566466e95b6f.md) · *world*
 - [US new home sales fall to four-year low](7524803d-93dc-415a-bceb-fb212f647abd.md) · *home*
