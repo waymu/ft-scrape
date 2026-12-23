@@ -4587,5 +4587,37 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "4ce136a0-2c9f-4519-9ffa-b7156afd94d0": {
+    "firstSeen": "2026-12-23T13:14:20.722Z",
+    "feed": "world",
+    "title": "Hizbollah blocks roads in Beirut as protests intensify",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "0a4dc592-f459-4bd8-b119-aceeee2603a9": {
+    "firstSeen": "2026-12-23T13:14:20.722Z",
+    "feed": "world",
+    "title": "Academics seek Zohran Mamdani’s help to rescue historic New York university",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "25dc66ad-2f89-4e09-b119-9bf270186318": {
+    "firstSeen": "2026-12-23T13:14:20.722Z",
+    "feed": "world",
+    "title": "The battle that could decide Yemen’s future",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "e6b6a5c3-5e9d-4ac0-b242-a747df3b9c3e": {
+    "firstSeen": "2026-12-23T13:14:20.722Z",
+    "feed": "companies",
+    "title": "The ‘insane’ rules holding back Aston Villa’s rise",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
