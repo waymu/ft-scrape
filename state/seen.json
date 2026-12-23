@@ -4531,5 +4531,29 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "7f96e45d-efb8-495e-a2c6-3e523a57a58a": {
+    "firstSeen": "2026-12-23T07:14:17.914Z",
+    "feed": "world",
+    "title": "Looking back at our 2026 predictions",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "18c39e5f-577e-4636-b65a-4c583ba0436a": {
+    "firstSeen": "2026-12-23T07:14:17.914Z",
+    "feed": "world",
+    "title": "Bank of England to raise rates in February and then pause in a central scenario",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "ffb963e6-0462-4884-bf90-32c5236eb8f8": {
+    "firstSeen": "2026-12-23T07:14:17.914Z",
+    "feed": "opinion",
+    "title": "Why science is your festive ally",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }

@@ -1,6 +1,6 @@
 # 2026-12-23
 
-25 articles · [December 2026](../README.md)
+28 articles · [December 2026](../README.md)
 
 - [Japan is exposed by its cyber-risk vulnerability](4f4224d9-14bb-47fb-9ea6-54d90b4f921f.md) · *world*
 - [PwC international executives rush to limit damage from Japan accounting fraud](f5970bd7-1b66-427c-8b71-086f508b6278.md) · *home*
@@ -23,7 +23,10 @@
 - [The stock market winners and losers of 2026](9c5caedc-cac6-44b8-bd66-176f82ecbafd.md) · *home*
 - [The growing prospect of a united Ireland](832413b2-a53e-473d-9bb4-7c2a3516e61a.md) · *world*
 - [Tell AI to keep it brief when suing bosses, judge tells litigants](058e8205-8a60-49b9-9899-e2241c17ff43.md) · *world*
+- [Why science is your festive ally](ffb963e6-0462-4884-bf90-32c5236eb8f8.md) · *opinion*
 - [Andreessen Horowitz has invested in ‘nudify’ apps and sex chatbots](0efebbc8-b889-4637-b25b-957761dfde03.md) · *home*
 - [Marston’s could give shareholders a bigger splash of cash](13a7efad-7399-4046-8689-84f06bd76fa2.md) · *companies*
 - [Imperial Brands is right to mount a spirited defence](70c1f229-28e0-415c-964c-b3aa3f3a0acd.md) · *companies*
 - [It’s December, and coats stay on the racks as warmer temperatures leave retailers cold](68636b3b-2172-4769-a69f-285fe5175d4c.md) · *world*
+- [Bank of England to raise rates in February and then pause in a central scenario](18c39e5f-577e-4636-b65a-4c583ba0436a.md) · *world*
+- [Looking back at our 2026 predictions](7f96e45d-efb8-495e-a2c6-3e523a57a58a.md) · *world*
