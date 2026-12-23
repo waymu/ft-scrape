@@ -1,6 +1,6 @@
 # 2026-12-23
 
-59 articles · [December 2026](../README.md)
+64 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,566](39118745-2f03-4f43-933f-d72b912329de.md) · *ft*
 - [Japan is exposed by its cyber-risk vulnerability](4f4224d9-14bb-47fb-9ea6-54d90b4f921f.md) · *world*
@@ -60,4 +60,9 @@
 - [Brussels moves to ‘reset’ ties with Israel](564fb416-f3cd-4a58-bb9c-b5724c8bea23.md) · *home*
 - [The art of being the right kind of horrible boss](bd5849a1-5339-449a-9f50-1ee3e31c20b0.md) · *companies*
 - [Altria and Japan Tobacco make final bid to buy Imperial Brands](a025b30b-49d4-401d-928b-99ee12a9ea49.md) · *home*
+- [UK appoints diplomat Alex Ellis to lead EU reset](8618f5c0-cad6-4e88-bdfb-077e59f300ad.md) · *world*
+- [Bank of Japan to stick with quarterly rate rises for now](8d077fa2-434a-4299-801a-f5de8c48f4f5.md) · *world*
+- [In tomorrow’s markets, what will abide?](e440099a-16f9-41b9-9a6e-0eb152923891.md) · *world*
 - [Russian strikes pummel Ukraine ahead of Trump’s Christmas truce](e9095e5c-0624-4aa4-88cc-e4b207265b6f.md) · *home*
+- [The new AI hacking tools that are accelerating cyber attacks](c3549cb4-8db3-4606-9f3b-2c1c340e25f8.md) · *companies*
+- [High PCE inflation reinforces hawkish Fed stance](59e770d3-5796-426e-8d5a-384eb91b2446.md) · *world*

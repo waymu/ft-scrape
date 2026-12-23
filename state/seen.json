@@ -4659,5 +4659,45 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "59e770d3-5796-426e-8d5a-384eb91b2446": {
+    "firstSeen": "2026-12-23T16:14:25.626Z",
+    "feed": "world",
+    "title": "High PCE inflation reinforces hawkish Fed stance",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "e440099a-16f9-41b9-9a6e-0eb152923891": {
+    "firstSeen": "2026-12-23T16:14:25.626Z",
+    "feed": "world",
+    "title": "In tomorrow’s markets, what will abide?",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "8d077fa2-434a-4299-801a-f5de8c48f4f5": {
+    "firstSeen": "2026-12-23T16:14:25.626Z",
+    "feed": "world",
+    "title": "Bank of Japan to stick with quarterly rate rises for now",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "8618f5c0-cad6-4e88-bdfb-077e59f300ad": {
+    "firstSeen": "2026-12-23T16:14:25.626Z",
+    "feed": "world",
+    "title": "UK appoints diplomat Alex Ellis to lead EU reset",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "c3549cb4-8db3-4606-9f3b-2c1c340e25f8": {
+    "firstSeen": "2026-12-23T16:14:25.626Z",
+    "feed": "companies",
+    "title": "The new AI hacking tools that are accelerating cyber attacks",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
