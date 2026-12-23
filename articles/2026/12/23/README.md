@@ -1,6 +1,6 @@
 # 2026-12-23
 
-53 articles · [December 2026](../README.md)
+54 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,566](39118745-2f03-4f43-933f-d72b912329de.md) · *ft*
 - [Japan is exposed by its cyber-risk vulnerability](4f4224d9-14bb-47fb-9ea6-54d90b4f921f.md) · *world*
@@ -23,6 +23,7 @@
 - [When the bosses ordering a return to the office don’t want to go back](65a2def7-8535-4662-8105-d15aaa9e9ea5.md) · *ft*
 - [Seven guitar pedals that look as good as they sound](d3f2b5c4-b5ab-43c8-8e9f-6ccffe825ff1.md) · *ft*
 - [Lab equipment stocks soar on AI drug discovery bet](31fca14e-014f-48c2-b8bf-991e8835bded.md) · *companies*
+- [Magnifico 1492 review — exceptional treasures from the Medicis](94f07fe3-a91d-4f24-a5cb-d24e0e5a3d3c.md) · *ft*
 - [The Norwegian art of eating between Christmas and New Year](3e668dfa-b24f-4bfa-8dbb-8dbd30ba8ee6.md) · *ft*
 - [Why it takes 36 months to build a Patriot interceptor](eb962b8c-4aff-4a61-b6ba-38376061ff4d.md) · *companies*
 - [Rheinmetall boss loses €4mn betting on his own company](4e526d29-604c-48ba-9ff7-90fa8c75c975.md) · *home*
