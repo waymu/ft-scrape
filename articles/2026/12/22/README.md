@@ -1,6 +1,6 @@
 # 2026-12-22
 
-80 articles · [December 2026](../README.md)
+83 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,565](39545f10-4f0a-4f36-b2da-8d41307f8f15.md) · *ft*
 - [China is strengthening the plumbing for global use of the renminbi](f3d50c16-8f2e-46bc-b437-6c8cdcafb47d.md) · *world*
@@ -62,6 +62,7 @@
 - [Northern Ireland nears budget deal after stand-off with London](49e6962e-3fe0-4744-ab06-924bca5e447d.md) · *world*
 - [The genius of being human](8c1acb10-939b-471f-b482-449c331efdc6.md) · *home*
 - [When markets complicate life for policymakers](03316b8a-8f30-417f-ad5f-610ff50f210f.md) · *world*
+- [Frankie Valli, singer, 1934-2026](9e1fd943-6b4e-41e3-8d70-9be2962fa615.md) · *ft*
 - [Three Iranians killed in drone strike in Iraq](29854c6c-72c0-421f-a583-62d4f7ea1e6f.md) · *world*
 - [Shareholders have a chance to prevent the next Nvidia-style scandal](b928b896-15cd-481e-b0c7-b13ecb2e5e30.md) · *companies*
 - [Gadi Eisenkot meets Donald Trump to reboot US-Israel relations](2820d963-14c3-4d0d-b3c6-99745a234e26.md) · *world*
@@ -81,4 +82,6 @@
 - [Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds](20bb3042-cc31-44fa-b5a6-cdc2c728fe46.md) · *world*
 - [Diego Maradona medical team sentenced to prison for role in footballer’s death](e443f5ba-ea74-4c92-9c3e-eb5efdc6cc8d.md) · *world*
 - [Hong Kong’s Jimmy Lai hospitalised](847f52a1-1279-4f2b-9168-0c8cfc1ab436.md) · *home*
+- [The Unhedged 2026 year-end quiz](8438c1b7-d4e0-4371-aefb-66ca3e109e8d.md) · *ft*
+- [Transcript: The Unhedged 2026 year-end quiz](60ca5bf7-9140-42f1-8bac-ff1d84ba74a3.md) · *ft*
 - [FirstFT: Anthropic’s guardrails insufficient to stop ‘rogue’ AI agents, study finds](fcbfc36b-b574-4803-b7f5-20d927a76b93.md) · *world*

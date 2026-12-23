@@ -1,16 +1,29 @@
 # 2026-12-23
 
-36 articles · [December 2026](../README.md)
+53 articles · [December 2026](../README.md)
 
+- [FT Crossword: Number 18,566](39118745-2f03-4f43-933f-d72b912329de.md) · *ft*
 - [Japan is exposed by its cyber-risk vulnerability](4f4224d9-14bb-47fb-9ea6-54d90b4f921f.md) · *world*
 - [PwC international executives rush to limit damage from Japan accounting fraud](f5970bd7-1b66-427c-8b71-086f508b6278.md) · *home*
 - [Largest US grid operator fails to secure full power supply it targeted](46bab41b-189d-4cfc-ad69-8959df37141f.md) · *world*
 - [Clint Eastwood, actor and director, 1930-2026](493faa5e-5ad7-458f-98d6-a6fcc601a1db.md) · *home*
 - [Bank of Korea staff vow ‘all-out war’ as government confirms relocation plan](14b9284d-d695-4181-9170-3ea171a21ad4.md) · *home*
+- [Letter: A councillor’s reassurance on state of London’s bridges](03ae08fb-0297-4ba9-baee-11503d60de5c.md) · *ft*
+- [Letter: The frontispiece of PM’s plan for Britain tells a story](c6d26680-d109-460f-b90a-6845162d4be0.md) · *ft*
+- [Letter: A Gulf company’s positive take on Chinese AI tie-ups](73e768fc-ac67-4deb-a0bd-2c0cd03bbc03.md) · *ft*
+- [Letter: How service thinking is changing manufacturing](06c0cd6c-57a7-473d-8d7c-9fa6218b90e4.md) · *ft*
+- [Letter: The oh-so-British disease of middle-class political envy](f2508ec9-3251-447d-8c73-d05861f90af3.md) · *ft*
+- [Letter: Global south has options, even in era without rules](5c176cc5-7c07-46d9-81ac-9725f0b21fbf.md) · *ft*
+- [Letter: Company remuneration committees can follow the M&S lead](ff42c6d6-ace6-45f0-aa74-258c3cf0b634.md) · *ft*
 - [Chinese investors pile back into US stocks](dfa70a36-81a8-4cef-8e94-4e3626e817fb.md) · *world*
+- [UN divided over next secretary-general](38818dbb-7c96-417e-822a-d9dfb121a26d.md) · *ft*
 - [Was George Peabody the real life Ebenezer Scrooge?](cd6f4b09-0501-459f-a6a9-6976b2c09c6e.md) · *companies*
+- [The dining room is dead, long live the dining room](82086899-af1b-43ec-aa01-52cb494c0194.md) · *ft*
 - [McKinsey curbs ‘mindless’ AI spending by consultants as costs soar](0698c2d4-97f8-4730-b086-435755c6535b.md) · *home*
+- [When the bosses ordering a return to the office don’t want to go back](65a2def7-8535-4662-8105-d15aaa9e9ea5.md) · *ft*
+- [Seven guitar pedals that look as good as they sound](d3f2b5c4-b5ab-43c8-8e9f-6ccffe825ff1.md) · *ft*
 - [Lab equipment stocks soar on AI drug discovery bet](31fca14e-014f-48c2-b8bf-991e8835bded.md) · *companies*
+- [The Norwegian art of eating between Christmas and New Year](3e668dfa-b24f-4bfa-8dbb-8dbd30ba8ee6.md) · *ft*
 - [Why it takes 36 months to build a Patriot interceptor](eb962b8c-4aff-4a61-b6ba-38376061ff4d.md) · *companies*
 - [Rheinmetall boss loses €4mn betting on his own company](4e526d29-604c-48ba-9ff7-90fa8c75c975.md) · *home*
 - [Fashion designer Cecilie Bahnsen’s perfect Copenhagen winter](b3e850c6-d96e-4f9f-bb9b-fa7a5820a6ae.md) · *world*
@@ -18,6 +31,7 @@
 - [Year in a word: Blue wave](5b6a28fb-0b40-496f-937d-fbf9ced1f1d8.md) · *world*
 - [Capex is set to slow. That is a potential warning sign for earnings](631497f4-456b-4479-86b8-61c887aaebe4.md) · *companies*
 - [AI transcription tool fails to ease police workload, watchdog finds](b14798e9-1112-4816-87ae-30bb8eceffdb.md) · *world*
+- [Jumanji: Open World film review — a brisk scrape of the IP barrel](be5055eb-4117-4159-b97b-4b34d9f2a4eb.md) · *ft*
 - [Energy supply shock from Iran war will cast ‘dark and long shadow’, warns IEA](26a14a5e-391c-460f-9630-49f12b07bd8d.md) · *world*
 - [Britain’s most powerful woman: Louise Haigh](78481c11-e29e-4105-9258-9808deeb6d15.md) · *world*
 - [The stock market winners and losers of 2026](9c5caedc-cac6-44b8-bd66-176f82ecbafd.md) · *home*
@@ -27,8 +41,11 @@
 - [Andreessen Horowitz has invested in ‘nudify’ apps and sex chatbots](0efebbc8-b889-4637-b25b-957761dfde03.md) · *home*
 - [Marston’s could give shareholders a bigger splash of cash](13a7efad-7399-4046-8689-84f06bd76fa2.md) · *companies*
 - [Imperial Brands is right to mount a spirited defence](70c1f229-28e0-415c-964c-b3aa3f3a0acd.md) · *companies*
+- [Transcript: UN divided over next secretary-general](24cb3a6b-0821-4737-a4e9-bc8062bd05a8.md) · *ft*
 - [It’s December, and coats stay on the racks as warmer temperatures leave retailers cold](68636b3b-2172-4769-a69f-285fe5175d4c.md) · *world*
+- [Transcript: Was George Peabody a real-life Ebenezer Scrooge?](01046f67-5457-4ac1-9eba-dfdda2c093f3.md) · *gillian-tett*
 - [Bank of England to raise rates in February and then pause in a central scenario](18c39e5f-577e-4636-b65a-4c583ba0436a.md) · *world*
+- [Person of Interest 2026: the longlist](bf3dfdfe-a801-48b9-9114-d9c096a9c07d.md) · *alphaville*
 - [Looking back at our 2026 predictions](7f96e45d-efb8-495e-a2c6-3e523a57a58a.md) · *world*
 - [Toyota makes more hybrids than petrol cars for first time](3c6ab2ff-3239-46b0-8071-4d15968aff02.md) · *world*
 - [Ministry of Defence admits review of fake C4 purchases excluded most contracts](e48c07b2-cc9e-49f2-8351-312f2fe1ba2f.md) · *world*
