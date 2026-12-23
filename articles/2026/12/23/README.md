@@ -1,6 +1,6 @@
 # 2026-12-23
 
-67 articles · [December 2026](../README.md)
+69 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,566](39118745-2f03-4f43-933f-d72b912329de.md) · *ft*
 - [Japan is exposed by its cyber-risk vulnerability](4f4224d9-14bb-47fb-9ea6-54d90b4f921f.md) · *world*
@@ -69,3 +69,5 @@
 - [Nissan turns to rivals Toyota and Honda in fight for survival](969f83e4-d13e-40aa-a983-566466e95b6f.md) · *world*
 - [US new home sales fall to four-year low](7524803d-93dc-415a-bceb-fb212f647abd.md) · *home*
 - [Investors backed by powerful UAE royal divest from Trump crypto firm](8d630fc6-82a7-46a0-a423-4555eec0fc28.md) · *home*
+- [India’s Christians complain of rising threats](792123f1-faab-4387-8656-5401698651f7.md) · *world*
+- [US and China agree 6-month extension to trade truce](07d20f82-4e8e-45da-98a8-cd3a722f23c5.md) · *home*
