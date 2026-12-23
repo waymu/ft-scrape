@@ -4331,5 +4331,13 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "4f4224d9-14bb-47fb-9ea6-54d90b4f921f": {
+    "firstSeen": "2026-12-23T01:14:05.963Z",
+    "feed": "world",
+    "title": "Japan is exposed by its cyber-risk vulnerability",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }

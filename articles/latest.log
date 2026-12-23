@@ -180,3 +180,4 @@
 {"ranAt":"2026-12-22T22:17:50.682Z","feeds":["home","world","companies","technology","markets","opinion","lex"],"feedErrors":[],"items":101,"new":1,"fetched":1,"barriered":0,"failed":0,"gaveup":0}
 {"ranAt":"2026-12-22T23:14:04.096Z","feeds":["home","world","companies","technology","markets","opinion","lex"],"feedErrors":[],"items":101,"new":0,"fetched":0,"barriered":0,"failed":0,"gaveup":0}
 {"ranAt":"2026-12-23T00:14:08.057Z","feeds":["home","world","companies","technology","markets","opinion","lex"],"feedErrors":[],"items":101,"new":0,"fetched":0,"barriered":0,"failed":0,"gaveup":0}
+{"ranAt":"2026-12-23T01:14:05.963Z","feeds":["home","world","companies","technology","markets","opinion","lex"],"feedErrors":["markets: fetch failed"],"items":89,"new":1,"fetched":1,"barriered":0,"failed":0,"gaveup":0}
