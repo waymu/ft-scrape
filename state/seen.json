@@ -5051,5 +5051,21 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "d4ebd31b-71fc-40e4-ad87-a67610f14a85": {
+    "firstSeen": "2026-12-24T14:15:00.383Z",
+    "feed": "home",
+    "title": "Embattled asset managers notch up record dealmaking streak",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "d9e9a6e2-b926-411e-8000-9e6131fdb5e5": {
+    "firstSeen": "2026-12-24T14:15:00.383Z",
+    "feed": "world",
+    "title": "London’s legal poaching slows in sign of market peak",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }

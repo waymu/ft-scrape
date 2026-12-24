@@ -1,6 +1,6 @@
 # 2026-12-24
 
-46 articles · [December 2026](../README.md)
+48 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,567](3ba19259-16a2-4eaf-9aed-bafa58c5229e.md) · *ft*
 - [Anime goes from local hit to global licensing machine](107515dd-ef63-4cc3-9c85-270fc27402bc.md) · *world*
@@ -48,3 +48,5 @@
 - [Buying a castle — the ultimate ‘Irish dream’](11bfc3a2-ef4f-4993-8c77-193d358d7aa3.md) · *world*
 - [Russia and Ukraine begin holiday ceasefire](354a790d-58e5-4005-a0dc-b43c4704367c.md) · *home*
 - [Winemaker Dermot Sugrue: ‘We need to get better at selling English wine’](e20e0cdf-cf60-4051-838c-ab021cd88c86.md) · *world*
+- [London’s legal poaching slows in sign of market peak](d9e9a6e2-b926-411e-8000-9e6131fdb5e5.md) · *world*
+- [Embattled asset managers notch up record dealmaking streak](d4ebd31b-71fc-40e4-ad87-a67610f14a85.md) · *home*
