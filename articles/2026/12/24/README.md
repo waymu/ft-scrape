@@ -1,6 +1,6 @@
 # 2026-12-24
 
-30 articles · [December 2026](../README.md)
+32 articles · [December 2026](../README.md)
 
 - [Anime goes from local hit to global licensing machine](107515dd-ef63-4cc3-9c85-270fc27402bc.md) · *world*
 - [China’s year of the robot](2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11.md) · *home*
@@ -32,3 +32,5 @@
 - [Novotel owner Accor explores splitting CEO and chair roles](029555c2-d7b5-4089-91a5-fc80ea736a29.md) · *companies*
 - [US eyes $45bn windfall from EU ban on Russian LNG](dc06fb37-a001-4710-bc43-ad726bc495ae.md) · *world*
 - [Pimco weighs $300mn football transfer rights deal with Apollo](fb9c3bdf-5310-4535-89e4-04561f4ed188.md) · *world*
+- [Carlsberg and Pernod chase growth in India with stock market listings](d65ad505-c790-424c-9769-9a9c6ffa8fc4.md) · *world*
+- [Imperial Brands board ‘minded’ to back £30bn takeover bid](a7a10082-3669-4037-9181-2cedf0919c1b.md) · *home*

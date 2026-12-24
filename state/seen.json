@@ -5003,5 +5003,21 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "a7a10082-3669-4037-9181-2cedf0919c1b": {
+    "firstSeen": "2026-12-24T08:14:47.563Z",
+    "feed": "home",
+    "title": "Imperial Brands board ‘minded’ to back £30bn takeover bid",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "d65ad505-c790-424c-9769-9a9c6ffa8fc4": {
+    "firstSeen": "2026-12-24T08:14:47.563Z",
+    "feed": "world",
+    "title": "Carlsberg and Pernod chase growth in India with stock market listings",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
