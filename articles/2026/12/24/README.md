@@ -1,6 +1,6 @@
 # 2026-12-24
 
-29 articles · [December 2026](../README.md)
+30 articles · [December 2026](../README.md)
 
 - [Anime goes from local hit to global licensing machine](107515dd-ef63-4cc3-9c85-270fc27402bc.md) · *world*
 - [China’s year of the robot](2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11.md) · *home*
@@ -9,6 +9,7 @@
 - [An FT podcast pick: Try Unhedged](77325e2e-033b-458b-ad79-7ecd30fbbc9c.md) · *markets*
 - [Is the world heading for a debt crisis?](e4eafd46-f367-4f7a-a854-5c14efe076b7.md) · *world*
 - [This year’s stock market winners are…](ebb771af-1c4e-44e7-b165-633d298b05dd.md) · *world*
+- [The midwinter magic of a Christmas Eve supermoon](a00556b0-cac7-488b-b8f0-6cf3bbaa1766.md) · *opinion*
 - [Britain’s grid operator pays the price for unrealistic green targets](451786a5-da02-4384-aa60-fe2f7ac84bba.md) · *world*
 - [Slow medical evacuations from Gaza leave many Palestinians at risk of dying](1b9fa522-e82d-42f0-9f30-b1a7dd3dd05c.md) · *world*
 - [Steel coil to welded pipes: what linking UK and EU carbon markets will mean for British industry](a3404d6e-10f3-4eac-8058-de79986a183e.md) · *world*
