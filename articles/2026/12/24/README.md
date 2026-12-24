@@ -1,6 +1,6 @@
 # 2026-12-24
 
-35 articles · [December 2026](../README.md)
+36 articles · [December 2026](../README.md)
 
 - [Anime goes from local hit to global licensing machine](107515dd-ef63-4cc3-9c85-270fc27402bc.md) · *world*
 - [China’s year of the robot](2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11.md) · *home*
@@ -37,3 +37,4 @@
 - [Ben Wallace charged with terrorism by Russian military court](900c0e89-e095-4477-be4b-9501f0d013c0.md) · *world*
 - [Buying a castle — the ultimate ‘Irish dream’](11bfc3a2-ef4f-4993-8c77-193d358d7aa3.md) · *world*
 - [Russia and Ukraine begin holiday ceasefire](354a790d-58e5-4005-a0dc-b43c4704367c.md) · *home*
+- [Winemaker Dermot Sugrue: ‘We need to get better at selling English wine’](e20e0cdf-cf60-4051-838c-ab021cd88c86.md) · *world*
