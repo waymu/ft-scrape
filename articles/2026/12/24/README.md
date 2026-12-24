@@ -1,6 +1,6 @@
 # 2026-12-24
 
-49 articles · [December 2026](../README.md)
+50 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,567](3ba19259-16a2-4eaf-9aed-bafa58c5229e.md) · *ft*
 - [Anime goes from local hit to global licensing machine](107515dd-ef63-4cc3-9c85-270fc27402bc.md) · *world*
@@ -50,4 +50,5 @@
 - [Winemaker Dermot Sugrue: ‘We need to get better at selling English wine’](e20e0cdf-cf60-4051-838c-ab021cd88c86.md) · *world*
 - [London’s legal poaching slows in sign of market peak](d9e9a6e2-b926-411e-8000-9e6131fdb5e5.md) · *world*
 - [Embattled asset managers notch up record dealmaking streak](d4ebd31b-71fc-40e4-ad87-a67610f14a85.md) · *home*
+- [Former BP boss lined up as chair of trading house Mercuria](8c38d7f5-a25e-48e8-bc9b-d7db1e73fbb1.md) · *companies*
 - [Democrats say they will oppose any US military action in Cuba](dac1d333-9042-486a-9dfe-6a31e3aacdf1.md) · *home*
