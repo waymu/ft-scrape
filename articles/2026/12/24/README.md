@@ -1,6 +1,6 @@
 # 2026-12-24
 
-51 articles · [December 2026](../README.md)
+52 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,567](3ba19259-16a2-4eaf-9aed-bafa58c5229e.md) · *ft*
 - [Anime goes from local hit to global licensing machine](107515dd-ef63-4cc3-9c85-270fc27402bc.md) · *world*
@@ -53,3 +53,4 @@
 - [Former BP boss lined up as chair of trading house Mercuria](8c38d7f5-a25e-48e8-bc9b-d7db1e73fbb1.md) · *companies*
 - [Democrats say they will oppose any US military action in Cuba](dac1d333-9042-486a-9dfe-6a31e3aacdf1.md) · *home*
 - [KPMG global bosses approve bailout of scandal-hit Australia business](005b7a16-976c-4f55-8b95-74246e56f652.md) · *home*
+- [Donald Trump set to impose export controls on AI chips to China](a1c420b6-a0a0-48f5-8b28-5b22ade35aa2.md) · *home*

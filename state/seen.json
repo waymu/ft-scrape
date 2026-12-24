@@ -5091,5 +5091,13 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "a1c420b6-a0a0-48f5-8b28-5b22ade35aa2": {
+    "firstSeen": "2026-12-24T23:15:07.111Z",
+    "feed": "home",
+    "title": "Trump set to impose export controls on AI chips to China",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
