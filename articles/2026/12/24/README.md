@@ -1,6 +1,6 @@
 # 2026-12-24
 
-32 articles · [December 2026](../README.md)
+35 articles · [December 2026](../README.md)
 
 - [Anime goes from local hit to global licensing machine](107515dd-ef63-4cc3-9c85-270fc27402bc.md) · *world*
 - [China’s year of the robot](2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11.md) · *home*
@@ -34,3 +34,6 @@
 - [Pimco weighs $300mn football transfer rights deal with Apollo](fb9c3bdf-5310-4535-89e4-04561f4ed188.md) · *world*
 - [Carlsberg and Pernod chase growth in India with stock market listings](d65ad505-c790-424c-9769-9a9c6ffa8fc4.md) · *world*
 - [Imperial Brands board ‘minded’ to back £30bn takeover bid](a7a10082-3669-4037-9181-2cedf0919c1b.md) · *home*
+- [Ben Wallace charged with terrorism by Russian military court](900c0e89-e095-4477-be4b-9501f0d013c0.md) · *world*
+- [Buying a castle — the ultimate ‘Irish dream’](11bfc3a2-ef4f-4993-8c77-193d358d7aa3.md) · *world*
+- [Russia and Ukraine begin holiday ceasefire](354a790d-58e5-4005-a0dc-b43c4704367c.md) · *home*
