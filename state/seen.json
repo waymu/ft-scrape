@@ -5067,5 +5067,13 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "dac1d333-9042-486a-9dfe-6a31e3aacdf1": {
+    "firstSeen": "2026-12-24T17:14:54.923Z",
+    "feed": "home",
+    "title": "Democrats say they will oppose any US military action in Cuba",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
