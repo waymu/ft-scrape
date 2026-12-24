@@ -1,11 +1,12 @@
 # 2026-12-24
 
-28 articles · [December 2026](../README.md)
+29 articles · [December 2026](../README.md)
 
 - [Anime goes from local hit to global licensing machine](107515dd-ef63-4cc3-9c85-270fc27402bc.md) · *world*
 - [China’s year of the robot](2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11.md) · *home*
 - [Tokyo’s dying nightlife](fd97e9af-dd0b-497a-a5ed-28dc792d672e.md) · *home*
 - [Is this the end for Nvidia in China?](4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef.md) · *world*
+- [An FT podcast pick: Try Unhedged](77325e2e-033b-458b-ad79-7ecd30fbbc9c.md) · *markets*
 - [Is the world heading for a debt crisis?](e4eafd46-f367-4f7a-a854-5c14efe076b7.md) · *world*
 - [This year’s stock market winners are…](ebb771af-1c4e-44e7-b165-633d298b05dd.md) · *world*
 - [Britain’s grid operator pays the price for unrealistic green targets](451786a5-da02-4384-aa60-fe2f7ac84bba.md) · *world*
