@@ -4755,5 +4755,21 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "c4f5faf4-5e77-45b3-b4d5-8db4944d8f69": {
+    "firstSeen": "2026-12-24T00:14:41.823Z",
+    "feed": "home",
+    "title": "SpaceX confirms it slowed satellite communication system in Ukraine",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "107515dd-ef63-4cc3-9c85-270fc27402bc": {
+    "firstSeen": "2026-12-24T00:14:41.823Z",
+    "feed": "world",
+    "title": "Anime goes from local hit to global licensing machine",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
