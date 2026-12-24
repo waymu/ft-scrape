@@ -1,6 +1,6 @@
 # 2026-12-23
 
-72 articles · [December 2026](../README.md)
+73 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,566](39118745-2f03-4f43-933f-d72b912329de.md) · *ft*
 - [Japan is exposed by its cyber-risk vulnerability](4f4224d9-14bb-47fb-9ea6-54d90b4f921f.md) · *world*
@@ -53,6 +53,7 @@
 - [PwC boss sparked concern by downing whiskey on stage with Jensen Huang](ce4a3982-07a0-4d68-9eed-19e109665276.md) · *home*
 - [The battle that could decide Yemen’s future](25dc66ad-2f89-4e09-b119-9bf270186318.md) · *world*
 - [The ‘insane’ rules holding back Aston Villa’s rise](e6b6a5c3-5e9d-4ac0-b242-a747df3b9c3e.md) · *companies*
+- [Serbia’s ruling student movement nominates prime minister](8adc7e45-e9a6-4e91-90d0-3479da7f5678.md) · *ft*
 - [Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast](a7d09468-8f83-47f5-993c-4f0d947a2294.md) · *home*
 - [Academics seek Zohran Mamdani’s help to rescue historic New York university](0a4dc592-f459-4bd8-b119-aceeee2603a9.md) · *world*
 - [Hizbollah blocks roads in Beirut as protests intensify](4ce136a0-2c9f-4519-9ffa-b7156afd94d0.md) · *world*
