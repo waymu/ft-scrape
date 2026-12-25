@@ -1,8 +1,11 @@
 # 2026-12-25
 
-17 articles · [December 2026](../README.md)
+21 articles · [December 2026](../README.md)
 
+- [FT Crossword: Number 18,568](6c251077-82c1-403c-b0bf-5a4dbba98e5e.md) · *ft*
+- [10 top recipes to start the new year](23a7730d-4107-4908-827a-ab32a03e3459.md) · *ft*
 - [Can Oxford’s great library adapt to the AI era?](1e5a58b7-654c-4abc-931c-a4e69424f444.md) · *home*
+- [Make a pilgrimage to these sacred spaces](7d043c65-a621-4a35-893a-3a7b323bcd78.md) · *ft*
 - [Year in a word: Hydration break](2ce82e4f-3d23-4c3f-929d-0135bb58a9ad.md) · *opinion*
 - [Suite spot: how 5-star hotels are bucking luxury downturn](3dbeb85c-6d1f-43d0-bca5-5f2704f2e2ab.md) · *home*
 - [Elf on the Shelf? It’s a tradition worse than the in-laws visiting](52af0bce-24ed-43a8-aadb-5791c507c5dc.md) · *opinion*
@@ -11,6 +14,7 @@
 - [In Turkey, insults are no laughing matter](e5a8e822-bb6e-4d04-86f9-109d4770797e.md) · *world*
 - [Swiss Army knife regears for mushrooms and 3D printing after Trump tariff hit](28b534e2-cd13-4618-a6a2-113a9ec8f872.md) · *world*
 - [Spectacular Northern Lights draw tourists during dark Nordic winter](338a835d-8787-47e4-a572-646c9b0bd20d.md) · *world*
+- [Werwulf film review — Robert Eggers takes all the fun out of lycanthropy](39ff5f44-ffad-449d-afa4-034b9ac8e7b1.md) · *ft*
 - [Can the Bible teach AI right from wrong?](d3135a3f-b574-4f3e-8936-469bf7c6c26a.md) · *companies*
 - [Energy-importing countries paid $680bn extra for fuel in 2026](b86bd5f9-5c82-4830-8ddb-cb3d2fc12723.md) · *home*
 - [Sheep, takeaway chicken and boxes of rubbish: a year of quirky tax disputes](0b8d8f56-c8fd-45b0-a097-8dffb136060f.md) · *world*
