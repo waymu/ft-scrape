@@ -1,6 +1,6 @@
 # 2026-12-25
 
-16 articles · [December 2026](../README.md)
+17 articles · [December 2026](../README.md)
 
 - [Can Oxford’s great library adapt to the AI era?](1e5a58b7-654c-4abc-931c-a4e69424f444.md) · *home*
 - [Year in a word: Hydration break](2ce82e4f-3d23-4c3f-929d-0135bb58a9ad.md) · *opinion*
@@ -18,3 +18,4 @@
 - [Small businesses fuel rise in AI slop on the high street](943156e1-08c8-4ff7-8a09-3590a8ab4f9e.md) · *companies*
 - [There’s a reason we return to old films at Christmas](b2e4dc72-af16-46d4-8bde-b4e7d7ee10c5.md) · *home*
 - [‘Hacking has been democratised’: banks face onslaught of AI-assisted attacks](9b2d18ba-b173-4bb6-9609-c71bb02b536b.md) · *world*
+- [Amazon opens door to AI shopping assistants despite ad revenue threat](6489947b-c3c4-41b2-a175-f8d1b5427191.md) · *technology*

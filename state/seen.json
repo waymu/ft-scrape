@@ -5227,5 +5227,13 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "6489947b-c3c4-41b2-a175-f8d1b5427191": {
+    "firstSeen": "2026-12-25T11:15:16.955Z",
+    "feed": "technology",
+    "title": "Amazon opens door to AI shopping assistants despite ad revenue threat",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
