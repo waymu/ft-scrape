@@ -1,6 +1,6 @@
 # 2026-12-25
 
-22 articles · [December 2026](../README.md)
+23 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,568](6c251077-82c1-403c-b0bf-5a4dbba98e5e.md) · *ft*
 - [10 top recipes to start the new year](23a7730d-4107-4908-827a-ab32a03e3459.md) · *ft*
@@ -24,3 +24,4 @@
 - [‘Hacking has been democratised’: banks face onslaught of AI-assisted attacks](9b2d18ba-b173-4bb6-9609-c71bb02b536b.md) · *world*
 - [Amazon opens door to AI shopping assistants despite ad revenue threat](6489947b-c3c4-41b2-a175-f8d1b5427191.md) · *technology*
 - [Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks](785df7b2-734c-4cba-85da-c88e57dade7d.md) · *home*
+- [Finland says downed object was probably a Russian cruise missile](3e8bd92e-b0ad-4744-8a82-c7a07e742dc6.md) · *home*

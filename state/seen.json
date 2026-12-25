@@ -5243,5 +5243,13 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "3e8bd92e-b0ad-4744-8a82-c7a07e742dc6": {
+    "firstSeen": "2026-12-25T19:15:25.921Z",
+    "feed": "home",
+    "title": "Finland says downed object was probably a Russian cruise missile",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
