@@ -5443,5 +5443,13 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "7112a3c2-2f12-4a49-8ab3-18fa58577363": {
+    "firstSeen": "2026-12-26T22:16:05.682Z",
+    "feed": "world",
+    "title": "Shia militia threatens US embassy in Baghdad and Iraqi PM’s businesses",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
