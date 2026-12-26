@@ -1,6 +1,6 @@
 # 2026-12-26
 
-20 articles · [December 2026](../README.md)
+22 articles · [December 2026](../README.md)
 
 - [The wild year in the world’s hottest stock market](c490e10a-9e34-400b-9f79-5254abefd263.md) · *home*
 - [Year in a word: Super El Niño](65a3f8f4-7419-40f4-bf35-0cf1483f64c3.md) · *world*
@@ -22,3 +22,5 @@
 - [Anti-fox hunting MP attacked by fox](415345c1-1b64-4086-8c7e-31fe4fdd7f81.md) · *world*
 - [Long queue times for UK travellers at German airports spark claims of treaty breach](87c3e9a1-ca48-45a8-8078-ebc11a9b2fcc.md) · *world*
 - [The Iranian women defying singing ban](f2ab7116-36d9-4e14-b683-532a79d6292c.md) · *world*
+- [Harry Potter and the Philosopher’s Stone TV review — diminishing returns](8f3b1012-679f-4e1c-950e-725c6183179d.md) · *opinion*
+- [Russia launches missile strikes on Ukraine as ceasefire ends](5ae852fa-4c64-4db0-a5c4-2fde23e9162e.md) · *home*
