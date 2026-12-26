@@ -1,6 +1,6 @@
 # 2026-12-26
 
-31 articles · [December 2026](../README.md)
+32 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,569](057e3599-2b2a-4d25-ab92-88f59b5e9f52.md) · *ft*
 - [FT Crossword: Polymath number 1,419](7661568d-9af6-4f54-8f28-65b04502c8c3.md) · *ft*
@@ -33,3 +33,4 @@
 - [Harry Potter and the Philosopher’s Stone TV review — diminishing returns](8f3b1012-679f-4e1c-950e-725c6183179d.md) · *opinion*
 - [Russia launches missile strikes on Ukraine as ceasefire ends](5ae852fa-4c64-4db0-a5c4-2fde23e9162e.md) · *home*
 - [The evolution of music mogul Lyor Cohen](5be29965-2974-4f91-8f26-a9d2ac86b12d.md) · *world*
+- [Global real house prices suffer longest losing streak since 2008](0ab543a7-7afb-4aa5-b743-95408def1759.md) · *home*

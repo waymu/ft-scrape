@@ -5435,5 +5435,13 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "0ab543a7-7afb-4aa5-b743-95408def1759": {
+    "firstSeen": "2026-12-26T15:15:51.734Z",
+    "feed": "home",
+    "title": "Global real house prices suffer longest losing streak since 2008",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
