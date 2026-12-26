@@ -5307,5 +5307,101 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "f2ab7116-36d9-4e14-b683-532a79d6292c": {
+    "firstSeen": "2026-12-26T06:15:39.321Z",
+    "feed": "world",
+    "title": "The Iranian women defying singing ban",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "87c3e9a1-ca48-45a8-8078-ebc11a9b2fcc": {
+    "firstSeen": "2026-12-26T06:15:39.321Z",
+    "feed": "world",
+    "title": "Long queue times for UK travellers at German airports spark claims of treaty breach",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "415345c1-1b64-4086-8c7e-31fe4fdd7f81": {
+    "firstSeen": "2026-12-26T06:15:39.321Z",
+    "feed": "world",
+    "title": "Anti-fox hunting MP attacked by fox",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "c2d34edd-4e66-4bd5-a8b4-ac89245af20b": {
+    "firstSeen": "2026-12-26T06:15:39.321Z",
+    "feed": "world",
+    "title": "Revolut and Monzo account for a quarter of UK bank fraud complaints",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "22395400-29cc-4c04-acf3-08ece6075473": {
+    "firstSeen": "2026-12-26T06:15:39.321Z",
+    "feed": "world",
+    "title": "Foreign universities step up India campus openings",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "394c81c5-5f26-4f86-a682-5a9c3c519cee": {
+    "firstSeen": "2026-12-26T06:15:39.321Z",
+    "feed": "world",
+    "title": "China dominates DR Congo mining despite US drive for share of spoils",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "895989dd-1629-40e1-915b-329ff8c81bda": {
+    "firstSeen": "2026-12-26T06:15:39.321Z",
+    "feed": "world",
+    "title": "The noisiest London Underground journeys, measured",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "07765ca9-1f3a-4a12-be50-782b84ca906e": {
+    "firstSeen": "2026-12-26T06:15:39.321Z",
+    "feed": "world",
+    "title": "Mexico’s drive to build a chip sector on back of AI boom",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "65a3f8f4-7419-40f4-bf35-0cf1483f64c3": {
+    "firstSeen": "2026-12-26T06:15:39.321Z",
+    "feed": "world",
+    "title": "Year in a word: Super El Niño",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "cf22a407-a007-43e8-bcce-80b6bd49dce3": {
+    "firstSeen": "2026-12-26T06:15:39.321Z",
+    "feed": "opinion",
+    "title": "Why Pope Francis’s crusade against the Devil is a bestseller",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "e84b84ce-0d74-4d12-8998-995b57e706ed": {
+    "firstSeen": "2026-12-26T06:15:39.321Z",
+    "feed": "opinion",
+    "title": "Dune — how Frank Herbert built a whole new world",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "d52d37ee-7c19-45f9-b6b8-ef3ebbe52c53": {
+    "firstSeen": "2026-12-26T06:15:39.321Z",
+    "feed": "opinion",
+    "title": "When do you call time on a party?",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
