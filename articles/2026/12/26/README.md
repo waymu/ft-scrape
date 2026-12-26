@@ -1,11 +1,12 @@
 # 2026-12-26
 
-19 articles · [December 2026](../README.md)
+20 articles · [December 2026](../README.md)
 
 - [The wild year in the world’s hottest stock market](c490e10a-9e34-400b-9f79-5254abefd263.md) · *home*
 - [Year in a word: Super El Niño](65a3f8f4-7419-40f4-bf35-0cf1483f64c3.md) · *world*
 - [Amazon falls further behind Starlink in satellite internet race](0a46674e-284c-41e4-8e62-940ac12d5900.md) · *home*
 - [Luxury yachts prove no safe harbour from cyber attack](39e2236b-b402-4c71-9476-c1bde3c6e13c.md) · *home*
+- [The designer bags reimagined for the rodeo](43d78a2f-876c-42df-8603-87ea2c1f6244.md) · *companies*
 - [Mexico’s drive to build a chip sector on back of AI boom](07765ca9-1f3a-4a12-be50-782b84ca906e.md) · *world*
 - [The noisiest London Underground journeys, measured](895989dd-1629-40e1-915b-329ff8c81bda.md) · *world*
 - [When do you call time on a party?](d52d37ee-7c19-45f9-b6b8-ef3ebbe52c53.md) · *opinion*
