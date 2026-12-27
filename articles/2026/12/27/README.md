@@ -1,6 +1,6 @@
 # 2026-12-27
 
-31 articles · [December 2026](../README.md)
+32 articles · [December 2026](../README.md)
 
 - [Sunday Number 177: News Puzzle](57ae2246-b058-433d-a9c5-4280d1bab09a.md) · *ft*
 - [Forget humanoids for routine factory work, says Japanese robotics boss](b60effa4-4885-4f2b-856d-54e16a80b160.md) · *home*
@@ -33,3 +33,4 @@
 - [AI debt insurance cost surges to record level](919bc3ef-13a5-41d0-8871-afe4666240de.md) · *home*
 - [Planning for united Ireland to be stepped up, says deputy Irish PM](5b59d993-82f9-491d-b553-8d6a9f703b22.md) · *world*
 - [US builds up military presence near Cuba as speculation of strike mounts](8f813d2c-bb30-4ab0-8cae-f117cefe6dbb.md) · *home*
+- [Top US litigation boutiques hand rank-and-file lawyers $320,000 in bonuses](e161edcc-b46d-4325-9cbe-17329f9a5bc6.md) · *home*
