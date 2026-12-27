@@ -1,9 +1,21 @@
 # 2026-12-27
 
-5 articles · [December 2026](../README.md)
+17 articles · [December 2026](../README.md)
 
 - [Forget humanoids for routine factory work, says Japanese robotics boss](b60effa4-4885-4f2b-856d-54e16a80b160.md) · *home*
 - [Japan’s infrastructure ‘time bombs’](4ee0ae66-0dd9-4b87-8f64-02e814e9a583.md) · *home*
+- [EU refuses to surrender frontier AI race to US and China](66f35b8f-34dd-437b-bbd6-c31f81150dd5.md) · *world*
+- [Hormuz attacks cause ‘catastrophic’ oil spills](ffeec70b-fe7a-4521-8ae0-766c4924646f.md) · *world*
+- [Year in a word: Manchesterism](fa232988-6f91-4066-ad72-3cf591770239.md) · *world*
+- [Top trader raises alarm on ‘Balkanisation’ of food supply](c33093f5-6156-467f-97ab-842d99cb154c.md) · *home*
+- [Gazans repay loans for destroyed homes](3dd84a97-024b-432b-8898-f6f4cbd0a6d6.md) · *home*
+- [Private equity deal with corporate climate data group causes investor disquiet](c2084863-c2c0-41ab-b0be-40e166a62491.md) · *world*
+- [Could the NHS pension be its secret weapon to retain staff?](e40c20cb-d90e-4afa-b65b-59095921dbea.md) · *world*
 - [Inside Ukraine’s $12bn scam call centre industry](7d3612fb-a1e5-4bb0-bb82-91c6a6107d0b.md) · *home*
+- [‘Rome did not want this’: how Italy’s banking plan backfired](62fbc01d-3731-4501-a279-90d833a1917b.md) · *world*
 - [Can a bit more discipline liberate me in 2027?](ef5e73f0-06ce-4eda-b3c8-7f2d0a279f43.md) · *home*
+- [New ECB president faces ‘baptism of fire’ over public debt and inflation](b309b210-a415-445e-aaf2-13923d47ec46.md) · *home*
 - [Wall Street’s value stocks beat growth by widest margin in decades](688da54d-66e7-4abe-8309-915ecbc58cbc.md) · *home*
+- [Is talking to yourself still the first sign of madness?](7caea50a-7729-485b-8772-d4dddc52b678.md) · *opinion*
+- [As Donald Trump’s watchdogs step back, ambitious AGs step up](00b66330-cbb2-4f11-a5ca-cb15331353e8.md) · *world*
+- [How many manifesto pledges has Labour met?](7de0540f-86bc-4c0f-adbe-8d46a61273ab.md) · *world*
