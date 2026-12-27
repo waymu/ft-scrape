@@ -1,6 +1,6 @@
 # 2026-12-27
 
-28 articles · [December 2026](../README.md)
+29 articles · [December 2026](../README.md)
 
 - [Sunday Number 177: News Puzzle](57ae2246-b058-433d-a9c5-4280d1bab09a.md) · *ft*
 - [Forget humanoids for routine factory work, says Japanese robotics boss](b60effa4-4885-4f2b-856d-54e16a80b160.md) · *home*
@@ -30,3 +30,4 @@
 - [Hydropower crunch opens new faultline in US-Canada relations](7a1ebfe1-5561-4f42-8595-1e59945a259f.md) · *companies*
 - [Serbs vote for president to succeed Vučić in new political era](d82db636-c3d5-4843-bea3-8707f2d64dda.md) · *home*
 - [Kremlin’s war against Ukraine spills across Nato borders](7ed8961c-0c36-46de-b256-9e3c67005e42.md) · *home*
+- [AI debt insurance cost surges to record level](919bc3ef-13a5-41d0-8871-afe4666240de.md) · *home*
