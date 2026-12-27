@@ -5451,5 +5451,21 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "4ee0ae66-0dd9-4b87-8f64-02e814e9a583": {
+    "firstSeen": "2026-12-27T03:16:04.504Z",
+    "feed": "home",
+    "title": "Japan’s infrastructure ‘time bombs’",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "b60effa4-4885-4f2b-856d-54e16a80b160": {
+    "firstSeen": "2026-12-27T03:16:04.504Z",
+    "feed": "home",
+    "title": "Forget humanoids for routine factory work, says Japanese robotics boss",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
