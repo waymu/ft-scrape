@@ -5467,5 +5467,29 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "688da54d-66e7-4abe-8309-915ecbc58cbc": {
+    "firstSeen": "2026-12-27T05:15:58.519Z",
+    "feed": "home",
+    "title": "Wall Street’s value stocks beat growth by widest margin in decades",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "7d3612fb-a1e5-4bb0-bb82-91c6a6107d0b": {
+    "firstSeen": "2026-12-27T05:15:58.519Z",
+    "feed": "home",
+    "title": "Inside Ukraine’s $12bn scam call centre industry",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "ef5e73f0-06ce-4eda-b3c8-7f2d0a279f43": {
+    "firstSeen": "2026-12-27T05:15:58.519Z",
+    "feed": "home",
+    "title": "Can a bit more discipline liberate me in 2027?",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
