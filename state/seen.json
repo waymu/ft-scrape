@@ -5651,5 +5651,21 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "8f813d2c-bb30-4ab0-8cae-f117cefe6dbb": {
+    "firstSeen": "2026-12-27T19:16:18.243Z",
+    "feed": "home",
+    "title": "US builds up military presence near Cuba as speculation of strike mounts",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "5b59d993-82f9-491d-b553-8d6a9f703b22": {
+    "firstSeen": "2026-12-27T19:16:18.243Z",
+    "feed": "world",
+    "title": "Planning for united Ireland to be stepped up, says deputy Irish PM",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
