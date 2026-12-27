@@ -1,6 +1,6 @@
 # 2026-12-27
 
-19 articles · [December 2026](../README.md)
+20 articles · [December 2026](../README.md)
 
 - [Forget humanoids for routine factory work, says Japanese robotics boss](b60effa4-4885-4f2b-856d-54e16a80b160.md) · *home*
 - [Japan’s infrastructure ‘time bombs’](4ee0ae66-0dd9-4b87-8f64-02e814e9a583.md) · *home*
@@ -21,3 +21,4 @@
 - [Cow monitoring and a ‘chief vibes officer’: how companies are embracing AI](fe522b3b-fbcd-4ab4-8e77-f10e82a4ee13.md) · *companies*
 - [As Donald Trump’s watchdogs step back, ambitious AGs step up](00b66330-cbb2-4f11-a5ca-cb15331353e8.md) · *world*
 - [How many manifesto pledges has Labour met?](7de0540f-86bc-4c0f-adbe-8d46a61273ab.md) · *world*
+- [Israel kills Hizbollah commander as protests flare against Eisenkot’s government](9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363.md) · *home*

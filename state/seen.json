@@ -5603,5 +5603,13 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363": {
+    "firstSeen": "2026-12-27T08:15:59.012Z",
+    "feed": "home",
+    "title": "Israel kills Hizbollah commander as protests flare against Eisenkot’s government",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
