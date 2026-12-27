@@ -1,6 +1,6 @@
 # 2026-12-27
 
-26 articles · [December 2026](../README.md)
+27 articles · [December 2026](../README.md)
 
 - [Sunday Number 177: News Puzzle](57ae2246-b058-433d-a9c5-4280d1bab09a.md) · *ft*
 - [Forget humanoids for routine factory work, says Japanese robotics boss](b60effa4-4885-4f2b-856d-54e16a80b160.md) · *home*
@@ -27,4 +27,5 @@
 - [A Tale of Two Cities TV review — Kit Harington stars in winningly gruesome and grown-up Dickens](43b34cd3-8761-4886-82db-328226fe58ec.md) · *ft*
 - [Israel kills Hizbollah commander as protests flare against Eisenkot’s government](9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363.md) · *home*
 - [What if we all lived to 120?](9263e865-9b86-4fd0-880d-8b740f11b4a0.md) · *opinion*
+- [Hydropower crunch opens new faultline in US-Canada relations](7a1ebfe1-5561-4f42-8595-1e59945a259f.md) · *companies*
 - [Serbs vote for president to succeed Vučić in new political era](d82db636-c3d5-4843-bea3-8707f2d64dda.md) · *home*

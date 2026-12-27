@@ -5627,5 +5627,13 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "7a1ebfe1-5561-4f42-8595-1e59945a259f": {
+    "firstSeen": "2026-12-27T13:16:11.528Z",
+    "feed": "companies",
+    "title": "Hydropower crunch opens new faultline in US-Canada relations",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
