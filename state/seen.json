@@ -5587,5 +5587,21 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "fe522b3b-fbcd-4ab4-8e77-f10e82a4ee13": {
+    "firstSeen": "2026-12-27T07:16:02.298Z",
+    "feed": "companies",
+    "title": "Cow monitoring and a ‘chief vibes officer’: how companies are embracing AI",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "dbceabdf-a0af-4e94-8b5f-786b9f096476": {
+    "firstSeen": "2026-12-27T07:16:02.298Z",
+    "feed": "companies",
+    "title": "Puddles, pucks and a probe at Britain’s biggest ice rink chain",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
