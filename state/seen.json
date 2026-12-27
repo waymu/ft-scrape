@@ -5675,5 +5675,13 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "120bf049-ffde-40fb-bb4c-41c19b6a989d": {
+    "firstSeen": "2026-12-27T23:16:23.990Z",
+    "feed": "home",
+    "title": "Trump says China export controls bill will become law without his signature",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
