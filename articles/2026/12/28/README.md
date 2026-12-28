@@ -1,6 +1,6 @@
 # 2026-12-28
 
-26 articles · [December 2026](../README.md)
+27 articles · [December 2026](../README.md)
 
 - [Voters will not wait another decade for change, union chief warns Burnham](903483be-6f58-4e44-8b86-5d1e6dbbd2c8.md) · *world*
 - [HSBC cracks down on property loans in Hong Kong](4cc65452-7b63-4437-a2aa-cdaa52fc8145.md) · *home*
@@ -28,3 +28,4 @@
 - [Private equity is coming for your pension pot](fa6123b4-1ecc-4906-a0f5-cc9a379b6c8a.md) · *world*
 - [Singapore charges Megaspeed over Nvidia chip transfers](505f737a-3daa-4140-83c4-b9749207d811.md) · *home*
 - [Bangladesh’s Sheikh Hasina arrives at Indian border in attempted return](ce88ac63-65c9-454a-8104-867a8dd953ef.md) · *home*
+- [Donald Trump says US has launched ‘precision strike’ on Cuba](ea06101e-e5c6-45a7-847b-5936f5a9525e.md) · *home*

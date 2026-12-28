@@ -5891,5 +5891,13 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "ea06101e-e5c6-45a7-847b-5936f5a9525e": {
+    "firstSeen": "2026-12-28T08:16:14.724Z",
+    "feed": "home",
+    "title": "Trump says US has launched ‘precision strike’ on Cuba",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
