@@ -5947,5 +5947,13 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "5775ea9a-4ef1-463d-b6a9-e01990de0202": {
+    "firstSeen": "2026-12-28T16:16:36.189Z",
+    "feed": "home",
+    "title": "The Cuban drones that Trump claims threatened the US",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
