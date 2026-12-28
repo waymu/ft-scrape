@@ -5683,5 +5683,13 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "903483be-6f58-4e44-8b86-5d1e6dbbd2c8": {
+    "firstSeen": "2026-12-28T00:16:35.193Z",
+    "feed": "world",
+    "title": "Voters will not wait another decade for change, union chief warns Burnham",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
