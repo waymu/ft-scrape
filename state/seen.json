@@ -5995,5 +5995,13 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "1035e3b4-ccd9-4142-8207-c4dd5ef2b038": {
+    "firstSeen": "2026-12-28T22:16:37.853Z",
+    "feed": "world",
+    "title": "FirstFT: How Trump’s strikes against Cuba unfolded",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }

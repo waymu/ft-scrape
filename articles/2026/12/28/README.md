@@ -1,6 +1,6 @@
 # 2026-12-28
 
-39 articles · [December 2026](../README.md)
+40 articles · [December 2026](../README.md)
 
 - [Voters will not wait another decade for change, union chief warns Burnham](903483be-6f58-4e44-8b86-5d1e6dbbd2c8.md) · *world*
 - [HSBC cracks down on property loans in Hong Kong](4cc65452-7b63-4437-a2aa-cdaa52fc8145.md) · *home*
@@ -41,3 +41,4 @@
 - [Putin admits Russian missile strayed into Finnish airspace](7b66a3f1-dd5a-4e67-9bec-3a2a1e0963ed.md) · *home*
 - [Donald Trump’s Cuban strikes draw outrage from US lawmakers](bc6be68d-48d0-4ad6-973d-47a06588ab17.md) · *home*
 - [Donald Trump gives Cuba a ‘short’ window to negotiate after US strikes](3ad9198c-65d8-4c74-ae08-66cd4f5e2e10.md) · *home*
+- [FirstFT: Inside Donald Trump’s strikes on Cuba](1035e3b4-ccd9-4142-8207-c4dd5ef2b038.md) · *world*
