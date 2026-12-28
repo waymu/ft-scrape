@@ -1,6 +1,6 @@
 # 2026-12-28
 
-30 articles · [December 2026](../README.md)
+33 articles · [December 2026](../README.md)
 
 - [Voters will not wait another decade for change, union chief warns Burnham](903483be-6f58-4e44-8b86-5d1e6dbbd2c8.md) · *world*
 - [HSBC cracks down on property loans in Hong Kong](4cc65452-7b63-4437-a2aa-cdaa52fc8145.md) · *home*
@@ -32,3 +32,6 @@
 - [US attack targets Cuba’s drone and missile programme, Trump says](dd340af7-5b38-408c-b66c-db241ef2b1b5.md) · *home*
 - [What the UK’s gin distillers can learn from Scotch](36cc2f04-02ce-429a-a26c-c89f18b24462.md) · *companies*
 - [Trump’s Cuban fireworks are a gamble](320edbf6-935d-4817-ae8b-ada666cb03d5.md) · *home*
+- [‘Metropolis’ now: lessons from a movie classic](87f2a832-e92c-4e40-ab38-6d84aadf0652.md) · *opinion* (technology)
+- [US college athletes get a lesson in unequal economics](2f9cd935-d954-4388-a47b-aebe8bca650d.md) · *world*
+- [How Donald Trump’s pressure campaign against Cuba escalated](ab3165d5-7e14-4d62-bdc1-68784546a44f.md) · *home*

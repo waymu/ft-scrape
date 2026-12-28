@@ -5923,5 +5923,29 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "ab3165d5-7e14-4d62-bdc1-68784546a44f": {
+    "firstSeen": "2026-12-28T15:16:23.570Z",
+    "feed": "home",
+    "title": "How Trump’s pressure campaign against Cuba escalated",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "2f9cd935-d954-4388-a47b-aebe8bca650d": {
+    "firstSeen": "2026-12-28T15:16:23.570Z",
+    "feed": "world",
+    "title": "US college athletes get a lesson in unequal economics",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "87f2a832-e92c-4e40-ab38-6d84aadf0652": {
+    "firstSeen": "2026-12-28T15:16:23.570Z",
+    "feed": "opinion",
+    "title": "‘Metropolis’ now: lessons from a movie classic",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
