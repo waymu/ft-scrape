@@ -5699,5 +5699,13 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "2a4a58d4-2a8e-44d8-a56b-89603085c293": {
+    "firstSeen": "2026-12-28T03:16:20.823Z",
+    "feed": "world",
+    "title": "Gold’s volatile year wreaks havoc on India’s $100bn bullion loan market",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
