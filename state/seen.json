@@ -5955,5 +5955,37 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "bc6be68d-48d0-4ad6-973d-47a06588ab17": {
+    "firstSeen": "2026-12-28T18:16:35.414Z",
+    "feed": "home",
+    "title": "Trump’s Cuban strikes draw outrage from US lawmakers",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "49049785-db1c-48c2-b9b2-7051bf2b2efb": {
+    "firstSeen": "2026-12-28T18:16:35.414Z",
+    "feed": "home",
+    "title": "LIV golf star to write off $15mn bankruptcy claim to boost vendor payouts",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "7b66a3f1-dd5a-4e67-9bec-3a2a1e0963ed": {
+    "firstSeen": "2026-12-28T18:16:35.414Z",
+    "feed": "home",
+    "title": "Putin admits Russian missile strayed into Finnish airspace",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "c5abe597-b1d3-4995-904a-f801b75dfbed": {
+    "firstSeen": "2026-12-28T18:16:35.414Z",
+    "feed": "companies",
+    "title": "Cutting the digital cord in 2027",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }

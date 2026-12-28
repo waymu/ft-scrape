@@ -1,6 +1,6 @@
 # 2026-12-28
 
-34 articles · [December 2026](../README.md)
+38 articles · [December 2026](../README.md)
 
 - [Voters will not wait another decade for change, union chief warns Burnham](903483be-6f58-4e44-8b86-5d1e6dbbd2c8.md) · *world*
 - [HSBC cracks down on property loans in Hong Kong](4cc65452-7b63-4437-a2aa-cdaa52fc8145.md) · *home*
@@ -36,3 +36,7 @@
 - [US college athletes get a lesson in unequal economics](2f9cd935-d954-4388-a47b-aebe8bca650d.md) · *world*
 - [How Donald Trump’s pressure campaign against Cuba escalated](ab3165d5-7e14-4d62-bdc1-68784546a44f.md) · *home*
 - [The Cuban drones that Trump claims threatened the US](5775ea9a-4ef1-463d-b6a9-e01990de0202.md) · *home*
+- [Cutting the digital cord in 2027](c5abe597-b1d3-4995-904a-f801b75dfbed.md) · *companies*
+- [LIV golf star to write off $15mn bankruptcy claim to boost vendor payouts](49049785-db1c-48c2-b9b2-7051bf2b2efb.md) · *home*
+- [Putin admits Russian missile strayed into Finnish airspace](7b66a3f1-dd5a-4e67-9bec-3a2a1e0963ed.md) · *home*
+- [Donald Trump’s Cuban strikes draw outrage from US lawmakers](bc6be68d-48d0-4ad6-973d-47a06588ab17.md) · *home*
