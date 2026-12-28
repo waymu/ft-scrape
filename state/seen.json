@@ -5739,5 +5739,37 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "505f737a-3daa-4140-83c4-b9749207d811": {
+    "firstSeen": "2026-12-28T06:16:29.530Z",
+    "feed": "home",
+    "title": "Singapore charges Megaspeed over Nvidia chip transfers",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "75d813af-7af2-445d-8a3c-dae4c7a0477a": {
+    "firstSeen": "2026-12-28T06:16:29.530Z",
+    "feed": "home",
+    "title": "Ericsson boss urges consolidation in face of threat from Musk’s Starlink",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "2fe31862-e425-43de-aea3-615c64f9e43b": {
+    "firstSeen": "2026-12-28T06:16:29.530Z",
+    "feed": "home",
+    "title": "Amazon AI health assistant duped into helping list own bugs and errors",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "2041badc-7d50-419d-aa76-fa40c01d530a": {
+    "firstSeen": "2026-12-28T06:16:29.530Z",
+    "feed": "technology",
+    "title": "OpenAI’s rocky road to IPO",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
