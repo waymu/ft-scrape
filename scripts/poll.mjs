@@ -3,15 +3,18 @@
 //
 //   node scripts/poll.mjs [--feeds a,b] [--max N] [--budget-minutes N] [--headless] [--dry-run]
 //
-// Writes articles/YYYY/MM/DD/<id>.md, state/seen.json (id -> outcome; failed/barrier items
-// are retried until MAX_LIVES) and one summary line per run in articles/latest.log.
+// Writes articles/YYYY/MM/DD/<id>.md (frontmatter `sections`: the profile sections whose tag id
+// is in the page HTML, as the sweep records them), state/seen.json (id -> outcome; failed/barrier
+// items are retried until MAX_LIVES) and one summary line per run in articles/latest.log.
+// An id that resolves to another article (a live-blog post -> its blog) is stored once, under
+// the target id, and only if the target is not in the corpus yet.
 import { appendFileSync, existsSync, mkdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { openBrowser } from '../lib/browser.mjs';
 import { corpusIds, saveArticle } from '../lib/corpus.mjs';
-import { articleStatus, fetchArticleWithRetry } from '../lib/page.mjs';
-import { dataDir, site, slugOf } from '../lib/site.mjs';
-import { pollTodo } from '../lib/state.mjs';
+import { articleStatus, fetchArticleWithRetry, pageFactsJs } from '../lib/page.mjs';
+import { aliasOf, dataDir, sectionTable, site, slugOf } from '../lib/site.mjs';
+import { pollTodo, sweepSections } from '../lib/state.mjs';
 import { cli, log as mklog, nextAttempt, sleep, UA, writeAtomic } from '../lib/util.mjs';
 
 const args = cli({ feeds: site.rss.feeds.join(','), max: undefined, 'budget-minutes': undefined, headless: false, 'dry-run': false });
@@ -57,22 +60,31 @@ for (const e of feedErrors) log(`feed error: ${e}`);
 if (args['dry-run']) { for (const it of todo) console.log(JSON.stringify(it)); process.exit(0); }
 
 // 2. fetch
-const tally = { fetched: 0, barriered: 0, failed: 0, gaveup: 0 };
+const tally = { fetched: 0, barriered: 0, failed: 0, gaveup: 0, alias: 0 };
+const FACTS_JS = pageFactsJs(site), TABLE = sectionTable();
 const conn = todo.length ? await openBrowser({ port: 9222, headless: args.headless }) : null;
 try {
   for (const it of todo) {
     if (Date.now() - startedAt > budgetMs) { log('budget exhausted, rest next run'); break; }
-    const res = await fetchArticleWithRetry(conn, it.url, { site, label: 'poll' });
+    const res = await fetchArticleWithRetry(conn, it.url, { site, label: 'poll', extraJs: FACTS_JS });
     const prev = seen[it.slug];
-    const { status, attempts } = nextAttempt(articleStatus(res), prev?.attempts);
-    if (status === 'ok') {
-      saveArticle(outDir, it.slug, res.article, { feed: it.feed, title: it.title, pubDate: it.pubDate, tags: res.article.tags ?? [], source: 'poll' }, startedAt);
+    const fetched = nextAttempt(articleStatus(res), prev?.attempts);
+    const alias = fetched.status === 'ok' ? aliasOf(it.slug, res.article.url) : null;
+    const { status, attempts } = alias ? { status: 'alias', attempts: fetched.attempts } : fetched;
+    const saveAs = alias ? (existing.has(alias) ? null : alias) : status === 'ok' ? it.slug : null;
+    if (saveAs) {
+      const sections = res.extra ? sweepSections(res.extra.ids, TABLE, { live: res.extra.live }) : [];
+      saveArticle(outDir, saveAs, res.article, { feed: it.feed, sections, // an alias's RSS title/date are the post's
+        title: alias ? res.article.title : it.title, pubDate: alias ? res.article.published : it.pubDate,
+        tags: res.article.tags ?? [], source: 'poll' }, startedAt);
+      existing.add(saveAs);
     }
     seen[it.slug] = { firstSeen: prev?.firstSeen ?? startedAt.toISOString(), feed: it.feed, title: it.title,
-      ok: status === 'ok', barrier: status === 'ok' ? null : res.article?.barrier ?? null, attempts };
+      ok: status === 'ok' || status === 'alias', barrier: status === 'ok' || status === 'alias' ? null : res.article?.barrier ?? null,
+      attempts, ...(alias ? { alias } : {}) };
     tally[{ ok: 'fetched', barrier: 'barriered' }[status] ?? status]++;
     writeAtomic(stateFile, seen); // incremental: a killed run must not refetch everything
-    log(`${status} ${it.slug} "${(res.article?.title ?? it.title).slice(0, 70)}"`);
+    log(`${status} ${it.slug}${alias ? ` -> ${alias}${saveAs ? '' : ' (in corpus)'}` : ''} "${(res.article?.title ?? it.title).slice(0, 70)}"`);
     await sleep(1500);
   }
 } finally { conn?.close(); }

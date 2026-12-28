@@ -7,8 +7,8 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { leanAllows } from '../lib/browser.mjs';
 import { articleToMarkdown, corpusIds, pubDateDir, rebuildIndex, walkArticles } from '../lib/corpus.mjs';
-import { articleStatus, extractJs } from '../lib/page.mjs';
-import { sectionTable, site, slugOf } from '../lib/site.mjs';
+import { articleStatus, extractJs, pageFactsJs } from '../lib/page.mjs';
+import { aliasOf, sectionTable, site, slugOf } from '../lib/site.mjs';
 import { fnv1a, parseState, shardSlice, stateLine, sweepSections } from '../lib/state.mjs';
 import { HERE, MAX_LIVES, nextAttempt, readJsonl } from '../lib/util.mjs';
 
@@ -21,6 +21,7 @@ test('site profile: ids from article urls, sections, page scripts compile', () =
   assert.equal(site.articleUrl(slugOf(U(2))), U(2));
   assert.ok(sectionTable().every((r) => /^[a-z0-9-]+$/.test(r.name) && r.id));
   assert.doesNotThrow(() => new Function(`return ${extractJs(site)}`)); // parses (runs only in a page)
+  assert.doesNotThrow(() => new Function(`return ${pageFactsJs(site)}`));
 });
 
 test('articleStatus: only a full, unbarriered, untruncated article is ok', () => {
@@ -38,6 +39,7 @@ test('nextAttempt: retryable outcomes cost a life, gaveup at MAX_LIVES, terminal
   assert.deepEqual(nextAttempt('barrier', MAX_LIVES - 1), { status: 'gaveup', attempts: MAX_LIVES });
   assert.deepEqual(nextAttempt('ok', 3), { status: 'ok', attempts: 3 });
   assert.deepEqual(nextAttempt('nobody'), { status: 'nobody', attempts: 0 });
+  assert.deepEqual(nextAttempt('alias', 2), { status: 'alias', attempts: 2 }); // terminal
 });
 
 test('leanAllows: profile hosts only, never images/fonts/media', () => {
@@ -248,4 +250,34 @@ test('fetchArticleWithRetry: challenged first load, same-jar retry returns the a
   assert.equal(res.article.title, 'T');
   const stuck = await fetchArticleWithRetry(fakeConn({ article: { ...article, paragraphCount: 0 }, challengeFirst: false }), U(2), { site, label: 't', shellGraceMs: 0 });
   assert.equal(stuck.error, 'empty-shell');
+});
+
+test('aliasOf: a page resolving to another id (live-blog post -> blog) is an alias', () => {
+  const post = '00000002-0000-4000-8000-000000000000';
+  assert.equal(aliasOf(post, `${U(1)}?syn-25a6b1a6=1#post-${post}`), '00000001-0000-4000-8000-000000000000');
+  assert.equal(aliasOf(slugOf(U(1)), `${U(1)}?syn-25a6b1a6=1`), null);
+  assert.equal(aliasOf(post, 'https://www.ft.com/arctic'), null); // not an article url
+  assert.equal(aliasOf(post, undefined), null);
+});
+
+test('dedupe_aliases: copies collapse onto the target, the longest body wins, indexes regenerate', () => {
+  const dir = tmp();
+  const id = (n) => `0000000${n}-0000-4000-8000-000000000000`;
+  const put = (rel, url, body) => { mkdirSync(join(dir, rel, '..'), { recursive: true });
+    writeFileSync(join(dir, rel), articleToMarkdown({ title: 'Live', url, published: '2024-01-05T09:00:00Z', paragraphCount: 1, body }, { feed: 'ft' })); };
+  // blog 1: own file + a longer post copy (a later snapshot) + an identical copy
+  put(`2024/01/05/${id(1)}.md`, U(1), 'short summary');
+  put(`2024/01/05/${id(2)}.md`, `${U(1)}#post-${id(2)}`, 'a much longer later summary');
+  put(`2024/01/05/${id(3)}.md`, `${U(1)}#post-${id(3)}`, 'short summary');
+  // blog 4: only copies stored -> created under its own id
+  put(`2024/01/05/${id(5)}.md`, `${U(4)}#post-${id(5)}`, 'blog four');
+  put(`2024/01/05/${id(6)}.md`, U(6), 'an ordinary article');
+  execFileSync(process.execPath, [join(HERE, 'scripts', 'dedupe_aliases.mjs'), '--dir', dir], { stdio: 'pipe' });
+  assert.deepEqual([...walkArticles(dir)].map((x) => x.id), [id(1), id(4), id(6)]);
+  const one = readFileSync(join(dir, '2024', '01', '05', `${id(1)}.md`), 'utf8');
+  assert.match(one, /a much longer later summary/);
+  assert.match(one, new RegExp(`^url: "${U(1)}"$`, 'm'), 'fragment stripped');
+  assert.ok(!one.includes('#post-'));
+  assert.match(readFileSync(join(dir, '2024', '01', '05', `${id(4)}.md`), 'utf8'), /blog four/);
+  assert.equal(readFileSync(join(dir, '2024', '01', 'manifest.jsonl'), 'utf8').trim().split('\n').length, 3);
 });

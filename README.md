@@ -20,6 +20,7 @@ Everything site-specific lives in one profile, `sites/<name>/site.mjs`, selected
 | `scripts/sitemap_index.mjs` | archive sitemaps → `index/sitemap/YYYY-MM.txt` (sweep candidates) |
 | `scripts/backfill_shard.mjs` | fetch one shard of the sitemap candidates |
 | `scripts/merge_shard_state.mjs`, `scripts/rebuild_index.mjs` | merge-job helpers |
+| `scripts/dedupe_aliases.mjs` | one-off repair: collapse stored alias copies (live-blog posts) onto their target |
 | `scripts/fetch_urls.mjs` | dev tool: fetch given URLs |
 | `articles/` | the corpus; see `articles/README.md` for the schema and filtering |
 | `index/sitemap/`, `state/` | sitemap candidates; poll (`seen.json`) and backfill (`shard-<k>.tsv`) state |
@@ -33,7 +34,10 @@ Everything site-specific lives in one profile, `sites/<name>/site.mjs`, selected
 - **Discovery**: the monthly archive sitemaps list every article (backfill fetches them all,
   oldest last-modified first) and RSS catches new ones within the hour. Nothing is discarded:
   filter later via the `sections` / `tags` / `source` frontmatter or the per-month
-  `manifest.jsonl` (`sections` = profile sections whose id appears on the page).
+  `manifest.jsonl` (`sections` = profile sections whose id appears in the page HTML, recorded
+  by both paths). An id whose page is another article's (a live-blog post resolves to its
+  blog, `/content/<blog>#post-<id>`) is recorded `alias` and not stored again;
+  `scripts/dedupe_aliases.mjs` collapsed the copies stored before 2026-12-28.
 - **Workflows** (`.github/workflows/`): `poll` (hourly), `sitemap` (candidate refresh, nightly),
   `backfill` (4 shards, 50-minute rounds, self-chaining), `test` (on code pushes), `smoke`
   (manual end-to-end check). Repo variables: `SITE` (default `ft`), `SCRAPE_CHAIN=off` stops

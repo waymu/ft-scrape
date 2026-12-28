@@ -3,7 +3,8 @@
 // every article in the site's archive sitemaps (index/sitemap/*.txt) not yet done, oldest
 // lastmod first. Every article with text is kept; its frontmatter records the profile
 // sections whose tag id is in its HTML (may be none). Pages without article text
-// (video/podcast/interactive) are recorded 'nobody'.
+// (video/podcast/interactive) are recorded 'nobody'; ids that resolve to another article
+// (live-blog posts -> their blog, republished ids) are recorded 'alias' and not stored.
 //
 //   node scripts/backfill_shard.mjs --shard 0 --of 4 [--budget-minutes 50] [--concurrency 4] [--staging dir]
 //
@@ -15,8 +16,8 @@ import { appendFileSync, existsSync, mkdirSync, readdirSync, readFileSync } from
 import { join } from 'node:path';
 import { openBrowser } from '../lib/browser.mjs';
 import { corpusIds, saveArticle } from '../lib/corpus.mjs';
-import { articleStatus, CHALLENGE_RE, fetchArticleWithRetry, pageScript, rx } from '../lib/page.mjs';
-import { dataDir, sectionTable, site } from '../lib/site.mjs';
+import { articleStatus, fetchArticleWithRetry, pageFactsJs } from '../lib/page.mjs';
+import { aliasOf, dataDir, sectionTable, site } from '../lib/site.mjs';
 import { makeBreaker, parseState, shardSlice, stateLine, sweepSections } from '../lib/state.mjs';
 import { cli, HERE, log as mklog, nextAttempt, sleep, TERMINAL, writeAtomic } from '../lib/util.mjs';
 
@@ -49,21 +50,7 @@ const rows = existsSync(dir) ? readdirSync(dir).filter((f) => /^\d{4}-\d{2}\.txt
 const queue = shardSlice(rows, { shard: SHARD, of: OF, exclude: done }).map((it) => ({ ...it, url: site.articleUrl(it.slug) }));
 log(`todo ${queue.length}, done ${done.size}, ${CONCURRENCY} in flight`);
 
-// On a loaded page: which section tag ids are in the HTML, is it a live blog, and is it a
-// genuine site page (not a challenge interstitial or error shell) — only then may a page
-// without a body be settled as 'nobody'.
-function sweepInPage(cfg) {
-  const h = document.documentElement.outerHTML;
-  const ld = [...document.querySelectorAll('script[type="application/ld+json"]')].map((x) => x.textContent).join(' ');
-  return {
-    ids: cfg.ids.filter((i) => h.includes(i)),
-    live: /LiveBlogPosting/.test(ld) || !!document.querySelector(cfg.live),
-    real: location.hostname === cfg.host && !!document.querySelector('meta[property="og:title"]')
-      && !new RegExp(cfg.challenge[0], cfg.challenge[1]).test(document.title),
-  };
-}
-const SWEEP_JS = pageScript(sweepInPage, { ids: TABLE.map((r) => r.id).filter(Boolean), live: site.extract.live,
-  host: new URL(site.origin).hostname, challenge: rx(CHALLENGE_RE) });
+const FACTS_JS = pageFactsJs(site); // section ids in the HTML, live blog?, genuine page?
 
 // ---------- fetch ----------
 const counts = {};
@@ -76,14 +63,15 @@ saveSummary(); // present even if the job is killed before the first article
 
 async function handle(conn, it, w) {
   const res = await fetchArticleWithRetry(conn, it.url, {
-    site, label: `${SHARD}/w${w}`, extraJs: SWEEP_JS, shellGraceMs: 5000,
+    site, label: `${SHARD}/w${w}`, extraJs: FACTS_JS, shellGraceMs: 5000,
     // a genuine, unchallenged page still without text after the grace period isn't an article
     settle: (r) => !!(r.extra?.real && !r.timing.challenge && !r.article?.barrier && !(r.article?.paragraphCount > 0)),
   });
   const a = res.article;
   const published = a?.published ?? '';
   const sections = res.extra ? sweepSections(res.extra.ids, TABLE, { live: res.extra.live }) : [];
-  const { status, attempts } = nextAttempt(res.settled ? 'nobody' : articleStatus(res), state.get(it.slug)?.attempts);
+  const alias = a && !res.error ? aliasOf(it.slug, a.url) : null; // its target is in the sitemap itself
+  const { status, attempts } = nextAttempt(alias ? 'alias' : res.settled ? 'nobody' : articleStatus(res), state.get(it.slug)?.attempts);
   if (status === 'ok') {
     saveArticle(join(STAGING, 'articles'), it.slug, a, { feed: sections[0] ?? site.name, title: a.title,
       pubDate: published || it.lastmod, sections, tags: a.tags ?? [], source: 'sweep' });
@@ -95,7 +83,8 @@ async function handle(conn, it, w) {
   attempted++;
   if (status === 'failed' || status === 'barrier') retryable++;
   saveSummary();
-  if (status !== 'nobody') log(`w${w} ${status} ${it.slug} ${sections.join(',')} "${(a?.title ?? '').slice(0, 60)}"`);
+  if (status === 'alias') log(`w${w} alias ${it.slug} -> ${alias}`);
+  else if (status !== 'nobody') log(`w${w} ${status} ${it.slug} ${sections.join(',')} "${(a?.title ?? '').slice(0, 60)}"`);
   return status;
 }
 
