@@ -5987,5 +5987,13 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "3ad9198c-65d8-4c74-ae08-66cd4f5e2e10": {
+    "firstSeen": "2026-12-28T19:16:29.237Z",
+    "feed": "home",
+    "title": "Donald Trump gives Cuba a ‘short’ window to negotiate after US strikes",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
