@@ -1,6 +1,6 @@
 # 2026-09-23
 
-141 articles · [September 2026](../README.md)
+115 articles · [September 2026](../README.md)
 
 - [Trump claims Triumphal Arch will be military complex](f1fe80b6-b279-47e5-a754-8d4d0877efa7.md) · *ft*
 - [Letter: Sceptic’s view of London’s push to promote cycling](06922b1a-13d8-481f-b309-aea83ec7b5ef.md) · *ft*
@@ -84,33 +84,7 @@
 - [Green Party activists urged to skip conference to campaign for Polanski](de215c81-a480-4944-aba7-9dcd3fc90dcb.md) · *ft*
 - [Nike’s Coach Bennett: ‘Sport is a gift to the business world’](96f04b57-78b9-440d-90d3-b9ce6bbb06e1.md) · *ft*
 - [What to do when your Waymo holds up a Secret Service motorcade](9cc479a6-8206-4af3-a6e5-77176b8d43c4.md) · *ft*
-- [UN General Assembly as it happened: Iran hits back at Donald Trump’s ‘bullying’, Anthropic’s Dario Amodei calls for ‘narrow’ AI safety agreements](07587901-1c78-40cc-b119-e912fccc91d2.md) · *ft*
-- [UN General Assembly as it happened: Iran hits back at Donald Trump’s ‘bullying’, Anthropic’s Dario Amodei calls for ‘narrow’ AI safety agreements](124cabf0-c5fb-49e8-adb1-667fc845d192.md) · *ft*
-- [UN General Assembly as it happened: Iran hits back at Donald Trump’s ‘bullying’, Anthropic’s Dario Amodei calls for ‘narrow’ AI safety agreements](31a27312-8032-4957-be69-ba32561e8db3.md) · *technology*
-- [UN General Assembly as it happened: Iran hits back at Donald Trump’s ‘bullying’, Anthropic’s Dario Amodei calls for ‘narrow’ AI safety agreements](3e9478a5-3d4d-44fc-9cd1-41f29a93188f.md) · *ft*
-- [UN General Assembly as it happened: Iran hits back at Donald Trump’s ‘bullying’, Anthropic’s Dario Amodei calls for ‘narrow’ AI safety agreements](3f04cdba-3d55-4981-8005-e833b411e875.md) · *ft*
-- [UN General Assembly as it happened: Iran hits back at Donald Trump’s ‘bullying’, Anthropic’s Dario Amodei calls for ‘narrow’ AI safety agreements](40c19089-eda5-44be-9497-b99feabcb8a1.md) · *ft*
-- [UN General Assembly as it happened: Iran hits back at Donald Trump’s ‘bullying’, Anthropic’s Dario Amodei calls for ‘narrow’ AI safety agreements](447635b1-78db-4abb-b230-5f5302c866c7.md) · *ft*
-- [UN General Assembly as it happened: Iran hits back at Donald Trump’s ‘bullying’, Anthropic’s Dario Amodei calls for ‘narrow’ AI safety agreements](4abde880-ef21-4a92-9a3e-128a5e0563c6.md) · *ft*
-- [UN General Assembly as it happened: Iran hits back at Donald Trump’s ‘bullying’, Anthropic’s Dario Amodei calls for ‘narrow’ AI safety agreements](54aec2ed-af5d-4d30-8e59-1815167e2ccf.md) · *ft*
-- [UN General Assembly as it happened: Iran hits back at Donald Trump’s ‘bullying’, Anthropic’s Dario Amodei calls for ‘narrow’ AI safety agreements](5b43cae2-a824-4b9c-9e6c-6e974fdae204.md) · *ft*
-- [UN General Assembly as it happened: Iran hits back at Donald Trump’s ‘bullying’, Anthropic’s Dario Amodei calls for ‘narrow’ AI safety agreements](5d6621f1-3a57-4fe4-b6c5-45b8eb994f25.md) · *ft*
-- [UN General Assembly as it happened: Iran hits back at Donald Trump’s ‘bullying’, Anthropic’s Dario Amodei calls for ‘narrow’ AI safety agreements](69ed47bd-177b-4768-8a54-0435992b139a.md) · *ft*
-- [UN General Assembly as it happened: Iran hits back at Donald Trump’s ‘bullying’, Anthropic’s Dario Amodei calls for ‘narrow’ AI safety agreements](6cc0c84f-56b8-43a2-984b-85a00a5e94e6.md) · *ft*
-- [UN General Assembly as it happened: Iran hits back at Donald Trump’s ‘bullying’, Anthropic’s Dario Amodei calls for ‘narrow’ AI safety agreements](7876685a-c207-4393-9ac8-8fa05d89ec19.md) · *ft*
-- [UN General Assembly as it happened: Iran hits back at Donald Trump’s ‘bullying’, Anthropic’s Dario Amodei calls for ‘narrow’ AI safety agreements](7a635ca6-f92a-4768-91ee-b6a14667fa1c.md) · *ft*
-- [UN General Assembly as it happened: Iran hits back at Donald Trump’s ‘bullying’, Anthropic’s Dario Amodei calls for ‘narrow’ AI safety agreements](8014a57c-4a8d-4485-ba35-b89f1e0fadc5.md) · *ft*
-- [UN General Assembly as it happened: Iran hits back at Donald Trump’s ‘bullying’, Anthropic’s Dario Amodei calls for ‘narrow’ AI safety agreements](807ad876-85b3-41fb-8c87-fc8513c3c667.md) · *ft*
-- [UN General Assembly as it happened: Iran hits back at Donald Trump’s ‘bullying’, Anthropic’s Dario Amodei calls for ‘narrow’ AI safety agreements](94de8255-fbcb-4ee9-b0d4-bd4ff0f1f34c.md) · *ft*
-- [UN General Assembly as it happened: Iran hits back at Donald Trump’s ‘bullying’, Anthropic’s Dario Amodei calls for ‘narrow’ AI safety agreements](9c29ed7b-7880-4fc9-be22-174b9b1c1d9f.md) · *ft*
-- [UN General Assembly as it happened: Iran hits back at Donald Trump’s ‘bullying’, Anthropic’s Dario Amodei calls for ‘narrow’ AI safety agreements](a242ef67-26d6-46f4-835b-633e969873ae.md) · *ft*
-- [UN General Assembly as it happened: Iran hits back at Donald Trump’s ‘bullying’, Anthropic’s Dario Amodei calls for ‘narrow’ AI safety agreements](ac24d08e-a33c-4cc0-96b5-d50b46b18a56.md) · *ft*
-- [UN General Assembly as it happened: Iran hits back at Donald Trump’s ‘bullying’, Anthropic’s Dario Amodei calls for ‘narrow’ AI safety agreements](ad27d434-d133-40d8-bb0b-36c899ed20da.md) · *ft*
-- [UN General Assembly as it happened: Iran hits back at Donald Trump’s ‘bullying’, Anthropic’s Dario Amodei calls for ‘narrow’ AI safety agreements](d380ca45-7679-484f-87f0-61344f5cd086.md) · *ft*
-- [UN General Assembly as it happened: Iran hits back at Donald Trump’s ‘bullying’, Anthropic’s Dario Amodei calls for ‘narrow’ AI safety agreements](e70626f0-95d8-41fb-8cdd-8ed7590fb7ea.md) · *ft*
-- [UN General Assembly as it happened: Iran hits back at Donald Trump’s ‘bullying’, Anthropic’s Dario Amodei calls for ‘narrow’ AI safety agreements](e89d4f94-9459-4fad-a885-bccf4cf99d33.md) · *ft*
-- [UN General Assembly as it happened: Iran hits back at Donald Trump’s ‘bullying’, Anthropic’s Dario Amodei calls for ‘narrow’ AI safety agreements](ed6578bc-fbb0-4c89-ac61-aa1a99d45911.md) · *ft*
-- [UN General Assembly as it happened: Iran hits back at Donald Trump’s ‘bullying’, Anthropic’s Dario Amodei calls for ‘narrow’ AI safety agreements](fca1836f-da70-4c63-b519-f501a4ca1dcc.md) · *ft*
+- [UN General Assembly as it happened: Iran hits back at Donald Trump’s ‘bullying’, Anthropic’s Dario Amodei calls for ‘narrow’ AI safety agreements](31a27312-8032-4957-be69-ba32561e8db3.md) · *ft*
 - [The argument for Kalshi taking bets on its own legality](d13b1982-450f-45d2-b79b-431f30b048b2.md) · *alphaville*
 - [European diesel prices climb over prospect of US export ban](a8614065-b38b-426d-b176-192c6cd75f56.md) · *markets*
 - [The reading refresh everyone needs](028ddd22-7cb3-4309-adea-a0762c0fde46.md) · *ft*

@@ -1,6 +1,6 @@
 # 2026-04-16
 
-150 articles · [April 2026](../README.md)
+118 articles · [April 2026](../README.md)
 
 - [Letter: AI means more, not less, in-person verification](6cdce675-9320-489c-8288-00333cc82628.md) · *ft*
 - [Letter: Audit: aligning legal reality with regulatory rhetoric](a0a39d45-8495-494e-b7c7-d218fb8262c2.md) · *ft*
@@ -82,39 +82,7 @@
 - [One Flew Over the Cuckoo’s Nest theatre review — can anyone replace Jack Nicholson? You bet](eb0e5421-9255-4e18-bbf6-5138f1066ad5.md) · *ft*
 - [Firebrand South African politician sentenced to jail for firing gun at rally](3c1c8bcd-bf1d-425e-8042-96f05d21e179.md) · *ft*
 - [Scottish National Party pledges ‘1970s-style’ food price cap](79ccfe5d-315b-44b2-99b1-1f04986dc4c4.md) · *ft*
-- [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](00ec6d0d-6781-488d-9f35-120c1fd02533.md) · *ft*
-- [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](04cbc3bb-21c4-4b02-bc1c-31a745b13628.md) · *ft*
-- [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](15713664-8413-48ca-b0d9-e8c4f8a89c98.md) · *ft*
-- [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](16efbef9-1dfb-4aea-8068-66048c30ec28.md) · *ft*
 - [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](25d286a0-df45-448c-9e90-5dce350624b4.md) · *ft*
-- [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](28c1efe2-13d2-4eb3-b0a6-db5035eace36.md) · *ft*
-- [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](34bc9d3a-222f-445f-be60-91d4c0a9d306.md) · *ft*
-- [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](3ba4086d-df7c-444f-8060-af3c1d661a5a.md) · *ft*
-- [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](3e3e26ae-15dd-4470-9914-b68344069110.md) · *ft*
-- [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](47ed2d57-cb04-43f9-8645-2b4bd5eb70a3.md) · *ft*
-- [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](59c7023b-f14e-4a72-8896-e765f0120346.md) · *ft*
-- [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](59e800bf-49f2-44b9-a6a1-28ec14739bd2.md) · *ft*
-- [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](5cc4f828-0c9a-4d4a-b692-353710bebc0e.md) · *ft*
-- [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](6b9cbd63-7344-499d-81db-6d172ae8ec4c.md) · *ft*
-- [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](740649a4-e028-4a0e-9c57-0ea746bd78bc.md) · *ft*
-- [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](80931ef5-4878-4167-9408-55d15a4751ba.md) · *ft*
-- [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](8df919be-2c29-4b89-b9bb-467cd6c4ea4e.md) · *ft*
-- [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](92c0e894-4d97-47a4-924e-9c880d09285d.md) · *ft*
-- [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](a281f127-8280-47ee-b32d-34ed5ab826c1.md) · *ft*
-- [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](b00dd75d-5095-4356-8c49-0e34c1104072.md) · *ft*
-- [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](bb2d193e-5b52-445c-afb4-3ad0b7794880.md) · *ft*
-- [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](c03f9813-b6f6-4f1b-9e93-f179cdc66769.md) · *ft*
-- [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](c99875b3-900c-4b2d-a7cb-c0b83bb609af.md) · *ft*
-- [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](cbcb125a-90c4-47a3-9d75-96013db32b8f.md) · *ft*
-- [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](cd44410d-a81f-400e-90e9-edb701aaa4e6.md) · *ft*
-- [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](dac68ae3-b819-4478-b117-dfbbc6aa3935.md) · *ft*
-- [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](e073ba24-114c-43ee-b1cd-0c7f87ef1602.md) · *ft*
-- [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](e5e9cffa-7267-4cf0-864d-d33f4e8abf00.md) · *ft*
-- [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](ec97ae45-809e-4f1d-8261-998f8f7cf671.md) · *ft*
-- [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](ee1704bc-b308-4436-8ccc-66633b4aed97.md) · *ft*
-- [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](f236455d-f1d5-4d4b-8110-958d0e72e4c4.md) · *ft*
-- [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](f7fcde54-8fac-4824-bbd3-1631a1e7c8e1.md) · *ft*
-- [Middle East war Day 48 as it happened: Donald Trump says next round of US-Iran talks could happen over weekend](fc45ea0f-7d01-48b9-8acb-424fb26adf60.md) · *ft*
 - [My Year in Paris with Gertrude Stein — Deborah Levy’s adventures with the avant-garde](e2e78d64-f7f2-4191-b271-99cf06eb43d8.md) · *ft*
 - [Donald Trump threatens to fire Fed chair Jay Powell — again](74acb3fe-648d-4d2f-bc1d-1b942b47020f.md) · *martin-wolf*
 - [UK testing specialist Intertek rejects EQT’s £9.3bn takeover proposal](9d16538b-125f-4676-af6c-7d3bb8aa7b93.md) · *markets*

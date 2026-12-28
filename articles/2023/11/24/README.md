@@ -1,6 +1,6 @@
 # 2023-11-24
 
-175 articles · [November 2023](../README.md)
+150 articles · [November 2023](../README.md)
 
 - [Ridley Scott's 'Napoleon' getting mixed reviews](806898be-54c9-44b3-ac9b-9aa2c97a4f51.md) · *ft*
 - [FT Crossword: Number 17,583](ce05cd90-ab3f-473a-9594-bf6409c4a3f7.md) · *ft*
@@ -15,32 +15,7 @@
 - [Letter: Don’t for­get Colom­bia’s other kid­nap vic­tims](851f485f-15a8-4dc0-bf2e-558f37483d3c.md) · *ft*
 - [Letter: British civil servants like to delegate up, not down](dba786a8-ab00-4c3e-aa03-dd20ca325f7a.md) · *ft*
 - [Letter: Expect more calls for rate cuts if pay and prices don’t pick up](fd365829-9c9c-40c3-af22-f5e68ac3163c.md) · *ft*
-- [News updates from November 24: Hamas releases hostages as Israel truce begins, Netherlands’ VVD party deals blow to Geert Wilders’ government hopes](0983f1de-b77d-4203-9519-ecac8cc236d7.md) · *ft*
-- [News updates from November 24: Hamas releases hostages as Israel truce begins, Netherlands’ VVD party deals blow to Geert Wilders’ government hopes](101d9fed-0a6a-426f-b5b9-6960d0feb7ae.md) · *ft*
-- [News updates from November 24: Hamas releases hostages as Israel truce begins, Netherlands’ VVD party deals blow to Geert Wilders’ government hopes](1c90b385-1198-49ae-8905-588709becd9f.md) · *ft*
-- [News updates from November 24: Hamas releases hostages as Israel truce begins, Netherlands’ VVD party deals blow to Geert Wilders’ government hopes](2bdf2a75-c3b7-4d98-bc38-bbbaf5d6b8c3.md) · *ft*
-- [News updates from November 24: Hamas releases hostages as Israel truce begins, Netherlands’ VVD party deals blow to Geert Wilders’ government hopes](2d9efee2-034b-4057-8cff-4e36c04caa65.md) · *ft*
-- [News updates from November 24: Hamas releases hostages as Israel truce begins, Netherlands’ VVD party deals blow to Geert Wilders’ government hopes](45c7476f-83d5-4981-a3e4-0682cb180ca6.md) · *ft*
-- [News updates from November 24: Hamas releases hostages as Israel truce begins, Netherlands’ VVD party deals blow to Geert Wilders’ government hopes](49ac6b50-51d2-49f3-9468-97cb1fafda87.md) · *ft*
-- [News updates from November 24: Hamas releases hostages as Israel truce begins, Netherlands’ VVD party deals blow to Geert Wilders’ government hopes](5170512a-f979-4be2-a96c-64fe27119a7b.md) · *ft*
-- [News updates from November 24: Hamas releases hostages as Israel truce begins, Netherlands’ VVD party deals blow to Geert Wilders’ government hopes](53924ac6-c894-4437-8f73-13023bea4ad8.md) · *ft*
-- [News updates from November 24: Hamas releases hostages as Israel truce begins, Netherlands’ VVD party deals blow to Geert Wilders’ government hopes](5526f598-ea6e-45d1-918f-52f13b3012bd.md) · *ft*
-- [News updates from November 24: Hamas releases hostages as Israel truce begins, Netherlands’ VVD party deals blow to Geert Wilders’ government hopes](5fd55088-e4ca-45e7-b793-0ddb58476ff9.md) · *ft*
-- [News updates from November 24: Hamas releases hostages as Israel truce begins, Netherlands’ VVD party deals blow to Geert Wilders’ government hopes](68611c44-56e9-42fe-a9bb-eb3ab3887e2d.md) · *ft*
-- [News updates from November 24: Hamas releases hostages as Israel truce begins, Netherlands’ VVD party deals blow to Geert Wilders’ government hopes](72694072-d385-452d-8fda-6c0a3a2ad9b6.md) · *ft*
-- [News updates from November 24: Hamas releases hostages as Israel truce begins, Netherlands’ VVD party deals blow to Geert Wilders’ government hopes](7f1685b7-66af-4459-8493-35d81eac24a5.md) · *ft*
-- [News updates from November 24: Hamas releases hostages as Israel truce begins, Netherlands’ VVD party deals blow to Geert Wilders’ government hopes](8af704a4-085f-4b72-a8d9-16127a80a562.md) · *ft*
 - [News updates from November 24: Hamas releases hostages as Israel truce begins, Netherlands’ VVD party deals blow to Geert Wilders’ government hopes](8d079ad6-8fdd-4de3-be0f-ad8c05debc94.md) · *ft*
-- [News updates from November 24: Hamas releases hostages as Israel truce begins, Netherlands’ VVD party deals blow to Geert Wilders’ government hopes](a08c88e0-3574-4b4b-93fc-a4359a75cf11.md) · *ft*
-- [News updates from November 24: Hamas releases hostages as Israel truce begins, Netherlands’ VVD party deals blow to Geert Wilders’ government hopes](af1cd95b-a692-4375-a067-90280717f3d1.md) · *ft*
-- [News updates from November 24: Hamas releases hostages as Israel truce begins, Netherlands’ VVD party deals blow to Geert Wilders’ government hopes](c88d99b4-8c6e-4551-83f4-556322ccf21f.md) · *ft*
-- [News updates from November 24: Hamas releases hostages as Israel truce begins, Netherlands’ VVD party deals blow to Geert Wilders’ government hopes](d2e704d6-e739-4667-84e5-38cb93c6d13d.md) · *ft*
-- [News updates from November 24: Hamas releases hostages as Israel truce begins, Netherlands’ VVD party deals blow to Geert Wilders’ government hopes](d585055e-b799-4bb0-8e86-9006db19c215.md) · *ft*
-- [News updates from November 24: Hamas releases hostages as Israel truce begins, Netherlands’ VVD party deals blow to Geert Wilders’ government hopes](d6625f58-c88f-4270-8f94-f1118c9ce916.md) · *ft*
-- [News updates from November 24: Hamas releases hostages as Israel truce begins, Netherlands’ VVD party deals blow to Geert Wilders’ government hopes](dd34bfa8-43fd-4594-ab31-a3ba87f2c3df.md) · *ft*
-- [News updates from November 24: Hamas releases hostages as Israel truce begins, Netherlands’ VVD party deals blow to Geert Wilders’ government hopes](e788f60e-4a66-453c-8a40-c2ae6adcfe89.md) · *ft*
-- [News updates from November 24: Hamas releases hostages as Israel truce begins, Netherlands’ VVD party deals blow to Geert Wilders’ government hopes](effb47f4-706b-4aa3-9157-f93026bd54fe.md) · *ft*
-- [News updates from November 24: Hamas releases hostages as Israel truce begins, Netherlands’ VVD party deals blow to Geert Wilders’ government hopes](f689b8d3-09d5-4226-9d31-155ffd8c2622.md) · *ft*
 - [Friendly foreign influencers win growing following in China](c6d4689e-a564-4c46-bf0e-d7444733cf8e.md) · *technology*
 - [UK retailers increase Black Friday discounts while customers cut spending](59b73e96-ae00-4037-b540-3fe5088d2e62.md) · *ft*
 - [McLaren chief warns of F1 cost-cap rules inhibiting much needed tech investment](1bd7dc4e-e794-44ab-a47f-eaa48be48d78.md) · *ft*

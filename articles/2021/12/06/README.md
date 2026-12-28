@@ -1,6 +1,6 @@
 # 2021-12-06
 
-166 articles · [December 2021](../README.md)
+125 articles · [December 2021](../README.md)
 
 - [Letter: All PMs like to feign a football club affiliation](687ef6b9-81d2-4a24-8ed7-9b04b34e178d.md) · *ft*
 - [Correction: Akademik Lomonosov](df0f8c37-83de-460a-9efb-519af08f1637.md) · *ft*
@@ -125,46 +125,5 @@
 - [Community transmission of Omicron variant confirmed in parts of UK](2f7adefd-3ccd-49fc-9305-202aea6e20d9.md) · *ft*
 - [Tesco faces threat of Christmas strike action by UK distribution staff](c1baeea3-7e29-4c52-aa1c-8ed2568fe305.md) · *ft*
 - [FirstFT: Western leaders unite ahead of Biden-Putin call](39823b6d-7759-4421-8d5c-e24db266a32b.md) · *ft*
-- [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](02c751d9-e3a6-494f-bfc1-75bc2cbe5cc5.md) · *ft*
-- [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](145afdb9-0f32-4009-a701-ce32bdacb0b2.md) · *ft*
-- [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](25917eec-779b-453e-a3e1-eae9ce1951a5.md) · *ft*
-- [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](2c16f24e-a6c7-45a7-968b-111d539de818.md) · *ft*
-- [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](2cbf9dff-ff59-4429-9353-2f39e19b7d52.md) · *ft*
-- [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](2dc48c0f-8d47-4866-a756-63a8d4ce3c97.md) · *ft*
-- [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](2edf4a23-e596-4870-9dc4-f958190a942f.md) · *ft*
-- [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](357214b5-bb52-446b-be79-fa1be6cd29f7.md) · *ft*
-- [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](38722196-5ed8-4bfe-93ce-fb1b8bab014b.md) · *ft*
-- [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](3cd2f8f5-7e31-4c62-80fd-6b0c59b45f72.md) · *ft*
-- [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](3f999e25-6b41-42bd-b4a1-19935459869e.md) · *ft*
-- [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](497011f5-b040-445f-a0aa-08cde58318f1.md) · *ft*
-- [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](4ecbac98-abc6-40b7-8eb4-b5379bca12db.md) · *ft*
-- [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](516f22ec-dde6-4732-9003-abd110a919b3.md) · *ft*
-- [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](54d8a584-d412-4700-b9c1-0027b67092f5.md) · *ft*
-- [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](5679736b-f81b-48a0-a03b-7e174c2b4d9d.md) · *ft*
-- [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](5cfeeb1c-3af9-4391-bbd0-9339a40c473e.md) · *ft*
-- [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](65964583-47dc-469f-b4be-c0423da82a25.md) · *ft*
-- [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](6afab856-eecd-42ba-9575-601224accbec.md) · *ft*
-- [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](758afcc3-a7e7-4fc3-8f3f-ed4567287dfd.md) · *ft*
-- [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](778103b8-0718-469f-9eb8-c54ab39afdd7.md) · *ft*
-- [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](78e45eb0-7d09-45ff-a606-b63679d0057d.md) · *ft*
-- [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](8586f1ae-2976-4f01-9d06-ebec078afd5b.md) · *ft*
-- [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](898d1240-a6ba-44d4-a4bd-227699d63899.md) · *ft*
 - [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](91cab445-90fa-4f08-bbaa-ea68ef9487c7.md) · *ft*
-- [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](941d3615-dfd2-461b-9f45-28a2603299f4.md) · *ft*
-- [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](99d1391e-763e-4c34-b366-efd401d71fa9.md) · *ft*
-- [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](a13d069d-e514-433f-bf03-9860ae0c013d.md) · *ft*
-- [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](a245cd32-b793-44f9-bc2e-0066d96f03c9.md) · *ft*
-- [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](aa570b6b-a443-4b44-b893-862a03369cbe.md) · *ft*
-- [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](ae03d520-0160-4bad-8758-0be78e571ae4.md) · *ft*
-- [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](bdaf0b31-8724-4be4-8dc6-a635d41c67cf.md) · *ft*
-- [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](c6114853-796e-470e-a529-afd36608dbfa.md) · *ft*
-- [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](c8b7e94a-56ac-48a1-a668-a713402edff2.md) · *ft*
-- [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](cefda083-3401-4e5c-bfbc-95672a7a54c5.md) · *ft*
-- [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](e0b8c9c3-c558-4006-b10e-5727d45987f8.md) · *ft*
-- [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](edfc18df-4855-49ae-b06b-e1c6dbb11c30.md) · *ft*
-- [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](efa1fc7b-bf82-42ca-ba41-06478dcbd8f8.md) · *ft*
-- [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](f0ce3224-57c6-4cde-a2fe-1da4d14f3ed7.md) · *ft*
-- [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](f149fa53-f474-480f-8a36-b08c627ff3e2.md) · *ft*
-- [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](f8d1c343-afeb-4c38-b3d7-5b062d1cc4ef.md) · *ft*
-- [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](fb01b271-64f3-461f-bc50-e35a7925a758.md) · *ft*
 - [Middle-class drug users face crackdown](89ae44b2-5bd5-433c-8f9e-91efcea66a30.md) · *ft*

@@ -1,6 +1,6 @@
 # 2024-10-03
 
-139 articles · [October 2024](../README.md)
+101 articles · [October 2024](../README.md)
 
 - [Letter: Housing shortage forcing dairy farmers off the land](5a520be5-0357-4e04-97d6-6d17fd5e3f14.md) · *ft*
 - [Letter: Story that speaks to lack of co-ordination at the UN](d11e97fd-6a18-4222-993a-214e0a0fd179.md) · *ft*
@@ -97,45 +97,7 @@
 - [Blackstone says property rebound will not save over-indebted office owners](158fa618-6fb7-4d7f-b19c-7c8fd1a19241.md) · *ft*
 - [Transcript: Markets and the Middle East](531d902b-fcea-42c6-b279-2b428138d010.md) · *ft*
 - [FirstFT: Union and bosses agree deal to end port strike](a49daf68-86fa-4300-8ab2-fcb0fd02da11.md) · *ft*
-- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](012168de-b2d9-4ad6-a065-9a0044fc9407.md) · *ft*
-- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](0d03907f-9173-4627-8b7c-c8305f9b9e05.md) · *ft*
-- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](0fbaad59-834a-4565-acc8-17fd96681d5e.md) · *ft*
-- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](130e0a15-5a52-4b9a-b189-2fe189580ee8.md) · *ft*
-- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](1d4b8039-0671-49bb-993e-e279c98b2a16.md) · *ft*
-- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](256daf18-4bac-46db-a1ee-447f2193e088.md) · *ft*
-- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](2fc61091-f0de-443a-85f5-1d4bd4f40d06.md) · *ft*
 - [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](3261fc5f-c38d-4320-a0d7-addad7c9d758.md) · *ft*
-- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](36246d82-9a0e-43f9-aabb-f48556b3305b.md) · *ft*
-- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](3c86ae06-85df-496b-88cd-e615ca837a76.md) · *ft*
-- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](3f9265e0-f0e4-44dc-93ea-48827921cb3c.md) · *ft*
-- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](417b0412-547c-43dd-bb38-ae4cb7bb171d.md) · *ft*
-- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](4333445b-3c11-4367-aa0f-dfa805d8bc24.md) · *ft*
-- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](445d2671-8651-4b6d-9817-d6696613fc4d.md) · *ft*
-- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](45e58adf-d0c2-4c14-81e8-0b2856713e31.md) · *ft*
-- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](48ed2fc5-16fe-4e1a-b8ac-7e3ef40ba3b0.md) · *ft*
-- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](4f8f5397-528e-420c-ae27-0b6dccaeb877.md) · *ft*
-- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](61b0bf8f-2f65-4627-9f40-5820e20c9340.md) · *ft*
-- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](627e0c31-1fff-43de-b2dc-5498975ed5ba.md) · *ft*
-- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](631373c8-316e-4dcd-a42d-a94ed5dbf248.md) · *ft*
-- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](65d32fd9-13c7-44db-98f5-5aece58a0590.md) · *ft*
-- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](6b98ba0d-0158-41b6-ba50-695127833109.md) · *ft*
-- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](710cf842-4a66-41d8-8189-3aa3a9f3306f.md) · *ft*
-- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](79d5dfc7-ba7f-4334-ab14-9453c112646a.md) · *ft*
-- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](7beafb1f-e38d-4fae-a2f3-03509ad7a349.md) · *ft*
-- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](85da1e83-c30b-4c7c-b44c-d9b5bee4bdcc.md) · *ft*
-- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](8d9d85e9-89af-4d08-b74c-5cc0027e99a2.md) · *ft*
-- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](b41e4e95-a07e-414d-970f-62d96ad128bb.md) · *ft*
-- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](b45c3e80-7889-4f1a-81e3-3e7532445fd0.md) · *ft*
-- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](b6c552e8-7538-4435-a868-1c37e19d3e3a.md) · *ft*
-- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](b87aa340-5f53-4db1-aaab-528e5c662b88.md) · *ft*
-- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](bd50378c-7058-4c00-a7a8-d559c90204b1.md) · *ft*
-- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](c4bab644-c41e-488d-89f9-9f325230ded5.md) · *ft*
-- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](cf86e72e-b53f-48d0-94f1-736675c8f095.md) · *ft*
-- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](d6098a65-0040-44b5-a8f5-26864ef24e6a.md) · *ft*
-- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](da19e0c4-e4dc-4a0e-87ff-d3c2d7299dde.md) · *ft*
-- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](efd6ad94-6e7b-4975-8c6a-92481648ee54.md) · *ft*
-- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](f089bdc0-fdb6-4254-8c12-f8baf0e48e3f.md) · *ft*
-- [News updates from October 4: US economy beats expectations with 254,000 jobs added; US strikes Houthi targets in Yemen](f8cfbb2b-cabc-45a9-bb0c-ce0a9ef6ecff.md) · *ft*
 - [UK drivers have ‘no fiscal incentive’ to buy EVs, warn carmakers](8a1544b3-dd04-42af-a3d0-ba40a08ce1ee.md) · *ft*
 - [Rachel Reeves raises hopes of investment surge as she attacks Tory plans](e35e02ff-7588-42d0-9745-4d2f9957c7fa.md) · *ft*
 - [FT Crossword: Number 17,859](473fb30e-8875-41fc-b988-d0cc09f23b18.md) · *ft*

@@ -1,6 +1,6 @@
 # 2025-01-06
 
-132 articles · [January 2025](../README.md)
+88 articles · [January 2025](../README.md)
 
 - [FT Crossword: Number 17,941](78c4b0e6-12f2-4a1e-b9ab-4c4507374d65.md) · *ft*
 - [Letter: Memorable defence of long-winded letter writing](d00dafa4-684d-4a7f-adaf-6563285e4549.md) · *ft*
@@ -85,51 +85,7 @@
 - [US adds Tencent and CATL to blacklist of companies working with China’s military](27abe77e-af9d-4c61-abbf-22964de7b0bb.md) · *technology*
 - [FirstFT: US corporate bankruptcies hit 14-year high](4c32b6bc-019d-4b96-ab7d-c83ea0c34d66.md) · *ft*
 - [Martial arts head and Trump ally Dana White joins Meta board](6bf9eb72-2f35-4ab3-be64-fa9427007628.md) · *technology*
-- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](05f0808a-f987-4dce-a1ba-4b627d29e4c1.md) · *ft*
-- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](0d5a8ddb-964c-4190-9cbb-fd85a3e66298.md) · *ft*
-- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](19a9332c-4e69-4dc6-b526-d1b8ff355856.md) · *ft*
-- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](21e1029b-6298-4f13-8f70-2dd162d8988b.md) · *ft*
-- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](285c7154-2d84-4639-8ab8-7cf61aeb9bc5.md) · *ft*
-- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](3d1460bf-3cbf-4689-a560-9d9507fed461.md) · *ft*
-- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](3fbb8a1f-e88f-4b54-a586-3e2e4f75e3b4.md) · *ft*
-- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](47db3948-998b-4244-968f-a8e2fadc3fbf.md) · *ft*
-- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](49961b94-9942-4c87-82fb-c18d4a36098f.md) · *ft*
-- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](4a5ba53c-2df4-420a-982b-dab980df602e.md) · *ft*
-- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](5126025b-6803-4f1a-99b3-679eafa296df.md) · *ft*
-- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](517183b3-7c91-40a4-bacd-528eed7ff2e6.md) · *ft*
-- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](51ae299a-6546-4a29-9b45-d96167b5b7d4.md) · *ft*
-- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](52be82b9-377e-4e6e-9dbb-de6acf4d5566.md) · *ft*
-- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](5da1312e-219c-4e17-9fa9-c56ca5fa6300.md) · *ft*
-- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](5dba5278-e047-45c4-8e52-16a5be368939.md) · *ft*
-- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](6645e75d-4def-49a9-8874-2fea40277ea3.md) · *ft*
 - [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](72d96a31-6941-477f-9683-8b6e8241c219.md) · *ft*
-- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](7e69942b-6cc8-4c40-b493-2786aea91068.md) · *ft*
-- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](85732844-d86f-40ae-ba85-84c25797912e.md) · *ft*
-- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](8700bc54-affe-484b-916b-8f9f22be051e.md) · *ft*
-- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](8868848a-3112-4038-99a3-0c54c74d7675.md) · *ft*
-- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](8a073bcb-86ef-4cf2-80c7-a88a4c043d64.md) · *ft*
-- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](8c4d6e65-7dc2-48fb-afb0-ce171eeaf21a.md) · *ft*
-- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](8ed10487-3e69-439c-a7b0-98d3432038ca.md) · *ft*
-- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](8f45348b-f666-49c2-8eae-7f786966b21a.md) · *ft*
-- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](95da9fa3-e56d-4f21-92de-723dfb778940.md) · *ft*
-- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](9a21f888-b629-47f8-af3a-c2de5b101e0a.md) · *ft*
-- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](9cc88425-a132-41e0-a3d0-c865e89e4f47.md) · *ft*
-- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](a1b29c97-ed3f-4590-b73e-dab640dc1290.md) · *ft*
-- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](a1caf89d-7a61-4c46-b91f-9f4cde8e0fd4.md) · *ft*
-- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](bbde7615-2931-4479-aac8-69f6201e271d.md) · *ft*
-- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](c19c2e21-f121-4a61-8b9e-1f140c147caa.md) · *ft*
-- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](c58d00ff-bb6b-4b87-a8be-c83fa48b6f9d.md) · *ft*
-- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](ca97f096-5ed5-4b6a-bb43-cb9f4e7c4721.md) · *ft*
-- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](ce73a121-bc7b-46a4-8e65-5a0474072977.md) · *ft*
-- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](ce8120a3-5f90-4254-9bad-8d0ef7fda375.md) · *ft*
-- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](d4b97f51-7198-45e5-b881-02af6d83342c.md) · *ft*
-- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](d57c826d-cc3f-4628-a551-d01543d8f934.md) · *ft*
-- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](d65fd0b2-dd77-4a7a-9527-69c18520754c.md) · *ft*
-- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](dbc825bc-4eac-4e9f-b07c-03e5c273289c.md) · *ft*
-- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](e65a1faa-8e62-4804-8be8-0c6517ce9fbb.md) · *ft*
-- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](ea61b00e-5452-4b84-a987-4032e9245b66.md) · *ft*
-- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](ef04235c-dbb5-4a00-a4e1-e6b020a43461.md) · *ft*
-- [News updates from January 7: Trump refuses to rule out force to take Greenland and Panama Canal; Meta ends fact-checking](f25a6dad-91f4-4046-8a26-d26900b804ab.md) · *ft*
 - [Letter: Imagine if retirees were exempt from stamp duty](9c4a0d7d-b127-4377-a1af-6a4f53b294e6.md) · *ft*
 - [Letter: Pay care workers enough and you solve the crisis](e3954b54-1da0-4733-9e0c-6e2aa99690a6.md) · *ft*
 - [Letter: Estuary English](06e193aa-b48b-45cd-ab6a-147485fb8ff8.md) · *ft*

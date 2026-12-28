@@ -1,6 +1,6 @@
 # 2022-07-12
 
-134 articles · [July 2022](../README.md)
+95 articles · [July 2022](../README.md)
 
 - [Covid-19 and the curious case of the rental bust-up that never came](af278cf8-fab0-4307-9ea6-db2463bc8535.md) · *ft*
 - [Schools in England warn of teaching staff cuts as energy costs bite](3eebb422-5378-45c5-a5ea-afdef7d01c15.md) · *ft*
@@ -52,7 +52,6 @@
 - [France’s great Dijon mustard crisis](67f178bc-f6a3-48d7-a6e7-8f023872245d.md) · *ft*
 - [Rishi Sunak launches Tory leadership campaign with backing of top ministers](e6df729d-272b-4530-b4f4-ef9d58d4078c.md) · *ft*
 - [FT reader poll: have your say on who should be the new Tory leader and UK prime minister](1d202ac7-a180-4370-9901-c1c51127e3a4.md) · *ft*
-- [FT reader poll: have your say on who should be the new Tory leader and UK prime minister](31e56a59-243f-4e38-9083-ed7a11f0c8ac.md) · *ft*
 - [PepsiCo warns of more price rises as consumers stomach gains](b4baa795-66b1-4517-9c38-915166e4d638.md) · *ft*
 - [Trian: UK activist holds up unflattering mirror for Peltz](bdcf287c-1a00-443d-81a8-6a83e9ea180e.md) · *lex*
 - [Activist investors wage record number of campaigns in Europe](68f990b2-ef3d-4941-aabd-8e00bf091bdb.md) · *ft*
@@ -91,45 +90,7 @@
 - [Friendship in the workplace: It’s lonely at the top](c854278c-5ecc-473c-be5a-e29f46547a8b.md) · *ft*
 - [Friendship in the workplace: It’s lonely at the top](102d6d9b-289d-452a-8570-1a5d782c6c1c.md) · *ft*
 - [UBS appoints Iqbal Khan as sole head of wealth management unit](dac8945a-9070-4544-bc79-f231dfe7df82.md) · *ft*
-- [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](06157fc6-d2a9-4e3a-ae80-ca3380152369.md) · *ft*
-- [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](0b962598-fb5c-48d0-851a-ca0fd5f868d4.md) · *ft*
-- [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](0d58eb51-3ead-41bc-b561-500289a1d3b2.md) · *ft*
-- [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](0f7a919f-0d8b-47a5-acfd-742ae7893dd6.md) · *ft*
-- [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](14a2e933-37b0-4f8c-ab17-018888954a5a.md) · *ft*
-- [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](251486a4-e46a-45e6-803b-6ef072991a3e.md) · *ft*
-- [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](26f99656-2f9b-4c43-b1b9-0a6ecaa0e740.md) · *ft*
-- [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](3144659b-0c3e-4c6c-8c52-2ed369edf960.md) · *ft*
-- [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](4334b91e-cb10-427f-95b7-4d59f9d38caf.md) · *ft*
-- [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](482bc231-53ee-4ccf-83b1-706d9cdb62ea.md) · *ft*
-- [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](4c9f7161-b33f-4b07-afc9-71495eca959f.md) · *ft*
-- [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](5a2599da-6eb0-4b44-9b02-2da339fd5cd6.md) · *ft*
-- [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](5b07dd70-10ac-4f2c-ade7-33c02662af77.md) · *ft*
-- [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](5d7261e9-dd42-48e6-8b2c-3458d57cf524.md) · *ft*
-- [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](5d9fee6b-6782-499b-b00d-961003eb9069.md) · *ft*
-- [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](63f6ade9-fdb0-484f-afc3-51af74050de0.md) · *ft*
-- [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](6908ba93-ad76-4fbf-8f70-0db649bb364b.md) · *ft*
-- [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](6ab6ad04-e2c6-4ee3-a8be-b5822b72943c.md) · *ft*
-- [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](6e089e07-681d-4220-8888-3295e41a16d4.md) · *ft*
-- [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](7255d6b3-2511-4414-8a3d-8764a85a1ddf.md) · *ft*
 - [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](74e19e07-6bb8-46f1-a783-2efd7fa318f3.md) · *ft*
-- [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](75eceec8-215e-4ebf-a807-8c7082547ccd.md) · *ft*
-- [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](7ac445ef-7264-4981-bec4-b24c1301322e.md) · *ft*
-- [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](82392077-76df-4d56-a361-a1b6fa2a9c4f.md) · *ft*
-- [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](8a73544f-3071-419e-a8d2-e8c10701f228.md) · *ft*
-- [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](8dee318a-ae71-4e86-abdf-75ae4e054283.md) · *ft*
-- [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](948ee9b4-173a-4590-8420-a9d8791dcf79.md) · *ft*
-- [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](aeea9ef2-d31d-45e6-816b-d9e7603e0318.md) · *ft*
-- [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](b8ee117f-d5a9-4799-a8e8-d9161eda4027.md) · *ft*
-- [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](bb0203fa-a09c-42f8-834e-adc5b6698dcc.md) · *ft*
-- [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](be70a011-9c74-4418-a0c3-5dd161dc587e.md) · *ft*
-- [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](c021b3a6-14a4-487a-af24-12024a600334.md) · *ft*
-- [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](c74eb3e3-07c9-41ac-86eb-d9813a94e121.md) · *ft*
-- [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](c95e1cfb-8400-4f86-8cbf-0c706fbdf8d7.md) · *ft*
-- [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](cfbd8e9d-3470-4705-8e73-36796c4db005.md) · *ft*
-- [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](d67f6443-d8c7-46ba-a4fe-f394c50661e7.md) · *ft*
-- [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](e2a05e40-815c-42b5-815b-d941efc22b7b.md) · *ft*
-- [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](f580e63d-0095-434d-b0a3-ccdea1460d28.md) · *ft*
-- [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](fe2ac408-5017-48f2-b400-31e7b8093ba1.md) · *ft*
 - [Letter: Confusion reigns over Conservative tax policy](0ee33e4a-8c95-4556-a02d-5fe74b6fb193.md) · *martin-wolf*
 - [Letter: Accountability efforts in Syria will help Ukraine](cd6d3ae9-f9e6-4ffe-86b9-bf77636686e1.md) · *ft*
 - [FT Crossword: Number 17,145](57147431-2ac6-42b4-8c59-5f0d4ada78ce.md) · *ft*

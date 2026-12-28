@@ -1,6 +1,6 @@
 # 2026-01-28
 
-144 articles · [January 2026](../README.md)
+125 articles · [January 2026](../README.md)
 
 - [FT Crossword: Number 18,279](80c98898-4a15-4b3a-af93-0ad67221201e.md) · *ft*
 - [UK’s deadline for paying IHT on pensions poses ‘huge problem’, peers warn](05141300-4658-4305-af6c-6123571a4353.md) · *ft*
@@ -109,26 +109,7 @@
 - [America’s shift to an insider economy](1d3b1f8c-7968-4dcd-8982-9295da15a186.md) · *ft-view*
 - [Apollo real estate trust sells $9bn loan book to group’s insurer](b2f8b3f6-257e-4a48-909c-673d31b9bb48.md) · *markets*
 - [Japan’s finance ministry isn’t a massive macro hedge fund](b88a384a-4597-4f00-8266-d770ffcaee1e.md) · *alphaville*
-- [Fed decision as it happened: Central bank holds interest rates steady, Powell signals no rush to loosen policy further as US economy powers ahead](018286ec-a0db-4f9b-a713-afbd4fb65fa1.md) · *ft*
-- [Fed decision as it happened: Central bank holds interest rates steady, Powell signals no rush to loosen policy further as US economy powers ahead](02dc6a45-a8d4-4bdc-9dc7-b11d6af6c0da.md) · *ft*
-- [Fed decision as it happened: Central bank holds interest rates steady, Powell signals no rush to loosen policy further as US economy powers ahead](0463923d-bbc8-4626-afbd-b2c997b1dd85.md) · *ft*
-- [Fed decision as it happened: Central bank holds interest rates steady, Powell signals no rush to loosen policy further as US economy powers ahead](12109723-a7ef-4e11-a96b-18311a685498.md) · *ft*
-- [Fed decision as it happened: Central bank holds interest rates steady, Powell signals no rush to loosen policy further as US economy powers ahead](1d490061-8ab0-4235-b6c8-057686ee6415.md) · *ft*
-- [Fed decision as it happened: Central bank holds interest rates steady, Powell signals no rush to loosen policy further as US economy powers ahead](22a12fee-a683-4acc-ac89-c3e322a23c9a.md) · *ft*
-- [Fed decision as it happened: Central bank holds interest rates steady, Powell signals no rush to loosen policy further as US economy powers ahead](44223151-b285-4e38-a00f-220b7e9aab1c.md) · *ft*
-- [Fed decision as it happened: Central bank holds interest rates steady, Powell signals no rush to loosen policy further as US economy powers ahead](582ba068-f8f0-43b8-924e-8e032ec3a5f9.md) · *ft*
-- [Fed decision as it happened: Central bank holds interest rates steady, Powell signals no rush to loosen policy further as US economy powers ahead](5a00f047-6c6e-4d32-92c2-2c47dd17ec27.md) · *ft*
-- [Fed decision as it happened: Central bank holds interest rates steady, Powell signals no rush to loosen policy further as US economy powers ahead](5d41f830-6681-4dcf-a0b3-24a1602f525b.md) · *ft*
-- [Fed decision as it happened: Central bank holds interest rates steady, Powell signals no rush to loosen policy further as US economy powers ahead](65b8f701-2834-4e01-9d0e-ddd04abeb91b.md) · *ft*
-- [Fed decision as it happened: Central bank holds interest rates steady, Powell signals no rush to loosen policy further as US economy powers ahead](67895eff-5ffb-4681-a679-d73b26201a99.md) · *ft*
-- [Fed decision as it happened: Central bank holds interest rates steady, Powell signals no rush to loosen policy further as US economy powers ahead](6a630fc2-a562-4fb1-94ad-088fdb907d4d.md) · *ft*
-- [Fed decision as it happened: Central bank holds interest rates steady, Powell signals no rush to loosen policy further as US economy powers ahead](879bede0-df65-4676-b2f0-4f92d8ae1e70.md) · *ft*
-- [Fed decision as it happened: Central bank holds interest rates steady, Powell signals no rush to loosen policy further as US economy powers ahead](8ff7ca3a-d242-43ae-b05b-72e6d2d594b8.md) · *ft*
-- [Fed decision as it happened: Central bank holds interest rates steady, Powell signals no rush to loosen policy further as US economy powers ahead](aa899b51-ece7-437c-b67b-4bc4e59ca6e7.md) · *ft*
 - [Fed decision as it happened: Central bank holds interest rates steady, Powell signals no rush to loosen policy further as US economy powers ahead](beaa0532-6c99-4a4d-b029-d1b5c8dccf51.md) · *ft*
-- [Fed decision as it happened: Central bank holds interest rates steady, Powell signals no rush to loosen policy further as US economy powers ahead](c0f0612b-726b-4d90-9e74-cbf465ceff4f.md) · *ft*
-- [Fed decision as it happened: Central bank holds interest rates steady, Powell signals no rush to loosen policy further as US economy powers ahead](d088bce0-167f-4f33-8bfa-6f44ec435bd0.md) · *ft*
-- [Fed decision as it happened: Central bank holds interest rates steady, Powell signals no rush to loosen policy further as US economy powers ahead](f5e524dd-f8ab-4833-a4a8-3079a683b087.md) · *ft*
 - [Ex-Opec head confronted tycoon over his threat to ‘take her down’, court hears](c9493f82-a57f-4961-a89a-604ba6a4dbfa.md) · *markets*
 - [Illicit crypto flows surge to record $158bn](36869e3e-35d9-4abd-8a41-a7d691be39b2.md) · *markets*
 - [Talks with US over Chagos Islands deal have reopened, confirms Keir Starmer](9c6d74da-fa9d-4824-bdf5-a771819c2713.md) · *ft*

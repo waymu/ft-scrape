@@ -1,6 +1,6 @@
 # 2022-07-28
 
-168 articles · [July 2022](../README.md)
+126 articles · [July 2022](../README.md)
 
 - [Letter: Italians can use polls to decide on the euro](c22c87a4-0db5-4482-bba0-a52235191907.md) · *ft*
 - [NHS facing chronic staff shortage](d5b4d3f9-4093-47d7-8314-b423f513bb57.md) · *ft*
@@ -120,49 +120,7 @@
 - [Intel cuts outlook after reporting unexpected drop in revenue](f43eccee-09ea-46f8-b2ff-bba7f2f305ce.md) · *technology*
 - [FirstFT: Biden celebrates rare legislative success](e60e6048-247e-49cc-a5e7-be13db2761e1.md) · *ft*
 - [Liz Truss rejects windfall tax on energy sector as Rishi Sunak denies backtracking on VAT](3867ad2d-bc04-46b9-89de-5995a346e0a1.md) · *ft*
-- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](022b793f-f102-45ee-b4cb-82b03c25b872.md) · *ft*
-- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](0ae5c99f-6f98-4686-bcdc-f2afc96fa03b.md) · *ft*
-- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](0c3469b3-d3dd-4d06-8003-d7801005e334.md) · *ft*
-- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](2754f55a-aee2-4b5d-bee5-13af6e0ca3ed.md) · *ft*
-- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](320c3168-8450-40c9-ae06-93fc69a16c78.md) · *ft*
-- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](329039b3-29a6-4b3e-a9b0-96210d8ce638.md) · *ft*
-- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](389f082c-cd69-47a7-9e82-b5f70a83cbf8.md) · *ft*
-- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](3931e9ba-1001-4799-8358-d08a6a5a925d.md) · *ft*
-- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](412edb54-331b-4b22-874f-4f6571223761.md) · *ft*
-- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](452d0ce7-9887-453a-95e5-7befb16005c0.md) · *ft*
-- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](48b73f0c-da05-4d84-b7dd-1954b1cace37.md) · *ft*
-- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](4ea7a721-23dc-4e56-b5bf-c587d56898b1.md) · *ft*
-- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](628a33e7-f985-489a-9bef-7ff9b480f716.md) · *ft*
-- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](67980f54-03ae-4dcd-a886-062cc9daf120.md) · *ft*
-- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](6973f911-9db9-4d3b-9b1f-ecedbf834852.md) · *ft*
-- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](6ad0babc-da1f-44ad-a9f5-c07f89853d51.md) · *ft*
-- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](6f1a92b1-f441-4f2e-b80d-fb5e3c989032.md) · *ft*
-- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](7542b218-3aff-41d8-9e07-d1fc52bd5bd0.md) · *ft*
-- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](7618288a-603c-4a8a-9175-354fc57b33a2.md) · *ft*
-- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](76c78e4c-61f9-455b-ab7c-6ada3b028903.md) · *ft*
-- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](776e92c1-5a2e-4796-a086-4d1fc4b5e170.md) · *ft*
-- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](7a713a9a-2d66-4c12-8256-cefb43697543.md) · *ft*
-- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](8dedcdea-a99a-4601-83a3-bea380ebbf57.md) · *ft*
-- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](908ccff9-91eb-46a0-9598-3b27551862c6.md) · *ft*
-- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](a03bbacd-6ba6-4b62-a0cf-254970cb620d.md) · *ft*
-- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](a16fd77d-d6a9-49ce-b4af-de7c6d2e20bb.md) · *ft*
-- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](a4361252-1186-4a40-be80-0894508a8f4a.md) · *ft*
-- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](aef6ae4f-42a5-4804-a0c3-521f487252a0.md) · *ft*
-- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](b31f5b96-6989-45c0-aebb-68db25c85123.md) · *ft*
-- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](be698f99-a3fc-4dc2-9bcc-9babdfe8ada4.md) · *ft*
-- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](c5cd0042-3362-42fc-8967-c18588f59d82.md) · *ft*
-- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](cfb70ebd-5767-4409-830e-28e9ccea1e38.md) · *ft*
-- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](cfc449d8-c058-46bf-bdd9-80fcd7ddec64.md) · *ft*
-- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](d5e6067b-2ebb-4df3-a5b8-cbb04fc90e0a.md) · *ft*
-- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](e23bd634-13ed-49e2-83f5-b9089002b8bc.md) · *ft*
 - [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](e5dae1b3-38a3-47a4-a343-73c11aca6424.md) · *ft*
-- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](e5e4f975-3315-4a27-b57a-fe6b1b7d7629.md) · *ft*
-- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](eac5cab3-1c72-4b5d-bbf3-7a932f9ee470.md) · *ft*
-- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](eee3800d-12b4-4abb-8f11-2ead81e5791f.md) · *ft*
-- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](eeebdc02-51c0-41ba-b36c-bb2076f63771.md) · *ft*
-- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](efdbfce2-b37e-42b7-bf43-e36109f3bf0e.md) · *ft*
-- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](f822e7ee-24fd-4ef9-b732-500e966418bb.md) · *ft*
-- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](fe44c0bd-8f18-4cf1-aabe-a9ea33c27a68.md) · *ft*
 - [FT Crossword: Number 17,159](a70c64cc-a475-4d50-a5c8-8925db698095.md) · *ft*
 - [Luxury Bentley models drive profits higher as buyers splash out](4b0563c6-3ba6-409f-854b-c81f67dd5169.md) · *ft*
 - [Letter: Brexit exposes delusions over border control](0b807aad-e5ac-4e1f-a215-aeb50b0358ab.md) · *ft*

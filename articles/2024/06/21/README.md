@@ -1,6 +1,6 @@
 # 2024-06-21
 
-158 articles · [June 2024](../README.md)
+148 articles · [June 2024](../README.md)
 
 - [Xi’s climate goals boost China’s nuclear industry](af88f874-69b2-478e-9d33-ad3b31468258.md) · *ft*
 - [EU’s carbon border tax plans trigger alarm in India](6f324116-2707-440d-8808-c98749f8bc87.md) · *ft*
@@ -61,17 +61,7 @@
 - [China set to restart panda ‘rewilding’](f452d0d7-fce3-441f-92eb-96db43ad2a2b.md) · *ft*
 - [FTAV’s further reading](57a4332a-4cb0-4e6c-bd0c-a20ccdfb8f1b.md) · *alphaville*
 - [Robinsons maker Britvic rejects £3.1bn bid from Carlsberg](afe1a471-5d2f-4f23-a28c-1c40697d8a94.md) · *ft*
-- [UK election updates from June 21: Conservatives lag other parties in large donations](02394b90-b8b5-471e-89e5-c45ac82af7b6.md) · *ft*
-- [UK election updates from June 21: Conservatives lag other parties in large donations](1c5e8c7f-15dc-476b-9816-bb8bb67f76ca.md) · *ft*
-- [UK election updates from June 21: Conservatives lag other parties in large donations](407fa59c-92fc-46b1-a613-f5f012b26e24.md) · *ft*
-- [UK election updates from June 21: Conservatives lag other parties in large donations](5baa6692-f3ab-4fbf-82fd-a2ce6315fd34.md) · *ft*
-- [UK election updates from June 21: Conservatives lag other parties in large donations](5ee99e16-d237-4408-96fd-54eadaab74e9.md) · *ft*
-- [UK election updates from June 21: Conservatives lag other parties in large donations](62803c27-30e5-4702-b2a5-f22aa5d1ebc8.md) · *ft*
-- [UK election updates from June 21: Conservatives lag other parties in large donations](6ea4a5dd-258b-4d8b-ab51-b23c652d4277.md) · *ft*
-- [UK election updates from June 21: Conservatives lag other parties in large donations](abc4938c-f877-43b8-8cea-83db8e26cb5d.md) · *ft*
-- [UK election updates from June 21: Conservatives lag other parties in large donations](b84c4040-4e10-4e16-bdb7-db2904cba0bc.md) · *ft*
 - [UK election updates from June 21: Conservatives lag other parties in large donations](cec9f946-f475-4a4a-885d-dbff2eb6fa6e.md) · *ft*
-- [UK election updates from June 21: Conservatives lag other parties in large donations](e9602be9-c989-4e7e-9855-eb34f8e535e4.md) · *ft*
 - [South Korea to consider supplying arms to Ukraine after Putin-Kim pact](34439f7d-e546-40eb-92e5-54aa0224ecbe.md) · *ft*
 - [How to pack for a family holiday in North Wales](3c7ab3a4-ff02-4e4d-b22b-c28d53cf64cd.md) · *ft*
 - [How to pack for a trip to south India](20e9b5e0-6010-4eb2-8d7d-2f48422ea6db.md) · *ft*

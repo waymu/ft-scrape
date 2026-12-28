@@ -1,45 +1,9 @@
 # 2026-03-22
 
-83 articles · [March 2026](../README.md)
+47 articles · [March 2026](../README.md)
 
 - [Sunday Number 137: Numbers Puzzle](afba0a53-b7b8-4958-ac9f-63088be9c464.md) · *ft*
-- [Middle East war day 23 as it happened: Iran threatens ‘vital’ infrastructure in response to Trump ultimatum](0b8b9a23-edb9-4d42-a726-045a01273fc4.md) · *ft*
-- [Middle East war day 23 as it happened: Iran threatens ‘vital’ infrastructure in response to Trump ultimatum](0c37f29a-52b9-461d-b008-f88630bebd61.md) · *ft*
-- [Middle East war day 23 as it happened: Iran threatens ‘vital’ infrastructure in response to Trump ultimatum](0d1543c0-893d-416e-8132-5b6f8da59583.md) · *ft*
-- [Middle East war day 23 as it happened: Iran threatens ‘vital’ infrastructure in response to Trump ultimatum](1068f250-8adc-4a4f-8bf6-75d9292dff1a.md) · *ft*
-- [Middle East war day 23 as it happened: Iran threatens ‘vital’ infrastructure in response to Trump ultimatum](141e1484-c2cf-4208-bb1a-16cf5c0c1f09.md) · *ft*
-- [Middle East war day 23 as it happened: Iran threatens ‘vital’ infrastructure in response to Trump ultimatum](145a4c43-b54b-40b8-8197-8348011b0695.md) · *ft*
-- [Middle East war day 23 as it happened: Iran threatens ‘vital’ infrastructure in response to Trump ultimatum](17457a3e-8caa-4a8e-a9f6-c0e21ecae4ab.md) · *ft*
-- [Middle East war day 23 as it happened: Iran threatens ‘vital’ infrastructure in response to Trump ultimatum](1910673d-4478-4e28-886a-8e4d912bd931.md) · *ft*
-- [Middle East war day 23 as it happened: Iran threatens ‘vital’ infrastructure in response to Trump ultimatum](1d812578-df6b-4c93-965b-e80879e68b40.md) · *ft*
-- [Middle East war day 23 as it happened: Iran threatens ‘vital’ infrastructure in response to Trump ultimatum](226960b1-c243-4698-903d-7c43ae07afab.md) · *ft*
-- [Middle East war day 23 as it happened: Iran threatens ‘vital’ infrastructure in response to Trump ultimatum](3386de5d-7240-484d-b9e5-b248a335304b.md) · *ft*
-- [Middle East war day 23 as it happened: Iran threatens ‘vital’ infrastructure in response to Trump ultimatum](4afb622b-c52c-4eb6-978f-05b1838043ce.md) · *ft*
-- [Middle East war day 23 as it happened: Iran threatens ‘vital’ infrastructure in response to Trump ultimatum](4de865ab-f939-4e85-a4bc-daf94fdf2674.md) · *ft*
-- [Middle East war day 23 as it happened: Iran threatens ‘vital’ infrastructure in response to Trump ultimatum](513e6b84-9b98-419c-9be0-43b3e1439bd6.md) · *ft*
-- [Middle East war day 23 as it happened: Iran threatens ‘vital’ infrastructure in response to Trump ultimatum](62b0abe2-1257-4191-98a6-7d750f61f7ac.md) · *ft*
-- [Middle East war day 23 as it happened: Iran threatens ‘vital’ infrastructure in response to Trump ultimatum](6dd652e3-beb7-41a9-93c2-741a5c757f8f.md) · *ft*
-- [Middle East war day 23 as it happened: Iran threatens ‘vital’ infrastructure in response to Trump ultimatum](71d60f59-ff58-4910-9196-54570185ada5.md) · *ft*
-- [Middle East war day 23 as it happened: Iran threatens ‘vital’ infrastructure in response to Trump ultimatum](89208fdd-d01f-4dec-b686-90c30ddd0560.md) · *ft*
-- [Middle East war day 23 as it happened: Iran threatens ‘vital’ infrastructure in response to Trump ultimatum](9257a606-74cd-4247-9808-b8e8f1589305.md) · *ft*
-- [Middle East war day 23 as it happened: Iran threatens ‘vital’ infrastructure in response to Trump ultimatum](97be48f9-2c08-4c4c-9a8d-789c72546e02.md) · *ft*
-- [Middle East war day 23 as it happened: Iran threatens ‘vital’ infrastructure in response to Trump ultimatum](9fca1acc-b7ee-4018-bd67-38b590a4d442.md) · *ft*
 - [Middle East war day 23 as it happened: Iran threatens ‘vital’ infrastructure in response to Trump ultimatum](a0e724d8-8f21-4ef4-811a-5a1be06d647e.md) · *ft*
-- [Middle East war day 23 as it happened: Iran threatens ‘vital’ infrastructure in response to Trump ultimatum](a5d7dc7f-106a-4cb6-bd9f-fe0648826ee7.md) · *ft*
-- [Middle East war day 23 as it happened: Iran threatens ‘vital’ infrastructure in response to Trump ultimatum](c315e934-4e83-40c9-80fe-70977bd1d670.md) · *ft*
-- [Middle East war day 23 as it happened: Iran threatens ‘vital’ infrastructure in response to Trump ultimatum](c3f9d541-a2ab-4eff-92e6-d06b5d58ccdb.md) · *ft*
-- [Middle East war day 23 as it happened: Iran threatens ‘vital’ infrastructure in response to Trump ultimatum](c7404965-b2f8-4543-87c3-78f39f9f1388.md) · *ft*
-- [Middle East war day 23 as it happened: Iran threatens ‘vital’ infrastructure in response to Trump ultimatum](ce7ec402-2d66-4c18-87b2-2d4349f80bcd.md) · *ft*
-- [Middle East war day 23 as it happened: Iran threatens ‘vital’ infrastructure in response to Trump ultimatum](d1960d4d-e604-4d9f-a3b4-6e8ccf9ae935.md) · *ft*
-- [Middle East war day 23 as it happened: Iran threatens ‘vital’ infrastructure in response to Trump ultimatum](d60ec897-7b0d-4808-a81e-9c877b66f996.md) · *ft*
-- [Middle East war day 23 as it happened: Iran threatens ‘vital’ infrastructure in response to Trump ultimatum](db9ad7f1-7c80-4552-8866-b7bd8f8edb0e.md) · *ft*
-- [Middle East war day 23 as it happened: Iran threatens ‘vital’ infrastructure in response to Trump ultimatum](dc2fe3f1-98dd-4711-8b36-08c7cb258ef0.md) · *ft*
-- [Middle East war day 23 as it happened: Iran threatens ‘vital’ infrastructure in response to Trump ultimatum](e12a5bbe-f7cb-41f2-ae7d-b5329532f634.md) · *ft*
-- [Middle East war day 23 as it happened: Iran threatens ‘vital’ infrastructure in response to Trump ultimatum](eede9fbf-34db-4162-92c9-b68afa047316.md) · *ft*
-- [Middle East war day 23 as it happened: Iran threatens ‘vital’ infrastructure in response to Trump ultimatum](f09a78fe-6ec7-411f-b1e8-a9967cc0ae1b.md) · *ft*
-- [Middle East war day 23 as it happened: Iran threatens ‘vital’ infrastructure in response to Trump ultimatum](f3d73dc4-0d6e-403c-b81b-2522e0282913.md) · *ft*
-- [Middle East war day 23 as it happened: Iran threatens ‘vital’ infrastructure in response to Trump ultimatum](f6dd1056-fb17-4012-84a0-d47733bc52c5.md) · *ft*
-- [Middle East war day 23 as it happened: Iran threatens ‘vital’ infrastructure in response to Trump ultimatum](fd1496d3-6531-4bf1-bb3b-6660394af0d8.md) · *ft*
 - [Britons may be sceptical of Saturday Night Live UK — but its debut episode shows promise](a7b467ed-5ad3-46c2-89e8-c626ade6bc07.md) · *ft*
 - [Japanese investment in Indian finance hits record as business ties tighten](b7e5d802-7832-4aa8-809a-ac752d129d06.md) · *ft*
 - [Japan sounds alarm over UK delays to combat aircraft project](c3de1d53-4aa8-4e11-87b1-409172bdc3ef.md) · *ft*

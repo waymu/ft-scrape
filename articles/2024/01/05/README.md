@@ -1,6 +1,6 @@
 # 2024-01-05
 
-175 articles · [January 2024](../README.md)
+139 articles · [January 2024](../README.md)
 
 - [Letter: HK stock exchange boss exit is a cautionary tale](f0dc7030-be98-4177-ba4e-d233b7dafce0.md) · *ft*
 - [Letter: Time to take next step and confiscate Russia’s billions](678759c8-2c0e-4a94-8775-6d1d209cd6d4.md) · *ft*
@@ -14,42 +14,6 @@
 - [Electric cars’ share of UK market stalled for first time in 2023](9dcea609-b71a-4116-ae4b-f0bfe59b74d1.md) · *ft*
 - [Letter: Perhaps economists could hum that Belafonte song](2a494fe2-eeb2-4985-8d53-3dc458932107.md) · *ft*
 - [Letter: No leasing company can abandon its biggest market](66d91cc0-ae6c-4cc2-b12f-016b49c03c61.md) · *ft*
-- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](01bdf93b-52ea-4127-9e80-3176166b11a9.md) · *ft*
-- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](06198def-ddd3-47c6-a0e4-1fa696a0b0e5.md) · *ft*
-- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](0e10d079-3caa-4f99-9c6f-a2c5ae49c18a.md) · *ft*
-- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](1993aef0-2de2-4c95-ba25-7cad50f904fd.md) · *ft*
-- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](1b0479f8-44f7-488b-b973-c521d849c86d.md) · *ft*
-- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](1b541b47-0465-4405-9065-ab30fec63fd7.md) · *ft*
-- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](1b82b48f-56f0-4bb8-ac9b-a91e9f0379a6.md) · *ft*
-- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](2171b113-6eee-4c95-a35a-c03c6719c1ca.md) · *ft*
-- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](28894009-30d6-44db-aa62-79e01609eae4.md) · *ft*
-- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](4369a411-df6e-42d7-b376-dae9f19d81ab.md) · *ft*
-- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](4a2b67a0-2875-49ae-be64-87ccddf3f3b1.md) · *ft*
-- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](4d5e5d0c-86cb-4545-a76d-3751ca2c0c95.md) · *ft*
-- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](59174f55-a3ba-4dca-bc3c-3bba2ca90c56.md) · *ft*
-- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](5a20d2ef-c825-494a-b44d-d59b72a5629b.md) · *ft*
-- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](5c235bbd-e7f1-4c59-8df4-42104c455d8c.md) · *ft*
-- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](5ca75e7a-585c-41b4-9529-32fef7c1c216.md) · *ft*
-- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](5e22ad76-9e63-47e5-929a-823c7032fcc1.md) · *ft*
-- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](670e95a8-425c-4da5-9007-9b29c2f313f3.md) · *ft*
-- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](6beb20a9-c252-492c-a93b-25d59cf7a0ca.md) · *ft*
-- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](6d25fe04-7bcd-4751-a400-1137c7bcc2d0.md) · *ft*
-- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](7143f458-6423-4bc2-99cf-bfd90449e24e.md) · *ft*
-- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](7203ec97-b735-4667-a91b-e84b474157ba.md) · *ft*
-- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](790b6642-05d8-4140-9d28-48264d10b4a8.md) · *ft*
-- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](86d57e1f-ca75-4af5-a44e-e084305bfff5.md) · *ft*
-- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](8fd2eb2e-add7-4d14-b979-4c154087cfa5.md) · *ft*
-- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](933b2d2a-9683-4ab8-9739-af879502cb11.md) · *ft*
-- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](974ae11f-1145-43e2-8c93-77c487386500.md) · *ft*
-- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](9cb305f3-7f90-45a3-b027-ea08d39690d2.md) · *ft*
-- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](9f272c7f-9086-4454-bcb7-9ce93449e11a.md) · *ft*
-- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](a216314e-6eed-4c07-9892-33b04c48eb8c.md) · *ft*
-- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](b0c91c15-f4d6-46c6-ad29-30df35f02634.md) · *ft*
-- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](b17e267a-7c9a-4737-8c4a-f1fe4c663635.md) · *ft*
-- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](c28402ac-7204-4d82-92f3-65281289b204.md) · *ft*
-- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](c4f7bb40-799e-4b68-a658-7ae40f14c3a1.md) · *ft*
-- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](e6f0112f-1641-4b7c-b21a-6d8ac82cd9f1.md) · *ft*
-- [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](e8592d3f-d654-4425-befd-7e508696d594.md) · *ft*
 - [News updates from January 5: US jobs market strengthens in December, Chinese shadow bank Zhongzhi files for bankruptcy](f89c5875-95c0-42a4-bb00-14ea8d734543.md) · *ft*
 - [Letter: Why housing is such a tricky emissions reduction target](3d10e010-2a2c-44f7-b8f0-feec7a841413.md) · *ft*
 - [Junior doctors on six-day strike](a719fdaa-8769-4999-a189-0a328169dcb5.md) · *ft*

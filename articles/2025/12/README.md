@@ -1,13 +1,13 @@
 # December 2025
 
-2584 articles · [2025](../README.md) · [manifest.jsonl](manifest.jsonl)
+2483 articles · [2025](../README.md) · [manifest.jsonl](manifest.jsonl)
 
 | Day | Articles |
 |---|---|
 | [2025-12-31](31/) | 62 |
 | [2025-12-30](30/) | 64 |
 | [2025-12-29](29/) | 66 |
-| [2025-12-28](28/) | 62 |
+| [2025-12-28](28/) | 33 |
 | [2025-12-27](27/) | 45 |
 | [2025-12-26](26/) | 50 |
 | [2025-12-25](25/) | 21 |
@@ -25,7 +25,7 @@
 | [2025-12-13](13/) | 59 |
 | [2025-12-12](12/) | 117 |
 | [2025-12-11](11/) | 110 |
-| [2025-12-10](10/) | 172 |
+| [2025-12-10](10/) | 119 |
 | [2025-12-09](09/) | 121 |
 | [2025-12-08](08/) | 103 |
 | [2025-12-07](07/) | 33 |
@@ -33,9 +33,9 @@
 | [2025-12-05](05/) | 125 |
 | [2025-12-04](04/) | 120 |
 | [2025-12-03](03/) | 114 |
-| [2025-12-02](02/) | 125 |
+| [2025-12-02](02/) | 106 |
 | [2025-12-01](01/) | 102 |
 
-**By section** (an article can be in several): (none) 1771 · markets 288 · technology 235 · equities 74 · alphaville 63 · lex 61 · martin-wolf 35 · ft-view 23 · unhedged 20 · gillian-tett 16
+**By section** (an article can be in several): (none) 1670 · markets 288 · technology 235 · equities 74 · alphaville 63 · lex 61 · martin-wolf 35 · ft-view 23 · unhedged 20 · gillian-tett 16
 
-**By source**: sweep 2096 · listing 488
+**By source**: sweep 1995 · listing 488

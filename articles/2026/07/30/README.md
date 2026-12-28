@@ -1,6 +1,6 @@
 # 2026-07-30
 
-156 articles · [July 2026](../README.md)
+123 articles · [July 2026](../README.md)
 
 - [Trump threatens more missile attacks on Iran](5892df49-cdc3-4b56-9bfa-99f089653b43.md) · *ft*
 - [Falling stocks, a tumbling currency and now Bank Indonesia’s governor resigns](b081b88e-5f8b-4a04-9a7f-67cda439e237.md) · *ft*
@@ -64,40 +64,7 @@
 - [Ukraine’s ex-defence minister blames procurement reforms for dismissal](09e9be6a-9480-476f-8b3c-0b0f64e86f87.md) · *ft*
 - [DR Congo’s cobalt boom carries an unwanted cargo: uranium](77815def-6f50-4adf-8ba3-3643de7bf8ab.md) · *markets*
 - [Eurozone economy grew 0.4% in second quarter despite Middle East energy shock](6710a395-0141-4c3f-9620-ccf249e18091.md) · *ft*
-- [UK interest rates: Bank of England holds interest rates at 3.75%](0a29adb6-fd47-4084-8fa7-9f3b63e451e6.md) · *ft*
-- [UK interest rates: Bank of England holds interest rates at 3.75%](167a174c-146a-49b7-ad02-5d270b54a583.md) · *ft*
-- [UK interest rates: Bank of England holds interest rates at 3.75%](170ad74b-6e75-4bbb-9df3-4a6006dfadc7.md) · *ft*
-- [UK interest rates: Bank of England holds interest rates at 3.75%](1af7aaa7-a4fc-47ea-94a8-ee06d7bed1d1.md) · *ft*
-- [UK interest rates: Bank of England holds interest rates at 3.75%](23ffc4fa-57b5-472e-b516-14d95acf8fba.md) · *ft*
-- [UK interest rates: Bank of England holds interest rates at 3.75%](281f9a7b-a377-4d5a-b72c-04087cda8ebe.md) · *ft*
-- [UK interest rates: Bank of England holds interest rates at 3.75%](3ec73477-3dde-462a-890a-004a2682919f.md) · *ft*
-- [UK interest rates: Bank of England holds interest rates at 3.75%](441009fb-24cd-430c-9701-afd1e261fead.md) · *ft*
-- [UK interest rates: Bank of England holds interest rates at 3.75%](4c3bbd93-f7a9-4d59-9d1d-f18a731935f3.md) · *ft*
-- [UK interest rates: Bank of England holds interest rates at 3.75%](50d50de6-d7a7-4fb7-9d28-8519357780f5.md) · *ft*
-- [UK interest rates: Bank of England holds interest rates at 3.75%](519dae5f-abe4-446e-8af1-fccf97c7e6f7.md) · *ft*
-- [UK interest rates: Bank of England holds interest rates at 3.75%](552121a0-6308-48a5-9d59-203a5a4de292.md) · *ft*
-- [UK interest rates: Bank of England holds interest rates at 3.75%](5a0362ea-0a72-4bd0-aabe-e97e92074f29.md) · *ft*
-- [UK interest rates: Bank of England holds interest rates at 3.75%](5ada087c-14e3-43e7-95f9-a0f1d25a7ffd.md) · *ft*
-- [UK interest rates: Bank of England holds interest rates at 3.75%](5ec7bd60-642e-4a19-825b-7b7a176f262f.md) · *ft*
-- [UK interest rates: Bank of England holds interest rates at 3.75%](62388579-95fa-4dcc-8357-9eb23e258a0c.md) · *ft*
-- [UK interest rates: Bank of England holds interest rates at 3.75%](6754194f-1df8-4297-9a8c-ea012e6495fb.md) · *ft*
-- [UK interest rates: Bank of England holds interest rates at 3.75%](69f7a97d-d0cb-4a97-8d2f-45aac83542ab.md) · *ft*
-- [UK interest rates: Bank of England holds interest rates at 3.75%](70ef9293-ce1e-4af5-a91c-1540f6a0a842.md) · *ft*
-- [UK interest rates: Bank of England holds interest rates at 3.75%](7e4455c1-2346-4c8c-80ba-a41c5d78cd75.md) · *ft*
 - [UK interest rates: Bank of England holds interest rates at 3.75%](9c33426e-d413-4d9b-b429-34dea508195e.md) · *markets*
-- [UK interest rates: Bank of England holds interest rates at 3.75%](a199be45-534b-4610-a7ce-6e9e9d00adc2.md) · *ft*
-- [UK interest rates: Bank of England holds interest rates at 3.75%](a3f3a8a1-de50-4ce0-bfe1-97f0d0dd8763.md) · *ft*
-- [UK interest rates: Bank of England holds interest rates at 3.75%](a96aa9e2-eeb1-4d1e-aa08-30c5489ebfa5.md) · *ft*
-- [UK interest rates: Bank of England holds interest rates at 3.75%](b5749555-da3f-4a9d-b28f-b43643b93d3c.md) · *ft*
-- [UK interest rates: Bank of England holds interest rates at 3.75%](bc506d71-1018-4259-9a9a-a8b474523e27.md) · *ft*
-- [UK interest rates: Bank of England holds interest rates at 3.75%](c3a81ac9-3a2f-4803-bd81-a3740b3ff395.md) · *ft*
-- [UK interest rates: Bank of England holds interest rates at 3.75%](cdd292e8-3858-4625-b900-8137d3ba4486.md) · *ft*
-- [UK interest rates: Bank of England holds interest rates at 3.75%](d4d7c72d-a34e-4e68-91f3-2d661ce464fa.md) · *ft*
-- [UK interest rates: Bank of England holds interest rates at 3.75%](d6d74c02-1f43-4aaf-9337-941df740fb58.md) · *ft*
-- [UK interest rates: Bank of England holds interest rates at 3.75%](e4a55192-9f40-43b1-8d11-a7e024b592aa.md) · *ft*
-- [UK interest rates: Bank of England holds interest rates at 3.75%](eb73e336-6585-4d65-81dc-b0cadc530f4b.md) · *ft*
-- [UK interest rates: Bank of England holds interest rates at 3.75%](f8ad9e76-571d-4a19-a071-6cedff63f113.md) · *ft*
-- [UK interest rates: Bank of England holds interest rates at 3.75%](fc9d2cb1-eebe-4bec-93bc-d72b530ec59c.md) · *ft*
 - [Beijing pledges faster spending to support China’s economy](ea820de1-9113-47cc-8888-a1d307ca6f2e.md) · *ft*
 - [Foxtons cuts costs after buyer caution slashes profits](d41656fe-16c4-48aa-9f45-2a276fe0a267.md) · *ft*
 - [Magnum boosted by heatwave as ice cream sales surge in Europe](a7999038-ea95-4ac4-aca4-c6bc38ffca24.md) · *ft*

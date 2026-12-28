@@ -1,6 +1,6 @@
 # 2023-12-21
 
-133 articles · [December 2023](../README.md)
+94 articles · [December 2023](../README.md)
 
 - [FT Crossword: Number 17,606](66e5e5da-3f99-46d7-af4d-f62c8d730354.md) · *ft*
 - [Letter: No long-term get-out for bad short-term policies](4ea11246-a5fc-407a-a7af-8a5cf0042846.md) · *ft*
@@ -95,43 +95,4 @@
 - [FirstFT: Morgan Stanley chief predicts markets will ‘take off’ when Fed begins rate cuts](006c2d55-1623-4018-8df6-28ce8421ad27.md) · *gillian-tett*
 - [Joe Biden orders top aides to Mexico for border talks amid migrant crisis](3301dfa4-d83a-4cb0-8d04-fb800912438a.md) · *ft*
 - [Joe Biden calls for investigation of Nippon Steel takeover bid for US Steel](17a40a68-b068-45a8-9586-4d68575fb86f.md) · *ft*
-- [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](144d5a4c-e947-4187-9790-8ebc59973604.md) · *ft*
-- [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](146ad007-73b7-4fee-af1e-609ac88af219.md) · *ft*
-- [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](1aea7be4-b98c-4993-8af1-7eebf24489d7.md) · *ft*
-- [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](21472998-2ab5-4b9b-a980-dc626a51f6ec.md) · *ft*
-- [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](31e52ec7-6681-4513-85a3-bae6106de746.md) · *ft*
-- [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](3ad04184-50ca-46cd-9be2-24c69fbffb6e.md) · *ft*
-- [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](3f1eea5b-50b0-4ade-a548-bf541b506c05.md) · *ft*
-- [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](402b95ce-31c7-4c80-8461-fd064d85bdd3.md) · *ft*
-- [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](495389a7-f882-45fe-ba2c-0e519537f087.md) · *ft*
-- [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](496e75f1-c972-47a0-98f0-2dee313cce9b.md) · *ft*
-- [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](533b4e21-8cd3-4733-8606-1962d0439df6.md) · *ft*
-- [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](599ee099-9d49-43fd-a3f1-bf8a9b393b8d.md) · *ft*
-- [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](5b4f80e7-bc94-45b8-8439-4d7cb76ae2fd.md) · *ft*
-- [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](5ba57852-4499-40a7-8250-5567466f2e18.md) · *ft*
-- [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](5bc22e97-83cc-4900-8cca-f06975bd4095.md) · *ft*
-- [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](5f4dd2be-ba86-4abb-b30c-f8796dcfe49b.md) · *ft*
-- [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](607bc7fc-1a31-4037-9869-10ac8d975374.md) · *ft*
-- [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](74f9236e-c5fb-4786-884e-e7a03d32ee0c.md) · *ft*
-- [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](8df7f9a5-7ad6-4d8d-ba49-dfb16fcee7b6.md) · *ft*
-- [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](93b9c041-a1d6-4e7e-8025-8f747fe0a811.md) · *ft*
-- [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](95e3d523-dcba-4aea-9bdc-a7adca93e451.md) · *ft*
-- [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](98da4c27-a58a-4eee-9bf7-85cd0b488669.md) · *ft*
-- [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](a1a57bfc-c0fa-4ae2-bf21-4b7542a0d80b.md) · *ft*
-- [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](a5fce39b-42e9-4ea4-83a4-8e05e3923e12.md) · *ft*
-- [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](a7625c7f-8a68-40b7-8c20-3ada8383d901.md) · *ft*
-- [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](afdcbb47-8135-49e1-8ddf-ec9fa3c57438.md) · *ft*
-- [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](b1359685-2b36-400e-8a3d-1750aecbc1fb.md) · *ft*
-- [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](bf6c533b-62b5-453d-9fa0-dd8e00134853.md) · *ft*
 - [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](c510526a-6c74-421e-86bc-4e357881273d.md) · *ft*
-- [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](c8a0187d-cc40-4c81-97ec-037255b1acb3.md) · *ft*
-- [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](cf930e2a-0892-49ce-b955-3adc02210476.md) · *ft*
-- [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](d68fb8cc-4f65-4b18-8e2f-679ec17237b6.md) · *ft*
-- [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](dabe94e2-51e6-480e-a1bb-cb719a6c135b.md) · *ft*
-- [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](db415e79-bfee-4ea9-bc89-2fb2dc152cc6.md) · *ft*
-- [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](e2e87f0f-3a00-4753-8e78-f8ff424129ab.md) · *ft*
-- [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](e95ec3ad-aae2-4cf7-853b-4d90e29b0b79.md) · *ft*
-- [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](ec0b6747-17aa-4df6-b7b4-3fce93bb8b2b.md) · *ft*
-- [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](f0079fec-997c-45bc-a3cb-5fe18e55b9a0.md) · *ft*
-- [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](f1f78bf0-84f5-49f9-b087-60fceaa6363d.md) · *ft*
-- [News updates from December 22: UK economy shrinks in Q3, Fed’s preferred measure of inflation falls](f28ff3e6-342c-4dde-8371-bbb8e0d66c7d.md) · *ft*

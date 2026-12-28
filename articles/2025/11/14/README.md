@@ -1,6 +1,6 @@
 # 2025-11-14
 
-182 articles · [November 2025](../README.md)
+143 articles · [November 2025](../README.md)
 
 - [FT Crossword: Number 18,213](608a313a-0cd3-42e8-850e-ddc62a970f98.md) · *ft*
 - [One in four to pay UK higher rate of tax if thresholds stay frozen, research shows](d2e7abe5-cbf4-4e80-85d4-4663efcf7f5c.md) · *ft*
@@ -76,46 +76,7 @@
 - [EU invests more in ‘traditional’ weapons development than drones and AI](5d93bbcb-492e-491c-b81a-8e8b490d6107.md) · *technology*
 - [The bond market crashes the AI party](cf8374dc-63b2-41b8-b780-7b7bfb96adb1.md) · *unhedged*
 - [Cartier owner predicts US will soon lower punitive Swiss tariffs](6604fe8c-126a-474f-9f1c-5c6a48769ebf.md) · *ft*
-- [UK politics as it happened — Gilts sell off on tax plan U-turn](005f6b11-12d8-4f1b-a790-1f6facbfbd24.md) · *ft*
-- [UK politics as it happened — Gilts sell off on tax plan U-turn](09d6b469-d027-4105-8235-3f91d205eecf.md) · *ft*
-- [UK politics as it happened — Gilts sell off on tax plan U-turn](0c6b2299-bb1b-4cd9-9be8-421c1bd3bab0.md) · *ft*
-- [UK politics as it happened — Gilts sell off on tax plan U-turn](0e8f633f-6436-4359-b340-2555601374bf.md) · *ft*
-- [UK politics as it happened — Gilts sell off on tax plan U-turn](168c9c04-3150-4c3f-ba89-b665a8556a45.md) · *ft*
-- [UK politics as it happened — Gilts sell off on tax plan U-turn](1b816ecc-3451-4028-8fac-11f849a22454.md) · *ft*
-- [UK politics as it happened — Gilts sell off on tax plan U-turn](1cd51b22-c71e-420a-bd37-ac574c104058.md) · *ft*
-- [UK politics as it happened — Gilts sell off on tax plan U-turn](1d25d71a-a150-4e24-9f8c-5fe9459f60ba.md) · *ft*
-- [UK politics as it happened — Gilts sell off on tax plan U-turn](1e06b2a2-6020-4680-9801-87cef6ee0df7.md) · *ft*
-- [UK politics as it happened — Gilts sell off on tax plan U-turn](1e43e9fb-f153-4b45-bbea-f33b35ae6f09.md) · *ft*
-- [UK politics as it happened — Gilts sell off on tax plan U-turn](3a50337c-9b00-49fc-874f-25516cbc3c3e.md) · *ft*
-- [UK politics as it happened — Gilts sell off on tax plan U-turn](409383cc-6266-4231-b9c4-443991908fbb.md) · *ft*
-- [UK politics as it happened — Gilts sell off on tax plan U-turn](5cfe1a5e-f72a-4b02-b200-7300c2fc4123.md) · *ft*
-- [UK politics as it happened — Gilts sell off on tax plan U-turn](64b268a1-d113-4e88-ac5e-7aa66566a275.md) · *ft*
-- [UK politics as it happened — Gilts sell off on tax plan U-turn](6e4d898e-0ec5-4f4f-8204-aa3035b40fdc.md) · *ft*
-- [UK politics as it happened — Gilts sell off on tax plan U-turn](7265c3d9-7bd5-434c-bd3b-25ff8ce31837.md) · *ft*
-- [UK politics as it happened — Gilts sell off on tax plan U-turn](7a1fdb2b-ebae-405e-8df8-f1f3b0845e7f.md) · *ft*
-- [UK politics as it happened — Gilts sell off on tax plan U-turn](8461950b-fb40-4c2c-a02e-08eaf40d1c9c.md) · *ft*
-- [UK politics as it happened — Gilts sell off on tax plan U-turn](8b8f3fa6-cf31-42b7-8786-521afbe2f352.md) · *ft*
-- [UK politics as it happened — Gilts sell off on tax plan U-turn](951fe2d4-ef4d-48d3-9497-47189f22f371.md) · *ft*
-- [UK politics as it happened — Gilts sell off on tax plan U-turn](9a984880-178e-4ea2-9427-548d5373bdc3.md) · *ft*
-- [UK politics as it happened — Gilts sell off on tax plan U-turn](a29f7d80-d042-49e1-9f04-e1b63bd1a54c.md) · *ft*
-- [UK politics as it happened — Gilts sell off on tax plan U-turn](a29fdde9-7c4f-4b60-a950-6087ab6ac820.md) · *ft*
-- [UK politics as it happened — Gilts sell off on tax plan U-turn](a44ca584-5bdb-43f9-b3eb-0fd944a09399.md) · *ft*
-- [UK politics as it happened — Gilts sell off on tax plan U-turn](abb5bced-2d36-4ade-befb-4b1bb33b6c0e.md) · *ft*
 - [UK politics as it happened — Gilts sell off on tax plan U-turn](abfe8e95-e7c2-4bcd-bd72-b5fe03e9481d.md) · *ft*
-- [UK politics as it happened — Gilts sell off on tax plan U-turn](ada24c26-6e2d-4f26-886d-70110a36a77a.md) · *ft*
-- [UK politics as it happened — Gilts sell off on tax plan U-turn](ae69e32c-0f96-4982-a63c-9a70b83c1362.md) · *ft*
-- [UK politics as it happened — Gilts sell off on tax plan U-turn](b95872de-c556-4e00-82be-90fb963b8d91.md) · *ft*
-- [UK politics as it happened — Gilts sell off on tax plan U-turn](c545d02b-c4b0-4c3a-ae25-a7d91a93a792.md) · *ft*
-- [UK politics as it happened — Gilts sell off on tax plan U-turn](d03382fe-f3b2-44e2-a0c5-d00fb882d16c.md) · *ft*
-- [UK politics as it happened — Gilts sell off on tax plan U-turn](d54e92fb-356b-45f5-b9da-c0ade7105fe3.md) · *ft*
-- [UK politics as it happened — Gilts sell off on tax plan U-turn](d70386b9-16d8-4de5-9373-b3b8fb55fe35.md) · *ft*
-- [UK politics as it happened — Gilts sell off on tax plan U-turn](e08b6d7d-10c7-4c85-b83a-602a0abb18bc.md) · *ft*
-- [UK politics as it happened — Gilts sell off on tax plan U-turn](e180a0fe-3bdf-4ad4-b93a-1251ffe6e373.md) · *ft*
-- [UK politics as it happened — Gilts sell off on tax plan U-turn](e9bdfa39-d4a6-435e-b44c-4cdb1b147395.md) · *ft*
-- [UK politics as it happened — Gilts sell off on tax plan U-turn](ea51a665-34a2-4d16-a927-42423e1716f7.md) · *ft*
-- [UK politics as it happened — Gilts sell off on tax plan U-turn](f9122a9f-5715-49dd-9c40-e89cd5271dc7.md) · *ft*
-- [UK politics as it happened — Gilts sell off on tax plan U-turn](fee9ff62-6b8a-4c68-bfb8-a27fc456ff5f.md) · *ft*
-- [UK politics as it happened — Gilts sell off on tax plan U-turn](fff4f474-a9fa-443d-960f-a92fde7c6e70.md) · *ft*
 - [The tax-efficient wheels of British government](6f552efe-1ecd-4d28-aaf7-8302f4df9964.md) · *alphaville*
 - [Japan enlists drones and ex-soldiers to battle surge in bear attacks](06226b2f-b577-4263-a0c3-f72d8ed64c76.md) · *ft*
 - [Budget U-turn hammers UK competitiveness](1cea98c0-be92-4e17-bfa1-dd97057aa481.md) · *ft*

@@ -1,6 +1,6 @@
 # 2025-11-12
 
-166 articles · [November 2025](../README.md)
+129 articles · [November 2025](../README.md)
 
 - [FT Crossword: Number 18,211](cfc87f48-dfed-4eaf-a259-53e4992861ec.md) · *ft*
 - [What if the AI race isn’t about chips at all?](e4c9ac58-d64e-487a-b06d-e71be47f31c9.md) · *technology*
@@ -62,44 +62,7 @@
 - [Cypriot president open to ‘close’ EU relationship with Turkey](94e8cf33-6c46-4363-911a-aadf5d3e46ab.md) · *ft*
 - [How K-shaped is the economy, really?](09d410ec-a948-45a5-a7e1-91538afaad45.md) · *unhedged*
 - [Nvidia supplier Foxconn signals sustained data centre boom](9a2c573c-a194-4b6b-8796-55abbf604155.md) · *technology*
-- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](0375f2bf-3128-4799-bcc0-a50226a22918.md) · *ft*
-- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](04b00025-26f1-48a9-8b7b-ec0ff183cd51.md) · *ft*
-- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](18ba4663-87ca-410f-9d9a-9db6f2aba53c.md) · *ft*
-- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](19268302-eef3-490f-87b3-e926fe1829c4.md) · *ft*
-- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](2a3473eb-5054-4e0b-aca3-7f9365e03ac9.md) · *ft*
-- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](3bef19be-0b65-4616-8f21-acc13798f9f3.md) · *ft*
-- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](46f3c50f-e149-4d34-a2a7-214aafa0145c.md) · *ft*
-- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](47330bd4-4803-42c5-8e1e-d2460106ded8.md) · *ft*
-- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](4f6c72c0-4e8e-4180-ba73-6cec2fe205e4.md) · *ft*
-- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](5b41563e-8ab6-4fe9-b294-13ea47d1b5d3.md) · *ft*
-- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](65225d82-b279-4a02-b4ee-64f2eed1e377.md) · *ft*
-- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](72247577-df7d-4ade-b0fa-e67add2f9d82.md) · *ft*
-- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](745cdc9f-fb64-4da8-badf-ac7909f98297.md) · *ft*
-- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](74fbf2ed-1dd2-40ef-b53e-9cea15219b6e.md) · *ft*
-- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](7ba5e1a8-6484-4c14-bf11-b3ff09475650.md) · *ft*
-- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](7fcb21f1-735a-4235-beef-62a39c3d6fbf.md) · *ft*
-- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](80e7d09f-398c-475f-b89b-5068aaa3a9d0.md) · *ft*
-- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](82e7d98a-c940-4c7e-9504-495966d94ec8.md) · *ft*
-- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](861beb74-43c3-4cd6-8743-3d7c9f7e112c.md) · *ft*
-- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](8b87b841-94ae-41bf-9f17-3810d61f6678.md) · *ft*
-- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](8cf93e46-d094-4796-aec2-b44ad9083c34.md) · *ft*
-- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](8f9df591-d6c5-4582-8e3b-a593bece5ae8.md) · *ft*
-- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](94a0cef1-b237-4ece-aaca-d9c0bd5b17f0.md) · *ft*
-- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](960fdc23-7205-4379-8b7e-e2884a54be33.md) · *ft*
-- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](97cad085-ceb3-424b-b49e-b1334d5078e3.md) · *ft*
 - [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](9eb606b3-a6d0-4c30-9bd2-ad9f3e9cbd74.md) · *ft*
-- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](a139edee-c569-42ee-a247-13df35dc6eeb.md) · *ft*
-- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](a79ea633-ae39-401e-bd77-cf466472d955.md) · *ft*
-- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](a9bf5309-8183-424e-9dc7-638d568df55e.md) · *ft*
-- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](a9d1b1dd-cf5f-4b17-b7c2-06c25c3d577f.md) · *ft*
-- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](b1d8de1d-db2b-4c6e-b557-a9fe429ade0f.md) · *ft*
-- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](ca761250-cad8-43f5-a05d-7137da27db4b.md) · *ft*
-- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](cd370591-a73e-46de-8b17-298aee0c0945.md) · *ft*
-- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](d6fd2319-6552-48ce-8e1a-eeff56d2fc9f.md) · *ft*
-- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](dd222a61-8092-4a55-ab38-ae69b00eac29.md) · *ft*
-- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](eec14bd5-28c1-4ddb-9cb4-45d7423835d5.md) · *ft*
-- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](f87791b2-e132-4bac-9286-7de5f842509c.md) · *ft*
-- [UK politics as it happened: Starmer denies authorising ‘attacks’ on potential challengers](fc6f932f-f2a3-4111-bb2b-5a94fb37f12d.md) · *ft*
 - [UK energy group SSE to raise £2bn for network upgrades](db4d72de-4a1e-4ad0-9580-b7ad1cd169b6.md) · *ft*
 - [SoftBank shares slide after Nvidia stake sale](c2ff4579-b06a-4ea3-a00a-7cd4edd55751.md) · *technology*
 - [‘Mad’: Labour in crisis after Keir Starmer declares he will fight any challenger](1ba14243-f949-4975-981a-78bc4f303d14.md) · *ft*

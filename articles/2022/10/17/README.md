@@ -1,6 +1,6 @@
 # 2022-10-17
 
-162 articles · [October 2022](../README.md)
+123 articles · [October 2022](../README.md)
 
 - [Japan hopes surge in foreign tourist spending will offer upside to weak yen](7ca839e6-0a6b-43cd-b354-ab003724d1f4.md) · *ft*
 - [Japan’s biggest refiner Eneos on acquisition trail despite yen fall](5889ef8f-025c-4142-b25b-abfe199df706.md) · *markets*
@@ -114,46 +114,7 @@
 - [Shehan Karunatilaka scoops Booker Prize for genre-busting second novel](93087ed2-ce14-4958-a4c2-34882ab7abdb.md) · *ft*
 - [UK workers to suffer 20 years of lost wage growth, says TUC chief](36667457-dcea-4fc4-a2f0-74a86224ebe1.md) · *ft*
 - [FirstFT: Private equity circles fallen stars of pandemic IPO boom](12756661-4294-4361-bd64-cf65ca31f5c1.md) · *ft*
-- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](038dc0b2-4bd0-4d51-9880-b6d5d0db8d03.md) · *ft*
-- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](05facca8-3937-4512-ac06-ee149020c40c.md) · *ft*
-- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](07b9bd3b-3a6d-4869-9017-734b7cb49506.md) · *ft*
-- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](0812694f-d494-4e5e-ba97-d3039a93604b.md) · *ft*
 - [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](084a01f9-277b-456c-8e5e-e9c0333f6527.md) · *ft*
-- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](0ced2874-e567-48d4-b615-ae121cf16956.md) · *ft*
-- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](17efefd1-5a85-448f-b1ac-3d016cfd46c4.md) · *ft*
-- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](1b5d563e-2a9f-47a1-9b74-1150fbd9f2c4.md) · *ft*
-- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](20f1cafb-2865-4528-8be2-cf4f6281d56f.md) · *ft*
-- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](352c0d66-0ee4-4280-a671-e9775e3bcf41.md) · *ft*
-- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](3f3d47fc-3f68-4c39-af1c-1d18680292a1.md) · *ft*
-- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](3f760ea0-20e4-4875-95f5-3f09f7f064a2.md) · *ft*
-- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](5fb18bcc-79d8-4180-9d4f-4c791d546975.md) · *ft*
-- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](60c9e47d-bb77-4d10-b249-2b6219fa32ec.md) · *ft*
-- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](6e5a27c8-74ae-4deb-a01a-a526a35fd295.md) · *ft*
-- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](764aa343-9804-42c4-bada-c9ab48f3aad3.md) · *ft*
-- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](7aaf06d0-4c81-42f2-bd76-6aef0313c812.md) · *ft*
-- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](8b91d531-d530-4642-872e-667f82722331.md) · *ft*
-- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](955592d6-b60f-487b-9d47-a18b3795643e.md) · *ft*
-- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](96c23ac7-7c8b-4efa-b99d-e2f1c9a7a314.md) · *ft*
-- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](974238cd-3913-43eb-bfa4-41ea7eeee885.md) · *ft*
-- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](9d7b93f2-b33a-4d86-a4db-11f4bda7e83e.md) · *ft*
-- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](9dc2ae31-121d-4874-a25b-8994d7c9b323.md) · *ft*
-- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](a154a2d8-93e3-4ad3-85a3-53437f67ac95.md) · *ft*
-- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](a75a45e8-80e6-4ccf-850a-1b45fe53e0d2.md) · *ft*
-- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](aa43167e-cf18-4412-8d1f-aa30e04aaf45.md) · *ft*
-- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](b2ecdb43-7fb9-4780-99e4-280bf34d87d3.md) · *ft*
-- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](b3db0459-4650-4477-a448-7e557f1b8739.md) · *ft*
-- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](b9bb4523-3955-45cd-8a6f-9eaec061680d.md) · *ft*
-- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](c53a44b2-1b22-40e8-a086-cca2e1854769.md) · *ft*
-- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](cefa1784-6164-4e68-8456-3d8e827d0056.md) · *ft*
-- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](d41e087d-9871-4565-8f8d-5b0ee6d1f908.md) · *ft*
-- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](e85fd38a-ad32-40ed-b370-bbc3c10e8a1d.md) · *ft*
-- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](efb17905-6846-404e-b4d9-cca93bcb8f09.md) · *ft*
-- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](f0ab6cb6-ca6d-443a-981c-ce7affe1ee05.md) · *ft*
-- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](f408365a-ee69-474d-a7e7-6c9b74a1f5e8.md) · *ft*
-- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](fb68a372-9095-498b-b52d-4fb704aa7f62.md) · *ft*
-- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](fc9f3427-3720-47a8-8e3d-37dffa1e8950.md) · *ft*
-- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](fefb0ddf-e03c-4d8b-8f5d-e5a38597d24d.md) · *ft*
-- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](ffa47ed0-1e55-4728-bc99-6516c2612f01.md) · *ft*
 - [FT Crossword: Number 17,228](6a3e06c0-356c-435a-b56f-32ae90ee92b9.md) · *ft*
 - [Letter: NHS ‘sacred cow’status prevents balanced debate](0e5f9bb2-be16-4463-b822-52ee327917df.md) · *ft*
 - [Letter: Truss plight recalls Rome’s ‘year of the four emperors’](fb57dc95-473c-40bc-a631-0d0628baa85c.md) · *ft*

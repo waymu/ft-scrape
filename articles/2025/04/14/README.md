@@ -1,48 +1,13 @@
 # 2025-04-14
 
-138 articles · [April 2025](../README.md)
+103 articles · [April 2025](../README.md)
 
 - [Correction: Xiaomi revenue](bcc19e29-e040-4f40-90e8-2f20087236f4.md) · *ft*
 - [Letter: Older adults are key if we want economic growth](64e26394-9a4d-4592-a837-58ba536f5816.md) · *ft*
 - [Letter: The Yale model isn’t the strategy for uncertain times](d399c63a-3fda-4ffe-9cfd-a5835f4a5011.md) · *ft*
 - [Letter: Onshoring, the ineluctable logic of White House policy](facc2123-aa27-42d6-8422-d3ac58974d97.md) · *ft*
 - [Letter: Flexibility, not hygiene, is why I stick with a top sheet](acfee285-6c57-421c-87c6-5cb2c110292d.md) · *ft*
-- [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](022563dd-a2d6-40c1-96e9-65c5af3b1a74.md) · *ft*
-- [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](16d928ff-3398-48dc-93e4-a7f7f183b01b.md) · *ft*
-- [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](2d770559-5ea4-44e9-b945-55969f0c4fc9.md) · *ft*
-- [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](30d66397-c276-4bd0-8199-89d4f61cfda7.md) · *ft*
-- [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](44c64825-26b1-468c-9861-dbec8d4787bf.md) · *ft*
-- [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](521bd52f-1360-4d20-a6d9-c9a62becb1a6.md) · *ft*
-- [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](5478a751-507f-4307-965c-b7079f5855ba.md) · *ft*
-- [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](596eef1a-5aa8-495a-9c71-4843f075f468.md) · *ft*
-- [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](5cd168e5-44aa-45d8-9556-fe192402120a.md) · *ft*
-- [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](5fd5a3ab-ac26-4f3a-8d55-945e469e5cfb.md) · *ft*
-- [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](6130ccc6-b9fc-45bd-bc76-04cf49fafc62.md) · *ft*
-- [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](61fde5e0-1565-47da-9692-77fd1ec311d8.md) · *ft*
-- [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](63cc787b-fc00-4ce1-b1f8-036896489a7a.md) · *ft*
-- [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](67cfacf4-0fab-4032-b933-168bdd4e90b8.md) · *ft*
-- [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](6a6906e5-e4d2-424d-88c3-ac0dfa1ecbea.md) · *ft*
-- [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](7595224c-7dbb-4874-b9ce-c99af2ece095.md) · *ft*
-- [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](84cbbc46-6ef7-4a5b-a88a-446a89b7c96a.md) · *ft*
-- [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](9208166b-4fa7-4d96-9c94-ec1740931cf7.md) · *ft*
-- [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](964cf74c-3b6f-44bf-bfd8-706ca08d7743.md) · *ft*
-- [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](98dd986f-ec4c-411a-bd4a-71cb180b1ec9.md) · *ft*
-- [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](9a989a6e-c4e3-457f-8bbb-2fb2337abc2d.md) · *ft*
-- [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](a48eda66-4641-404d-a616-7d08b86c2594.md) · *ft*
-- [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](a521fc19-af5f-4df8-9b62-fff9f30107a8.md) · *ft*
-- [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](aa8ede80-4968-4707-bc73-199a11092ee2.md) · *ft*
-- [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](ada5d378-0a8f-4d1e-adcd-950ce04f1d46.md) · *ft*
-- [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](adcb3ff2-f066-428e-8e9e-934fea94b6c3.md) · *ft*
-- [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](aea71c35-8628-4f11-935f-7e322e51a747.md) · *ft*
-- [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](aecaecdc-5b2e-4940-8357-b412be838bd8.md) · *ft*
-- [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](b27caf04-99c9-4da3-bdc2-b44392897164.md) · *ft*
-- [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](b4ada3c4-8b33-4035-85e3-b39d82b5b20c.md) · *ft*
-- [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](cad89946-81fc-4f71-b8a8-791c6797c508.md) · *ft*
 - [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](ce919171-2252-4aee-87c3-c8d9d8d4eaa7.md) · *ft*
-- [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](d6bb84ef-15ad-4cfe-a302-d3de4dbe5a89.md) · *ft*
-- [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](dbe65b8c-bc8c-4537-876e-6df6bf01ba67.md) · *ft*
-- [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](dc38a7c7-2a01-4c37-8c8c-9ecee052804c.md) · *ft*
-- [Trump tariffs day 9 as it happened: Global stocks lifted by US reprieve for Trump’s tech tariffs](e61ede3a-f195-4cc0-b788-510ac24e1305.md) · *ft*
 - [Xi Jinping warns ‘no winners’ from Trump trade war as he heads to Vietnam](8e88512b-f4e6-4d6b-bbdf-243183b7c61f.md) · *ft*
 - [Ecuador’s President Daniel Noboa wins re-election in run-off](30262b8a-8d95-4db3-8d3c-885dddfca0fd.md) · *ft*
 - [Peruvian author and Nobel laureate Mario Vargas Llosa dies at 89](1c647a9f-ee1c-428f-8ef6-ca0e7bb1aa4f.md) · *ft*

@@ -1,6 +1,6 @@
 # 2023-10-05
 
-169 articles · [October 2023](../README.md)
+131 articles · [October 2023](../README.md)
 
 - [NHS doctors strike as many leave the UK to work elsewhere](b8b2af5a-a13d-482e-8ce6-59cf7ba8107a.md) · *ft*
 - [Letter: Retired dip­lo­mat’s take on loss of Armenian enclave](89b6689f-fca3-4db7-af9c-307a6afcd3af.md) · *ft*
@@ -124,45 +124,7 @@
 - [FirstFT: Exxon targets biggest deal since Mobil tie-up in 1999](c58823c1-19c8-471a-870d-a4e04108b80a.md) · *gillian-tett*
 - [UK and Italy call for tougher action across Europe on irregular migration](2b22a867-d831-4907-b5a9-e3018612abd5.md) · *ft*
 - [Rishi Sunak’s ‘questionable radicalism’](69a1c5ea-7110-4c1d-b477-d85b0062ba90.md) · *ft*
-- [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](00739dd6-1547-4082-8b1b-b9ae59fc8e98.md) · *ft*
-- [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](02d30627-061a-4017-9732-af6ff3849b7c.md) · *ft*
-- [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](080e49d0-a164-4a26-851e-5cf929dda0f7.md) · *ft*
-- [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](089366e2-4f79-4217-b644-4ae23ac84350.md) · *ft*
-- [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](0fe09b7d-937c-46e8-8050-d22c54cc9837.md) · *ft*
-- [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](1cf5cc46-2686-4d35-a823-ef19d952f4aa.md) · *ft*
-- [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](21b5b387-8c20-45a4-8128-aaf9982f829d.md) · *ft*
-- [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](2667ddeb-8623-42d0-ab48-bd18e86d4452.md) · *ft*
-- [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](307915e7-3529-47ff-a125-28e310b70f56.md) · *ft*
-- [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](36f1abbf-a2b1-460b-8eff-f90b8477c35b.md) · *ft*
-- [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](3931fc00-8bd0-4f01-84e7-3884926b6e4c.md) · *ft*
-- [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](43fea597-2cde-4b40-be85-a374befa4975.md) · *ft*
-- [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](4e1d92f1-89af-465c-99fc-464d145ef1c1.md) · *ft*
-- [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](5d0a8f71-ff99-413e-b031-8ade76318b46.md) · *ft*
-- [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](6940b9f7-6de5-4a56-83d5-358c472d5f77.md) · *ft*
-- [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](700e2dca-d2f0-4df5-8720-b0b6cce5df49.md) · *ft*
 - [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](70e07cc3-3d77-4129-bc4e-4560c4e65840.md) · *ft*
-- [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](72892647-dfcb-4c17-9bf7-b277b5845ab9.md) · *ft*
-- [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](77f0bce6-1c15-4b39-a841-84b49b37afd5.md) · *ft*
-- [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](79d6f25d-f910-41f1-8c26-3269f10bb16b.md) · *ft*
-- [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](7d08bba2-6a04-48b4-8af4-57f86e632a29.md) · *ft*
-- [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](7d3027be-8b50-476a-9a7b-160cb10c4c68.md) · *ft*
-- [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](7dd0c799-066e-41e3-8480-e7187194c08b.md) · *ft*
-- [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](8d160b2a-b75c-46b8-adc0-9f3285a9b88f.md) · *ft*
-- [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](91578088-56f3-4c25-a2c4-0dc8a73b0394.md) · *ft*
-- [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](95773c6e-076f-4b8a-91aa-23ac51ba9965.md) · *ft*
-- [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](9bb2de18-d346-45b3-ba4d-70a452a38adf.md) · *ft*
-- [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](9ce705c2-ccfe-480f-9f5b-b088e0b48d3d.md) · *ft*
-- [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](ab51ae39-c34c-4c80-b6b9-4fe5b7b38cef.md) · *ft*
-- [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](ac2592c1-043d-4310-bf41-d9e534e09c52.md) · *ft*
-- [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](b36f1e16-6b83-4b14-8e75-e24d76c78908.md) · *ft*
-- [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](c3514e77-5a5b-40b6-b3be-4afa23c4ec73.md) · *ft*
-- [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](d45183bc-f14a-4a1f-abf3-48f08173aea8.md) · *ft*
-- [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](dd369434-52ed-41b7-b767-cd1d3bfb154b.md) · *ft*
-- [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](e196dcf1-19ff-4c8e-8975-a79a1b136214.md) · *ft*
-- [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](ee9cb27e-26f5-48da-8c51-1e619061b2e9.md) · *ft*
-- [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](f6ea7a0d-1b41-49b8-bdd1-5d8e866728fa.md) · *ft*
-- [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](fcfb9e34-c0cc-456c-bcfe-306558ae11e4.md) · *ft*
-- [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](fcff29e0-2d56-4411-ac03-4fce2146259d.md) · *ft*
 - [FT Crossword: Number 17,541](57de5a4e-4052-435b-91a9-21630310b93e.md) · *ft*
 - [Letter: Cor­por­ate invest­ig­at­ors provide invalu­able ser­vice](3124f667-797e-4b5d-936c-9e3a1d1238f6.md) · *ft*
 - [Letter: West may well need Rus­sia — to sta­bil­ise its old empire](d63edc0a-f52c-4717-8f26-138b0be1d121.md) · *ft*

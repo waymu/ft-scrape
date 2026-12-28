@@ -1,6 +1,6 @@
 # 2022-04-05
 
-158 articles · [April 2022](../README.md)
+113 articles · [April 2022](../README.md)
 
 - [Letter: Beijing finds friends among the opponents of sanctions](9eb2335a-76eb-4531-9e15-008099f30d88.md) · *ft*
 - [Letter: Bucha ‘massacre’ makes peace even more elusive](757b249d-5cfc-48ae-a316-eddf01ea6cea.md) · *ft*
@@ -114,49 +114,4 @@
 - [Covid infections rise fastest among older groups in England](08085e49-6d69-466b-b2a1-b8999b4e4b3c.md) · *ft*
 - [Uber adds planes and trains to cars in renewed ‘super app’ push](230b2160-35e1-4acc-9628-6a0dfe19eab1.md) · *technology*
 - [Apprenticeship levy opposed by most UK employers, survey finds](58912698-2d03-47cf-b664-d84ad1900ea3.md) · *ft*
-- [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](014b52e2-e8fa-436d-9333-95bde55b310f.md) · *ft*
-- [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](0651164c-113a-468e-9c90-3da23221d54e.md) · *ft*
-- [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](0d4bfe3e-800f-4fb0-b0c9-c2244d0fa1ec.md) · *ft*
-- [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](1004b758-8c5b-4cc9-93a8-6ae3d30107ff.md) · *ft*
-- [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](1130aaa3-b118-4342-afe0-4e6e34533c53.md) · *ft*
-- [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](2408e7c0-cf00-492f-a5aa-51a6c9c9da85.md) · *ft*
-- [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](2a8b612d-a3c6-4f6f-b029-af8756b59a0d.md) · *ft*
-- [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](303ec58a-c8d0-453e-a9d5-bbe43d48207c.md) · *ft*
-- [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](337d7fd6-9543-4e56-8347-19693ac265b3.md) · *ft*
-- [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](3d4b339a-13a9-4cb6-9500-ec5a7a3ae660.md) · *ft*
-- [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](3efce1f5-e968-4789-b5e4-01b4e645d64a.md) · *ft*
-- [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](44dde38c-03c5-410d-afa8-bbd9f932573c.md) · *ft*
-- [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](47655d74-5f7b-47d0-bd7c-27949869c21e.md) · *ft*
 - [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](477c31ba-7c8c-45cf-8535-8e90b49aaad4.md) · *ft*
-- [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](496b15db-2e09-4ec1-b570-8d47df5a16eb.md) · *ft*
-- [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](52409521-0bd2-4db8-94c9-a29b3ba0f3ae.md) · *ft*
-- [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](54124053-5496-4f54-9645-6338529352b9.md) · *ft*
-- [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](58736264-d60f-4be0-a506-6064f5c3163b.md) · *ft*
-- [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](61e430f0-faaa-4cef-a90b-313673dbab1e.md) · *ft*
-- [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](62984844-20f8-4071-906c-9c79b0fb4db3.md) · *ft*
-- [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](6a6e813c-e08e-43c1-b35d-1f3747e2ecd0.md) · *ft*
-- [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](6f09b7e6-2fe6-465b-99ee-285bff2c6356.md) · *ft*
-- [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](7943d43c-f001-45fd-aec1-7a22dd7f3e21.md) · *ft*
-- [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](7ca651c2-0456-4d76-9b3f-45137a744533.md) · *ft*
-- [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](7fcb7590-b986-42ce-80a3-9e3799747334.md) · *ft*
-- [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](817c95f7-c58e-4b42-915d-78bd791588f8.md) · *ft*
-- [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](81ca9514-f1e4-44b5-89d6-81d30d5aa5c1.md) · *ft*
-- [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](8345938a-5c00-46a7-8c23-c15f98c61921.md) · *ft*
-- [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](88a0c2fd-ebfd-4429-8e8a-14f5478edb45.md) · *ft*
-- [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](88b1a748-8eb6-46f1-96d3-1e47d24fab97.md) · *ft*
-- [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](90879a85-26fb-4c97-92be-a5d50d426b15.md) · *ft*
-- [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](92951198-5c99-466a-ae02-bee3db0be1fb.md) · *ft*
-- [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](99adf574-9475-46c8-8679-bf096b0c2f99.md) · *ft*
-- [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](9db3e4ce-906b-41f4-b07a-0d3d009ab348.md) · *ft*
-- [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](a2e02566-f73d-450a-898b-5b3832fd6516.md) · *ft*
-- [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](a34e70f7-4e29-46c3-ad43-b10e1b945f2f.md) · *ft*
-- [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](a68cfd28-15c8-4496-a549-d59b292fee6f.md) · *ft*
-- [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](bd380a26-e91a-4709-8b7b-5dd4f19e380a.md) · *ft*
-- [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](be7d4d4d-fa4a-406d-a9bb-9acca6e55c12.md) · *ft*
-- [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](d0f3be12-fde0-4bcd-9f3e-44ad7c280507.md) · *ft*
-- [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](d8155bfe-2a83-424d-a0ca-f2880419f420.md) · *ft*
-- [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](dbc6062d-b438-41c8-b576-a844bebbdb92.md) · *ft*
-- [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](ee3e6021-80eb-4193-9a8d-83a403b8ed8d.md) · *ft*
-- [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](eed06373-f0fd-4492-a16a-5e84955e6e19.md) · *ft*
-- [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](f9d44157-1064-4239-a3c8-c9b2e988f526.md) · *ft*
-- [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](fd9b69e0-0e78-4025-8d9b-d01dfe84bcab.md) · *ft*

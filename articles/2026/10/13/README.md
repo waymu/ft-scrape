@@ -1,6 +1,6 @@
 # 2026-10-13
 
-137 articles · [October 2026](../README.md)
+98 articles · [October 2026](../README.md)
 
 - [China faces uphill battle to wean tech firms off Nvidia chips](9dbd99db-6b0c-43bd-b7be-849f129df098.md) · *technology*
 - [Letter: PM’s work experience promise faces hitch](2366d20b-2b1a-4e91-89b5-091bea8e396b.md) · *ft*
@@ -53,46 +53,7 @@
 - [Healey rejects calls to equalise capital gains and income tax rates](d63348fb-901d-4ff3-9cdc-0d023778dbc2.md) · *ft*
 - [James Packer says Australia ‘tends to tear down’ entrepreneurs after Firmus fiasco](fccaa841-ffdb-4e59-b947-8ff1e1b40a7f.md) · *markets*
 - [CNN launches international streaming push as David Ellison takes control](1e190204-ebe8-48d7-936e-72835fc49742.md) · *technology*
-- [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](053ce73a-a2a6-49ec-9d2e-81dd0f4fbc28.md) · *ft*
-- [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](0ed79791-e896-416e-b89c-f5d4f786388a.md) · *ft*
-- [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](14117c50-72a4-4d33-bd0f-57cb0c8e6616.md) · *ft*
-- [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](1ad98fb3-613c-4b58-9a50-f4e6cf50e19f.md) · *ft*
-- [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](1c720f73-9a97-4834-9693-93feeb5e04f3.md) · *ft*
-- [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](25ddd4fb-0075-4642-8f76-fa4ac912a172.md) · *ft*
-- [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](31013a96-577b-4552-a1a7-045c327b6343.md) · *ft*
-- [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](312b8641-34a6-4cc4-b965-823712d9d555.md) · *ft*
-- [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](343778a5-872b-4eea-86d7-f52bff152857.md) · *ft*
-- [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](3478e488-f611-41b5-8b98-99203d0f4e18.md) · *ft*
-- [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](370674f6-726f-46c2-ae68-d64959f5d865.md) · *ft*
-- [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](45a2794b-4c6e-4947-834d-8e457198af0a.md) · *ft*
-- [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](538c0a50-8f7a-41c4-a167-feff87fae160.md) · *ft*
 - [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](56f4a46e-3ae5-4aea-8cf3-71506b286091.md) · *ft*
-- [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](5b020a7a-1eb5-4ea5-ae73-c153b388d6aa.md) · *ft*
-- [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](5f82c254-f2dd-4996-a016-be45bb88e7cb.md) · *ft*
-- [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](5fc161ee-2745-4049-b9f1-bdbdcd73a7ac.md) · *ft*
-- [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](739d367b-4ca1-4b54-a394-c81f820e876e.md) · *ft*
-- [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](763bf1f5-9b5d-4f7e-b865-b16d7a9a313a.md) · *ft*
-- [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](7a7ea98c-b9c9-4d3b-b1f2-3d6362864b0a.md) · *ft*
-- [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](7c5ef096-132f-485b-b0b3-ed582e045c46.md) · *ft*
-- [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](7f4aeb55-5865-4c89-aac1-e2493d42522e.md) · *ft*
-- [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](7fedb70a-a18c-40f2-a5ea-eac1487c615b.md) · *ft*
-- [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](87b30cbf-106f-4592-8b93-45acb91c5708.md) · *ft*
-- [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](8b0ce515-b028-4fe0-8227-245612e52fb3.md) · *ft*
-- [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](8d2e6128-d3c8-4ac0-9391-fb2dd54b40f0.md) · *ft*
-- [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](8f68feeb-b7d4-4857-a5c2-6abf01195de1.md) · *ft*
-- [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](a17be5f5-c29b-4844-9619-ab235fca95de.md) · *ft*
-- [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](a382f91b-c812-417b-9f86-7945859963a4.md) · *ft*
-- [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](a78308a9-888d-47d6-ae7c-26b6c787d938.md) · *ft*
-- [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](a96a3b44-8ed9-4859-aa6b-9a5d533f84ed.md) · *ft*
-- [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](ae5f668c-3e7c-46d5-9ee9-8c0fb7f08825.md) · *ft*
-- [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](bbdc63d6-1444-4c53-99b0-8e75562f8b9f.md) · *ft*
-- [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](bf0f38e7-a885-4a58-b72a-98301826ded6.md) · *ft*
-- [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](bf51fa88-afba-4724-ae8c-926003064dc7.md) · *ft*
-- [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](ccc6966d-2d0b-45ac-b6dc-319e031d27a0.md) · *ft*
-- [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](d7546662-7d88-4ef7-8deb-f64471ff444c.md) · *ft*
-- [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](e9b1396e-2acd-40ec-8b5c-c642f66a0847.md) · *ft*
-- [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](f0da7ba2-d3d4-4222-a2b4-e98e4a127288.md) · *ft*
-- [US bank results as they happened: Equities boost helps Goldman overcome Wall Street’s fixed income woes](fb8cb293-a635-47eb-90ab-b98e65abac53.md) · *ft*
 - [Former DR Congo leader Joseph Kabila to lead new rebel alliance](1a326f59-e28a-416a-9a78-8b013672e1b2.md) · *ft*
 - [Indonesia’s sweeping new halal rules spark business backlash](630328ea-829d-4e5f-a3a8-7ffc33946ef7.md) · *ft*
 - [How America’s dying coal industry found a lifeline in Trump’s White House](03e29a9f-1f03-46d0-9855-3b9d5081c29d.md) · *ft*

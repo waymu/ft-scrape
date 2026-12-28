@@ -1,6 +1,6 @@
 # 2024-12-01
 
-102 articles · [December 2024](../README.md)
+60 articles · [December 2024](../README.md)
 
 - [Sunday Number 69: US Puzzle](f291c37a-7d1d-49ff-87dd-bc7a1f81c595.md) · *ft*
 - [Trump picks hardline ‘deep state’ critic Kash Patel as new FBI head](445035de-e872-4c9d-b0f8-0bb8038e4718.md) · *ft*
@@ -61,46 +61,4 @@
 - [Financial literacy class: A dating app with credit scores: what’s not to love?](13b6e892-2297-42c0-a5f9-cf04be011369.md) · *ft*
 - [Financial literacy class: America’s torrid affair with credit cards](50b1d332-05b2-4d12-8261-12d18239cfc4.md) · *ft*
 - [Financial literacy class: Nintendo and Sony head into ‘grim’ holiday season with old consoles and no big releases](3a3fcbfb-0bf7-4bfb-8765-e1cf815bbd2b.md) · *ft*
-- [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](06738bc9-7be2-4959-b1b8-574acb3dd4c2.md) · *ft*
-- [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](08493766-9f35-4cca-b7dc-ba10833acac9.md) · *ft*
-- [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](09752445-e157-4397-b318-06a1823d4e1a.md) · *ft*
-- [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](0cf98447-4d46-4ef4-837b-600f47c17de4.md) · *ft*
-- [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](1bc5e615-7922-43d1-9dba-55cbdded41db.md) · *ft*
-- [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](1e834f9f-b370-432c-bbb1-7f3f2df30965.md) · *ft*
-- [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](23f56be1-9df2-4f36-8d76-21ad4a91146a.md) · *ft*
-- [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](279e2ea2-13ee-4eef-8c88-c33580fa7366.md) · *ft*
-- [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](3d895e2e-5e92-4245-82b9-7d52cfcd73e4.md) · *ft*
-- [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](3d9b3f5c-e507-4187-af32-8d455b1e82e6.md) · *ft*
-- [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](4aa1ed5a-c79e-4aad-828d-edafacfaf809.md) · *ft*
-- [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](4d55d3e6-5cd0-43d8-900b-97b6bd2ec85c.md) · *ft*
-- [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](4df0b011-da79-4812-b12c-81533df1a255.md) · *ft*
-- [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](5afc6419-4f23-4ab5-abef-7ef4655ef57d.md) · *ft*
-- [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](60e0b9a3-c1df-4581-b00e-b033ebb43ac3.md) · *ft*
-- [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](6d8a08a0-55cf-4fd4-9b3d-f8d7ac37afe5.md) · *ft*
-- [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](715f4d4a-422d-4f24-baba-a5c2880cc5e6.md) · *ft*
-- [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](721322cf-be96-4569-b495-74751e288fab.md) · *ft*
-- [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](733fdfd1-0d07-4f9d-8345-c4321ce61cd6.md) · *ft*
-- [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](7661ebd7-5a99-40e5-a2df-64ef90795bf9.md) · *ft*
-- [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](7b0687cf-5d0a-4d7e-84f8-cb9a5472e813.md) · *ft*
-- [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](7c102d62-f020-4ce2-8b5a-cc8f5f5d5725.md) · *ft*
-- [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](7f013797-10b4-494d-b261-c52050bdd751.md) · *ft*
-- [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](862a20e7-1358-4597-ae3e-ff4ce1fe3906.md) · *ft*
-- [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](8eb20a4e-56b4-4ae6-a766-ae62ecd37da6.md) · *ft*
-- [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](8ed79bff-c238-47e4-9075-ffa6c4ca45f9.md) · *ft*
-- [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](8f75275f-acb2-488a-8ab6-2c1af32e2c0d.md) · *ft*
-- [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](922fc795-e617-4a63-af6e-083f64dbde01.md) · *ft*
-- [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](94cc3099-6fb1-4bb3-9564-83c2eaf3fb88.md) · *ft*
-- [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](96676847-a1ca-4799-bd58-df0a685e7920.md) · *ft*
-- [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](9c4ab5ae-fe66-4537-99a3-447b43e8490d.md) · *ft*
-- [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](bcb71b3f-31bc-486c-8140-9a541f1b3f1b.md) · *ft*
 - [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](bd6ae1d5-d0c4-4ae5-87dd-802e76ed1f1f.md) · *ft*
-- [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](be975cb8-2f33-4e7b-aee0-27972633071e.md) · *ft*
-- [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](c19a9573-c925-4697-a532-aa388e00f69c.md) · *ft*
-- [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](d124f346-e81a-40af-8b01-5236f579256c.md) · *ft*
-- [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](d28ed5f1-005c-4ca1-ba3b-dac8a574bbd7.md) · *ft*
-- [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](d990930d-3779-47d1-b4b2-7a23330f667c.md) · *ft*
-- [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](e0d9a9c2-f75e-4da9-abbf-0104fc869e38.md) · *ft*
-- [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](e50bad1a-4373-4837-a20b-6dae4746e7a2.md) · *ft*
-- [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](f9a5924b-c221-479d-8d6d-cc7fb28d8bbf.md) · *ft*
-- [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](fa8e02c0-ea10-44b7-a1fd-37e7b3894f29.md) · *ft*
-- [News updates from December 2: Michel Barnier faces no-confidence vote; Nato chief warns Trump of threat to US if Ukraine takes bad deal](fdc2f265-d27f-403a-92f4-20900624aca9.md) · *ft*

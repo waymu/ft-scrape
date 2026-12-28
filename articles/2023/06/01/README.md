@@ -1,6 +1,6 @@
 # 2023-06-01
 
-142 articles · [June 2023](../README.md)
+111 articles · [June 2023](../README.md)
 
 - [Korea Inc’s big battery bet on Indonesia at risk from US restrictions](bf026121-7d97-47d9-8729-a6f78779c40e.md) · *markets*
 - [AI pioneer warns of threat to humanity by AI](88a13c96-230f-4a8d-bf0b-9580d43d1bef.md) · *ft*
@@ -104,38 +104,7 @@
 - [Dollar General: value chain’s woes undermine its defensive credentials](2208515f-a7d4-47b5-a07e-0a095413171f.md) · *lex*
 - [Sotheby’s buys New York landmark from Whitney in near $100mn deal](d6754fd2-505f-41d4-8e69-19263c0dfe75.md) · *ft*
 - [FirstFT: US Senate passes bill to end debt ceiling](c3b297c7-749a-41ed-801d-070c9f3be18e.md) · *ft*
-- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](034059ad-0528-4fce-90d6-15775185bb9b.md) · *ft*
-- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](12cd400c-e2b5-4665-b40a-d2b018f91fd7.md) · *ft*
-- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](259b8802-ab30-407b-9ffc-76e83180d6f8.md) · *ft*
-- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](2822af0a-2ac9-4f6a-966e-d3c3fb048211.md) · *ft*
-- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](2b7b7624-4751-4506-b3b1-44654e80095f.md) · *ft*
-- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](2bdace4e-cd11-49cc-9f8e-059045b13f7c.md) · *ft*
-- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](2cac8303-6a04-4a40-9120-b48955c6a73d.md) · *ft*
-- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](36413a62-0bcd-4b81-9120-fb5408d54c61.md) · *ft*
-- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](42bcd30d-7cab-45d2-bee0-8509bfb0701d.md) · *ft*
-- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](4346a5fa-f3f3-4155-b2f1-4fdd25d3f966.md) · *ft*
-- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](4f401049-3f50-4ee6-a171-aef107d9f957.md) · *ft*
-- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](4f505bf8-06cb-4c2e-8e3c-771c8f4addc6.md) · *ft*
-- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](64057743-0e24-43a4-891a-77834c968695.md) · *ft*
-- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](7009e67a-8f16-45d1-8f34-9e4efd3ffa9d.md) · *ft*
-- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](762c9c63-5c75-44f8-9a0e-26439ee6635b.md) · *ft*
-- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](79f93a82-fff0-4587-aaaa-9395a2eff74d.md) · *ft*
-- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](7b591e12-33ec-4081-9641-1b4012b2faaf.md) · *ft*
-- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](8271a184-193d-428a-94d5-4fbc65e227b8.md) · *ft*
-- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](82f38a17-5040-4705-a3ce-43fee759ec0f.md) · *ft*
 - [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](868f7c27-39b7-4b8b-a247-a1a53a49deac.md) · *ft*
-- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](88152026-7223-4766-932f-d3ee590cc7a3.md) · *ft*
-- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](883b5cd6-9731-431e-be91-735c5946e5bb.md) · *ft*
-- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](90862a7e-0d48-4ea5-8a14-cfc56c3fc4c5.md) · *ft*
-- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](95fb1ad1-0ef9-4c18-827d-b2c8ccdbbb50.md) · *ft*
-- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](9a72b63a-81f3-480d-8f39-60c51a44ce55.md) · *ft*
-- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](bc828619-69a4-43f6-904e-41228ad0b8b7.md) · *ft*
-- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](be347247-63b7-4aac-957f-04fe85385138.md) · *ft*
-- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](d141dd2f-ecac-4398-9fee-436018394a66.md) · *ft*
-- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](ece59762-a6f4-44e6-8858-90041f0958e6.md) · *ft*
-- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](f0cc8a58-da7d-4d39-9aa2-a870917e623a.md) · *ft*
-- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](f188be56-cf56-4bb4-b6e0-144208c2d608.md) · *ft*
-- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](fa767223-d90f-4838-b413-c68a53c9377d.md) · *ft*
 - [Letter: PwC’s tax division could learn from its audit unit](50002e6c-d2ca-4444-b7b9-828b42770ec7.md) · *ft*
 - [Letter: Modern tech allows us to embrace ancient politics](d41c4ab0-6604-423f-98b0-568b44b6247d.md) · *martin-wolf*
 - [Letter: How the EU can best serve platform workers](2588daae-fcd2-46b7-a9db-7cfa81635156.md) · *ft*

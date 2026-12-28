@@ -9,7 +9,7 @@ rss_pub_date: "2023-06-15T22:10:37.547Z"
 barrier: null
 word_count: null
 paragraphs: 4
-fetched_at: "2026-12-17T15:05:21.554Z"
+fetched_at: "2026-12-17T15:29:38.923Z"
 sections: []
 tags: []
 source: "sweep"
@@ -19,7 +19,7 @@ source: "sweep"
 
 *[ft.com](https://www.ft.com/content/cdecd71d-fb49-45ed-bccb-3ccee02f5233?syn-25a6b1a6=1) · Published 2023-06-15T22:10:37.547Z*
 
-![image](https://images.ft.com/v3/image/raw/ftcms%3A619d431a-9948-45d2-a866-1b26541efd2f?source=next-article&fit=scale-down&quality=highest&width=700&dpr=1)
+![image](https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F619d431a-9948-45d2-a866-1b26541efd2f.jpg?source=next-article&fit=scale-down&quality=highest&width=700&dpr=1)
 *© REUTERS*
 
 Daniel Ellsberg, who leaked a top-secret defence department study of US policymaking in Vietnam known as the ‘Pentagon Papers’, has died aged 92.

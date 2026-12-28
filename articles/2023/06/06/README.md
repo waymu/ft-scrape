@@ -1,6 +1,6 @@
 # 2023-06-06
 
-143 articles · [June 2023](../README.md)
+101 articles · [June 2023](../README.md)
 
 - [Letter: Deliberative democracy keeps politicians grounded](4a16f553-a8a5-4605-b977-af6a3988deca.md) · *martin-wolf*
 - [Letter: Irish assembly was fine, as long as it backed abortion](a2d993f3-38b1-42ff-9df3-c21e0080f379.md) · *martin-wolf*
@@ -98,49 +98,7 @@
 - [Rishi Sunak seeks to forge an ‘economic alliance’ with Joe Biden](469134c9-3f2b-4518-9614-8f8de907159b.md) · *ft*
 - [Jab for obese adults set to become easier to obtain through NHS](9673b7a2-d1ee-43c2-9b2a-8e58771b0d86.md) · *ft*
 - [Bored at work? How AI could come to the rescue](15093108-b6c1-447a-8bec-5ab7ba3ec014.md) · *technology*
-- [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](063053c3-8e79-49cf-94b0-9348945b595f.md) · *ft*
-- [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](1349d3df-8bde-4152-8b40-9ee27e1a214e.md) · *ft*
-- [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](1a9346f6-41c7-4706-8ca1-0a19ef9b2d07.md) · *ft*
-- [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](1c4e701e-2ed8-4431-a94a-8179023d7637.md) · *ft*
-- [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](1d75506f-dd9b-485d-a1d4-8e3e41bb5bd4.md) · *ft*
-- [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](21e3f3c9-db29-44c2-98df-66f7c1fe711e.md) · *ft*
-- [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](2558eeab-77c2-4748-b4bc-f1fae6d5ed39.md) · *ft*
-- [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](28dcd0d2-f9c9-4b65-8f0c-30fdd615f668.md) · *ft*
-- [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](30fa9acd-a97e-4aa0-8f95-3d54376843af.md) · *ft*
-- [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](32845cef-99af-40b4-ac53-c99b76f3c513.md) · *ft*
-- [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](346802e2-c616-4fd7-b5cf-5336c16f16e2.md) · *ft*
-- [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](53ad5124-4389-44e2-a30e-b651d6688684.md) · *ft*
-- [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](54268f27-e665-4d57-9e8c-590a352ed3c9.md) · *ft*
-- [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](60af62b8-02c3-43ed-b84a-666b49f8e614.md) · *ft*
-- [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](60cae5f2-45c6-470f-9273-a838f068d11f.md) · *ft*
-- [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](62f0152a-951a-407a-a640-7a6757f56956.md) · *ft*
-- [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](6642983d-fe2f-4a8b-92fd-216f12ff61da.md) · *ft*
-- [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](69246aab-1cfa-469e-9685-8b9d9e2c4ab3.md) · *ft*
-- [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](6a520081-10f0-4930-8a44-104604ebf3d2.md) · *ft*
-- [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](73d3179e-3e18-4e94-8a41-f15b7cc33e9f.md) · *ft*
-- [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](74bffb5b-2eaa-4c5b-8601-74e5a950652f.md) · *ft*
-- [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](760cb6c3-5ba8-4abf-bcfc-3c7783a62c76.md) · *ft*
-- [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](76e15d54-edc0-4318-824a-4721303176db.md) · *ft*
-- [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](8f240681-0714-4c1d-993c-8c8c7d35c0d0.md) · *ft*
-- [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](99296d22-9917-4b15-9d3a-e000cc34fa90.md) · *ft*
-- [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](9d24c765-a19d-4368-9186-7309c12328ec.md) · *ft*
-- [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](ad1f01d0-7df3-4ffa-8abe-9410ce9d9d10.md) · *ft*
 - [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](b1334554-c35e-4366-b207-9ff5600e701f.md) · *ft*
-- [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](b1567eee-97d3-4283-b1b2-0d1364edb010.md) · *ft*
-- [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](b6aac5b0-98e9-4428-b31f-1e9fe94764ad.md) · *ft*
-- [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](b8290416-198f-4be2-8355-2c8885f62acb.md) · *ft*
-- [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](bebc5f8b-c263-4988-b60d-825af8b8a55e.md) · *ft*
-- [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](ce90cef1-c3e2-4443-bc13-aa789a75d1e2.md) · *ft*
-- [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](d072c170-2b41-4a4d-b6e1-96f78a7fe728.md) · *ft*
-- [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](d2126e42-4236-4583-8be8-4df99f772b5c.md) · *ft*
-- [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](d5610045-5fe5-4ffc-b8f2-95ac9bac1b5c.md) · *ft*
-- [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](d77b8e7c-d7f5-4fc6-ae1c-f08275fc69be.md) · *ft*
-- [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](de3da19b-87ba-45cf-aabd-9dd46b9109b2.md) · *ft*
-- [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](e991c29d-2989-4d6a-8d8c-ede2d17bcf0e.md) · *ft*
-- [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](f154fd0d-d430-40d6-a2ee-417a4622a68f.md) · *ft*
-- [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](f265f965-6c5e-44bb-b33f-24c32046f3f1.md) · *ft*
-- [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](f38c9d49-cc5f-458f-8c4e-db14e45f784d.md) · *ft*
-- [Live news updates from June 7: Wildfire smoke blankets New York, China exports decline](f4e7ea36-f6b2-4ac4-80d5-e0920bc618f1.md) · *ft*
 - [FT Crossword: Number 17,436](886a7f86-8afc-4779-b607-f2508169ee1d.md) · *ft*
 - [UK watchdog bans Shell, Repsol and Petronas greenwashing ads](fec9e504-7006-495a-964a-ba2ded4df5ad.md) · *markets*
 - [Japan’s supply chain predicament](83dbb48f-5989-4f69-a790-9d344760e6e7.md) · *ft*

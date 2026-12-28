@@ -1,6 +1,6 @@
 # 2022-12-04
 
-83 articles · [December 2022](../README.md)
+47 articles · [December 2022](../README.md)
 
 - [Is Fomo the new greed when it comes to investing?](39e7b887-54d2-4007-9180-24366c83561d.md) · *markets* (technology)
 - [Posco chief warns strong dollar is dragging down profits](b4573496-baaf-4592-b9b5-de194a629f84.md) · *markets*
@@ -48,40 +48,4 @@
 - [Sky News head steps down as traditional TV contends with decline](3f2b2967-afac-43b3-a6fa-4946cc5d7e2f.md) · *ft*
 - [Labour to set out plans for devolving UK economic powers](b3351cb1-85f5-4f5c-9e5a-e946507dbad1.md) · *ft*
 - [World Cup: Ruthless England get job done against Senegal](734184d8-1fc1-4aac-9ac2-c5ebed38b27d.md) · *ft*
-- [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](0d2d0c0c-a863-4db0-bb93-3eb715340f99.md) · *ft*
-- [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](11fe2551-1c62-4228-b3b6-7e78a2748990.md) · *ft*
-- [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](18e17478-819b-4719-99ea-99f9391b925d.md) · *ft*
-- [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](26df28bd-9424-4bd2-bbd5-7c6ac649eeb4.md) · *ft*
-- [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](31ec037d-314a-45f8-b24d-1004f327f6c9.md) · *ft*
-- [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](404cd7b9-ffbf-457c-a806-2f6db8e5aa77.md) · *ft*
-- [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](48659c89-6c68-4bdb-a6af-e28b9e8736d3.md) · *ft*
-- [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](5a613853-4fec-40c6-8b9f-0671e32b335a.md) · *ft*
-- [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](62f2566c-d125-4b8d-8592-f4c67d44b3ed.md) · *ft*
-- [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](642c7dd2-8124-42d6-b404-ec83b85e0a08.md) · *ft*
-- [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](695d67f1-865e-47a8-ac08-dfb365be44ea.md) · *ft*
-- [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](6d42f4fa-59e5-42f4-bddf-ad1ab83f95a7.md) · *ft*
-- [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](714d41df-5403-48d2-89ca-12555f590d78.md) · *ft*
-- [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](7b662069-a8cd-4637-b9fd-15694d31e463.md) · *ft*
-- [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](8520312f-6503-4777-bb5d-6c3b7433154f.md) · *ft*
-- [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](8561b161-5152-41e0-b551-2405b10375bb.md) · *ft*
-- [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](8a0e76bc-6e45-450d-b6ab-9f3404830900.md) · *ft*
-- [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](90709e2f-af31-461f-8b14-c048f60d5492.md) · *ft*
-- [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](9249a4c7-0cfc-4f99-941a-75557337c29e.md) · *ft*
-- [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](97bef71f-4fad-427c-b784-f1da086273ee.md) · *ft*
-- [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](9954d8b8-2c45-43bb-b753-ca8913bcddb8.md) · *ft*
-- [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](a14a0687-62b5-4140-b973-8e33aa2701f4.md) · *ft*
-- [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](a84014ee-c3ad-4bb4-b67e-525aa0e64a65.md) · *ft*
-- [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](aa0843b6-de55-450a-83cb-dfaef0b6c2c1.md) · *ft*
-- [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](aaecc270-cae1-4e9e-a331-2b01b5e62914.md) · *ft*
-- [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](b39bfeb1-8dc2-4c2c-a61b-cbd5df12a2f7.md) · *ft*
-- [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](c0f03157-0b68-4ff0-add9-03b0cae33bf6.md) · *ft*
-- [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](c9c42275-4eeb-406f-a20a-d7e697a1c240.md) · *ft*
-- [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](caee8beb-c168-4861-b202-698f49e08cb2.md) · *ft*
-- [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](cd084d77-3c24-446e-a963-f3077eeffd9b.md) · *ft*
-- [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](cd08ccab-f58a-4b14-b071-7c81b5c7a09d.md) · *ft*
-- [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](d3032810-907e-43d9-88f3-f88572be4fac.md) · *ft*
-- [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](d3ac58f2-16db-4185-8ff8-858e7f4512c0.md) · *ft*
 - [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](d5be47aa-29c2-4334-81e7-b3fb226886be.md) · *ft*
-- [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](f0c68b52-1551-425b-858b-2ee216b0c4d2.md) · *ft*
-- [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](f7f69afb-5597-4d51-95f6-487aa41a76d3.md) · *ft*
-- [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](fbfd9547-3882-46d0-befe-e2e6f46bcc0a.md) · *ft*

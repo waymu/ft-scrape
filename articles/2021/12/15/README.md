@@ -1,6 +1,6 @@
 # 2021-12-15
 
-167 articles · [December 2021](../README.md)
+121 articles · [December 2021](../README.md)
 
 - [Letter: English could do with a neuter pronoun too](54782e1e-bfab-41a2-81c0-943100e9bf24.md) · *ft*
 - [Letter: Extrapolating infection rates produces odd results](199207f8-6da4-45f1-8585-085d6a3d8f15.md) · *ft*
@@ -121,51 +121,5 @@
 - [Boris Johnson braced for closely fought parliamentary by-election](8f7a8013-d210-41b1-9b5e-1f740a397c39.md) · *ft*
 - [Linklaters becomes latest law firm to phase out ‘lockstep’ pay model](eed76b45-cca4-474e-a451-127fc62eb702.md) · *ft*
 - [FirstFT: Fed turns more hawkish on inflation](079ebab2-166a-47fa-9872-7cf40449d802.md) · *ft*
-- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](0cc85add-8f04-44ac-a5fe-b3879c76206b.md) · *ft*
-- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](10d0c9d4-26ad-4dbf-b96a-e09c6b026e4e.md) · *ft*
-- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](120252bd-533e-4284-a431-337a7ae4f9b7.md) · *ft*
-- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](1316f100-acfc-4afb-84e7-9476e6cf9e6c.md) · *ft*
-- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](1e89fbda-44c6-4162-8fd3-2cc4506119c9.md) · *ft*
-- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](278c6ee1-8330-4d05-897f-ef23c72ded8f.md) · *ft*
-- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](2ba1c62b-773a-4222-9e26-1b0981656f65.md) · *ft*
-- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](354e3209-0119-4420-a401-5b849a8d3c8c.md) · *ft*
-- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](3f512f4b-814f-4c74-8c88-f44df8ccf7e8.md) · *ft*
-- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](3fa67ee6-def8-419b-8e2a-82c5ab62d602.md) · *ft*
-- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](4ad09c16-fe57-440f-847e-6f7e3ee4c826.md) · *ft*
-- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](5ab3650c-9bf0-4a6c-afcc-418f16b30bf3.md) · *ft*
-- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](647a3067-547f-47cb-9ef2-3b77604d2d55.md) · *ft*
-- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](6d63b5f9-3027-4284-8292-89b6396661db.md) · *ft*
 - [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](6e467b10-5203-4cd1-a7d0-b9b2dba740be.md) · *ft*
-- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](6e9063d1-8d5b-48fa-a007-96b8a172a6ae.md) · *ft*
-- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](724b03ab-d6ac-4a39-bea6-e8ecb95b68c4.md) · *ft*
-- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](753169b3-3db7-4c67-8e11-3e42eb960a95.md) · *ft*
-- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](75476d56-e608-4eac-a838-52d6e494ccb4.md) · *ft*
-- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](78880b31-1a18-45d3-914b-4b5b4ec8ea3f.md) · *ft*
-- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](7b37921b-f738-47e4-9a1a-834a6e156469.md) · *ft*
-- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](7db0caa1-8da2-4fed-b0e5-cba48491d1d8.md) · *ft*
-- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](7fb946ee-caca-436e-bdda-042d84d52183.md) · *ft*
-- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](82c1d47b-6de4-46ba-9a35-d89c2a7a7986.md) · *ft*
-- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](85f75952-a3eb-4fcd-a6e5-74140c3bd3d5.md) · *ft*
-- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](90437d65-93bd-4a4e-9fd2-39c75b52748a.md) · *ft*
-- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](932ba441-93b0-4137-a0b1-aae07cbefe72.md) · *ft*
-- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](94f59aa4-790c-4b11-94bd-b0b7d4a6cfb1.md) · *ft*
-- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](989d2b2d-b34d-4d81-8854-938f34f91344.md) · *ft*
-- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](994b9ca7-3525-46c1-9c2a-44b082b8bdaa.md) · *ft*
-- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](abdb1820-da27-4c92-82e6-06f62f58b649.md) · *ft*
-- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](ac3afcdb-6f14-4de6-8afd-94dc6a91fc20.md) · *ft*
-- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](b2949cda-8c40-4277-8f6a-d06d26cbb2dd.md) · *ft*
-- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](b350514f-d32f-4480-a3d9-ac18ba3236ff.md) · *ft*
-- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](b9a2f850-c0b9-4339-9810-f301284a811e.md) · *ft*
-- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](bd95d874-1cd9-452e-882b-7fe5f480d6b7.md) · *ft*
-- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](c113c791-90b1-4137-ad87-58c20ca17825.md) · *ft*
-- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](c16ca92e-ac96-40f1-98ca-6cf758536961.md) · *ft*
-- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](c90cbe52-68a8-428e-aafb-da55285ef197.md) · *ft*
-- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](d511f149-469b-4da2-8e0d-9014108846e6.md) · *ft*
-- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](da19163f-37f8-4f41-867b-e9af4d0d8801.md) · *ft*
-- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](dc83db22-144b-4ca6-a188-af78dc2445d5.md) · *ft*
-- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](e0f451af-6bfd-4f5a-9251-26113b6fe1e5.md) · *ft*
-- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](e6cf5471-0105-414b-8b83-0bd8534bb34b.md) · *ft*
-- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](e9ab66b8-23a5-4b85-9023-b9bac7ac7053.md) · *ft*
-- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](f331a38d-3d93-4119-abba-56a6cbfe75cc.md) · *ft*
-- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](fc409a0e-229b-40a7-aa81-93583e68ef03.md) · *ft*
 - [Emmanuel Macron lays path for re-election bid but stops short of declaring candidacy](66dacee8-3140-4886-96e8-d856e5edefaa.md) · *ft*

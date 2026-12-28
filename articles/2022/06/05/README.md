@@ -1,6 +1,6 @@
 # 2022-06-05
 
-74 articles · [June 2022](../README.md)
+42 articles · [June 2022](../README.md)
 
 - [China’s international school sector threatened by Covid and crackdown](2ae60e40-2c95-47ad-9c97-47ef643fad80.md) · *ft*
 - [Cassandra Ellis sets the tone](f6c9961c-9795-4c07-a2fd-7fb152d97a5e.md) · *ft*
@@ -38,39 +38,7 @@
 - [Windfall tax on UK electricity generators would curb investment, Labour warns](957c91d9-cda4-4268-8376-5912b185b50a.md) · *ft*
 - [FirstFT: Hedge fund Elliott sues London Metal Exchange](4d2c9815-2b82-4719-a432-deaa56194d9e.md) · *ft*
 - [From somebody to nobody: TSMC faces uphill battle in US talent war](a369987e-1113-45ed-98b1-3dbf01f457ec.md) · *technology*
-- [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](07a3336d-2c3d-445e-adda-09dabd33b40e.md) · *ft*
-- [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](0a592925-4ea5-4f66-8fa0-9bcf2fbffbd7.md) · *ft*
-- [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](0bd38118-fe50-4ab1-b07e-2f29a0541f34.md) · *ft*
-- [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](1348a6d7-3f17-494c-b27f-0209330d3074.md) · *ft*
-- [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](2213d9ab-b202-431b-85c8-d194ad250278.md) · *ft*
-- [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](32a48d9f-2f1b-4ed3-a4c5-dfcd2d861919.md) · *ft*
-- [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](3ddeb282-374d-45c3-bcf6-acfa533fff6b.md) · *ft*
-- [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](46dce040-2328-42a0-846c-65400897d83b.md) · *ft*
-- [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](4d5256f9-0f27-4b0d-9623-2303439e2762.md) · *ft*
-- [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](4f948d1f-2a51-4711-9f36-8aaea5e0d0d6.md) · *ft*
-- [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](51cfc9e2-114d-4b2e-9565-ef4a53375eaf.md) · *ft*
-- [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](526dbe9c-35e6-4079-8423-9a1128c9f705.md) · *ft*
 - [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](6b1d5372-36bf-42c2-ac79-4d5d89bcdafc.md) · *ft*
-- [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](6f1eb9dd-28b6-4093-a858-ae902c79e9e5.md) · *ft*
-- [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](715340a8-fbe2-47fa-a282-7efd2033ba20.md) · *ft*
-- [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](7e7d59c8-ab48-435f-8b24-f226a95478f2.md) · *ft*
-- [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](86a46eee-61b7-45d5-bd61-fd1a24d54bb7.md) · *ft*
-- [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](94f71f9b-3ada-49f8-a953-548f5e98db22.md) · *ft*
-- [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](ad941fa0-58fd-4ba0-80d8-5644b08524b3.md) · *ft*
-- [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](af87f10b-441e-4fe0-8986-4bb88fb671f5.md) · *ft*
-- [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](afc856e9-ad9b-42eb-a35b-fb4be86d05fc.md) · *ft*
-- [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](b2c04ac1-5dba-4638-beb3-c0055ca86ea3.md) · *ft*
-- [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](b59be929-765c-4164-8fc1-bb44629e01d9.md) · *ft*
-- [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](bcdb5c7b-11e3-449e-bc5c-31cd7162f6a2.md) · *ft*
-- [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](c3857136-ae95-4419-9c60-b07a7d87c403.md) · *ft*
-- [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](c59bf516-4d67-48c2-97f5-d6970c32be5a.md) · *ft*
-- [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](d17b50ac-68d8-4c43-8b46-af4a3499010c.md) · *ft*
-- [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](d2e5cff9-05e2-4058-b76f-2a79d0975dd0.md) · *ft*
-- [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](d386baf4-383e-4314-9813-cedbeb69fc08.md) · *ft*
-- [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](dddcf8fd-50fc-40a0-a129-af64798d10aa.md) · *ft*
-- [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](e5248d16-6301-49dc-ba5d-de4cb305f1c0.md) · *ft*
-- [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](f1b1423b-2300-4c82-9b05-17bf3aaf093b.md) · *ft*
-- [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](f220ea24-28e8-429a-b187-a5032c7283b2.md) · *ft*
 - [FT Crossword: Number 17,113](cbed5414-500c-4da5-9fff-509e1349ca7d.md) · *ft*
 - [UK companies trial four-day working week with same pay](c514b446-7316-449f-9f2b-317721b10141.md) · *ft*
 - [Letter: Cape Verde is biodiversity template for West Africa](f3f77f22-e373-451f-b5c2-7008114bd05b.md) · *ft*

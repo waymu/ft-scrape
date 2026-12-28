@@ -1,6 +1,6 @@
 # 2024-11-04
 
-136 articles · [November 2024](../README.md)
+101 articles · [November 2024](../README.md)
 
 - [FT Crossword: Number 17,885](0b10d17c-fcf9-482b-9a4e-e60489b6b774.md) · *ft*
 - [US ‘buy now, pay later’ group Affirm launches in UK](890bc897-1f9a-4f83-9fe5-e97c3e6b32fe.md) · *markets*
@@ -101,40 +101,5 @@
 - [Elon Musk has parked his Tesla on the White House lawn](380598a1-3e14-439d-a66d-9ca3319351ea.md) · *lex*
 - [What will happen to Donald Trump’s criminal cases now that he has won the election?](3c444390-d516-4211-bb33-565688dc9cb0.md) · *ft*
 - [FirstFT: Decision day in America](ef8a9568-e4ec-49aa-9d36-c8b612440ace.md) · *ft*
-- [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](01d185d7-596f-4c5c-b8d1-21cf495b1d15.md) · *ft*
-- [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](020a03da-9a91-45cc-9ca1-9cf00cb22eba.md) · *ft*
-- [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](0a16b081-33eb-499a-9a3e-1aae2ceef80d.md) · *ft*
-- [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](12806af3-ead4-441f-9f7b-6dd7e17d2c19.md) · *ft*
-- [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](14b9378d-71a9-4479-810d-155ca1b3e537.md) · *ft*
-- [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](212ce109-6e07-4530-8a9e-789eb844a77f.md) · *ft*
-- [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](2b14a024-6950-4d7b-baea-bb9d39055ffb.md) · *ft*
-- [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](2bc10e30-995a-4ddc-a5cc-efa52a0626b3.md) · *ft*
-- [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](2f762b3c-ac76-4c04-a134-8f136119a4e1.md) · *ft*
-- [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](31607fc9-71f6-43f3-bbc5-b4ab83ec5ee4.md) · *ft*
-- [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](400cd8fd-f62d-4dae-8c5f-458c65db5681.md) · *ft*
-- [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](420a57a1-2fcf-4389-a798-5f03835ab977.md) · *ft*
-- [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](470d686e-ecb5-4672-83f8-281547ab9529.md) · *ft*
-- [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](48c8c2d6-6bc9-4915-8a8d-28eb8247193b.md) · *ft*
-- [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](53e39aa3-c332-4332-986e-d0d1bd187d4f.md) · *ft*
-- [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](59755650-aea4-4795-b18e-71fa81486525.md) · *ft*
-- [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](59ef7c71-b2bc-4a38-8178-5c406a469623.md) · *ft*
-- [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](682d6369-3854-4e09-a7b6-e062062cca7b.md) · *ft*
-- [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](6b15b21e-cc2f-4c97-9a48-747fa23ce9a4.md) · *ft*
-- [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](73a2560d-8de5-4644-9483-31393d9e8ffe.md) · *ft*
-- [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](789716ae-791a-461b-a835-d3d6fd8b0698.md) · *ft*
-- [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](79c4ba49-1cdf-4789-b10c-8217e61748e6.md) · *ft*
-- [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](874bba1c-cd95-4482-bf34-4651022003b9.md) · *ft*
 - [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](8adb86da-9394-416b-ba85-15964350a149.md) · *ft*
-- [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](8b0bef2f-d9a9-4127-a5ba-8c1b5c48bcfa.md) · *ft*
-- [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](94e4e7e4-d410-446d-ba13-c347764fbde8.md) · *ft*
-- [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](a88f3097-ded4-4390-a4ba-c90bb2328590.md) · *ft*
-- [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](a8a2bdc2-739b-40eb-aad4-10de8ad200db.md) · *ft*
-- [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](a8adc0ec-ad67-44f1-bf71-8e506244b47c.md) · *ft*
-- [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](aa64f6e1-43c0-483e-acb9-da98973cb873.md) · *ft*
-- [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](c065e087-c7d9-47c3-ad0f-5687063e3f9b.md) · *ft*
-- [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](c3274997-9a11-4f90-9145-707d0158ef24.md) · *ft*
-- [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](d47c7517-7ee6-4d96-a595-606cff3ea007.md) · *ft*
-- [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](e9eccbf9-99b8-4230-afc7-e989c9b5d854.md) · *ft*
-- [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](f42eafea-6b70-41ae-9533-c58d2261e688.md) · *ft*
-- [News updates from November 5: US votes in presidential election; quarterly lending at Apollo Global hits $62bn](f753d684-b0c4-4c02-ba8b-9576ef0566e6.md) · *ft*
 - [Palantir’s shares jump as ‘unwavering demand’ for AI lifts earnings](b1b1af86-a776-4a3d-a52f-9c566e794535.md) · *technology*

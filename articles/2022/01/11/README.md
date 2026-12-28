@@ -1,6 +1,6 @@
 # 2022-01-11
 
-146 articles · [January 2022](../README.md)
+106 articles · [January 2022](../README.md)
 
 - [Letter: Carbon offsets risk adding to the global food crisis](0b8d58f4-9855-4d1e-81e7-677561b1c70e.md) · *ft*
 - [Letter: Don’t let sustainability skew other ESG priorities](fb5166be-1e44-40e0-b03e-1d8f61b7dbe9.md) · *ft*
@@ -107,44 +107,4 @@
 - [From Gen X to Gen Z: bridging the workplace generation gap](3fd34cb7-13c2-4373-8026-e1a599adfc39.md) · *ft*
 - [Battery costs rise as lithium demand outstrips supply](31870961-dee4-4b79-8dca-47e78d29b420.md) · *markets*
 - [Manchester City’s revenues overtake United for first time](e949a154-1227-418b-920c-a7310788b5f2.md) · *ft*
-- [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](02011b2c-f5a8-454b-b57a-b4ae547848dd.md) · *ft*
-- [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](0930911c-5ac5-4a46-bd85-2305f6846b8b.md) · *ft*
-- [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](0c084965-c800-42d0-8d5b-0b47e457d561.md) · *ft*
-- [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](0d670399-14be-428a-81a8-28122e29bf7a.md) · *ft*
-- [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](0d8d9f09-407e-41d2-9140-2339ad3f370e.md) · *ft*
-- [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](10043c62-a39d-4323-99ea-82ae11640703.md) · *ft*
-- [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](1b9add1a-10b2-48fb-961b-29031e4e064f.md) · *ft*
-- [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](2923402b-536f-4c90-8674-82d9bb1ffa30.md) · *ft*
-- [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](2a7a5d9d-3794-4da8-baec-20140683758c.md) · *ft*
-- [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](2c870de5-9f49-49c5-aaf5-b73ca858c237.md) · *ft*
-- [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](3ffa594e-be3a-437b-83af-3a3c3b8460d2.md) · *ft*
-- [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](40815e6f-c4c3-4d4d-8b32-69ce45541bb9.md) · *ft*
 - [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](47bec852-6b94-4d95-9f1e-a1515de2d47d.md) · *ft*
-- [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](507ba2ec-bbe8-46fb-b2ae-0a781beb4070.md) · *ft*
-- [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](51d5c944-ccd9-482c-89dd-efe5fd58c110.md) · *ft*
-- [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](54aca150-e6d2-41be-9baf-b042da492060.md) · *ft*
-- [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](5b0302ed-5db9-4edb-ad54-1412963310ab.md) · *ft*
-- [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](7a37ebfc-368d-4b3c-9723-5abce410735a.md) · *ft*
-- [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](7edc0469-faf5-47ba-8faf-6d482d18207e.md) · *ft*
-- [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](85563359-bd5e-41d9-834f-8da6b464f6ca.md) · *ft*
-- [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](8821790b-8481-4356-9bc8-0ae12352b898.md) · *ft*
-- [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](8a977f32-27c4-40a4-aa51-4b867020374a.md) · *ft*
-- [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](90501051-d74d-4e43-a2a9-96aa76838569.md) · *ft*
-- [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](9524aeb9-8d41-4eeb-8c0c-8e7a6abf8561.md) · *ft*
-- [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](95762899-7342-4960-bd83-fe9df8eb8dd2.md) · *ft*
-- [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](9dbea915-6dcd-462e-b81f-3a3f54c3b269.md) · *ft*
-- [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](9dd374a6-daf2-4b9e-9e98-82c3cc2c6893.md) · *ft*
-- [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](9dda3aed-576a-4470-9955-a6226d9d6020.md) · *ft*
-- [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](ae7b7aa0-bf75-41e1-b17c-1bcd3b954aca.md) · *ft*
-- [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](b0f645e2-0424-4c8e-bd92-55e9ce8e3eb5.md) · *ft*
-- [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](bf9d6826-6371-4363-9722-302222a4ec36.md) · *ft*
-- [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](c2fe4489-dcff-4d82-b5e3-4419b814dae9.md) · *ft*
-- [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](c3877139-f80a-4f55-b750-ced34bb66272.md) · *ft*
-- [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](c804c3f3-87a3-4b65-b0c0-15a7a3bd16be.md) · *ft*
-- [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](cb8fa454-0c8f-47e0-abdc-e2447b973361.md) · *ft*
-- [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](e2e2ad71-686f-48af-ba41-25a43a7ba0aa.md) · *ft*
-- [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](e3da9dce-91d3-4ba7-af3c-3b467ee68d28.md) · *ft*
-- [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](ee35f741-f94f-43f1-af44-e63f730f76cf.md) · *ft*
-- [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](ee395f6b-87fb-417d-8293-91e9268d7cea.md) · *ft*
-- [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](ee68b4be-00d4-4b5d-b575-2c3c32ba2cdb.md) · *ft*
-- [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](eefc1634-1cc4-4a08-a590-c83fdc89875a.md) · *ft*

@@ -1,6 +1,6 @@
 # 2025-01-27
 
-152 articles · [January 2025](../README.md)
+105 articles · [January 2025](../README.md)
 
 - [Correction: Don Demp­sey](ad3585e7-942e-4e6e-8c89-ca89fb6b12d1.md) · *ft*
 - [Letter: War zone veteran approval](99bfa4ff-58df-4197-bb36-d63b250cb3f6.md) · *ft*
@@ -84,54 +84,7 @@
 - [Venture Global’s IPO stumble shows the limits of gassing up a valuation](4c962eba-56fc-49c7-a7ed-bed7a5d7dd04.md) · *alphaville*
 - [A farcical Colombian chapter in Trump’s trade war](92405f12-6f1c-4435-a1da-135584fdb187.md) · *ft*
 - [DeepSeek sell-off shows the risks of a concentrated US stock market](dc193d22-3221-4945-b0b1-430a12966d2f.md) · *equities*
-- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](026855f5-eb90-4402-ac16-40c299be1af4.md) · *ft*
-- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](0c5de611-b308-41b0-80ca-3e3d1a9b2992.md) · *ft*
-- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](10c97a07-3c33-4c70-a93d-1d1b5aacd8e3.md) · *ft*
-- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](1618343c-941e-43b5-8283-db7cc47643ea.md) · *ft*
-- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](16fe4abc-8387-4e87-a96b-e9d59cd1bb8e.md) · *ft*
-- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](18ab87c2-39d0-4876-83e9-49af251c2686.md) · *ft*
-- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](1c402e68-9f76-49be-96d4-baaea7788d3c.md) · *ft*
-- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](1dd4a559-9a66-47fb-89b5-90f4d910e61d.md) · *ft*
-- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](1f9d9d8c-3415-4c43-af07-b2fc694b52b3.md) · *ft*
-- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](2612d9cf-8eb8-4d72-a26f-51ae88a10916.md) · *ft*
-- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](267b7530-8c26-4697-b151-517e9c914e0e.md) · *ft*
-- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](2e6664b4-1d4f-494b-9cc5-bae53eb467a6.md) · *ft*
-- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](325e9b10-5345-4fbd-beb3-fef3fb9a5993.md) · *ft*
-- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](37a3826f-0ec7-4d54-8226-620e1c774fbc.md) · *ft*
-- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](3b4b5f8d-e28e-4af5-a5ed-4d1ae1b5f2ab.md) · *ft*
-- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](3c0b805a-0952-4afd-9ff5-1f0b8061af30.md) · *ft*
-- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](436547da-1a90-45e5-80f8-ac58b586f488.md) · *ft*
-- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](491f7348-87b7-4430-bdd6-f647e7b13cf3.md) · *ft*
-- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](4f82c36a-5c4e-4879-8f87-e39e6cfcf649.md) · *ft*
-- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](51522076-8b62-4a9c-bdda-78ac3d08846b.md) · *ft*
-- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](61f1e091-cc31-4fd2-a65f-e5f9d1874e1d.md) · *ft*
-- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](674758d7-ffdf-4b88-bb73-f539b56ac4b1.md) · *equities*
-- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](7ed3c039-70b9-4b4c-b5b6-bd9b760cf709.md) · *ft*
-- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](8052bc3f-332f-4bb4-81b8-46e4da78e954.md) · *ft*
-- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](81eb7aaa-f95b-4873-a208-a135d8fd7bd0.md) · *ft*
-- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](8d5669e5-9e06-4720-808c-b4b5bff804b3.md) · *ft*
-- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](90d4bb9d-a54c-4e88-9ea5-39992876cada.md) · *ft*
-- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](921e8ed3-d4b9-425a-8885-7edc4ed167f0.md) · *ft*
-- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](97eb4bbb-e251-4476-bc48-1c2863e8331e.md) · *ft*
-- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](9a98303b-3e86-4e3a-a707-40ea91314d47.md) · *ft*
-- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](a5aabf10-c346-43fd-a8fa-5a49ecd3d9a4.md) · *ft*
-- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](a6bed6ff-afa5-403e-8ff9-26ad5a800bec.md) · *ft*
-- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](ac23c606-ab4a-456b-befc-59633673b984.md) · *ft*
-- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](ac9f9310-1f49-4e8f-9031-5cdedbf92438.md) · *ft*
-- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](b0c5f5be-4b65-4f3e-9728-ed5eaa9852de.md) · *ft*
-- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](b937040f-627a-4320-9e24-b0072f6229b8.md) · *ft*
-- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](c0daab5b-6017-420b-a268-7ad82c5dcb22.md) · *ft*
-- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](caa4607e-6111-43ef-a9d1-892a44f0fa64.md) · *ft*
-- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](cb9c74fd-fa08-4529-b6a4-99e678de490b.md) · *ft*
-- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](cd29c762-e02f-4e5f-965b-25d767f96444.md) · *ft*
-- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](ce4e42b8-d126-4c16-9435-3ec97819b5b7.md) · *ft*
-- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](cf035338-7d14-4817-8c60-732fe326a681.md) · *ft*
-- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](d8ade4ea-2728-4d76-9bdb-4716780a8665.md) · *ft*
-- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](dd5feaf0-55cf-443c-beb1-78445a2d75a5.md) · *ft*
-- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](e54ea5ca-53e1-41cf-a4d5-6b5346fdf7c4.md) · *ft*
-- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](f0bc5c91-c726-4046-9617-814e61762927.md) · *ft*
-- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](f417d1a5-1497-4f0d-9eff-b656ca63009a.md) · *ft*
-- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](ffabbe66-1277-4199-81a8-a1b15e856645.md) · *ft*
+- [DeepSeek sell-off - as it happened: Nvidia notches record $589bn market cap wipeout; Trump calls Chinese start-up’s model a ‘wake-up call’](674758d7-ffdf-4b88-bb73-f539b56ac4b1.md) · *ft*
 - [DR Congo accuses Rwanda of ‘declaration of war’ after rebels enter key city](aa4334bc-2e3c-483c-ab3e-911c3853a874.md) · *ft*
 - [Chineke! at 10 review — conjures an oasis of deep feeling](243153c7-7872-47ed-a190-037d0bc8364b.md) · *ft*
 - [Vanke’s woes reignite fears for China’s property sector](9fe1d579-02ab-43e4-a21b-461fbdd47d97.md) · *ft*

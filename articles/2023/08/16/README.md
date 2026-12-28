@@ -1,6 +1,6 @@
 # 2023-08-16
 
-132 articles · [August 2023](../README.md)
+105 articles · [August 2023](../README.md)
 
 - [UK targets for cancer appointment to be scrapped](ccb464c3-fa4e-4c54-a48d-bdab32f3c563.md) · *ft*
 - [Chinese drugmakers develop copycat versions of ‘miracle’ weight-loss drug](9559b587-4de3-4b68-a311-7bfc77870855.md) · *ft*
@@ -99,34 +99,7 @@
 - [Nigeria’s president appoints new cabinet](7e2a960b-7475-4f87-97af-3316cf478e89.md) · *ft*
 - [Northern Ireland police make arrest after data leak of officers’ details](14a0e910-ea15-482a-adb7-6ae3b8eb0aa1.md) · *ft*
 - [Anti-binge-drinking app shown to help students cut down on alcohol](700ac2a8-3be3-49b0-9835-19574ac9f17c.md) · *ft*
-- [Live news updates from August 17: China Evergrande files for US bankruptcy, Sunak to meet with Saudi crown prince](11f8a021-cb0d-4c32-ac84-45aff05975b8.md) · *ft*
-- [Live news updates from August 17: China Evergrande files for US bankruptcy, Sunak to meet with Saudi crown prince](121ab561-0436-4f18-8884-b2e532b95ac4.md) · *ft*
-- [Live news updates from August 17: China Evergrande files for US bankruptcy, Sunak to meet with Saudi crown prince](137e830a-3a6e-42d5-bf55-936282a581a4.md) · *ft*
-- [Live news updates from August 17: China Evergrande files for US bankruptcy, Sunak to meet with Saudi crown prince](20c1e460-ce31-4f4d-8e62-d599f079d7f0.md) · *ft*
-- [Live news updates from August 17: China Evergrande files for US bankruptcy, Sunak to meet with Saudi crown prince](213742b7-4c36-4b2e-8aeb-308abb23db25.md) · *ft*
-- [Live news updates from August 17: China Evergrande files for US bankruptcy, Sunak to meet with Saudi crown prince](2388c82e-37f0-4a4d-88d1-6a33b6f8959c.md) · *ft*
-- [Live news updates from August 17: China Evergrande files for US bankruptcy, Sunak to meet with Saudi crown prince](24308903-4951-407c-b9d9-04c02f8f7f76.md) · *ft*
-- [Live news updates from August 17: China Evergrande files for US bankruptcy, Sunak to meet with Saudi crown prince](3753a53b-1420-416e-b5fb-f1b476402784.md) · *ft*
-- [Live news updates from August 17: China Evergrande files for US bankruptcy, Sunak to meet with Saudi crown prince](49c8bd07-ee7d-4d17-a457-51f99b60594d.md) · *ft*
-- [Live news updates from August 17: China Evergrande files for US bankruptcy, Sunak to meet with Saudi crown prince](5b026aae-d0bf-4880-9dae-50bfba5939de.md) · *ft*
-- [Live news updates from August 17: China Evergrande files for US bankruptcy, Sunak to meet with Saudi crown prince](6016083b-e8a0-4baa-9f9b-da9a43da67ec.md) · *ft*
-- [Live news updates from August 17: China Evergrande files for US bankruptcy, Sunak to meet with Saudi crown prince](64e3c1f1-1742-4a71-a8ed-9ebe36663c07.md) · *ft*
 - [Live news updates from August 17: China Evergrande files for US bankruptcy, Sunak to meet with Saudi crown prince](7fedd6ec-4b6c-49a5-88f2-569249f31954.md) · *ft*
-- [Live news updates from August 17: China Evergrande files for US bankruptcy, Sunak to meet with Saudi crown prince](8a6b78de-5083-45a5-baf9-4fa1ce3ad85b.md) · *ft*
-- [Live news updates from August 17: China Evergrande files for US bankruptcy, Sunak to meet with Saudi crown prince](8d2a941f-a4da-4f10-929b-ca3a09e894a5.md) · *ft*
-- [Live news updates from August 17: China Evergrande files for US bankruptcy, Sunak to meet with Saudi crown prince](913dcfeb-9bec-4469-8cf9-a6e295264fb6.md) · *ft*
-- [Live news updates from August 17: China Evergrande files for US bankruptcy, Sunak to meet with Saudi crown prince](9555baf3-861b-4414-a61c-790a532881b7.md) · *ft*
-- [Live news updates from August 17: China Evergrande files for US bankruptcy, Sunak to meet with Saudi crown prince](b05b57c8-1bf1-40ad-911f-3d010d10ef1b.md) · *ft*
-- [Live news updates from August 17: China Evergrande files for US bankruptcy, Sunak to meet with Saudi crown prince](b8eabd60-1841-4a0f-a8c0-6b144b898d61.md) · *ft*
-- [Live news updates from August 17: China Evergrande files for US bankruptcy, Sunak to meet with Saudi crown prince](ba2cfa5d-2a39-4be8-8490-4be1264ee197.md) · *ft*
-- [Live news updates from August 17: China Evergrande files for US bankruptcy, Sunak to meet with Saudi crown prince](d36d9dc6-6f12-4e37-9454-c37a005dd9bd.md) · *ft*
-- [Live news updates from August 17: China Evergrande files for US bankruptcy, Sunak to meet with Saudi crown prince](d453844d-594e-41f1-be34-196981f5cd23.md) · *ft*
-- [Live news updates from August 17: China Evergrande files for US bankruptcy, Sunak to meet with Saudi crown prince](d66c31dc-179e-4fd8-bec3-4701256f3d7c.md) · *ft*
-- [Live news updates from August 17: China Evergrande files for US bankruptcy, Sunak to meet with Saudi crown prince](decbe6f8-79f5-4c2e-8c05-a4aae4500c6f.md) · *ft*
-- [Live news updates from August 17: China Evergrande files for US bankruptcy, Sunak to meet with Saudi crown prince](e63480cd-f279-45b9-b2fa-31058c3bf0eb.md) · *ft*
-- [Live news updates from August 17: China Evergrande files for US bankruptcy, Sunak to meet with Saudi crown prince](ed9cc04a-f2cc-41fe-8c93-1e5de515e1e6.md) · *ft*
-- [Live news updates from August 17: China Evergrande files for US bankruptcy, Sunak to meet with Saudi crown prince](f06f5b5a-6a27-42b0-8af6-fab14a5128d3.md) · *ft*
-- [Live news updates from August 17: China Evergrande files for US bankruptcy, Sunak to meet with Saudi crown prince](fdb1ada2-0475-493a-a779-b94fe5cccf19.md) · *ft*
 - [Letter: Green policies, properly explained, can win support](ca8bb2df-ffc5-46b1-bbf8-14ac3a8a1b90.md) · *ft*
 - [Letter: It raises the question — who are banks there to serve?](7b1a2297-25dd-46a3-9f34-6961abaff172.md) · *ft*
 - [FT Crossword: Number 17,497](c3ad0a65-f8b6-4030-9e53-e92ab7f4ea4a.md) · *ft*

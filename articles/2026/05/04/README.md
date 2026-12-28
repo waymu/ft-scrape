@@ -1,6 +1,6 @@
 # 2026-05-04
 
-99 articles · [May 2026](../README.md)
+83 articles · [May 2026](../README.md)
 
 - [Letter: How London galleries were better in the Victorian era](159e18ca-b27c-4f22-9c39-949c8c078008.md) · *ft*
 - [Letter: It’s a ‘moral obligation’ to help younger generation](81074e47-bbab-42a3-8bda-9dcfaff5e4a8.md) · *ft*
@@ -75,23 +75,7 @@
 - [Peter Thiel backs $1bn ocean data centre start-up powered by waves](711ce313-16fb-4a12-b6be-fbed547c8a39.md) · *technology*
 - [GameStop’s Ryan Cohen is either the new Buffett or the anti-Buffett](a18c4115-7178-456c-a7ff-4b0e7f9ec9aa.md) · *lex*
 - [Trump family crypto venture sues major backer for defamation](4c68055a-263f-4237-95c6-44fc77faad21.md) · *markets*
-- [Middle East crisis day 66 as it happened: US and Iran exchange fire as Strait of Hormuz crisis reignites](02f6bcce-e1f4-4ce2-82fb-5f528957c9e7.md) · *ft*
-- [Middle East crisis day 66 as it happened: US and Iran exchange fire as Strait of Hormuz crisis reignites](15ce1260-3f8e-4dc4-9b40-906a0986b405.md) · *ft*
-- [Middle East crisis day 66 as it happened: US and Iran exchange fire as Strait of Hormuz crisis reignites](22ec95dc-d2a4-4c07-b956-cd851042ec69.md) · *ft*
-- [Middle East crisis day 66 as it happened: US and Iran exchange fire as Strait of Hormuz crisis reignites](26ec3c92-4258-4c10-ae8f-e331d7ba4a24.md) · *ft*
-- [Middle East crisis day 66 as it happened: US and Iran exchange fire as Strait of Hormuz crisis reignites](31c5b184-8ea8-4f2f-9de1-d81ee4d4616f.md) · *ft*
-- [Middle East crisis day 66 as it happened: US and Iran exchange fire as Strait of Hormuz crisis reignites](4e9fe9c1-a1d8-4e03-b6e2-cde1424af4da.md) · *ft*
-- [Middle East crisis day 66 as it happened: US and Iran exchange fire as Strait of Hormuz crisis reignites](688554bc-c21a-449d-b9cc-6019d5b5dc70.md) · *ft*
-- [Middle East crisis day 66 as it happened: US and Iran exchange fire as Strait of Hormuz crisis reignites](695c5139-9042-4baa-aa42-d581e597e53d.md) · *ft*
 - [Middle East crisis day 66 as it happened: US and Iran exchange fire as Strait of Hormuz crisis reignites](7b035a5b-fa45-471d-a296-7642e1758b10.md) · *markets*
-- [Middle East crisis day 66 as it happened: US and Iran exchange fire as Strait of Hormuz crisis reignites](7d5be15c-53f2-4aa7-95ab-4e00cee79720.md) · *ft*
-- [Middle East crisis day 66 as it happened: US and Iran exchange fire as Strait of Hormuz crisis reignites](84b853d5-6e81-4d87-aaed-5b7d29de1371.md) · *ft*
-- [Middle East crisis day 66 as it happened: US and Iran exchange fire as Strait of Hormuz crisis reignites](88b60523-9b0f-4e59-809b-51f0287bb365.md) · *ft*
-- [Middle East crisis day 66 as it happened: US and Iran exchange fire as Strait of Hormuz crisis reignites](9ff82f4f-e7ec-4d82-be72-cdfd6a8ebb9b.md) · *ft*
-- [Middle East crisis day 66 as it happened: US and Iran exchange fire as Strait of Hormuz crisis reignites](ab7fe37a-429d-41eb-8265-340d1ca0edfc.md) · *ft*
-- [Middle East crisis day 66 as it happened: US and Iran exchange fire as Strait of Hormuz crisis reignites](e801188e-c0a7-4c20-b2e8-e98c28457aa3.md) · *ft*
-- [Middle East crisis day 66 as it happened: US and Iran exchange fire as Strait of Hormuz crisis reignites](ed91ee1f-72c5-42cc-a06e-cbb6d4bc205e.md) · *ft*
-- [Middle East crisis day 66 as it happened: US and Iran exchange fire as Strait of Hormuz crisis reignites](ee840ea0-e656-4f6f-933e-2285f6636608.md) · *ft*
 - [The oil price crunch is looming](5ecb0e34-9470-402a-8e81-678f36b42b3b.md) · *markets*
 - [OpenAI president defends motives in for-profit restructuring as he reveals $30bn stake](5c24fa13-ae43-4d5a-9b68-b6ebae227dce.md) · *technology*
 - [Powell out](36cae15b-1ac3-4563-9758-3943cebbdc79.md) · *ft*

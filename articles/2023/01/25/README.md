@@ -1,6 +1,6 @@
 # 2023-01-25
 
-155 articles · [January 2023](../README.md)
+111 articles · [January 2023](../README.md)
 
 - [Letter: Worries over loss of dollar dominance are overdone](e7024f2b-1e25-4bf2-9467-f842a772de0c.md) · *ft*
 - [Letter: Why it is right to be cautious on arming Kyiv](3d5a4179-11ec-4eb4-abea-1a75b393365d.md) · *ft*
@@ -109,51 +109,7 @@
 - [UK to make ‘failure to prevent fraud’ a criminal offence](b8dff949-b18b-4172-9370-362ff7ea687f.md) · *ft*
 - [Tesla shares jump after Elon Musk signals ‘potential’ for 2mn car sales this year](391d5450-fbd6-4a12-951e-61a376113014.md) · *ft*
 - [FirstFT: Trump Facebook ban lifted](f543a1ce-73ad-4e57-8ae7-812e31250ded.md) · *technology*
-- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](0685788d-54b0-4f74-a195-4cd865cc4021.md) · *ft*
-- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](13b93b13-a9fd-4fe7-a960-047106ccc21d.md) · *ft*
-- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](14230a9b-e603-4c8c-ba92-11acb03f4232.md) · *ft*
-- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](1c4e9bcf-4009-47b5-b4e6-9296c6eb0db2.md) · *ft*
-- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](1d319f92-6072-4dd2-8f87-ab8e9702e2dc.md) · *ft*
-- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](20c92326-0d51-459d-a611-647733c7c5a2.md) · *ft*
-- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](3a0362da-1e4d-4b4f-b609-e01458d0e546.md) · *ft*
-- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](439756c0-984e-4642-9aed-bc9947b475b4.md) · *ft*
-- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](4d404a4d-e050-4a12-9a72-cfd9658ab65b.md) · *ft*
-- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](568c3c81-96d0-4dac-9f90-57d5a8f05cab.md) · *ft*
-- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](59952e39-1dbe-4ca0-9c43-9990f1aab7fb.md) · *ft*
-- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](5a58eb78-80d6-48fd-b1eb-78f08736c9ba.md) · *ft*
-- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](5df6dbe4-cff5-408c-8fc5-93fe897a4582.md) · *ft*
-- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](5e75375f-6375-4a23-9ae6-72df0a1bb16b.md) · *ft*
 - [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](617372da-11bb-4008-acae-23278b6dcb09.md) · *ft*
-- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](64807b9b-1600-4550-a09c-120901cd8093.md) · *ft*
-- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](6675765c-13cf-4363-9edb-b6081964314a.md) · *ft*
-- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](6c6b4060-2835-469e-b3c1-aa506a7aa198.md) · *ft*
-- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](71080835-00b1-40af-b15e-8dba6267b339.md) · *ft*
-- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](86128fdd-50fb-4a5d-949f-a089b188d580.md) · *ft*
-- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](8661b768-d8b9-4b5e-ae08-764cad7828cb.md) · *ft*
-- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](8affc5c7-5c79-4dea-a76c-b31e6d146819.md) · *ft*
-- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](8f65bc7f-e7cb-4c57-8aaf-f514b1c2e3ab.md) · *ft*
-- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](9468d98c-0f7c-43ef-912a-68984602e85d.md) · *ft*
-- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](abf44607-1c1e-443a-9e9a-74e76ed898b2.md) · *ft*
-- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](b52e0248-f3a3-465d-9982-78f8636754ed.md) · *ft*
-- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](baf30117-5d1e-48e1-80a1-cbea0b4a2d8c.md) · *ft*
-- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](bba1cb84-3506-47b8-8b43-008395f6749e.md) · *ft*
-- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](bbb8ec9e-0e4e-4fde-90f8-76f03593b116.md) · *ft*
-- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](bea5e9ed-5a3c-44d0-a49d-1666f323e33a.md) · *ft*
-- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](c0955540-3d49-41f9-80dc-0a697b33cdd3.md) · *ft*
-- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](c11587dd-d8fc-424e-8b52-534665daf4de.md) · *ft*
-- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](c552d2f3-5b30-4634-a196-8a0870bac590.md) · *ft*
-- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](cacefed4-48d9-4d4c-88f0-3b5ce6a01cbe.md) · *ft*
-- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](cc931e68-ee1d-4bf0-90ff-95cab6a33c28.md) · *ft*
-- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](d1f21132-7426-4217-94e0-a7556166697c.md) · *ft*
-- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](d43534a6-5676-40d5-a4ca-27ff06f8a1e8.md) · *ft*
-- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](dc2ac95d-fb6b-45a4-8485-12f35c11841d.md) · *ft*
-- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](dd0e0d27-df66-46fe-9305-8ad45f9877f5.md) · *ft*
-- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](dd446647-4c05-4f10-b3f9-fce6a1d540b0.md) · *ft*
-- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](e16a35b3-227f-46ec-9815-9fd0935c3e31.md) · *ft*
-- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](e68d659e-42e8-4402-875b-5b4fd36bd597.md) · *ft*
-- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](f8284773-56cb-476e-88cd-55dec99abfdf.md) · *ft*
-- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](f9e4c5a8-709f-4171-8a2f-b513d69862a7.md) · *ft*
-- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](fa9d4c0d-a720-48ce-8096-8b7850609dd4.md) · *ft*
 - [Meta to reinstate Donald Trump’s accounts on Facebook and Instagram](418244e7-9bef-422e-b083-f7f4529f4a93.md) · *technology*
 - [Bilimoria warns cutting foreign student numbers would be ‘utter madness’](dbd77216-e386-48a6-8343-ab58e23175be.md) · *ft*
 - [Correction: Nikki Yeoh](9c3acb35-20c3-4b95-8653-289eac4f6a14.md) · *ft*

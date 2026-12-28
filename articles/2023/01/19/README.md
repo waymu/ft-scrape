@@ -1,6 +1,6 @@
 # 2023-01-19
 
-151 articles · [January 2023](../README.md)
+114 articles · [January 2023](../README.md)
 
 - [FT Crossword: Number 17,309](f1036d11-1c8e-488b-8643-253d2fc3b447.md) · *ft*
 - [Letter: Why the term Big Tech usually makes me cringe](f40b98fa-b67d-4c3a-a7eb-6f9ba37c7b87.md) · *ft*
@@ -115,41 +115,4 @@
 - [FirstFT: A new era for Netflix](367c529e-b46c-4346-b332-c74bfcb2ab1d.md) · *martin-wolf* (gillian-tett)
 - [JPMorgan rules out more special pay awards for CEO Jamie Dimon](d790a405-5fbe-43ab-95ce-1fba8e261604.md) · *ft*
 - [Correction: EU par­lia­ment cor­rup­tion scan­dal](f9987ec6-aa62-4d22-89f5-093ebc4d4376.md) · *ft*
-- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](11d45ae3-672e-47fc-a9a7-a56be52b8a16.md) · *ft*
-- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](1879bc60-2a6f-4989-80aa-70872ff9780e.md) · *ft*
-- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](23d69adc-f6a1-4d16-8d8e-d4c31431fc55.md) · *ft*
-- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](25fd151f-78da-462f-bfca-9486308d327b.md) · *ft*
-- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](291c5292-d7c9-4ca9-b027-eba24060a1ae.md) · *ft*
-- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](2b3cab84-0675-4f49-b6b8-584daf8a4f24.md) · *ft*
-- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](30f4db63-4914-4c12-92a3-0044955ced02.md) · *ft*
-- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](32d98611-707e-400f-b92e-688fb63eedde.md) · *ft*
-- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](37cdc3e1-f72c-4cdb-9b80-ea9b378eb4f8.md) · *ft*
-- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](38d55e87-17ce-4720-b033-bf005156766a.md) · *ft*
-- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](39dfdfcb-6099-47ee-9289-7da0c67af13d.md) · *ft*
-- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](3a975aad-1921-4be0-b1b8-016b711dd4f6.md) · *ft*
-- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](3cc560c3-41bb-489b-ad40-6ca806dc334e.md) · *ft*
-- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](4e947a74-db99-4ea7-aa23-0cf61e84e9d6.md) · *ft*
-- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](5f955b0b-5699-4bd2-9dce-df24da983954.md) · *ft*
-- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](6fc4ca04-b6f4-41cf-be48-acf4a7d788dc.md) · *ft*
-- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](74906c97-aad8-4d52-9fb6-c2f111242e57.md) · *ft*
-- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](781112c1-7fab-4364-85c9-55bd4270554e.md) · *ft*
-- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](91ae7ddf-d913-4b89-ab71-45772128515b.md) · *ft*
-- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](97276754-aa6c-4c0d-b314-966716083216.md) · *ft*
-- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](9765fde9-e88d-47f9-8859-95dadd7953e5.md) · *ft*
-- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](99bf8ad6-1121-4e23-a2b2-47ee2d800b3a.md) · *ft*
-- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](9fa3f421-81a3-4e70-9380-6671771b6df4.md) · *ft*
-- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](a0163f0e-ac22-497b-9768-bde8497ab93a.md) · *ft*
 - [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](b1c94783-4faf-40c1-ac41-55890007b148.md) · *ft*
-- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](bf07a9fc-87be-4123-a06a-b6a8422919ab.md) · *ft*
-- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](c2995130-0a29-4945-bd78-b617c63b7324.md) · *ft*
-- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](c3a76b1f-4d85-487b-bcc9-7dae4b2368b4.md) · *ft*
-- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](c67f3692-8c30-44c7-a5f7-d25e6e2311a0.md) · *ft*
-- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](ca690958-dbc0-4f63-bafe-c20407c0e887.md) · *ft*
-- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](cefb7034-c830-4892-9662-1601abc7ce95.md) · *ft*
-- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](d815496b-565e-4fcd-8b03-da6d912c9f5e.md) · *ft*
-- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](d9a3f871-ac9d-4273-a475-7469cbf9cb15.md) · *ft*
-- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](dd42f505-6402-47a4-8cea-d935502c91fa.md) · *ft*
-- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](e048da68-b9c4-4ae2-8c7d-38f26fa5297d.md) · *ft*
-- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](ed7676c4-41e7-42b9-b849-70f120a7dc2b.md) · *ft*
-- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](f183caa0-bf94-4b0d-93ee-0e675eb441f1.md) · *ft*
-- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](f6e9023d-e5aa-45db-9dbe-654b00eb3f4c.md) · *ft*

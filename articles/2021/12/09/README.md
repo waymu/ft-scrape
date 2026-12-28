@@ -1,6 +1,6 @@
 # 2021-12-09
 
-165 articles · [December 2021](../README.md)
+124 articles · [December 2021](../README.md)
 
 - [FT Crossword: Number 16,964](904362e2-353d-4e7e-89d1-f039d1cf0e01.md) · *ft*
 - [Letter: Questions raised by row over ‘preferred pronouns’](4197999d-d3eb-4c44-8c65-9729efd947c5.md) · *ft*
@@ -124,46 +124,5 @@
 - [Airbus raises stakes in paint dispute with Qatar Airways](475dea86-cf33-47df-862b-ea6d67a2b355.md) · *ft*
 - [Instagram tries to change image with altered algorithms](7c86e56f-1835-4bac-ae27-f3a6d7a7d05d.md) · *technology*
 - [FirstFT: Starbucks workers back creation of a union](b3267082-04c0-4b39-98b8-ac8263848be9.md) · *ft*
-- [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](011bc803-5aea-43c6-97a9-8978bcc1e6b6.md) · *ft*
-- [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](02845cdd-b154-4110-9d09-f99db8e0b0b9.md) · *ft*
-- [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](04be4573-f6dc-47b0-8832-6a1fdb7333fb.md) · *ft*
-- [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](06a68720-9fcc-42ad-8374-2db229b25432.md) · *ft*
-- [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](0ade8282-1a6d-462b-81d5-572adaadffca.md) · *ft*
-- [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](12c9a231-f4b5-4f88-b8d7-09eacfa4843e.md) · *ft*
-- [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](20c8c3c7-81ab-44b8-afb9-4365718a9cb9.md) · *ft*
-- [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](28e958f1-e3a6-4e20-9028-bd1bf666efee.md) · *ft*
-- [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](344a7ff9-50ba-4c08-8a38-8274fed23813.md) · *ft*
-- [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](34c3ba2e-dec4-4548-8ab6-5b62aeb1681f.md) · *ft*
-- [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](353a16af-c9c5-4cbd-b85e-0cc582cb510c.md) · *ft*
-- [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](472f564e-1948-4ee0-b00c-66c6b8b36c4f.md) · *ft*
-- [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](494a3a93-fa92-4069-a624-e67621d704bd.md) · *ft*
-- [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](4b640c2d-6419-4ae1-9157-c94858b05ef5.md) · *ft*
-- [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](4e6a287f-3c26-460d-b789-4c01940c6f0f.md) · *ft*
-- [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](4fccfced-4ac0-4669-9724-3fc7b058c188.md) · *ft*
-- [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](533f0762-9d85-49d4-a490-43459598b2af.md) · *ft*
-- [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](61e2acde-181e-46aa-a15c-e658cf8464c7.md) · *ft*
-- [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](63e1a6cf-4d17-41e7-9d4e-62535eaeb867.md) · *ft*
-- [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](69767e92-de1a-480a-a90d-ec5f4fbecab0.md) · *ft*
-- [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](798a69a9-baee-404b-8e96-79da7f4eadd8.md) · *ft*
-- [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](79b61eab-7919-4270-9fa2-22da7c9074cf.md) · *ft*
-- [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](7bc856f7-1771-4e2e-b783-cbc3cfe66ce2.md) · *ft*
-- [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](80af1061-074b-4701-b99c-dfa2c36234ca.md) · *ft*
 - [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](87c0f31a-ed75-4306-adec-fbf9b323315d.md) · *ft*
-- [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](8863aede-d5aa-43e6-be4b-a05aefab98b7.md) · *ft*
-- [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](887fc319-2045-4bdc-9121-f41f5772f490.md) · *ft*
-- [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](8afdb023-fb10-4bfd-b3d7-4e365d6eaf0e.md) · *ft*
-- [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](8c790c56-c454-48e3-a9be-1d2f92a2133b.md) · *ft*
-- [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](8ca78791-45a6-4d48-aad1-9d91342a88ea.md) · *ft*
-- [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](91dca677-8c28-408e-a1ae-1896d5ea6f50.md) · *ft*
-- [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](9a1c5579-4ca0-40c1-b73f-a945b6688d63.md) · *ft*
-- [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](9c78be13-8c33-4977-a44a-d0b3178417b6.md) · *ft*
-- [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](a3a38b64-e9c6-4143-bb36-ed3820da0d36.md) · *ft*
-- [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](b76f18e3-71d2-4000-964c-69c49a8462aa.md) · *ft*
-- [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](b7ede4e0-608e-4666-b11e-d6542f795c27.md) · *ft*
-- [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](cb191006-3373-446a-b840-10a4d4513801.md) · *ft*
-- [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](ce62b15d-a4d6-445f-8ede-35bd76a87b60.md) · *ft*
-- [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](d4ade1c5-35eb-4075-96c8-78b8a56ffb9b.md) · *ft*
-- [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](ea1c5498-2d31-49ab-9b5d-a7379f17b3ed.md) · *ft*
-- [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](f8b28df5-38f3-4d18-8797-4812aca6f2ee.md) · *ft*
-- [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](f91e92e9-1ee1-4611-a93c-01b231ea432c.md) · *ft*
 - [In bid to tackle Omicron, government moves to Plan B](c0f837d9-30aa-41fb-b5bd-5d64737e2ea7.md) · *ft*

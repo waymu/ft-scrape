@@ -1,6 +1,6 @@
 # 2022-09-21
 
-166 articles · [September 2022](../README.md)
+127 articles · [September 2022](../README.md)
 
 - [Letter: Giving JFK the last word on weaponisation](8e1a1c4f-7cf0-4ff8-988a-241675f2b875.md) · *ft*
 - [Rover discovers organic matter on Mars](958ba42a-c840-4258-938f-ee4229360d1c.md) · *ft*
@@ -119,45 +119,6 @@
 - [Apple to use TSMC’s next 3-nm chip tech in iPhones and Macs next year](b443a119-f337-42d7-951d-2ce9d0dc5c6e.md) · *technology*
 - [Lebanon’s banks to close ‘indefinitely’ after heists by angry depositors](bdcfb31d-1fe9-4c94-88a6-0c5e5aeb68b7.md) · *ft*
 - [Live news updates from September 22: BoE raises rates 50bps, Nato slams ‘sham’ referendums](049eb5e1-a5ab-49b8-a54e-e63d51588c64.md) · *ft*
-- [Live news updates from September 22: BoE raises rates 50bps, Nato slams ‘sham’ referendums](0b7a1b7c-d7c4-4da2-914b-a77ea6e369e3.md) · *ft*
-- [Live news updates from September 22: BoE raises rates 50bps, Nato slams ‘sham’ referendums](1194563e-4cb6-47b0-abc0-89e88b3e1d64.md) · *ft*
-- [Live news updates from September 22: BoE raises rates 50bps, Nato slams ‘sham’ referendums](18292b79-2ba4-4003-aec5-92cb0753df33.md) · *ft*
-- [Live news updates from September 22: BoE raises rates 50bps, Nato slams ‘sham’ referendums](27d60884-fe1c-4db0-98d4-b16a34afa37a.md) · *ft*
-- [Live news updates from September 22: BoE raises rates 50bps, Nato slams ‘sham’ referendums](2c7c93a5-7c98-45c6-8d59-98f74fda697b.md) · *ft*
-- [Live news updates from September 22: BoE raises rates 50bps, Nato slams ‘sham’ referendums](33233dbc-2cf0-4220-8209-856341f57311.md) · *ft*
-- [Live news updates from September 22: BoE raises rates 50bps, Nato slams ‘sham’ referendums](332a2a4a-f169-4b92-aa71-6b62b19e2a4e.md) · *ft*
-- [Live news updates from September 22: BoE raises rates 50bps, Nato slams ‘sham’ referendums](3f007a45-1392-45ed-8229-ab7a32024039.md) · *ft*
-- [Live news updates from September 22: BoE raises rates 50bps, Nato slams ‘sham’ referendums](47dac09a-9e49-4014-b75e-8a3e17165e3b.md) · *ft*
-- [Live news updates from September 22: BoE raises rates 50bps, Nato slams ‘sham’ referendums](62e71e11-e893-40ee-98f6-43552c41967a.md) · *ft*
-- [Live news updates from September 22: BoE raises rates 50bps, Nato slams ‘sham’ referendums](6693804c-21fd-436a-a3ef-8c111b5db0df.md) · *ft*
-- [Live news updates from September 22: BoE raises rates 50bps, Nato slams ‘sham’ referendums](67434d13-6ca1-4d60-988c-898ed73bf4da.md) · *ft*
-- [Live news updates from September 22: BoE raises rates 50bps, Nato slams ‘sham’ referendums](6dfb91e9-f754-458e-9fde-f2f4ec0180c5.md) · *ft*
-- [Live news updates from September 22: BoE raises rates 50bps, Nato slams ‘sham’ referendums](77a76b2d-6ac4-4329-98c9-faf861c4aee1.md) · *ft*
-- [Live news updates from September 22: BoE raises rates 50bps, Nato slams ‘sham’ referendums](77a81492-47ef-44a5-9f8c-25c64c1412e0.md) · *ft*
-- [Live news updates from September 22: BoE raises rates 50bps, Nato slams ‘sham’ referendums](785e781a-04ff-4e4c-8fb1-2d15fe5ff49d.md) · *ft*
-- [Live news updates from September 22: BoE raises rates 50bps, Nato slams ‘sham’ referendums](7c8b0481-780c-4df1-93d1-5f2ec5da37ba.md) · *ft*
-- [Live news updates from September 22: BoE raises rates 50bps, Nato slams ‘sham’ referendums](8900dffd-891f-4879-b9f1-2d5287351124.md) · *ft*
-- [Live news updates from September 22: BoE raises rates 50bps, Nato slams ‘sham’ referendums](97328106-8998-4922-847d-4f7390117e91.md) · *ft*
-- [Live news updates from September 22: BoE raises rates 50bps, Nato slams ‘sham’ referendums](a040103f-3773-460c-9970-4cb888c95a1d.md) · *ft*
-- [Live news updates from September 22: BoE raises rates 50bps, Nato slams ‘sham’ referendums](a0c60422-2497-4825-904d-75b0d08213fe.md) · *ft*
-- [Live news updates from September 22: BoE raises rates 50bps, Nato slams ‘sham’ referendums](a91429ce-e63e-4291-887a-d65fc201e2f1.md) · *ft*
-- [Live news updates from September 22: BoE raises rates 50bps, Nato slams ‘sham’ referendums](b2f80df6-6b37-4853-8316-342867256fbc.md) · *ft*
-- [Live news updates from September 22: BoE raises rates 50bps, Nato slams ‘sham’ referendums](b3c90469-4def-4b5a-8698-691701236a7f.md) · *ft*
-- [Live news updates from September 22: BoE raises rates 50bps, Nato slams ‘sham’ referendums](b63430c8-7ce5-4de9-ac98-e44f9169fe88.md) · *ft*
-- [Live news updates from September 22: BoE raises rates 50bps, Nato slams ‘sham’ referendums](bb97397d-f112-4dc3-a024-0dc7f71afa25.md) · *ft*
-- [Live news updates from September 22: BoE raises rates 50bps, Nato slams ‘sham’ referendums](bd9258df-c47d-48a8-91d9-3aa4593629d1.md) · *ft*
-- [Live news updates from September 22: BoE raises rates 50bps, Nato slams ‘sham’ referendums](c2e78e26-8140-4060-ab78-7e786a726c05.md) · *ft*
-- [Live news updates from September 22: BoE raises rates 50bps, Nato slams ‘sham’ referendums](c66a9608-7758-41ee-a9bd-af2e2d2924ba.md) · *ft*
-- [Live news updates from September 22: BoE raises rates 50bps, Nato slams ‘sham’ referendums](d430fec4-6417-4e16-ab66-5ca0fc01d5e1.md) · *ft*
-- [Live news updates from September 22: BoE raises rates 50bps, Nato slams ‘sham’ referendums](d47b39f1-1efb-48b3-9591-ae12c2ee17a5.md) · *ft*
-- [Live news updates from September 22: BoE raises rates 50bps, Nato slams ‘sham’ referendums](d59339a2-b7e7-4c80-93e9-1bf028b064fa.md) · *ft*
-- [Live news updates from September 22: BoE raises rates 50bps, Nato slams ‘sham’ referendums](d7ef140b-831b-4d32-ae93-6f5187e49073.md) · *ft*
-- [Live news updates from September 22: BoE raises rates 50bps, Nato slams ‘sham’ referendums](dc30011d-f287-4a2b-93af-311dd3f76718.md) · *ft*
-- [Live news updates from September 22: BoE raises rates 50bps, Nato slams ‘sham’ referendums](dd7baa12-1bc6-4fa9-9f06-cd228c5320fc.md) · *ft*
-- [Live news updates from September 22: BoE raises rates 50bps, Nato slams ‘sham’ referendums](f664e0e9-0e79-4564-9737-737935f939b1.md) · *ft*
-- [Live news updates from September 22: BoE raises rates 50bps, Nato slams ‘sham’ referendums](f9342cae-3245-4fe6-9b7a-82feee693846.md) · *ft*
-- [Live news updates from September 22: BoE raises rates 50bps, Nato slams ‘sham’ referendums](fc32d360-8040-4dd9-9703-bf3f707494af.md) · *ft*
-- [Live news updates from September 22: BoE raises rates 50bps, Nato slams ‘sham’ referendums](fcafa9d6-a48c-4c2e-a169-0d3e846cee8b.md) · *ft*
 - [US ratifies historic global pact to phase out potent polluting gases](5e7e2dfb-1cd5-4289-9958-b3aab767db4b.md) · *ft*
 - [Letter: Employment contracts are key in the new workplace](332474e8-ecc5-4858-b914-16d2eb5a976f.md) · *ft*
 - [FT Crossword: Number 17,206](1e7aebfe-7ae4-495c-abd5-16910693198e.md) · *ft*

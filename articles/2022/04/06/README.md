@@ -1,6 +1,6 @@
 # 2022-04-06
 
-154 articles · [April 2022](../README.md)
+112 articles · [April 2022](../README.md)
 
 - [Letter: UK judges should not prop up Hong Kong legal system](6a4471cb-12e2-41dd-a07f-4c35323dcf62.md) · *ft*
 - [Letter: Farmers are hit by duties on Moroccan phosphate](2cfdd42f-2a8f-4656-a973-17d612a621b7.md) · *ft*
@@ -111,48 +111,6 @@
 - [Letter: Keeping faith with ESG principles is hard to do](c2942dea-e19d-45f1-b253-7d9aeceb3750.md) · *ft*
 - [Letter: Milosevic, Saddam and Isis all seem legitimate targets](f4871c5e-952c-44cd-91f6-cc29fbe12dea.md) · *ft*
 - [Think-tank urges aligning UK tax rates on different income sources](beecf203-a2a5-46fc-be98-abc7a68cf74d.md) · *ft*
-- [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](00167537-ff5d-4c75-a0a9-3497a558d358.md) · *ft*
-- [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](02da9faf-50b3-463c-ac7b-7e1aa02b838a.md) · *ft*
-- [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](12551210-8c1f-4944-b263-ab0269cb0251.md) · *ft*
-- [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](15707c39-16fe-4dc2-b2ff-6b8663151490.md) · *ft*
-- [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](186c3566-aae1-4100-85d6-f5520ed796a8.md) · *ft*
-- [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](1dacea22-ff90-4382-ae5c-5651973d7084.md) · *ft*
-- [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](1e77c64f-1889-46d5-bf79-8cfe29fb52f1.md) · *ft*
-- [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](2a777e2b-6821-41cc-983a-96c2c4429463.md) · *ft*
-- [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](34bd12e3-1eb4-4129-a524-889916fa4851.md) · *ft*
-- [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](3606dcc9-b816-458f-ad2b-df16a55d6678.md) · *ft*
-- [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](38c5ee68-3c16-4568-9090-edee4c9b36df.md) · *ft*
-- [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](4906c353-abfd-478d-a1f4-6ce4b9c697a1.md) · *ft*
-- [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](49d52952-0610-4c9c-af90-b0b8a6761506.md) · *ft*
-- [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](4aa95a89-1049-42d2-8b58-128a913a9a0f.md) · *ft*
-- [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](4e42d995-e912-4db7-82ab-05105fa1a609.md) · *ft*
-- [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](4ece8e53-74c5-4f05-b97d-48a9b48b60d8.md) · *ft*
-- [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](56bfa2da-7295-4077-8d51-e91935280f33.md) · *ft*
-- [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](57ab0fbf-1972-4037-a536-e349236c9ccd.md) · *ft*
-- [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](5d91d875-e89a-4868-9ca9-1f8f79bbb0fe.md) · *ft*
-- [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](5f707502-1aea-46e1-94a5-d277e20e1939.md) · *ft*
-- [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](6a3222d0-863f-46a3-ba74-b3e7a13efa90.md) · *ft*
-- [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](6b6a33e7-0f0f-4c5e-8c83-160f89ccfefd.md) · *ft*
-- [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](6cedc8a1-41e8-4f87-a010-9ad7503eb49a.md) · *ft*
-- [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](6cf38d7c-0c12-43e6-91e9-ae0b25dc27e4.md) · *ft*
-- [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](6dd36ad2-efff-482d-b2e3-fcea2d0cb66e.md) · *ft*
-- [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](928a9c68-77c0-48b5-9808-9e44ce59a0e5.md) · *ft*
-- [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](99e26323-2681-44f1-8914-49bf47dee1f3.md) · *ft*
-- [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](a90995d2-02a5-411c-a544-a3607fe44226.md) · *ft*
-- [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](b0e82ec5-55be-429a-8216-f7dfed7a3072.md) · *ft*
 - [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](b0ed6e82-d189-45dd-9d1a-19b8174bc5ef.md) · *ft*
-- [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](b5a8abc5-d19a-46ae-a80e-d71353e67d2e.md) · *ft*
-- [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](c97407b7-ff04-4672-ba63-ddfec152b41d.md) · *ft*
-- [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](d3d798d5-613f-47b5-a249-22e9b04ff125.md) · *ft*
-- [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](da3f8aeb-6e99-4e10-a3b8-7c03f663e62f.md) · *ft*
-- [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](dc60a8a8-35ca-4fd6-b528-d51776fa636a.md) · *ft*
-- [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](dcd38478-2f24-447c-93b1-4aa8e72cc3cd.md) · *ft*
-- [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](e3d7fa59-e8e1-4a4c-9496-4e07bbe9df51.md) · *ft*
-- [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](e6e60355-5727-4b6d-910b-430aeacb9079.md) · *ft*
-- [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](eb33cf40-3387-4264-ad77-dc41e29f1fcc.md) · *ft*
-- [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](f42061cb-b1e8-4988-91cc-2de0301b65ca.md) · *ft*
-- [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](fc290516-b36e-4230-b67c-d69897292462.md) · *ft*
-- [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](fc3fe0c6-aa32-4729-ac5a-71cf81ed9c61.md) · *ft*
-- [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](feccec29-058e-4c9f-a6e8-0398aac15934.md) · *ft*
 - [Correction: Waymo](3e605af2-9369-4d9c-a37e-f2188458b40b.md) · *ft*
 - [Correction: Hyperinflation](582f8c20-20a1-4bb9-86d8-20b1b963c4bf.md) · *ft*

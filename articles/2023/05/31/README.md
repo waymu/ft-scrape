@@ -1,6 +1,6 @@
 # 2023-05-31
 
-163 articles · [May 2023](../README.md)
+119 articles · [May 2023](../README.md)
 
 - [‘Succession’ reaches finale](ccbb50f4-3736-4408-a746-3a887befe59c.md) · *ft*
 - [Bitcoin: crypto backers hope scarcity can solve everything](22ec15e9-7e5e-420b-a109-3f480595d02b.md) · *markets* (lex)
@@ -110,51 +110,7 @@
 - [FirstFT: US House passes debt ceiling bill](1e40910b-7339-4d7f-8be5-aa951fa0ca18.md) · *gillian-tett*
 - [UK should boost alignment of rules with EU, says business commission](bb322035-5a28-45f4-8d29-ab969e4fd975.md) · *ft*
 - [Sunak to urge European leaders to tackle irregular migration](2ad751ad-bae5-4358-88b4-5b64029c241c.md) · *ft*
-- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](0773c7f8-7315-4cde-845f-ba8160f68c33.md) · *ft*
-- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](08a1ea96-d87e-47cd-95fe-88d7c5e1bb6b.md) · *ft*
-- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](13d89919-e51b-4818-b636-dcdc091039e1.md) · *ft*
-- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](1c2b8a30-8f9d-4026-825d-438f5cc83935.md) · *ft*
-- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](1d98dadc-61d9-4082-81fa-a082a7e8d069.md) · *ft*
-- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](28821aa8-317b-410e-83dc-f2d7d7e107ee.md) · *ft*
-- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](28eb03c6-fd33-45e6-a9d1-6787ad0d9199.md) · *ft*
-- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](2ef46da6-8e31-4e80-b1cb-ca470f306694.md) · *ft*
-- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](35047fb5-6171-4a8b-aca7-9e42548f8174.md) · *ft*
-- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](3dca9e9e-bddd-4098-b75c-8706565c00bd.md) · *ft*
-- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](440e644f-a841-41d0-a928-f47c6fe50dd7.md) · *ft*
-- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](4939b1a5-9c7c-40d5-a752-e75f1c36d13f.md) · *ft*
-- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](4f7a25be-ea51-4b54-b6a5-b566d9fce436.md) · *ft*
-- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](4fe2f6c2-842f-4e06-a9d4-966adee55c19.md) · *ft*
-- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](5cb2cb78-6aa4-4bc9-bec9-70e0b4d746e9.md) · *ft*
-- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](64acd479-7706-42d6-b485-5c8f0608c69b.md) · *ft*
-- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](73955e38-ddb5-4c09-a520-5063b699611e.md) · *ft*
-- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](7968a0ad-af20-44b6-b35a-2c5072ac47f6.md) · *ft*
-- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](7b938594-6267-4245-aae1-6adc92d4101c.md) · *ft*
-- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](7b9f56a2-813b-4da0-a96b-2532528f7216.md) · *ft*
-- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](82788d01-dbd5-4a3b-83c3-a463314d0c04.md) · *ft*
-- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](89abb3c3-8726-418f-a855-efc6a1ba4c34.md) · *ft*
-- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](8e50b702-8faf-457a-abb9-2b4acb703201.md) · *ft*
-- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](91ec81b6-9b17-421a-91b7-40e3eb204e47.md) · *ft*
 - [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](9560d5e5-91f6-420b-b032-81a83ceb8982.md) · *ft*
-- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](96e250da-4d4e-42e2-9166-b6f51ddccf55.md) · *ft*
-- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](9ad602df-cecb-4fb2-b67c-bb5ef0a93e65.md) · *ft*
-- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](9ec4c9e4-68f7-458a-a85f-5328e1866539.md) · *ft*
-- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](aa5f09e1-2c06-4018-98c4-9029c94a7267.md) · *ft*
-- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](b77354eb-f981-4f8f-acdf-40f7586b43c2.md) · *ft*
-- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](bea378a8-0358-42e1-a3f4-d3c0c1663050.md) · *ft*
-- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](c5b679f2-1d22-4b6b-aa97-22a17f05f86d.md) · *ft*
-- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](c6b62117-1c63-4df3-abc1-04f4764f274e.md) · *ft*
-- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](c8e0759a-a2a4-4d5c-892c-498b2b7bb68f.md) · *ft*
-- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](ca310709-13ca-4429-aab8-8f9ef0a556eb.md) · *ft*
-- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](d0c5d8a9-f84d-47e8-9e5b-7d58d6de93a0.md) · *ft*
-- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](d1c1638a-ed88-415a-9821-fea955f916b3.md) · *ft*
-- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](df02be23-0f68-454e-b34b-9cc907c6d778.md) · *ft*
-- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](e32330d4-a205-4bda-ba09-839c59b4b7f2.md) · *ft*
-- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](ecb2c5d2-ac88-447d-8766-579ec9179b3e.md) · *ft*
-- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](f0767048-fb1f-4f06-bd0f-7e6844053ea2.md) · *ft*
-- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](f333eeb5-a999-4b23-b47f-5693cdea28c8.md) · *ft*
-- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](f90413f4-daf7-47d7-b1cc-b0bd4558f229.md) · *ft*
-- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](fb0edbad-b529-48a4-a575-b3eddc72d5f7.md) · *ft*
-- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](fb4bb48f-7aa9-4831-b73a-31fcaf017936.md) · *ft*
 - [Indian start-up valuations are slashed by global investors](97b186e7-008c-4e2e-86a8-732985749845.md) · *technology*
 - [‘Ultimate decider’ on Jeffrey Epstein was JPMorgan’s ex-top lawyer, says Jamie Dimon](9cd93b9d-81f5-4f92-995d-988139420f7d.md) · *ft*
 - [FT Crossword: Number 17,431](922642d7-209c-4e50-8a2a-07d4a67c223f.md) · *ft*

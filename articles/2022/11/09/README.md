@@ -1,6 +1,6 @@
 # 2022-11-09
 
-172 articles · [November 2022](../README.md)
+134 articles · [November 2022](../README.md)
 
 - [FT Crossword: Number 17,247](bcb45f17-cedf-4115-a25a-40a9a5f9ff6d.md) · *ft*
 - [Letter: In Thatcher’s day Britain embraced US budget ideas](9393b784-5e75-4493-b38e-bb90152ebc8a.md) · *ft*
@@ -135,42 +135,4 @@
 - [BREAKING: crypto](1174836b-9a47-44fa-b454-7943c624b04c.md) · *alphaville* (markets)
 - [FirstFT: Round two for Joe Biden?](d41f6a4f-f594-44a4-9c3e-621dd8282623.md) · *ft*
 - [Amazon defies global tech slowdown in Vietnam](dc258b5b-c04d-4676-a87b-74974afcb601.md) · *ft*
-- [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](002bc464-a859-4959-a364-cf5f72f9be07.md) · *ft*
-- [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](068487ec-a43d-4ba8-b97f-987e6f3a99fb.md) · *ft*
-- [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](0b1e0149-51b4-462c-a03d-57f7701fcc9d.md) · *ft*
-- [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](0b5b3425-7fd9-4406-8f5b-2862f4110597.md) · *ft*
-- [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](0b616a2c-9b78-4ed0-93b7-051915a9a2f3.md) · *ft*
-- [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](181de733-2709-4bc6-9230-6c12f372cb0c.md) · *ft*
-- [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](1c451339-713d-471d-9341-72e6380388a6.md) · *ft*
-- [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](20433951-61e1-4b77-9247-f544faaf0ea9.md) · *ft*
-- [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](21b66b2c-c7d0-43a5-8c67-312c1a0e61e5.md) · *ft*
-- [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](2371c3f2-f4ac-4561-94d6-b5114ae228c7.md) · *ft*
-- [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](27c949db-b450-4ac4-8ee6-87041d001b9a.md) · *ft*
-- [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](27cb67da-fdbd-4764-8f29-a3af993a8186.md) · *ft*
-- [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](2f32582d-dff4-456f-bd93-8dec96bba595.md) · *ft*
-- [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](3a4a4d64-176a-4079-84b4-e7ff1797b536.md) · *ft*
-- [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](3f063152-5108-4a0e-8853-b0b8742ad5c1.md) · *ft*
-- [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](43a70438-3cba-40dd-b4a0-4dd2e53c2a72.md) · *ft*
-- [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](4cbcf0c9-fb51-48ba-8cee-39f767c1cb69.md) · *ft*
-- [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](553af1fe-f218-4592-af11-d315a630de6d.md) · *ft*
-- [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](5d6d11a0-0786-47db-b07d-5ea1cc6d31a6.md) · *ft*
-- [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](68a1413b-4b5b-4ae5-bd08-a2b4004f5d62.md) · *ft*
-- [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](68fca2ad-9db7-4189-acc8-a997ec3f2aa1.md) · *ft*
-- [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](69e6a9ba-ce15-4245-a12c-35aa1dfd9198.md) · *ft*
-- [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](7cb0f910-4340-47a4-a763-ea9fef7e5c06.md) · *ft*
-- [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](8562358a-eb2e-42e3-9d01-307d95c533bc.md) · *ft*
 - [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](86eb9d4b-02c7-418d-96d2-f805297ffd23.md) · *ft*
-- [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](8728a392-6f05-4c7a-b3b3-b29f608768f0.md) · *ft*
-- [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](891e5471-0dca-42ae-a3fa-235d1f4a83a3.md) · *ft*
-- [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](98f020e5-5c52-48d1-87f8-4e68fe6056a1.md) · *ft*
-- [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](9baf8dab-fff6-43c7-a5d7-0f9d6e548a13.md) · *ft*
-- [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](9e9b08b1-1e6b-40d4-83cc-e683d64684af.md) · *ft*
-- [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](ae6c9c04-06b6-459d-b179-4998be9249af.md) · *ft*
-- [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](b2fe2934-9e90-4adf-936a-6504a65f2973.md) · *ft*
-- [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](cc1cb889-0a5c-40f0-890c-e279681c82d1.md) · *ft*
-- [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](d040311a-dfdf-4d9d-897b-48c0f6a48db3.md) · *ft*
-- [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](d4afb13d-7499-4f60-a491-6fac00a51951.md) · *ft*
-- [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](d5841ecf-1683-4220-a7ce-82e92aebcada.md) · *ft*
-- [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](d9764d62-8248-446d-8b2e-acd511a83b91.md) · *ft*
-- [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](eec4767e-6c2b-4985-8950-10227766105f.md) · *ft*
-- [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](f7c7d47f-3211-4c1b-99c2-a449db3d4f35.md) · *ft*

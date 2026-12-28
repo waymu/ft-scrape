@@ -1,6 +1,6 @@
 # 2023-03-09
 
-174 articles · [March 2023](../README.md)
+137 articles · [March 2023](../README.md)
 
 - [Letter: A drawn-out conflict in Ukraine may suit the west](eb36030c-8f5b-4c75-936b-167b646f5f6b.md) · *martin-wolf*
 - [FT Crossword: Number 17,353](cc1eb543-4c97-4613-b976-f6b7301cbab2.md) · *ft*
@@ -138,41 +138,4 @@
 - [Sunak to seek Macron’s co-operation on curbing Channel crossings](f7397e02-6910-4c7e-9432-6da3fc8539ab.md) · *ft*
 - [California bear attack](62ceb2a7-8e48-4ec0-a084-f8dc3c35a5dc.md) · *alphaville*
 - [Netherlands puts servicing of chipmaking tools in China under review](2454c019-3b53-4679-b70f-ad1ac929bdd7.md) · *technology*
-- [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](070bbbe1-4e03-4169-aaab-f718b5ac57aa.md) · *ft*
-- [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](079a718d-0349-4281-923e-15e247d5f9b3.md) · *ft*
-- [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](080ff166-a59f-4c56-98f3-bcac07beb8a1.md) · *ft*
-- [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](11bc9090-5422-454a-a627-3f793043518e.md) · *ft*
-- [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](187f691a-8ebd-47ee-83c4-02e868c27183.md) · *ft*
-- [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](192d1a3b-aa23-4045-9fc0-a27eeb704759.md) · *ft*
-- [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](1f2a335e-2f51-417a-a052-57d26ece334b.md) · *ft*
-- [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](23daba17-ee44-42a0-8f0e-becd4cb76623.md) · *ft*
-- [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](2c106cbe-2be4-4704-9cad-0154832dbae9.md) · *ft*
-- [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](35ce3fb4-36e3-4203-8636-f0dbcda77587.md) · *ft*
-- [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](397844e0-f5e2-4d5d-b50f-1e4aa36ef899.md) · *ft*
-- [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](3f2bb1d5-f48e-4f75-b0b9-85444d12f19b.md) · *ft*
-- [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](49378f8d-76a8-426e-bba6-cb2c4b10510c.md) · *ft*
-- [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](4cec857f-cf45-46aa-a1f8-e0ca36c4b821.md) · *ft*
-- [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](58e112ae-5497-4e4b-ac75-c3ebebb58c7c.md) · *ft*
-- [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](5be72c0b-b316-4990-b067-70dbabd6431e.md) · *ft*
-- [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](5da44b95-5383-4838-a983-3d8c6c71f2de.md) · *ft*
-- [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](66e8eb90-b1a4-4c0e-bc5a-999af22173bf.md) · *ft*
-- [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](6971719d-2eb6-43ee-bfef-b222479b3d62.md) · *ft*
-- [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](7af0cbd7-a7d4-4e10-8ccd-d4a9c84d92ef.md) · *ft*
-- [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](88a81d16-3473-4438-9e55-b0385cb04ed1.md) · *ft*
-- [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](8b73d312-04db-4af1-8e59-d411d8af4dcf.md) · *ft*
-- [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](930d3f70-c411-4261-8c5e-927205360029.md) · *ft*
-- [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](9aaa6f22-304f-407f-bae5-6c7a9659595c.md) · *ft*
-- [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](b4331063-312c-456d-a35d-88d3a487aff6.md) · *ft*
-- [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](b47733b9-d286-4fb4-92f4-c067b4c7b034.md) · *ft*
-- [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](c6bd8536-bb20-4e8f-96f6-f3eb61b0d389.md) · *ft*
-- [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](ced07026-5d99-42c5-9a31-5b301b5ab744.md) · *ft*
-- [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](d0f60a72-3ec4-465b-9e32-bda5883ebcd7.md) · *ft*
 - [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](d730b863-9c45-41ac-b495-665140ec68ad.md) · *ft*
-- [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](e54f49fd-742a-4644-b399-e03bfbfc080f.md) · *ft*
-- [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](ebfb3b5a-f00f-4a4a-b611-9d6aa4ecd710.md) · *ft*
-- [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](ee2c33c1-9e72-4522-8e2d-78d6109196f4.md) · *ft*
-- [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](ef69bb85-ab4b-4323-a05d-eca0572a65b4.md) · *ft*
-- [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](f2803f24-10a8-41b8-8e9f-672d0f3338d0.md) · *ft*
-- [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](f4ac82cb-c987-4120-860a-d41feddc3bf7.md) · *ft*
-- [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](fd689690-5adf-45ab-bbdc-e3ac5ae67f54.md) · *ft*
-- [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](fedc8c1c-64c6-400b-8e3f-c56f98be332a.md) · *ft*

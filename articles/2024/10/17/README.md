@@ -1,6 +1,6 @@
 # 2024-10-17
 
-152 articles · [October 2024](../README.md)
+118 articles · [October 2024](../README.md)
 
 - [Gambling hub Macau rolls dice on new China-backed leader](56cb5ba8-68c7-4fa2-af71-ad6a0eaf37e2.md) · *ft*
 - [Meta fires staff for abusing $25 meal credits](7d1a2738-2518-4ddb-811b-8abf9a745590.md) · *technology*
@@ -109,41 +109,7 @@
 - [FirstFT: Hizbollah warns of ‘new and escalating’ phase of war](b29b3743-5ed6-464e-9ef3-8ef7ed509a08.md) · *ft*
 - [Correction: Hong Kong tourists](2673c038-8d6d-4179-afb4-7af49ba77b38.md) · *ft*
 - [Hamas chief’s death opens up choice for Benjamin Netanyahu over Gaza war](14a46d82-e6b6-4078-91e6-9af9468ca5bd.md) · *ft*
-- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](14754e81-1264-44cb-9b42-32e230efb2a2.md) · *ft*
-- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](19017cf2-d40a-46aa-a5f2-432a5dc6a50b.md) · *ft*
-- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](22778401-6038-4ab7-9b89-f13752f24506.md) · *ft*
-- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](24229125-a8b4-49f9-9d04-84ab13caee97.md) · *ft*
-- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](261e88e3-8544-45e4-8fcb-36f2ef282a16.md) · *ft*
-- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](28aa0e5a-1166-4f4a-bd00-f85a8ae8271b.md) · *ft*
-- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](32786532-5ba3-448b-b300-83c0e4afa420.md) · *ft*
-- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](354a955c-1cbd-4e4a-914e-4d74178321b0.md) · *ft*
-- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](36c7d0a4-71af-4aae-9769-595f1251400e.md) · *ft*
-- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](3a5c50c8-2ac0-4138-8a1f-fc4ddcdf6f94.md) · *ft*
-- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](3b9e61d7-8779-40e5-8a7a-1633cdf19933.md) · *ft*
-- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](5fdc5422-8aa2-4ac4-a484-caedf5a82644.md) · *ft*
-- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](60fcae40-67a4-4c5a-b79e-f420f84c7478.md) · *ft*
-- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](64cad4de-48b4-4e9b-86fd-5a4ba25b6ea1.md) · *ft*
 - [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](65cf7e16-63de-4c21-bfc7-4abadcda3ca6.md) · *ft*
-- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](67d99341-a8d4-4abc-bb1f-daa32c90abd3.md) · *ft*
-- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](6b730f0b-156d-4cc1-be52-e3383c257e99.md) · *ft*
-- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](6c0177c7-6fdf-4cdc-8ed5-b7ea05105172.md) · *ft*
-- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](6e1ddd85-a98e-4659-9b44-73b45c76eef3.md) · *ft*
-- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](7357c072-03c6-427b-ada7-b395bdbca1d6.md) · *ft*
-- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](7c944b06-bb2a-4825-8756-70a18d3db1a9.md) · *ft*
-- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](85c0700d-a6f6-483e-88ee-b8bc63e0da3e.md) · *ft*
-- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](87b0b49b-b0f5-40cf-8e96-d8c04f1692ed.md) · *ft*
-- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](884ee0e0-9599-4059-8b49-04a02f494969.md) · *ft*
-- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](93c318f7-5b82-4058-8088-646a8eed051c.md) · *ft*
-- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](a3570a99-45a5-4e1e-8a5e-b5b411594b6c.md) · *ft*
-- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](a7aad240-ff98-4977-831c-f23b116db516.md) · *ft*
-- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](ad403c6d-55ff-4ed4-a449-d6ac35a1a561.md) · *ft*
-- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](b4942914-bed4-499e-b131-d2e390686270.md) · *ft*
-- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](ba490f9e-cfb9-40ae-9beb-a6be284494a8.md) · *ft*
-- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](ccd283f3-025b-4527-b8b4-15c0b6109752.md) · *ft*
-- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](ce05db2d-da67-441d-9afd-46b49ea739e7.md) · *ft*
-- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](db321d42-cc1c-46b0-aadb-1e6bf4aac2c1.md) · *ft*
-- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](ee5cd255-8cd2-44bf-9263-49d1cc741a3e.md) · *ft*
-- [News updates from October 18: China’s GDP falters in Q3; S&P 500 notches longest weekly win streak of 2024](fd9bf6d1-416b-409d-9091-d0316b1d530b.md) · *ft*
 - [Harvard donations drop sharply in wake of criticism over Israel protests](659c067f-70a5-4307-9058-5dca65227cc7.md) · *markets*
 - [FT Crossword: Number 17,871](88ca4d0b-70ed-4491-8fcb-27e57c335b1d.md) · *ft*
 - [Card fraud scourge prompts fresh call for social media action](91b77586-12df-4592-b310-f6e9f3f6491e.md) · *markets* (technology)

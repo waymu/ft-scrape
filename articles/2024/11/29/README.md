@@ -1,6 +1,6 @@
 # 2024-11-29
 
-145 articles · [November 2024](../README.md)
+118 articles · [November 2024](../README.md)
 
 - [Letter: Musk’s bizarre role recalls time of UK clean-up tsar](9445b723-ac68-4200-b492-c71fda15541d.md) · *ft*
 - [Letter: India’s toxic smog problem has some clear solutions](fecabb76-8e6c-4751-b1ed-cc249a093449.md) · *ft*
@@ -8,33 +8,6 @@
 - [Letter: Even bulls may go cold on bitcoin in a nuclear winter](42f8a050-02e3-493e-b2ad-3b1915fadc1d.md) · *ft*
 - [FT Crossword: Number 17,907](6e29aec1-5e21-45d1-b95d-4922c7e18401.md) · *ft*
 - [News updates from November 29: UK MPs back bill to legalise assisted dying; Swiss prosecutor charges Lombard Odier with money laundering](05a53fa3-bc63-4238-81e3-8688f0464f23.md) · *ft*
-- [News updates from November 29: UK MPs back bill to legalise assisted dying; Swiss prosecutor charges Lombard Odier with money laundering](14252d27-9191-4ff6-83b7-c77cffcde71b.md) · *ft*
-- [News updates from November 29: UK MPs back bill to legalise assisted dying; Swiss prosecutor charges Lombard Odier with money laundering](1e52e675-e9da-42fc-846b-fb90d371fc5c.md) · *ft*
-- [News updates from November 29: UK MPs back bill to legalise assisted dying; Swiss prosecutor charges Lombard Odier with money laundering](2183abfd-0cea-47ef-8412-3be96451a2d1.md) · *ft*
-- [News updates from November 29: UK MPs back bill to legalise assisted dying; Swiss prosecutor charges Lombard Odier with money laundering](24618fd0-8d10-4d35-9c64-d77b2f69f492.md) · *ft*
-- [News updates from November 29: UK MPs back bill to legalise assisted dying; Swiss prosecutor charges Lombard Odier with money laundering](254498a6-4556-4dd1-a52a-762da809646b.md) · *ft*
-- [News updates from November 29: UK MPs back bill to legalise assisted dying; Swiss prosecutor charges Lombard Odier with money laundering](2b3ff4ed-7a98-4c41-ae41-1ce514c9c1df.md) · *ft*
-- [News updates from November 29: UK MPs back bill to legalise assisted dying; Swiss prosecutor charges Lombard Odier with money laundering](35dd1a33-b114-412f-9715-6930eb72fb5d.md) · *ft*
-- [News updates from November 29: UK MPs back bill to legalise assisted dying; Swiss prosecutor charges Lombard Odier with money laundering](39bf61d8-5c26-41ff-afac-61bfff183ac7.md) · *ft*
-- [News updates from November 29: UK MPs back bill to legalise assisted dying; Swiss prosecutor charges Lombard Odier with money laundering](4501d01c-c8af-4bb5-9b74-c19a5ffb5241.md) · *ft*
-- [News updates from November 29: UK MPs back bill to legalise assisted dying; Swiss prosecutor charges Lombard Odier with money laundering](4c7edc01-11ac-4568-a409-15f6f4cd9531.md) · *ft*
-- [News updates from November 29: UK MPs back bill to legalise assisted dying; Swiss prosecutor charges Lombard Odier with money laundering](4dd13088-5e70-42ad-85db-f93810599e74.md) · *ft*
-- [News updates from November 29: UK MPs back bill to legalise assisted dying; Swiss prosecutor charges Lombard Odier with money laundering](50b1a466-436f-4659-80b1-9005f463d373.md) · *ft*
-- [News updates from November 29: UK MPs back bill to legalise assisted dying; Swiss prosecutor charges Lombard Odier with money laundering](5bb97422-8f2c-41f3-b873-43b3d1c7d85c.md) · *ft*
-- [News updates from November 29: UK MPs back bill to legalise assisted dying; Swiss prosecutor charges Lombard Odier with money laundering](6b12875d-63e5-409a-ae61-2180b46ff43f.md) · *ft*
-- [News updates from November 29: UK MPs back bill to legalise assisted dying; Swiss prosecutor charges Lombard Odier with money laundering](73bbeac6-390e-44b9-881d-0004ddb5179e.md) · *ft*
-- [News updates from November 29: UK MPs back bill to legalise assisted dying; Swiss prosecutor charges Lombard Odier with money laundering](7eb2af7c-c435-4b05-9381-48219c57f87f.md) · *ft*
-- [News updates from November 29: UK MPs back bill to legalise assisted dying; Swiss prosecutor charges Lombard Odier with money laundering](887fbbbe-2185-4a2e-9095-896303f563d9.md) · *ft*
-- [News updates from November 29: UK MPs back bill to legalise assisted dying; Swiss prosecutor charges Lombard Odier with money laundering](9d8c158e-db03-4766-a8ad-e2560cb12a58.md) · *ft*
-- [News updates from November 29: UK MPs back bill to legalise assisted dying; Swiss prosecutor charges Lombard Odier with money laundering](9f87d3e3-37da-4bb5-9add-37d6ea7b050f.md) · *ft*
-- [News updates from November 29: UK MPs back bill to legalise assisted dying; Swiss prosecutor charges Lombard Odier with money laundering](ae70f677-3001-4da0-8a35-08c5e8b38b8b.md) · *ft*
-- [News updates from November 29: UK MPs back bill to legalise assisted dying; Swiss prosecutor charges Lombard Odier with money laundering](c2f96f13-1ba5-4f4a-9c6b-47d99262264d.md) · *ft*
-- [News updates from November 29: UK MPs back bill to legalise assisted dying; Swiss prosecutor charges Lombard Odier with money laundering](cd9e8823-c5bd-43fc-b9d9-645af59a9a8f.md) · *ft*
-- [News updates from November 29: UK MPs back bill to legalise assisted dying; Swiss prosecutor charges Lombard Odier with money laundering](d4184b7d-fb99-477f-8e17-a62345b88b43.md) · *ft*
-- [News updates from November 29: UK MPs back bill to legalise assisted dying; Swiss prosecutor charges Lombard Odier with money laundering](dc34b02c-9bf6-434f-b773-3c75fbe98505.md) · *ft*
-- [News updates from November 29: UK MPs back bill to legalise assisted dying; Swiss prosecutor charges Lombard Odier with money laundering](e191de34-98c0-4463-8d4a-af461f693d6c.md) · *ft*
-- [News updates from November 29: UK MPs back bill to legalise assisted dying; Swiss prosecutor charges Lombard Odier with money laundering](f1288dab-46bb-4aed-9238-be00add55a19.md) · *ft*
-- [News updates from November 29: UK MPs back bill to legalise assisted dying; Swiss prosecutor charges Lombard Odier with money laundering](f8452157-49c5-4eda-b358-756491fa42ba.md) · *ft*
 - [Letter: African start-up hurdles dwarf Europe’s complaints](b4cc7a32-7b3e-4fcb-b501-898be9b5cb11.md) · *ft*
 - [Letter: Rightwing attacks on BlackRock are a red flag](b351a9f2-da0d-4145-ba65-0dbc61b8151d.md) · *ft*
 - [MPs begin debating assisted dying ahead of landmark vote](b958ede4-cea9-4a46-b10d-804adcc8acd1.md) · *ft*

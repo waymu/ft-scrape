@@ -1,6 +1,6 @@
 # 2025-09-30
 
-146 articles · [September 2025](../README.md)
+115 articles · [September 2025](../README.md)
 
 - [China’s Alibaba is a late entrant to the AI pantheon](398db24e-78db-413e-bc3f-f635824c7221.md) · *lex*
 - [How Jared Kushner brokered the $55bn takeover of Electronic Arts](61cef75e-ceba-43ee-80e3-040756c6154f.md) · *technology*
@@ -44,38 +44,7 @@
 - [Vote for Tech Tonic in the Signal Awards!](b7fe30f0-c708-4145-a821-164b079091e7.md) · *technology*
 - [Vanguard cuts fees on European equity funds as competition mounts](96b6856c-2329-4dfd-850e-881e585228fa.md) · *equities*
 - [Labour’s unpopularity problem](6b18ad40-0e08-4b6f-a5cb-d73890d871f0.md) · *ft*
-- [Labour conference as it happened: Starmer delivers keynote speech to the party](02c15889-5734-4f24-ae8f-0594f9113265.md) · *ft*
-- [Labour conference as it happened: Starmer delivers keynote speech to the party](02ec0578-2ed8-4ae3-8b3b-ab4abcf10222.md) · *ft*
-- [Labour conference as it happened: Starmer delivers keynote speech to the party](040b35e4-6598-4313-b8ec-e9879645a7bc.md) · *ft*
-- [Labour conference as it happened: Starmer delivers keynote speech to the party](05df6521-4331-4230-82fa-3d0c6f01254c.md) · *ft*
-- [Labour conference as it happened: Starmer delivers keynote speech to the party](0a0fe201-e6e8-4444-a044-1f7fb2013e36.md) · *ft*
-- [Labour conference as it happened: Starmer delivers keynote speech to the party](0d957df5-6315-4cb3-a942-5459ef09823d.md) · *ft*
-- [Labour conference as it happened: Starmer delivers keynote speech to the party](1c2447b2-e27b-4bf7-a0e0-aa6317a7ca65.md) · *ft*
-- [Labour conference as it happened: Starmer delivers keynote speech to the party](1e8c51c9-ffc8-4f5d-a5ea-09a353fb3cd4.md) · *ft*
-- [Labour conference as it happened: Starmer delivers keynote speech to the party](25871694-aee6-4abc-970e-36098beece98.md) · *ft*
-- [Labour conference as it happened: Starmer delivers keynote speech to the party](2be00bed-d7ce-47c7-b7bc-f28c73ccd9d7.md) · *ft*
-- [Labour conference as it happened: Starmer delivers keynote speech to the party](2efc18ba-0f4b-4f58-b869-e4ed0167d72f.md) · *ft*
-- [Labour conference as it happened: Starmer delivers keynote speech to the party](39920fb7-b59f-4369-a45d-15fc5d2b0e88.md) · *ft*
-- [Labour conference as it happened: Starmer delivers keynote speech to the party](3c23b403-eae3-4db8-831a-b36bac348953.md) · *ft*
-- [Labour conference as it happened: Starmer delivers keynote speech to the party](3e31b019-3db3-4a4c-bfcd-7017223b2292.md) · *ft*
-- [Labour conference as it happened: Starmer delivers keynote speech to the party](3e756b9d-9b3f-42a3-baa5-3a9c276dfd86.md) · *ft*
-- [Labour conference as it happened: Starmer delivers keynote speech to the party](43453b56-4fd5-4e50-9c50-3e6f83f8b5ca.md) · *ft*
-- [Labour conference as it happened: Starmer delivers keynote speech to the party](64822666-b600-47ac-afe6-0974f3677582.md) · *ft*
-- [Labour conference as it happened: Starmer delivers keynote speech to the party](669db0d4-5602-4686-bbf2-685226d83f27.md) · *ft*
-- [Labour conference as it happened: Starmer delivers keynote speech to the party](69dd60dd-424c-42d7-a88b-d12c9536d5ab.md) · *ft*
-- [Labour conference as it happened: Starmer delivers keynote speech to the party](6b585fa2-aca8-411c-8008-d6e63cead827.md) · *ft*
-- [Labour conference as it happened: Starmer delivers keynote speech to the party](76d5fe84-c199-4898-9cb2-e31d8988707e.md) · *ft*
-- [Labour conference as it happened: Starmer delivers keynote speech to the party](7e619bd1-9574-417e-83db-214d8287b2c2.md) · *ft*
-- [Labour conference as it happened: Starmer delivers keynote speech to the party](8b2a908c-fc50-4d80-978f-7d5b80da128f.md) · *ft*
-- [Labour conference as it happened: Starmer delivers keynote speech to the party](9d57fe95-756f-4ace-be91-1189ec8472ff.md) · *ft*
-- [Labour conference as it happened: Starmer delivers keynote speech to the party](c98192c3-7d54-44f8-89ea-fae9159e8a1a.md) · *ft*
-- [Labour conference as it happened: Starmer delivers keynote speech to the party](d2920ead-eebf-45e7-a885-432053386f94.md) · *ft*
-- [Labour conference as it happened: Starmer delivers keynote speech to the party](d2a0e3fe-9749-462c-b3f1-e359b855ed77.md) · *ft*
 - [Labour conference as it happened: Starmer delivers keynote speech to the party](dcab07a1-c91a-4781-bec2-163b1d3ad228.md) · *ft*
-- [Labour conference as it happened: Starmer delivers keynote speech to the party](e6609a76-3e47-41b4-910f-8c708206b863.md) · *ft*
-- [Labour conference as it happened: Starmer delivers keynote speech to the party](effef2c0-6dee-4e9a-94cf-ff2075f7560d.md) · *ft*
-- [Labour conference as it happened: Starmer delivers keynote speech to the party](f21a36d6-14fb-4e0e-98b2-6327a1ce098c.md) · *ft*
-- [Labour conference as it happened: Starmer delivers keynote speech to the party](f2340cd7-4b7f-43db-86d5-e7ffe05f481c.md) · *ft*
 - [Fortress co-chief executive dies, aged 51](e1f96091-273d-469c-b862-8393eedf6a5c.md) · *ft*
 - [Israeli far right hits out at Benjamin Netanyahu over US-backed Gaza peace deal](3e753192-12f3-4552-b606-96ea723fa17c.md) · *ft*
 - [Brussels wants Europe’s savers to put more money into the stock market](860c1114-0812-4b82-8e3d-9a94fea2eb40.md) · *ft*

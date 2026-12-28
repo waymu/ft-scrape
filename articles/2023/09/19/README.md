@@ -1,6 +1,6 @@
 # 2023-09-19
 
-156 articles · [September 2023](../README.md)
+116 articles · [September 2023](../README.md)
 
 - [Japanese boy band abuse scandal rocks entertainment industry](3cebc399-1868-4bae-a320-068bab981735.md) · *ft*
 - [Bonus Interview: Robyn Grew, Man Group CEO](7520ed09-ebd6-46b2-8bc1-1ffda237b2f2.md) · *ft*
@@ -102,47 +102,7 @@
 - [Meloni government retreats on plan to cap some internal air fares](bc40331c-e8d8-49b3-96f6-6a4bd48570ef.md) · *ft*
 - [Le Pen’s RN party pays back €6mn Russian loan](572af411-abd9-49ab-8cf9-f9fba4d54380.md) · *ft*
 - [FirstFT: Republican candidates in race for Texas oil money](a4a6b6f9-4e4f-4224-a696-2149361e5653.md) · *martin-wolf*
-- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](05f52ee4-312d-49dd-94d1-e603788ff93b.md) · *ft*
-- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](17faba64-ed93-4476-a479-a008f8d98b4c.md) · *ft*
-- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](278732a7-13bd-4a85-a30b-270d26978db7.md) · *ft*
-- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](3fb02114-afd4-49e4-93a3-3bf6a14dd9fd.md) · *ft*
-- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](40f9a228-aa0f-45cd-af20-b7dad035dc84.md) · *ft*
-- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](4542b463-5daa-47f7-9203-2f819ab7c171.md) · *ft*
-- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](4fa40d2b-987c-491d-a093-9a711afec59d.md) · *ft*
-- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](55004031-3ccc-436f-897a-1be3709b615d.md) · *ft*
-- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](5a09fd4e-be1f-4c86-b9b5-232d809a107a.md) · *ft*
-- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](5a9a0663-08b5-40a5-a8b2-a0b8f7fc4ce1.md) · *ft*
-- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](70c0712a-5fac-4f75-bfab-a76184847f98.md) · *ft*
-- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](730df6d8-c498-43d9-9ad5-14d640122ceb.md) · *ft*
-- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](78b8e1fc-36f8-469e-9f21-02a9bec3eb32.md) · *ft*
-- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](793b204b-0eb3-4264-8386-3b29014dd585.md) · *ft*
-- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](7bcfcdfb-6e09-4022-af8b-20ba5f0b830c.md) · *ft*
-- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](7ffb7589-eeb1-4c9a-aca6-c74fb48eaa28.md) · *ft*
-- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](879b0b68-9b53-431c-8c6b-9f88b2a7ec30.md) · *ft*
-- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](8fbf4169-e011-42db-a905-e707acbb39aa.md) · *ft*
-- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](952f2bf1-ae2a-4834-9ddc-960778703db5.md) · *ft*
-- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](97137cb2-b5fb-4952-a4bc-ccde2bf98e9d.md) · *ft*
-- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](9c671869-f9e7-40f7-a726-3eed1c24d7d4.md) · *ft*
-- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](9d2b8610-f731-49d1-9b8c-9b5895a95b2d.md) · *ft*
-- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](a03c23f0-81a8-4567-9fcb-cc7816bc066b.md) · *ft*
-- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](a8a2513e-588d-4a43-9d03-e76544641d17.md) · *ft*
-- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](a8dc8f28-a7b7-4ad6-9830-3f7291add2b0.md) · *ft*
-- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](ac54ab11-af9a-4412-9602-7c6dc297dec6.md) · *ft*
-- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](b4e12e24-2b4d-4657-bc34-4dfc83063872.md) · *ft*
-- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](ba9e3628-ff84-4fc7-aec9-793b2d81d785.md) · *ft*
-- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](c087d591-1016-4ddd-9643-fd37134ae0f1.md) · *ft*
-- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](d49631e0-85c9-44bc-aab8-e5b4b8dd9c97.md) · *ft*
-- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](d4b0c9a1-3d75-4279-8d7b-3cd8418d3a4f.md) · *ft*
-- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](d626c257-731d-4c65-a271-800e7e68176a.md) · *ft*
-- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](db36f9a8-06a4-408c-a516-7767143b04ae.md) · *ft*
-- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](e07c656b-7210-4443-809c-ebceee4cd3b0.md) · *ft*
-- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](e81b5ce7-7fcf-4cce-a4ae-1e27c8188574.md) · *ft*
 - [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](ebf01666-07b0-41a4-b816-060f76d8a954.md) · *ft*
-- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](ecb482cb-46d1-4e78-a36d-a4ab568c14e4.md) · *ft*
-- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](f1a97e5d-cc47-4275-89b3-4919f360f2d1.md) · *ft*
-- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](f47b9265-f64c-4f2c-9fd3-b0066ef35361.md) · *ft*
-- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](f4eeeb5f-263b-4d28-8524-f95c29ce4341.md) · *ft*
-- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](f575bbd5-ca7d-41ff-9f73-4fcb34db87a9.md) · *ft*
 - [Clearer communication is a workplace superpower](752d9aea-33ca-4f56-9f5c-d933d7ad955d.md) · *ft*
 - [Clearer communication is a workplace superpower](a05d3480-5b10-4c95-ab6b-5bf569c80d3d.md) · *ft*
 - [Letter: Forcing states to take sides only leads to frustration](cefd6688-9038-4a68-84cf-8ef42da02805.md) · *ft*

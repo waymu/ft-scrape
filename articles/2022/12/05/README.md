@@ -1,6 +1,6 @@
 # 2022-12-05
 
-144 articles · [December 2022](../README.md)
+108 articles · [December 2022](../README.md)
 
 - [Letter: For years workplaces have been constantly evolving](8970c6d8-1376-4bc9-ad2a-7183e109e8bc.md) · *ft*
 - [FT Crossword: Number 17,269](c7ffb9fc-2dc5-4450-b572-e9c0f09d4f97.md) · *ft*
@@ -108,41 +108,5 @@
 - [What about Blackstone’s $50bn credit fund?](36e2e8c9-a0a3-4f3a-bac1-1d333b144be9.md) · *alphaville*
 - [FirstFT: Facebook’s news threat](a67c971b-d50a-4db3-b639-29038dde78e0.md) · *ft*
 - [Account of the global chip battle wins FT book prize](fa250523-bb2f-4265-a9d4-a43d48a469d7.md) · *technology*
-- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](0f37ebf5-f4cc-4d07-bb41-e98843c22eae.md) · *ft*
-- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](0fc2dc01-e2d0-4fda-96fd-527e69dacc6d.md) · *ft*
-- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](14f7b719-9911-42ba-b0b7-454f62792395.md) · *ft*
-- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](1cc11204-92c8-4ce9-b7c6-4a58e728a35f.md) · *ft*
-- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](24200a46-391a-4a97-adee-dd044ba9449c.md) · *ft*
-- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](353843b1-07e1-433f-be6b-eb93b900fb80.md) · *ft*
-- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](37841fc6-fcc2-4585-b67d-a113e0feeba9.md) · *ft*
-- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](392c45e8-2a93-4361-abc2-5b49e7795066.md) · *ft*
-- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](3c53cd55-7356-4821-a6eb-7f7cdf7f56f5.md) · *ft*
-- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](3f73b380-b2ca-4ceb-99f3-bd6202351b38.md) · *ft*
-- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](416ff058-d11b-4e97-9df0-43e1f89d74e9.md) · *ft*
-- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](4a8dd45a-a468-46be-a1a1-71217957f778.md) · *ft*
-- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](507863dd-7991-44ef-a75e-3c2543ec4ad0.md) · *ft*
-- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](612c952d-1657-41b8-9310-6529260cb8b8.md) · *ft*
-- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](62e74800-4c76-4612-89e6-e17066a39522.md) · *ft*
-- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](75721f89-0551-4241-9951-90d1b004d68e.md) · *ft*
-- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](7bc035da-79ac-44b9-8f8e-243acc61e90f.md) · *ft*
-- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](86d26fdf-0209-42aa-a669-1d39809612a0.md) · *ft*
-- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](8ce02469-213d-476f-a591-b6b1505c3fa9.md) · *ft*
-- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](a0298fdf-37b3-4609-aba0-09f0d48ce799.md) · *ft*
-- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](a4a6e611-d07f-475e-b5e3-5abc5342c89c.md) · *ft*
-- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](a565297a-f054-4fb7-82ce-a7891416ac74.md) · *ft*
-- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](a9d7b5d3-a90e-4295-8ac0-c5764ccf4aac.md) · *ft*
-- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](b41d2368-ce9b-4b2a-9712-ae68ca4e20de.md) · *ft*
-- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](b7c48c86-aa28-4885-b817-4beced063324.md) · *ft*
-- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](b8db018c-c857-4760-a1cb-13ac1a1e5a81.md) · *ft*
-- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](cc6f1c69-f152-4017-b921-18ea74236b41.md) · *ft*
-- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](ccd50711-77fa-4447-b2a9-9f44bbd03581.md) · *ft*
-- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](d6291567-9c19-452c-a565-e3e00dc3a105.md) · *ft*
-- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](d7e22dd8-6e54-4ce7-a8a6-02b4b585e603.md) · *ft*
-- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](d8fdb5e4-ace3-4bdb-8cd5-6051ba13c802.md) · *ft*
-- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](dbb864a4-f993-46b1-8c44-ad5befaced7e.md) · *ft*
-- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](ddb6118c-7b85-40eb-ab80-f6f404381d46.md) · *ft*
 - [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](e9c47d2a-c6de-43cf-abd5-9b064580bbaf.md) · *ft*
-- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](f42c27ae-6263-43aa-916a-196087b9e8ec.md) · *ft*
-- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](f752174d-011c-4a92-912f-55ba6cbd6c42.md) · *ft*
-- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](feb24288-f934-4cf5-a498-075f1ef16e09.md) · *ft*
 - [IB TOK class: Growing list of books targeted in America’s school culture wars](c82543f8-d149-40b0-9ff8-70d8afdfc7c0.md) · *ft*

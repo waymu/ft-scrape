@@ -1,6 +1,6 @@
 # 2022-10-04
 
-143 articles · [October 2022](../README.md)
+100 articles · [October 2022](../README.md)
 
 - [Bolsonaro and Lula face run-off in Brazilian election](5f692e2f-1146-43f9-b313-329d9344d248.md) · *ft*
 - [India will overtake US as Unilever’s ‘largest business’, says Hindustan chief](91f84f4d-62ff-40c7-a2a3-a397dab2c323.md) · *ft*
@@ -94,50 +94,7 @@
 - [How to deal with toxic colleagues](9021defb-8f1d-4b55-b023-9e4dbfdb3180.md) · *ft*
 - [How to deal with toxic colleagues](24320d2e-d145-4311-96a3-a9ae882b1044.md) · *ft*
 - [Correction: Improbable](b4099faf-62c2-467b-9dce-1b1087f7bde0.md) · *ft*
-- [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](07203718-b63d-453f-b59b-3e90ea7dd90e.md) · *ft*
-- [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](07be08cf-4e39-484b-a4a2-7a4f0797ac76.md) · *ft*
-- [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](0ae6b0f7-df8d-4fc0-be51-3e50b0527187.md) · *ft*
-- [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](0d19199c-ca1e-456d-a780-4e58cf5275fb.md) · *ft*
-- [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](10af0e68-bd5c-4701-9d5b-db5a69324199.md) · *ft*
-- [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](14ff7a1b-2dcb-410f-a728-f99a56b64796.md) · *ft*
-- [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](1f0e3d15-8e87-4af5-a188-b9e8eb343687.md) · *ft*
-- [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](21506b4b-1f6e-443f-a741-f9da6d2dd2d7.md) · *ft*
-- [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](240e5013-ca61-45d1-9568-ede10d6813c0.md) · *ft*
-- [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](28963622-8eb4-4153-93bb-7551830bde8d.md) · *ft*
-- [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](2ff440f5-cccf-4f71-b9b4-c4a8657441ff.md) · *ft*
-- [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](391a0479-4222-406f-a004-d2f081d9661d.md) · *ft*
-- [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](39bd0fa2-14d4-4b11-8cc3-bea4cef762d3.md) · *ft*
-- [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](44bd53ff-e6df-4e02-88e9-6a29822d5c52.md) · *ft*
-- [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](50488b4f-47dd-4526-af8e-cc5cf81d53d7.md) · *ft*
-- [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](53659673-a925-4f32-b2f0-c61c7fc80ff9.md) · *ft*
-- [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](562df67a-4e23-49a1-a007-6f585c23caa5.md) · *ft*
-- [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](624774e3-abf2-4ed9-8668-c43e24b25c09.md) · *ft*
-- [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](62615a2a-7b36-46f6-b450-10d419c4b939.md) · *ft*
-- [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](6acef5ac-73a4-4ba7-a11f-88622d702bde.md) · *ft*
-- [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](6fb500aa-3720-4f0f-af44-87f3601b1e03.md) · *ft*
-- [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](735e8666-6d50-41b8-85e9-2d22c4b79b80.md) · *ft*
-- [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](8480250d-01e8-4821-b7f6-a3ef5f672e22.md) · *ft*
-- [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](9e7391ea-0ab7-4f8d-9cf0-0ba3bec381de.md) · *ft*
-- [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](a420f942-25fe-41a2-8838-d5355a413f8d.md) · *ft*
-- [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](a5f1dcef-11d8-4dc0-8dd8-235bfb03b4ae.md) · *ft*
-- [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](aa3af9d0-7170-4ffc-8ff9-7c3fffc3e00d.md) · *ft*
-- [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](ab1afbdc-6910-4f9e-a15d-9b10ea3fd073.md) · *ft*
-- [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](ab40d5b1-9c24-4057-8629-2ef939ade59c.md) · *ft*
-- [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](ba887cc0-b3a3-4647-bb79-74a6666bbc92.md) · *ft*
-- [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](bbe6df9a-b6ed-48a9-b84a-704bd69f7a5b.md) · *ft*
-- [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](c6322322-3358-4de0-a829-663878c50ef7.md) · *ft*
-- [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](cb7d00bd-9aed-4af1-a6c7-46fa36717762.md) · *ft*
-- [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](d2b1c1ce-5ed3-4956-8add-0079836abbee.md) · *ft*
-- [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](d5446911-0c6e-4830-ae22-2bd7ac26c120.md) · *ft*
-- [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](d8cca0b3-af03-42c0-b450-3f841651c280.md) · *ft*
-- [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](e1d1949e-4545-403d-a841-920b3768abd1.md) · *ft*
-- [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](e4ad1ad3-9069-4070-9ce2-722b365c971b.md) · *ft*
-- [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](eca430d0-90ee-4461-acc6-3eca1c49d3ec.md) · *ft*
 - [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](ed4fcced-b288-47f4-9532-f23db9e617b2.md) · *ft*
-- [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](f5277f21-6464-4f94-aa9e-79dbecbf0cf3.md) · *ft*
-- [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](fa3b7d6a-14bc-488e-82be-5ea9ad3ce423.md) · *ft*
-- [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](fbc32118-b2ac-481b-8cc6-e48d82325cfb.md) · *ft*
-- [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](fcbb38ee-c17c-49e4-bd25-d77bcbf15307.md) · *ft*
 - [Correction: post-Brexit trade deal](4cf54ca8-cc62-4ab4-ab24-dcb610d0e645.md) · *ft*
 - [Letter: Renewables are just one piece of a complex puzzle](1ac5fa4a-6edf-46ae-83b7-7b0c598fc1fb.md) · *ft*
 - [Letter: Why Putin had reason to sabotage the gas pipelines](e9ef517d-daff-4b28-984a-714f171e26fc.md) · *ft*

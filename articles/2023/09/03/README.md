@@ -1,6 +1,6 @@
 # 2023-09-03
 
-69 articles · [September 2023](../README.md)
+45 articles · [September 2023](../README.md)
 
 - [Australia revamps hydrogen push to reshape economy](02c31621-c524-46c5-809e-ed43ef4e223e.md) · *ft*
 - [Sony takes on Disney and Mukesh Ambani in India with Zee merger](483e40ac-b9b8-4e7a-a31d-7e64737e1297.md) · *technology*
@@ -45,29 +45,5 @@
 - [Chinese lenders extend billions of dollars to Russian banks after western sanctions](96349a26-d868-4bd1-948f-b17f87cc5c72.md) · *ft*
 - [Volodymyr Zelenskyy to replace Ukraine’s defence minister in wartime shake-up](95208e6f-eb9a-47c9-b3fb-e6dd214fa664.md) · *ft*
 - [FirstFT: Volodymyr Zelenskyy dismisses his defence minister](c18a7c66-8827-4734-b418-215aaf869ea8.md) · *ft*
-- [News updates from September 4: Black Sea grain deal in balance after Putin-Erdoğan talks; Starmer’s front bench reshuffle elevates MPs on Labour’s right](0e00fd50-83f6-4902-a5d9-485f6f8164bd.md) · *ft*
-- [News updates from September 4: Black Sea grain deal in balance after Putin-Erdoğan talks; Starmer’s front bench reshuffle elevates MPs on Labour’s right](153256d3-6aab-4714-804c-c1fa6dda5387.md) · *ft*
-- [News updates from September 4: Black Sea grain deal in balance after Putin-Erdoğan talks; Starmer’s front bench reshuffle elevates MPs on Labour’s right](16400a7e-df7a-4039-9480-4b69b4757207.md) · *ft*
-- [News updates from September 4: Black Sea grain deal in balance after Putin-Erdoğan talks; Starmer’s front bench reshuffle elevates MPs on Labour’s right](166aa8e4-f727-42c8-b86e-70ebb64d3570.md) · *ft*
-- [News updates from September 4: Black Sea grain deal in balance after Putin-Erdoğan talks; Starmer’s front bench reshuffle elevates MPs on Labour’s right](208c86a5-87b9-467d-a4ce-34cb27be127d.md) · *ft*
-- [News updates from September 4: Black Sea grain deal in balance after Putin-Erdoğan talks; Starmer’s front bench reshuffle elevates MPs on Labour’s right](22e05772-df5f-405d-bc25-fb00a2b68143.md) · *ft*
-- [News updates from September 4: Black Sea grain deal in balance after Putin-Erdoğan talks; Starmer’s front bench reshuffle elevates MPs on Labour’s right](44f9f809-3476-4d0c-a9bf-1d8728d62ed8.md) · *ft*
-- [News updates from September 4: Black Sea grain deal in balance after Putin-Erdoğan talks; Starmer’s front bench reshuffle elevates MPs on Labour’s right](4800f310-2e53-4c35-a375-7156f810e204.md) · *ft*
 - [News updates from September 4: Black Sea grain deal in balance after Putin-Erdoğan talks; Starmer’s front bench reshuffle elevates MPs on Labour’s right](5068e091-5450-4c32-8ed4-8c68154e883d.md) · *ft*
-- [News updates from September 4: Black Sea grain deal in balance after Putin-Erdoğan talks; Starmer’s front bench reshuffle elevates MPs on Labour’s right](86cd8c7d-ef06-4d50-b35d-fe4da5f434b2.md) · *ft*
-- [News updates from September 4: Black Sea grain deal in balance after Putin-Erdoğan talks; Starmer’s front bench reshuffle elevates MPs on Labour’s right](88aebbcf-c9a4-40c8-8688-fa5f5a705356.md) · *ft*
-- [News updates from September 4: Black Sea grain deal in balance after Putin-Erdoğan talks; Starmer’s front bench reshuffle elevates MPs on Labour’s right](8f0390cf-1643-4b7d-b41c-3a427c010ea0.md) · *ft*
-- [News updates from September 4: Black Sea grain deal in balance after Putin-Erdoğan talks; Starmer’s front bench reshuffle elevates MPs on Labour’s right](90910660-588e-40d4-a921-6502832e63d9.md) · *ft*
-- [News updates from September 4: Black Sea grain deal in balance after Putin-Erdoğan talks; Starmer’s front bench reshuffle elevates MPs on Labour’s right](90b71ebb-493d-4984-aafc-5646e7cb60f1.md) · *ft*
-- [News updates from September 4: Black Sea grain deal in balance after Putin-Erdoğan talks; Starmer’s front bench reshuffle elevates MPs on Labour’s right](994200f4-7e4e-41de-be55-9431c3ce9154.md) · *ft*
-- [News updates from September 4: Black Sea grain deal in balance after Putin-Erdoğan talks; Starmer’s front bench reshuffle elevates MPs on Labour’s right](b027843f-570f-44ce-9e29-44a36806d5a9.md) · *ft*
-- [News updates from September 4: Black Sea grain deal in balance after Putin-Erdoğan talks; Starmer’s front bench reshuffle elevates MPs on Labour’s right](b06563f5-91f7-4f48-834e-882b765aff22.md) · *ft*
-- [News updates from September 4: Black Sea grain deal in balance after Putin-Erdoğan talks; Starmer’s front bench reshuffle elevates MPs on Labour’s right](b71b6c73-5a9b-4466-9531-397433f00a96.md) · *ft*
-- [News updates from September 4: Black Sea grain deal in balance after Putin-Erdoğan talks; Starmer’s front bench reshuffle elevates MPs on Labour’s right](b846d531-75a2-41ed-857e-c57a98dca7ef.md) · *ft*
-- [News updates from September 4: Black Sea grain deal in balance after Putin-Erdoğan talks; Starmer’s front bench reshuffle elevates MPs on Labour’s right](bbef6354-63d1-4a72-8d70-c61ecfaeef9c.md) · *ft*
-- [News updates from September 4: Black Sea grain deal in balance after Putin-Erdoğan talks; Starmer’s front bench reshuffle elevates MPs on Labour’s right](bbf7d54a-4d31-4ca0-8cef-63d39c3d1905.md) · *ft*
-- [News updates from September 4: Black Sea grain deal in balance after Putin-Erdoğan talks; Starmer’s front bench reshuffle elevates MPs on Labour’s right](c5c69f6e-b0de-4b88-827a-aacaf30d3404.md) · *ft*
-- [News updates from September 4: Black Sea grain deal in balance after Putin-Erdoğan talks; Starmer’s front bench reshuffle elevates MPs on Labour’s right](c910a854-774c-439e-8061-3da9705098ad.md) · *ft*
-- [News updates from September 4: Black Sea grain deal in balance after Putin-Erdoğan talks; Starmer’s front bench reshuffle elevates MPs on Labour’s right](d64fd6bc-2603-4c0b-8f74-2e3eb49f3006.md) · *ft*
-- [News updates from September 4: Black Sea grain deal in balance after Putin-Erdoğan talks; Starmer’s front bench reshuffle elevates MPs on Labour’s right](e67de9d4-0a22-448d-9945-216ae141b660.md) · *ft*
 - [FT Crossword: Number 17,513](8a844a18-9544-4b0b-be05-6bf52864831d.md) · *ft*

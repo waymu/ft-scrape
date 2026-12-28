@@ -1,6 +1,6 @@
 # 2025-01-16
 
-152 articles · [January 2025](../README.md)
+125 articles · [January 2025](../README.md)
 
 - [Letter: ‘Otiose’ letter that perfectly makes the professor’s point](d2633352-181c-46eb-bed4-af7fe51746bb.md) · *ft*
 - [FT Crossword: Number 17,950](be60825e-31a4-4383-8724-3c16087c1566.md) · *ft*
@@ -94,34 +94,7 @@
 - [Bulgarian pro-Russia party joins coalition government](82358d2c-b984-4eb8-b23c-bd346d71c064.md) · *ft*
 - [Ransomware costs at NHS provider Synnovis far outstrip profits](d2be7c65-bf44-4a7d-9791-6deafe66659f.md) · *technology*
 - [The Weather Station: Humanhood album review — subtle music charts the stages of a breakdown](82fd36a0-50e2-4447-83cc-ab46149d4448.md) · *ft*
-- [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](0c705827-1062-43ac-92a0-990232375f9c.md) · *ft*
-- [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](0e999053-6755-4711-94e8-6537a9e95f8a.md) · *ft*
-- [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](101aa9b0-7792-4f60-a2f2-37fa9daa9384.md) · *ft*
-- [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](1326b967-4227-4de3-b7a5-640c2462f544.md) · *ft*
-- [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](148bb42f-fc27-480b-ba9f-a9c53f22129c.md) · *ft*
-- [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](20e2351a-a7ef-47ad-89fd-b7652f2bfb58.md) · *ft*
 - [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](25c94540-114e-4c1b-8d92-4c0cc4e6ef6d.md) · *ft*
-- [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](2ea49a71-aea2-456f-93f8-b0d5f18dbb7d.md) · *ft*
-- [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](3edacea8-fde4-498f-bf96-725f6d2ee5cc.md) · *ft*
-- [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](41ca86cf-23f4-4c8f-81ef-697e16ff6b3d.md) · *ft*
-- [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](4ad54f60-bdd0-40f9-9583-0ab27a33ac1a.md) · *ft*
-- [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](529479c2-da0b-46c5-996d-f1785d57aa2d.md) · *ft*
-- [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](5e1ce731-22eb-4f69-ada7-237d1451f974.md) · *ft*
-- [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](669d6443-45c9-420c-9b6f-e6bd7872f0bd.md) · *ft*
-- [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](7921dafc-1a47-4f5f-95e5-b7224e662588.md) · *ft*
-- [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](7de9f241-6cf1-40f1-aa55-0be1e4a745eb.md) · *ft*
-- [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](82693214-02f0-4918-9a86-0f6e1140ace7.md) · *ft*
-- [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](a03f8f5e-fba9-4ac5-91d9-9dfc6e8b3020.md) · *ft*
-- [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](a24724e3-100c-4756-9aad-0761a4bd2b5b.md) · *ft*
-- [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](a489ff71-ef35-4fb4-8f82-d886e574f90e.md) · *ft*
-- [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](ab4e0030-78b4-455f-b431-26af6dc5e9b2.md) · *ft*
-- [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](ca3ef8e8-3737-446d-b4a4-8fc561bae835.md) · *ft*
-- [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](d0526882-7792-4f14-a68e-cdda5ea01806.md) · *ft*
-- [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](d22ff208-4afa-4d2b-9200-1e73ee1526cb.md) · *ft*
-- [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](d5321d3e-a527-4554-ba2b-8b76ccb07b9f.md) · *ft*
-- [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](e0695c64-c3ef-4f57-8979-421712e24d86.md) · *ft*
-- [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](ecfe051f-4e26-4c33-9c43-627552430249.md) · *ft*
-- [Treasury secretary hearing as it happened: Bessent warns of ‘economic calamity’ if Congress fails to extend tax cuts; US should increase sanctions on Russian oil companies](ff687e84-4d0a-4b10-afb8-cde84334e6ed.md) · *ft*
 - [Five stars for the Royal Opera’s Jenůfa — a pressure cooker of emotion](ecb5f2e3-7eb5-4c04-8eed-919f61d6fd69.md) · *ft*
 - [UK to launch local grooming gang inquiries](dfef8a9b-0575-42df-9af3-ca78e521ce96.md) · *ft*
 - [How Donald Trump swung the Gaza ceasefire deal](4c401fea-c2f3-4c41-b959-9e0d9aaf93dd.md) · *ft*

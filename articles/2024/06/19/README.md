@@ -1,6 +1,6 @@
 # 2024-06-19
 
-134 articles · [June 2024](../README.md)
+109 articles · [June 2024](../README.md)
 
 - [Letter: BoE — damned if it does and damned if it doesn’t](f17366a3-8916-4a6d-bc3a-26722b309d1c.md) · *ft*
 - [Letter: Don’t treat building affordable homes as a cost](1c1ffc21-0321-4949-9923-33d8e99e3520.md) · *ft*
@@ -53,32 +53,7 @@
 - [FTAV’s further reading](cefab201-b605-4255-88ba-a2818b14d187.md) · *alphaville*
 - [Vladimir Putin seals strategic partnership with North Korea’s Kim Jong Un](338c6b28-dc39-4ce3-baed-9ba978d49c86.md) · *ft*
 - [BoE likely to hold after UK inflation falls to target](84cce8b8-4ba4-4d1a-b3c6-1e5b416d7013.md) · *ft*
-- [UK election updates from June 19: Polls predict heavy defeat for Tories](05491f85-db01-4d88-8128-30fcfedd20ec.md) · *ft*
-- [UK election updates from June 19: Polls predict heavy defeat for Tories](16c69378-3f75-4c5e-b58a-90b150190408.md) · *ft*
-- [UK election updates from June 19: Polls predict heavy defeat for Tories](428538e3-f837-4d2b-b57d-8f3a36398846.md) · *ft*
-- [UK election updates from June 19: Polls predict heavy defeat for Tories](43bbc6ef-ff80-4f93-b774-af4d588443cd.md) · *ft*
-- [UK election updates from June 19: Polls predict heavy defeat for Tories](4fc3c986-2982-4dee-a3a5-dc5dbbd9907f.md) · *ft*
 - [UK election updates from June 19: Polls predict heavy defeat for Tories](5afe25b4-8671-44e8-8dd8-c7ee1a5873be.md) · *ft*
-- [UK election updates from June 19: Polls predict heavy defeat for Tories](a032e841-2838-44e5-ae1a-3680a47a2ef6.md) · *ft*
-- [UK election updates from June 19: Polls predict heavy defeat for Tories](a1beda85-b23d-4b81-ba35-224351733c69.md) · *ft*
-- [UK election updates from June 19: Polls predict heavy defeat for Tories](a1faa85f-eb09-49e3-93ba-0973814e0c92.md) · *ft*
-- [UK election updates from June 19: Polls predict heavy defeat for Tories](a51883dc-f9e4-4962-a060-002d19ec6edf.md) · *ft*
-- [UK election updates from June 19: Polls predict heavy defeat for Tories](a80ec3f0-9421-4c51-a8e2-4853c09e0b7f.md) · *ft*
-- [UK election updates from June 19: Polls predict heavy defeat for Tories](ac7b1790-30f2-49f8-9ea3-0629b9c6bae1.md) · *ft*
-- [UK election updates from June 19: Polls predict heavy defeat for Tories](b48bf105-99bc-429d-acf6-59e6eb2ac5ec.md) · *ft*
-- [UK election updates from June 19: Polls predict heavy defeat for Tories](b4d6cbbe-903a-474c-8d85-6540ed117513.md) · *ft*
-- [UK election updates from June 19: Polls predict heavy defeat for Tories](b8a4af5a-d682-4a2c-8773-02dc69b32de9.md) · *ft*
-- [UK election updates from June 19: Polls predict heavy defeat for Tories](bbd737b6-57db-4bdd-91fd-cd7b24b032ec.md) · *ft*
-- [UK election updates from June 19: Polls predict heavy defeat for Tories](c2e209c3-5aa4-4413-ad75-1c33a3ffc61b.md) · *ft*
-- [UK election updates from June 19: Polls predict heavy defeat for Tories](c8eed18a-d77c-4fd7-9d43-95961cdbeeea.md) · *ft*
-- [UK election updates from June 19: Polls predict heavy defeat for Tories](ca3a6ff8-b0ee-43b1-a5c5-27127566fd5c.md) · *ft*
-- [UK election updates from June 19: Polls predict heavy defeat for Tories](cd541c9c-1b20-4e9a-b65e-a11e9fca1a6c.md) · *ft*
-- [UK election updates from June 19: Polls predict heavy defeat for Tories](dacb12ff-99b3-4d5c-91c5-f367c6b212d4.md) · *ft*
-- [UK election updates from June 19: Polls predict heavy defeat for Tories](dd6c460a-ae11-4bce-8e44-8387ea330658.md) · *ft*
-- [UK election updates from June 19: Polls predict heavy defeat for Tories](ec01680f-4472-4608-b799-ba61ed550dbe.md) · *ft*
-- [UK election updates from June 19: Polls predict heavy defeat for Tories](f88d8b5e-68fb-41f6-8e2a-1beaabb0eb78.md) · *ft*
-- [UK election updates from June 19: Polls predict heavy defeat for Tories](fbc31bfa-6513-4a1a-b49d-d35bb76b8709.md) · *ft*
-- [UK election updates from June 19: Polls predict heavy defeat for Tories](ffa8ddc1-a20d-4c49-ac4b-9db48e6b094d.md) · *ft*
 - [China central bank chief warns of weaker credit growth as property lending declines](a4bca88d-1a2d-49b3-b21b-f9f01c696cdd.md) · *ft*
 - [Potential routes forward for the Tories post-election](8cb7caf1-e19c-4b17-a7bf-8ce0a555202b.md) · *ft*
 - [London housebuilder Berkeley to become a landlord as sales languish](1979a6d5-415a-4f4c-922f-a5f2ddc7539c.md) · *ft*

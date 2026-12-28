@@ -1,6 +1,6 @@
 # 2022-06-08
 
-160 articles · [June 2022](../README.md)
+125 articles · [June 2022](../README.md)
 
 - [Letter: Rallying to the defence of under-fire economists](0f5e7bb0-cb71-4994-a752-ab48106d565a.md) · *gillian-tett*
 - [‘Now or never’: Japan and South Korea seek a relationship reset](b430ea7a-1827-4ee7-b548-fe9b064d4e2b.md) · *ft*
@@ -116,42 +116,7 @@
 - [FirstFT: Apple sidelines Goldman with new lending service](ccff0709-3bb5-4e55-8a19-ff8808ba3656.md) · *ft*
 - [SoftBank-backed warehouse robotics group doubles on trading debut](fbbd2b79-495d-41a3-a433-4cd63da0f2f9.md) · *markets* (technology)
 - [Fintechs paying later for early promise](262c1ac3-afba-4f66-8a48-9fbf2983b625.md) · *technology*
-- [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](01fcda83-1b59-430f-966e-a8fbce9a9b50.md) · *ft*
-- [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](027a9c67-ffcb-4b83-9189-346d731b3ed6.md) · *ft*
-- [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](0c0c4d69-d112-4184-a3fb-44ff1d744bb3.md) · *ft*
-- [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](0c8143f3-425c-49cb-ac7f-471f101ec610.md) · *ft*
-- [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](0cb8bc5f-bdaa-4b0b-8edb-b997a447bc09.md) · *ft*
-- [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](1e137145-eac7-46f7-ac58-0d8d8b9dec0d.md) · *ft*
-- [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](35b4c9f2-c40c-4292-81d6-24b863d83b87.md) · *ft*
-- [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](36cf0b4a-4c9b-49d8-9b9a-7e25d8e6c570.md) · *ft*
-- [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](3ea72abb-5c24-42c0-8023-ba33db310ef1.md) · *ft*
-- [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](41d7065e-beec-4d0e-9b43-78964c8ccb9a.md) · *ft*
-- [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](4563e274-7232-4bca-9284-0ae28e13d3d1.md) · *ft*
-- [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](4bf6cc34-c32d-4476-b052-769f2b9defb4.md) · *ft*
-- [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](50445cb8-eb5c-4953-ac40-e7f843045c3a.md) · *ft*
-- [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](5294063a-7096-463d-a752-d5adb5c0f1c8.md) · *ft*
-- [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](552b1a69-7b4c-47c8-834e-af399580db1d.md) · *ft*
-- [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](5a93d0c3-08f1-4cfd-a490-d7b7668eb692.md) · *ft*
-- [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](6bc291b0-8777-42cc-ac25-ef93d3b7c6f9.md) · *ft*
-- [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](6c9441fa-d3e4-41c3-95ae-0f85045768be.md) · *ft*
-- [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](718607e5-389c-48c2-8f1c-ae649b712900.md) · *ft*
-- [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](7420a23b-1964-48cb-ba54-e5e83203ea5b.md) · *ft*
-- [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](78ec8b35-b537-4eb0-84db-a9e2713d70d6.md) · *ft*
-- [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](895678fc-e325-4a2a-962f-eb25792b1d42.md) · *ft*
-- [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](9a34202a-8cc0-4dc8-8dcb-9ffbe0e8d94d.md) · *ft*
-- [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](9f6aa302-e477-4fc5-af9c-f06f99dd385a.md) · *ft*
-- [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](a97e9565-a501-4b32-9187-6b30ebb0a699.md) · *ft*
-- [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](ab846c4d-a2ac-437e-8a13-5799a358741f.md) · *ft*
-- [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](ad88f244-a003-4fb9-8054-49e28fecf557.md) · *ft*
-- [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](ae45ac97-3ec3-4f59-98c2-2fceabaa1992.md) · *ft*
-- [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](bf6c85da-fc22-4372-9b58-235bdd941007.md) · *ft*
-- [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](c1e4355f-afee-4cd1-9b71-cff097f4a16a.md) · *ft*
-- [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](c3d34839-fd25-4299-bc18-c40ffbe4c3e8.md) · *ft*
 - [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](d16aafd1-9c3f-4c23-b967-467ca18f97ce.md) · *ft*
-- [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](d4b2735f-0cdb-48f8-a301-0564b8822087.md) · *ft*
-- [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](d6cca9a3-62e8-4913-bcbf-0f5616d2700e.md) · *ft*
-- [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](d90dc529-4e25-4dc1-a5d5-7074eb4e128d.md) · *ft*
-- [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](ed50265d-8864-4877-a6dc-127089f9a224.md) · *ft*
 - [Brookings Institution places president John Allen on leave amid FBI probe](8030d63d-51ef-4793-9de6-4d461d147d9d.md) · *ft*
 - [Letter: France’s capitulation in 1940 has Ukraine parallel](69b9b897-a4e3-4a3f-9831-3fef6dbb09f9.md) · *ft*
 - [Letter: What manufacturing input prices say about the future](bc9e9282-c45f-412f-9b0b-5face3ad3765.md) · *ft*

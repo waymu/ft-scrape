@@ -1,6 +1,6 @@
 # 2023-02-08
 
-159 articles · [February 2023](../README.md)
+116 articles · [February 2023](../README.md)
 
 - [Letter: Here’s an idea to recoup the cost of shadow work](d2b7bd5a-c5ef-4174-a45d-b3d5fce6e30d.md) · *ft*
 - [FT Crossword: Number 17,327](6e5a6715-0094-40db-8aa5-3cc9796a93a9.md) · *ft*
@@ -116,48 +116,5 @@
 - [Walt Disney to axe 7,000 jobs in $5.5bn cost-cutting plan](9582b629-45c5-4d65-aa7d-d1a2ac6e8240.md) · *technology*
 - [FirstFT: Credit Suisse slumps to biggest loss since financial crisis](717da756-0fe5-48d9-b1fc-d2617142f568.md) · *ft*
 - [Rothschilds talk to wealthy French families on taking stakes in investment bank](0d72cae7-5c11-4b04-908c-011a92e9c6ce.md) · *ft*
-- [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](00bb2e96-85e6-4981-888a-5603eb1f0f41.md) · *ft*
-- [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](0b7961d3-2dc0-4dea-9b43-56de7f25d890.md) · *ft*
-- [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](0e6f22d2-a92b-4ec5-865e-3fb4e731d141.md) · *ft*
-- [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](117df687-68c0-420b-8012-14995cc0dd28.md) · *ft*
-- [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](1c185f11-efd5-4f07-9053-c15ab1f9ce80.md) · *ft*
-- [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](2444fa83-ab4e-46e5-8c62-54d24a71e3aa.md) · *ft*
-- [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](2541e737-3aa7-43f5-8cd8-0b6f7f7609e6.md) · *ft*
-- [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](293d3b98-77a7-4d79-a1d5-ac762bbca321.md) · *ft*
-- [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](2af2bb4f-a3dd-4e25-aef7-483df8917c3c.md) · *ft*
-- [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](36d40665-a81a-4c3d-b36a-8bdb5bd758af.md) · *ft*
-- [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](3d5475a1-8bde-4de5-8b80-56e1b2f0e7b6.md) · *ft*
-- [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](3f021df1-4381-4b57-9f1d-60cea4f892ad.md) · *ft*
-- [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](3f296d5f-fd29-4632-8f7c-4af5f236766e.md) · *ft*
-- [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](3fe0c27c-00d2-4e00-b61c-c2149b0c31e6.md) · *ft*
-- [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](4a43b40b-c6a3-4596-a59c-c7f484ab2b18.md) · *ft*
-- [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](4d7b5cf0-2850-40ea-98bb-a7006abbc976.md) · *ft*
-- [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](4f4e0e42-a6b1-4c17-bce0-c2786d8dd000.md) · *ft*
-- [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](5a272d3a-2b19-4f79-830d-08b08d7dbc7d.md) · *ft*
-- [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](5c8533b7-592c-409f-bd49-156848419a6a.md) · *ft*
-- [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](762405b6-6520-4bcf-a29c-029af294ce92.md) · *ft*
-- [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](849dee5b-19cc-4cfd-8f82-b9b05ba996e8.md) · *ft*
-- [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](84c2fba1-793d-481d-9869-a61116a04515.md) · *ft*
-- [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](8f551684-1fc8-47d7-a500-c0611b7eb825.md) · *ft*
-- [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](902b6b1a-e856-4310-b77c-6c9eba191555.md) · *ft*
-- [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](95d80039-9cbf-462d-bb10-8325ec03a73d.md) · *ft*
-- [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](97639925-f254-4053-9dd1-92eedcbd93fa.md) · *ft*
-- [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](97b08443-57ea-43e9-b886-b58d64b1a9b9.md) · *ft*
-- [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](9f594175-acf7-413c-9fa6-9ce3f180eee5.md) · *ft*
-- [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](a0b3fe16-16cd-42c3-9cd7-52d9a8bd89cb.md) · *ft*
-- [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](a47c8231-5157-4c27-9ead-7107c506a116.md) · *ft*
-- [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](aa4dc6a0-3609-4a14-bc14-f90c04a522d0.md) · *ft*
-- [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](afd506eb-8f3a-405c-8c5a-85cafe9199ae.md) · *ft*
 - [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](b251eae7-f159-48c0-ae66-09ab28353d2f.md) · *ft*
-- [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](b8d42a5f-b70e-48e0-8dcb-a71c6eea8145.md) · *ft*
-- [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](c1097556-f42c-43f0-9338-cd1cd70ba6c8.md) · *ft*
-- [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](c5979709-57a6-429d-b25e-1e4d06a06337.md) · *ft*
-- [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](ca104755-dbb8-40c1-95b2-2d5c772ce59e.md) · *ft*
-- [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](caed554f-020c-44a8-ab2b-354c719fe168.md) · *ft*
-- [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](d4e40168-9411-4842-aeb7-21fbfe88ff01.md) · *ft*
-- [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](d7727ad1-d0a5-4b1c-9ba2-a08f587ed9d1.md) · *ft*
-- [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](e0487f05-8d8c-421d-b709-ea343e65ca79.md) · *ft*
-- [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](e4f778d3-753d-4d60-8403-736c77c5f89d.md) · *ft*
-- [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](e67f0dbf-ecaa-4be9-9bfc-c5c4369b22a7.md) · *ft*
-- [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](e70d8a6e-a836-4c00-9a3c-f5ce38865cfa.md) · *ft*
 - [Robinhood seeking to buy back stock seized from FTX founder Sam Bankman-Fried](dc9a0039-ba0b-4cbe-adda-27ec698a4409.md) · *markets* (equities)

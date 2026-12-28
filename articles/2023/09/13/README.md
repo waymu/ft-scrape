@@ -1,6 +1,6 @@
 # 2023-09-13
 
-165 articles · [September 2023](../README.md)
+127 articles · [September 2023](../README.md)
 
 - [Parliamentary researcher denies spying charges for China](2a99cae2-a957-4e66-8407-295d150fa6e7.md) · *ft*
 - [China’s newest aircraft carrier prepares to take to the seas](8df104a2-61ea-4942-92cb-44f134624adc.md) · *ft*
@@ -115,45 +115,7 @@
 - [FirstFT: Beijing attacks EU’s anti-subsidies investigation into electric cars](c8d66539-0850-43d5-84a1-2f8e30c19a46.md) · *ft*
 - [Goldman fires transaction banking chief over communication policy breaches](493d7d34-1cc4-4b38-aad4-5c83926b36ff.md) · *ft*
 - [Earth outside ‘safe operating zone’ for humans in crucial areas, scientists find](f7d26594-a80c-4431-97bb-b90ad2b0eb92.md) · *ft*
-- [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](006d1e89-4ea6-4a83-bfa1-002728bf7c9e.md) · *ft*
-- [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](048cf5ef-e822-4b71-aeb3-49836d8014ed.md) · *ft*
-- [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](06309330-4cad-479b-82ae-6c0334aabff6.md) · *ft*
-- [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](0f32d1d3-efa1-4500-bbbd-6ab765985717.md) · *ft*
-- [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](108313de-536e-44be-bc53-f60db494ba7e.md) · *ft*
-- [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](14c69b10-04b0-42e1-bf1c-30493fe4cb70.md) · *ft*
-- [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](199bb9c0-00f5-4cf9-95f6-e1e87d77056b.md) · *ft*
-- [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](2ac94cab-2a59-4603-a39a-5c74df55de08.md) · *ft*
-- [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](308a2e94-74bb-4e3f-8383-939366a6c33b.md) · *ft*
-- [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](3fdea18a-dea2-4bff-92e4-138113311b26.md) · *ft*
-- [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](55fe4099-6251-42a2-b4b7-2dc66944f731.md) · *ft*
-- [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](5a59bafc-82b6-4957-bc93-fd8774c7f78a.md) · *ft*
-- [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](631cae7e-39e6-4053-bb40-0efcf7d7503c.md) · *ft*
-- [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](63214beb-43b2-4a23-83d2-763ebd6e80c4.md) · *ft*
-- [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](72426824-e893-4431-bf7c-47f923b4b555.md) · *ft*
-- [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](73787a8b-c856-4c3d-86a3-dc528dda7856.md) · *ft*
-- [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](751aa1fc-db29-4070-9a03-6505a2d8d3e4.md) · *ft*
-- [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](76f4f54e-5d88-4380-b02c-324558de2434.md) · *ft*
-- [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](79ce03e7-913d-4439-9e08-996a7bc4507b.md) · *ft*
-- [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](82d667e1-d807-4e1d-938a-c5414470c73b.md) · *ft*
-- [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](89f84bf8-8055-4317-95b6-610d4919363e.md) · *ft*
-- [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](8fec5627-c01c-4383-8b0b-e884e924521f.md) · *ft*
-- [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](973efe74-c904-4ef5-8b3e-2fb637b70c3b.md) · *ft*
-- [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](a0e9029f-29be-4258-8eb5-1e385481aec4.md) · *ft*
-- [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](a405c631-bf04-4c93-a258-af305aa9c1b6.md) · *ft*
-- [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](a44fa3cd-c863-4d5c-9324-d0c7749cdf09.md) · *ft*
-- [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](a848f5f7-5fce-42d5-a0a8-da984d27048b.md) · *ft*
-- [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](a98ec2ad-b266-4e9a-ab79-d16204bc1810.md) · *ft*
-- [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](ac5e37a8-bc8b-4add-82bd-40dd27dacbba.md) · *ft*
-- [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](b8dd9a09-c768-443b-aa65-28adce3261e9.md) · *ft*
-- [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](ba7a3f51-9576-4eb7-b189-9678c53edeea.md) · *ft*
-- [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](bb82a3e4-16a6-4ff8-b01f-9b38c34876c1.md) · *ft*
-- [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](c5e280f4-39e4-4876-bf5d-e7871adf61a4.md) · *ft*
 - [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](c78cdd68-8dc5-4638-a99b-c07cd417cf9a.md) · *ft*
-- [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](d490e857-7b64-4474-82f8-d8ba69816716.md) · *ft*
-- [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](d5c0a1a1-79d9-493a-ae5c-56af4879a617.md) · *ft*
-- [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](db6c6e65-e61b-4db3-b05e-5c98752ace96.md) · *ft*
-- [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](f36055af-1c3a-462f-9409-36cda49af77c.md) · *ft*
-- [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](f71b5352-edff-470f-86a5-8f35afb9e3ae.md) · *ft*
 - [Letter: Women who spurn big jobs deserve respect too](6672772f-ff39-4048-a40e-ff992a173546.md) · *ft*
 - [Letter: Why ‘fugitive’ is wrong word for Catalan leader](3f99d437-ddab-46e1-bc58-0aac17167765.md) · *ft*
 - [FT Crossword: Number 17,522](4edeff43-3eb2-4e07-a512-585dd85ccdce.md) · *ft*

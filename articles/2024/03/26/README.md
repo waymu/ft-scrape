@@ -1,6 +1,6 @@
 # 2024-03-26
 
-155 articles · [March 2024](../README.md)
+112 articles · [March 2024](../README.md)
 
 - [FT Crossword: Number 17,690](d11464ca-0b0e-4b6d-9f69-5cfe2ae6abfb.md) · *ft*
 - [Letter: CEO offers to take a look at his lordship’s heat pump](48af74d2-8654-4e29-bbdd-3b1b36d882f5.md) · *ft*
@@ -112,48 +112,5 @@
 - [How to get ahead without managing people, with Martin Wolf](ff520173-fe56-493d-a608-2cf774bfbbfd.md) · *martin-wolf*
 - [Chinese-made EVs set to take 25% of European market this year](7e436163-afda-4e7f-8f2b-67d1a12a16d4.md) · *ft*
 - [Transcript: How to get ahead without managing people, with Martin Wolf](b7fa827d-fe1d-4ce7-9741-f1f71d660ba9.md) · *martin-wolf*
-- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](031d8344-60bc-4b20-b5bd-0e0deb9791e6.md) · *ft*
-- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](03c00d5f-a4fb-4306-b764-fb99b91d6b39.md) · *ft*
-- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](186b3523-69ae-4e09-bd1f-a939cea0a57b.md) · *ft*
-- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](1ff38458-06b6-4979-974f-14afeb0729e9.md) · *ft*
-- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](20b729ed-842a-4adf-8f7a-ed059ec1eb1f.md) · *ft*
-- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](210a9feb-0ab9-40d0-9cf6-06cd98c5f8b1.md) · *ft*
-- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](222a59d7-b674-4f03-a565-fe8004c678ed.md) · *ft*
-- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](285fd2c5-de8b-4199-b30d-a93d346d355b.md) · *ft*
-- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](306fa5bb-2df2-4b90-a264-d3f764841071.md) · *ft*
-- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](347b783c-1484-4a50-a5fd-46c255fdcdf4.md) · *ft*
-- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](365f3e0d-a9e2-4cff-93ad-5032a82112ca.md) · *ft*
-- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](39668dd1-3bf7-41d1-8263-cc71f538461a.md) · *ft*
-- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](3fc3735a-a765-4648-a12a-37a5f4b876de.md) · *ft*
-- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](3fc926b7-d4dc-44bf-b6c7-7ac706f3a405.md) · *ft*
-- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](43c56057-f314-43b6-807b-256d7f34f4c8.md) · *ft*
-- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](4d3f91fb-f2e3-486b-8ce5-454bcff742bf.md) · *ft*
-- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](53cc6b05-3704-48a3-92cc-9cb0df003c5a.md) · *ft*
-- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](5a6f75ed-7242-4e78-b78d-551e6633883e.md) · *ft*
-- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](5d29f6dc-457d-44f9-abe3-711ddc4c5c43.md) · *ft*
 - [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](60eab389-b659-4c93-878f-ebcaef4f9420.md) · *ft*
-- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](64fab58b-0101-4dcf-a441-b0b35b86f33e.md) · *ft*
-- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](70f2f4b7-bf39-4c2b-a080-ba2e65299bc7.md) · *ft*
-- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](74525d35-1428-41fe-8eb9-0d0beabf53ad.md) · *ft*
-- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](746d10f8-e475-481d-a8b9-e068916fa8d6.md) · *ft*
-- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](752aa04d-38e6-43c4-9a2f-b8bc26bf080a.md) · *ft*
-- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](77ee64f0-5c7a-45d1-8c20-a8d40265f4a5.md) · *ft*
-- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](7e3e4cc5-2f84-4dd5-9f29-8ed38e0a9d04.md) · *ft*
-- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](86d1f698-a860-4a33-b58d-08e5c45d283d.md) · *ft*
-- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](8b7e943a-6e38-4c1a-88b6-1816f5bf8e7a.md) · *ft*
-- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](940335ef-9622-4409-bb8a-2a293d2b0e68.md) · *ft*
-- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](942ed075-1f8e-407e-b2d5-dbee3d3db8c8.md) · *ft*
-- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](a6d879ad-0db5-4bd0-b9ac-8a3a4ecbd8e0.md) · *ft*
-- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](bdcfb27b-c9ee-4e58-82cb-d7d2d4222e41.md) · *ft*
-- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](c3461f8e-a8b9-4634-b665-fc0468957623.md) · *ft*
-- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](d2371944-3f1b-4248-80b8-c5db4e07acee.md) · *ft*
-- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](d474788d-40d9-471a-aa4e-8e0381af124e.md) · *ft*
-- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](d74280a3-41aa-4f1c-a641-a3a14cab1d75.md) · *ft*
-- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](de60bc1b-17f9-4b7d-b947-f8d738503815.md) · *ft*
-- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](df3e8475-5ce9-48ca-a18c-2ce1a38c57a0.md) · *ft*
-- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](e19c5643-34d2-46f6-b090-5b6b8db98514.md) · *ft*
-- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](eb1288a7-a30d-42af-acc5-608b2fcfbf52.md) · *ft*
-- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](ed9ae8a9-b9fa-4bdb-bd36-ceaa38cae2e7.md) · *ft*
-- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](eeabc6e3-69c6-4cc9-a1d4-84d0ae9cbf0b.md) · *ft*
-- [News updates from March 27: Yen hits 34-year low; Nobel winner Daniel Kahneman dies](f827ff71-ae3d-4bb1-be03-295d7c1cc9db.md) · *ft*
 - [NBC cuts ties with former Republican party chair Ronna McDaniel after backlash](2ffa8132-88df-4758-8287-56ebdb58331d.md) · *ft*

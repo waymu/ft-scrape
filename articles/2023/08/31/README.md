@@ -1,6 +1,6 @@
 # 2023-08-31
 
-155 articles · [August 2023](../README.md)
+120 articles · [August 2023](../README.md)
 
 - [Chaos in the air as UK air traffic control breaks down](04a86eab-e105-404f-bfb6-2f24cb86b8dd.md) · *ft*
 - [Will a rare strike threaten the ‘buy Japan’ moment?](abd4bdfd-79ce-495f-b7f1-04c67b61f433.md) · *ft*
@@ -108,42 +108,7 @@
 - [Northern Ireland police chief refuses to quit over latest controversy](db38a20d-ebc4-4ead-bea2-76258720ae50.md) · *ft*
 - [China property downturn spreads to trophy office buildings](a5978660-f0a0-452f-a745-74515622b44e.md) · *ft*
 - [UK households to be paid to cut electricity use for second winter](0e4b9b5c-da2d-4e46-a41f-33441b3118a6.md) · *ft*
-- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](0872aeb3-8f68-4c22-bff2-99ea8b5318b4.md) · *ft*
-- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](0973d3f3-fac5-4772-8346-0a6ef8681508.md) · *ft*
-- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](0dade33f-2242-47d3-b7ee-b1f5a2eeef3b.md) · *ft*
-- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](12310a9e-e3d9-4fcc-b817-53ab642570b3.md) · *ft*
-- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](17cb5293-1f82-489d-91a9-1ee95f9b7fba.md) · *ft*
-- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](2154ad18-8e95-4ba2-a705-29faedc75655.md) · *ft*
-- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](24dc5914-faa2-4dca-9fe0-ad1d53d7be6c.md) · *ft*
-- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](2d41b7c8-cf77-450f-bb71-c4b947428790.md) · *ft*
-- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](30c6508a-27b0-43aa-b6a9-79d9c81774b9.md) · *ft*
 - [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](3314160a-c71f-4dde-b212-f921aa172e28.md) · *ft*
-- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](4021c416-1136-4071-93a0-33cbe7893af5.md) · *ft*
-- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](50198451-61b0-4d24-a2e2-8c8d9957da89.md) · *ft*
-- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](504ad4a3-a490-4cae-b1d7-4c8e54b24533.md) · *ft*
-- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](5d75a4a4-9ff7-4da5-8df0-73033110eb92.md) · *ft*
-- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](65aa2932-4856-4482-952b-58cff8e35132.md) · *ft*
-- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](660e5281-460e-429b-8888-62e7a01aae06.md) · *ft*
-- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](6acd2a4e-0516-4233-b52f-b899703647d3.md) · *ft*
-- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](70b321e2-4ca8-486f-bf89-cb998cb41cf0.md) · *ft*
-- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](7208ad57-20ee-4ccf-bf67-d03c5558e1d5.md) · *ft*
-- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](761869cf-6233-4378-9037-e5ad669f0465.md) · *ft*
-- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](77123b4b-9ace-4421-8725-13f726278e87.md) · *ft*
-- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](7d262f75-a387-436f-ae8b-d9e673e7d239.md) · *ft*
-- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](7d5b5e9c-fc4b-4808-9716-a71216ba4bb1.md) · *ft*
-- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](84bd35bb-7c83-47e7-865f-934b1604cb22.md) · *ft*
-- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](8766398a-197d-45c1-9f37-9b801202434c.md) · *ft*
-- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](8bfc478b-62e4-4a0c-b6bc-55a5c214de87.md) · *ft*
-- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](91d82b7a-440e-4a51-8450-4300158ce2f0.md) · *ft*
-- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](9456a98b-54d8-44d8-afd9-c13cabb22ff3.md) · *ft*
-- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](9faf16cd-ab4f-4566-a93c-36dbcb5f0605.md) · *ft*
-- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](ab834d89-6a89-4c0f-aafa-df32a660ed94.md) · *ft*
-- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](aeb9fd96-0b7a-47f6-b506-d3c328b454ec.md) · *ft*
-- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](b6b2084c-ce70-40d3-8352-a29c746b40f2.md) · *ft*
-- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](bcc74620-5d99-48ac-9d7a-63eb7d1cd887.md) · *ft*
-- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](c22c113c-672f-4b64-94b8-be73c3a69799.md) · *ft*
-- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](cee11075-8576-469a-9f67-51f4ff584f20.md) · *ft*
-- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](f8167c91-b500-4bde-802e-21bb925a0319.md) · *ft*
 - [Europe’s biggest copper producer says it has been victim of huge theft](84dd94f3-4d1b-4180-8219-0a0a955e55ae.md) · *markets*
 - [FT Crossword: Number 17,511](333e9c91-05b8-4714-bd6a-2273d91b14cb.md) · *ft*
 - [Letter: Reader rallies to defence of Don’t Kill Cash campaign](e39f5f06-699f-4490-9bc3-44e62e20ff7f.md) · *ft*

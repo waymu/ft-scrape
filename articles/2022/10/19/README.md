@@ -1,6 +1,6 @@
 # 2022-10-19
 
-149 articles · [October 2022](../README.md)
+107 articles · [October 2022](../README.md)
 
 - [Pakistan seeks billions in loans for ‘mega undertakings’ after floods](f6235051-c569-4039-aa0a-35b26ca8b673.md) · *ft*
 - [Latest chancellor, Jeremy Hunt, warns of eye-watering public spending cuts](f1d610e6-7c2c-4d9f-afb5-598b55060b99.md) · *ft*
@@ -99,49 +99,7 @@
 - [Tesla chief Elon Musk tries to brush off Wall Street worries about demand](d29ac44f-346f-43e5-a2fe-fab27a82fdd3.md) · *ft*
 - [FirstFT: Ukraine shock at Republican line on aid](f7f21272-0649-461e-9815-b648eea842e1.md) · *ft*
 - [Chinese carmakers take another crack at the German market](791720d0-df91-4973-99cc-e847a8caab39.md) · *ft*
-- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](1643e21f-d3fe-461b-8e16-94149f1cf64d.md) · *ft*
-- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](235323a0-028f-46eb-b4d4-c5630137071d.md) · *ft*
-- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](24e79f0d-f059-43bd-983c-f4f214ca28ea.md) · *ft*
-- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](29c24e8c-d88b-47d0-a2a1-040060d94dff.md) · *ft*
-- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](319fd6d4-06a1-4c9f-8f5f-a0baed6859ac.md) · *ft*
-- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](3991183b-622c-4da9-ba70-c54e6f0e83dc.md) · *ft*
-- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](3c070244-6580-41be-906d-59857444a858.md) · *ft*
-- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](3c163f53-bcae-4351-8dc5-26954bb15108.md) · *ft*
-- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](3c4eadfd-74ec-421f-9272-2101a21b36c3.md) · *ft*
-- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](45242b9b-9d41-4995-b974-84c3d5598c50.md) · *ft*
-- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](5d2f425b-9694-4cb4-b582-e1b30a23f414.md) · *ft*
-- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](64bdf748-d10b-4e00-8e45-b149783b6ace.md) · *ft*
-- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](6876d2a4-2860-4608-a592-a54f81298ae5.md) · *ft*
-- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](717cbff2-7942-43f7-a8ad-8a86b92279f3.md) · *ft*
-- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](7c795215-e6ae-4763-bd82-572455c2406d.md) · *ft*
-- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](7e45479e-3480-4726-9da5-eefdd95f54fb.md) · *ft*
-- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](82b2b976-a3c1-4025-89be-c021769080bb.md) · *ft*
-- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](8e19db74-6924-4ace-a563-9436485e9732.md) · *ft*
-- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](95d4ff47-ec42-49d8-a765-8af641bce1e5.md) · *ft*
-- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](99bfcb0f-118a-4c1d-9bfd-2f2f94c412d0.md) · *ft*
-- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](9cd1fdac-cb8f-457e-9465-cd024f0f30ea.md) · *ft*
-- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](9d90ba37-a543-4e6c-a3ef-167cfcf7a1a1.md) · *ft*
-- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](a26669fe-c651-4743-a636-6637c509c525.md) · *ft*
 - [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](b115f85c-a1ff-47ab-90cc-3425ab377406.md) · *ft*
-- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](b32157be-59ba-4558-9a47-51ad3fe3f04f.md) · *ft*
-- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](b4eb1bae-5543-42e2-8729-108dd29999a0.md) · *ft*
-- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](b60b7077-a8a1-487b-8224-f0ac127657f8.md) · *ft*
-- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](b8f5a9a9-5dd9-4397-9aef-f6eb0adfaac7.md) · *ft*
-- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](b9cce3b8-b1bb-46d1-aac0-a1551dbeeab4.md) · *ft*
-- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](baad5e89-1670-4c0a-8db1-ce272770eb35.md) · *ft*
-- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](c3eb35e3-30a8-45fd-8b32-7dc7257519e2.md) · *ft*
-- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](cbaaa949-5665-4954-8e8f-83bdfd8f07d5.md) · *ft*
-- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](d2295fb1-3da6-4d18-bc8a-860dd2abe258.md) · *ft*
-- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](d9782b6f-f959-470a-ab67-310419d28503.md) · *ft*
-- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](da6818a8-8b9a-4e36-9ad6-43869283d4c3.md) · *ft*
-- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](f0404c06-9387-4729-9c60-b614e9cb9998.md) · *ft*
-- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](f5a6b8ec-84a7-402c-ab1e-27acdae4d797.md) · *ft*
-- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](f716e4ba-2e1a-4efd-8b04-3154ddad0833.md) · *ft*
-- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](f8db18d9-7e13-4e71-bf37-fff4b941ce9b.md) · *ft*
-- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](fa12b3ed-36b0-4da3-86fa-d66446cd7ea0.md) · *ft*
-- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](fcab95da-2884-4de4-b0e7-bcbc0ce78dea.md) · *ft*
-- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](fe9e947a-4d3b-4c9a-831e-8b7a8824ce86.md) · *ft*
-- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](ff8b2ba5-77d3-4492-b0f8-96b00c9135eb.md) · *ft*
 - [Letter: Questions for actuaries in the LDI pensions debacle](6c226693-2128-4dc8-8df3-8ee4452de4c4.md) · *ft*
 - [FT Crossword: Number 17,230](f012c6c3-e467-4bfd-b815-397bb58ced7a.md) · *ft*
 - [Letter: Forget the notion politics has no relevance to rates](fa4af752-1217-4097-8615-71ec3f824afd.md) · *ft*

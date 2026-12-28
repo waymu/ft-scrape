@@ -1,6 +1,6 @@
 # 2024-07-11
 
-151 articles · [July 2024](../README.md)
+116 articles · [July 2024](../README.md)
 
 - [France counts the costs of recent parliamentary election](81496642-a95d-4a3e-9ae4-54de85a09d23.md) · *ft*
 - [Letter: Starmer’s luck holds](a8981e08-7806-4876-a7f9-16cc4f899136.md) · *ft*
@@ -113,41 +113,6 @@
 - [Citigroup’s new head of banking granted $40mn in stock](62f1f2cc-1e9e-4eb2-b28f-2a4064f47572.md) · *ft*
 - [FirstFT: Mixed performance from Biden at Nato news conference fails to quell Democrat rebellion](d1619233-a287-48d2-925a-bc376cd665b6.md) · *ft*
 - [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](0074bb37-20a6-4e4c-9899-bcb285d944ed.md) · *ft*
-- [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](01950db1-df32-42d9-a6e1-d6c809ae72b9.md) · *ft*
-- [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](05252f40-8f54-4315-bf8b-8fc63ce754d9.md) · *ft*
-- [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](0d91d78e-d236-4068-988d-052ab49e3daa.md) · *ft*
-- [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](0db2e8ee-ca17-4c84-8044-0724c069b60a.md) · *ft*
-- [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](1b25d2a0-e9d3-4a07-88f0-1397ba8ce70d.md) · *ft*
-- [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](1d9bf2de-0c73-4847-ac73-ce16f8caa46d.md) · *ft*
-- [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](1e253dc2-ba6c-48e4-a0c1-81ca6f734612.md) · *ft*
-- [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](22fdf67b-ecd2-46a1-b749-89e66450ecef.md) · *ft*
-- [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](3ae96ff8-ceab-4d2a-933d-cb2e895a92dd.md) · *ft*
-- [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](3b9885e9-03a4-424b-8fac-4013bf5d2ed2.md) · *ft*
-- [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](4610e82b-29cb-49d3-96d4-5c552d82523f.md) · *ft*
-- [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](4d3c154a-f40f-456a-8674-c10f1d5ccad4.md) · *ft*
-- [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](50fcfae6-13d1-4233-8690-df7bd5afac60.md) · *ft*
-- [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](53417ccf-0f69-4999-9d3c-51818220c0c4.md) · *ft*
-- [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](54231c8c-c370-48b0-a4e9-4c285d0b691d.md) · *ft*
-- [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](55464bf3-c5f9-41ef-ab20-8a14b53608ac.md) · *ft*
-- [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](6eb3155e-b584-4a5c-ac72-7853d643b1a2.md) · *ft*
-- [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](876a9531-b0d1-477c-aba5-a5a3a88aa6e6.md) · *ft*
-- [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](88c6d39a-8b37-409e-933a-65a1d2d5e185.md) · *ft*
-- [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](93f06c51-2a01-4f07-856c-f28ccfca3779.md) · *ft*
-- [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](af19738f-fa83-4e76-8ff7-47aaf57fc807.md) · *ft*
-- [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](b2d59be1-7b38-4641-bbe7-49e516853cb1.md) · *ft*
-- [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](b56336bc-aa63-4777-b909-b69f0d4b5918.md) · *ft*
-- [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](b8fefcbc-07b6-4a43-a5b7-92eeb1cd3c86.md) · *ft*
-- [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](c3b50b60-267a-4cb8-9491-35109a28abe7.md) · *ft*
-- [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](ce3ba950-ed2e-4443-b8b6-7decddda9aab.md) · *ft*
-- [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](d4c47bad-1365-4b11-94ca-7f544eb7136b.md) · *ft*
-- [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](d6c08a2b-a999-47b1-a6ab-242bcb24b4f8.md) · *ft*
-- [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](da338790-f08d-42eb-980d-cfb0fc898f89.md) · *ft*
-- [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](dcaac014-ef12-4433-896a-2b22dffdc5ab.md) · *ft*
-- [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](dcefc040-4f40-4c0f-92db-d80021821806.md) · *ft*
-- [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](e5e89e36-9749-4e54-b3d5-d89c8014e6f4.md) · *ft*
-- [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](e94f699c-0491-49df-b29f-3f1eb67e8045.md) · *ft*
-- [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](eb95d063-739a-43ae-8edc-eaadbd6938d1.md) · *ft*
-- [News updates from July 12: JPMorgan profits rise 25%; US small caps notch best week of 2024](f93b27ee-b26b-4d86-a227-edae3e63b6ac.md) · *ft*
 - [FT Crossword: Number 17,786](40ccdbca-5425-4970-9a44-3f74924aa68c.md) · *ft*
 - [The Jetty, BBC review — Jenna Coleman shines in detective drama about violence against women](a115a3b1-b59d-44b0-933b-eed17e03ba15.md) · *ft*
 - [SoftBank buys UK chipmaker Graphcore in AI push](e33bab13-2d64-47f7-b0e2-9ba446296234.md) · *technology*

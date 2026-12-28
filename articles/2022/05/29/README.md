@@ -1,6 +1,6 @@
 # 2022-05-29
 
-72 articles · [May 2022](../README.md)
+45 articles · [May 2022](../README.md)
 
 - [South Korean IPO pipeline dries up on worries about global growth](8cd6e560-a13a-479d-a632-f8de41fe394a.md) · *markets* (equities)
 - [China fails to work out a plan to ease its economic malaise](f383c5a6-a36b-4f8d-807f-a3a9f1c22431.md) · *ft*
@@ -39,34 +39,7 @@
 - [Correction: ‘Buyers’ cartel’](1089b27a-7993-40bc-ad5a-a841435b4557.md) · *ft*
 - [Geography class: UN envoy ‘unable to assess’ scale of Xinjiang repression](ca689c85-bf21-4b6a-9b07-192359fff8d7.md) · *ft*
 - [Economics class: Is the ‘subscription economy’ going to feel the Netflix effect?](1fcab4d6-c6b2-4e69-8876-1d519c8c3853.md) · *ft*
-- [Live news updates from May 30: German inflation soars, oil breaches $120 a barrel, Denmark risks having gas supply cut](0250f1f7-dc89-4bca-adfe-5c8c746eee77.md) · *ft*
-- [Live news updates from May 30: German inflation soars, oil breaches $120 a barrel, Denmark risks having gas supply cut](0320fa60-e66a-4580-a916-3d12993ecb52.md) · *ft*
-- [Live news updates from May 30: German inflation soars, oil breaches $120 a barrel, Denmark risks having gas supply cut](05e461b0-32ba-416f-956a-c8e21e63fa71.md) · *ft*
-- [Live news updates from May 30: German inflation soars, oil breaches $120 a barrel, Denmark risks having gas supply cut](152b6b89-8e38-4bb6-ac4d-02b0f5d95d0d.md) · *ft*
-- [Live news updates from May 30: German inflation soars, oil breaches $120 a barrel, Denmark risks having gas supply cut](19b6f282-5c30-4a06-bedd-cf8fa6eb8df3.md) · *ft*
-- [Live news updates from May 30: German inflation soars, oil breaches $120 a barrel, Denmark risks having gas supply cut](489237db-71c4-496f-9c40-933eb2b088eb.md) · *ft*
-- [Live news updates from May 30: German inflation soars, oil breaches $120 a barrel, Denmark risks having gas supply cut](4badb731-ec33-41ab-a1dc-4b6e6f715da5.md) · *ft*
-- [Live news updates from May 30: German inflation soars, oil breaches $120 a barrel, Denmark risks having gas supply cut](4c8af6c7-88d6-4853-a8ca-f6a92ddb003e.md) · *ft*
-- [Live news updates from May 30: German inflation soars, oil breaches $120 a barrel, Denmark risks having gas supply cut](5afab62c-26ac-47ee-a233-d2d6128f4a71.md) · *ft*
-- [Live news updates from May 30: German inflation soars, oil breaches $120 a barrel, Denmark risks having gas supply cut](6af5ba7b-26bb-4175-9ab6-e15cf968c94c.md) · *ft*
-- [Live news updates from May 30: German inflation soars, oil breaches $120 a barrel, Denmark risks having gas supply cut](751e03fa-fb76-43d7-99a3-4fbe5ad152a6.md) · *ft*
-- [Live news updates from May 30: German inflation soars, oil breaches $120 a barrel, Denmark risks having gas supply cut](808d86b6-0a21-4485-ab05-38319a9f296a.md) · *ft*
-- [Live news updates from May 30: German inflation soars, oil breaches $120 a barrel, Denmark risks having gas supply cut](8406c7b9-0a2d-43be-94c8-2fce9e76fcb1.md) · *ft*
-- [Live news updates from May 30: German inflation soars, oil breaches $120 a barrel, Denmark risks having gas supply cut](8715bb8b-f8f0-494f-b0a6-68725ac921e3.md) · *ft*
 - [Live news updates from May 30: German inflation soars, oil breaches $120 a barrel, Denmark risks having gas supply cut](971e3722-81ce-47ec-9382-aa59920454fd.md) · *ft*
-- [Live news updates from May 30: German inflation soars, oil breaches $120 a barrel, Denmark risks having gas supply cut](97891854-4096-4e64-9fce-f6484a74b693.md) · *ft*
-- [Live news updates from May 30: German inflation soars, oil breaches $120 a barrel, Denmark risks having gas supply cut](ac0d7d28-ba38-4b12-b3ba-e3dcee287006.md) · *ft*
-- [Live news updates from May 30: German inflation soars, oil breaches $120 a barrel, Denmark risks having gas supply cut](ac57b45f-6884-4a2f-8003-8cba9423ff3f.md) · *ft*
-- [Live news updates from May 30: German inflation soars, oil breaches $120 a barrel, Denmark risks having gas supply cut](b2ef5b91-ce8d-4068-ba3c-984c1f1daa3e.md) · *ft*
-- [Live news updates from May 30: German inflation soars, oil breaches $120 a barrel, Denmark risks having gas supply cut](c78b2563-aeff-45df-9c23-bf1bbc828579.md) · *ft*
-- [Live news updates from May 30: German inflation soars, oil breaches $120 a barrel, Denmark risks having gas supply cut](ca9be6dd-1235-4932-a798-db535c523019.md) · *ft*
-- [Live news updates from May 30: German inflation soars, oil breaches $120 a barrel, Denmark risks having gas supply cut](e6d46954-9133-43df-9393-cc3b36a781c8.md) · *ft*
-- [Live news updates from May 30: German inflation soars, oil breaches $120 a barrel, Denmark risks having gas supply cut](e8e9f61b-4a6e-4a3e-9817-d233cb317935.md) · *ft*
-- [Live news updates from May 30: German inflation soars, oil breaches $120 a barrel, Denmark risks having gas supply cut](edbfc4e5-2d74-4da5-9355-1173d44d46d8.md) · *ft*
-- [Live news updates from May 30: German inflation soars, oil breaches $120 a barrel, Denmark risks having gas supply cut](f02b0d80-e45d-42d7-9877-fc362237e377.md) · *ft*
-- [Live news updates from May 30: German inflation soars, oil breaches $120 a barrel, Denmark risks having gas supply cut](f946a7f5-93c4-4cd3-96a7-351d010312e0.md) · *ft*
-- [Live news updates from May 30: German inflation soars, oil breaches $120 a barrel, Denmark risks having gas supply cut](fb577618-1cfc-4983-abfe-9a32f5243dfc.md) · *ft*
-- [Live news updates from May 30: German inflation soars, oil breaches $120 a barrel, Denmark risks having gas supply cut](fc9ed73d-0e41-4e6c-80b3-fa73c9acbbd2.md) · *ft*
 - [‘Top Gun’ sequel boosts hopes for summer cinema revival](06166ab9-c0ef-4028-8863-f82b0dc4d723.md) · *ft*
 - [Letter: A drink at No 10 followed by a spending spree](5a4d33cd-754a-42cd-9e80-3fddebb8c288.md) · *ft*
 - [FT Crossword: Number 17,107](cc9e1cd9-f9db-490f-b20d-b997a9ffb3ef.md) · *ft*

@@ -1,6 +1,6 @@
 # 2024-08-20
 
-114 articles · [August 2024](../README.md)
+81 articles · [August 2024](../README.md)
 
 - [French film star Alain Delon dies surrounded by his family](4abf6d78-ba49-4723-827a-7fa2bd73f508.md) · *ft*
 - [Mike Lynch’s journey from tech founder to long legal battle](92389e4c-b61e-44a3-ac43-e81a6678e79c.md) · *technology*
@@ -75,40 +75,7 @@
 - [Transcript: Markets resume previously scheduled exuberance](44cb5ea8-ed35-4087-92fd-56e92e87ecc9.md) · *ft*
 - [FirstFT: Barack Obama warns of ‘tight race’ in speech backing Kamala Harris](c608236b-2406-401a-95ef-e2ea0f5f920b.md) · *ft*
 - [Why working on holiday could make you worse at your job](5ca5c971-7b1c-454b-897a-4bd29a92a430.md) · *ft*
-- [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](0159a918-d14c-4b2c-a7a6-d729a7f00f7b.md) · *ft*
-- [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](07af91da-82c1-4b84-b262-a545127f9735.md) · *ft*
-- [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](110f5187-dcdf-4753-b689-1c86017a75f7.md) · *ft*
-- [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](118fee33-56fd-4c48-beeb-4aa7b262f10d.md) · *ft*
-- [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](1fcc0599-9489-4856-b75d-c077fbe84163.md) · *ft*
-- [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](2318c961-30ad-4ddf-9cf1-c668c5366ca5.md) · *ft*
-- [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](26f819c3-130c-4652-8357-2ae51280ea1b.md) · *ft*
-- [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](2efe2a47-1007-425c-9a89-ecb3128e869f.md) · *ft*
-- [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](31457bb5-f51d-41e3-9ebb-a64df385bbc6.md) · *ft*
-- [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](3c4c8963-1f4e-49ee-ac42-8d28558eef1e.md) · *ft*
-- [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](41d1137d-960e-4b92-9c3a-3c6f6a9ba2c8.md) · *ft*
-- [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](42ffb8c7-1e2d-4b42-9037-ea35e24778b2.md) · *ft*
-- [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](5a25f918-cac4-41fd-a14f-d037bcfc2c63.md) · *ft*
-- [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](5bc2ee77-538a-4420-867f-8dc6b8a217d2.md) · *ft*
-- [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](68550596-4733-473d-991d-e8db2d4f3f43.md) · *ft*
-- [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](6a8ea100-3ba2-4afe-a196-3f8bb155c361.md) · *ft*
-- [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](70ac5d00-69bb-4365-b1fb-902fb59f3a7f.md) · *ft*
-- [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](73696835-babd-41be-b696-2f51e4dd4226.md) · *ft*
-- [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](7587e8b8-b746-4047-b8d6-5300f42d9b7d.md) · *ft*
-- [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](78cfd436-53d3-4778-a40a-320ed171a1d8.md) · *ft*
-- [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](7cba0bfe-395d-439c-886b-1835e60e83d9.md) · *ft*
-- [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](7fdf5e8a-da36-427d-afba-8fd00ba00f22.md) · *ft*
-- [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](82b9272a-4cd1-4cd7-bd5d-a8457dd0de4f.md) · *ft*
-- [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](87a51e44-782e-4fa8-ae57-1df3d953be18.md) · *ft*
-- [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](8d0c17ce-86b4-4c87-8cf8-b4bee33ccdc2.md) · *ft*
-- [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](9baf0b90-54a1-4f0b-bc7f-f01eb2a94364.md) · *ft*
-- [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](bf63fee2-18e0-4a71-addf-3b9addf9682b.md) · *ft*
-- [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](c82f2289-3a02-4f42-95c4-874c57330064.md) · *ft*
-- [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](cd584ee3-6e53-474d-afe1-b27acbb2a437.md) · *ft*
 - [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](d12e66d2-e548-4a85-a207-7ddb6ab2ac2a.md) · *ft*
-- [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](db899a27-bec2-4cb9-a259-de3e5d861970.md) · *ft*
-- [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](dee54dfa-8268-46d6-9f07-dc839bca60da.md) · *ft*
-- [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](f0234ef0-2847-4af5-8c5c-1a7f6d81cb24.md) · *ft*
-- [News updates from August 21: Fed officials signal readiness for September rate cut; Five bodies found on Mike Lynch’s superyacht](f13d1817-8165-474d-b059-94813fbb5db1.md) · *ft*
 - [Letter: Plea for a more balanced coverage of Opus Dei](172580ac-9185-4b9a-a002-8305fb3ede81.md) · *ft*
 - [FT Crossword: Number 17,820](058cc22d-5762-451d-8a6a-d3865546b1ef.md) · *ft*
 - [Letter: Ripple effects of Labour’s project cancellations](1e1dd9bc-b6d1-4739-b0ca-9818ab82d450.md) · *ft*

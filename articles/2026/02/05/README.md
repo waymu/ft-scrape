@@ -1,6 +1,6 @@
 # 2026-02-05
 
-147 articles · [February 2026](../README.md)
+126 articles · [February 2026](../README.md)
 
 - [FT Crossword: Number 18,286](db0c719b-1167-4ec3-8f6d-2eb48824f3bf.md) · *ft*
 - [Elon Musk plans space-based AI](3163da61-771a-4d58-b281-447571fa8ed2.md) · *ft*
@@ -67,28 +67,7 @@
 - [Bringing euros to a weaponised currency fight](b4212130-de71-4a61-b96a-15b2a56595f4.md) · *markets*
 - [Syria courts energy majors as it takes control of oilfields](165bb585-0107-4fa5-893a-4d51e7dc4631.md) · *markets*
 - [Shares of private capital giants sink on worries AI risks hitting growth](81e5bd3f-b20f-4b7b-9f04-f972f7e07ecc.md) · *markets*
-- [Starmer under mounting pressure as it happened — prime minister apologises to Epstein victims](04cd7b9e-bca4-4138-988f-d13330e9d644.md) · *ft*
-- [Starmer under mounting pressure as it happened — prime minister apologises to Epstein victims](09b5c1b5-16b2-4e32-854a-7ccca1bc19c6.md) · *ft*
-- [Starmer under mounting pressure as it happened — prime minister apologises to Epstein victims](219bd60b-84f1-4695-98a3-fb0426236658.md) · *ft*
-- [Starmer under mounting pressure as it happened — prime minister apologises to Epstein victims](29524153-3ef5-4409-b3e8-dc1403791306.md) · *ft*
-- [Starmer under mounting pressure as it happened — prime minister apologises to Epstein victims](2b843ea1-4a31-460f-8561-3e6ad91734eb.md) · *ft*
-- [Starmer under mounting pressure as it happened — prime minister apologises to Epstein victims](483bdad6-55fd-489b-b8fc-39e23223e2e6.md) · *ft*
-- [Starmer under mounting pressure as it happened — prime minister apologises to Epstein victims](540d71e0-e4d9-400d-a111-e4bd211cf45d.md) · *ft*
-- [Starmer under mounting pressure as it happened — prime minister apologises to Epstein victims](6144b0c0-cacf-4de8-9e0e-280fb1ca0a68.md) · *ft*
-- [Starmer under mounting pressure as it happened — prime minister apologises to Epstein victims](6e93bd09-2e1e-4af8-ba99-51e02a36921d.md) · *ft*
-- [Starmer under mounting pressure as it happened — prime minister apologises to Epstein victims](756e0e64-f725-4599-a4ce-b241b268fe03.md) · *ft*
 - [Starmer under mounting pressure as it happened — prime minister apologises to Epstein victims](7742a227-eefd-401b-ab00-41b71ae161ef.md) · *markets*
-- [Starmer under mounting pressure as it happened — prime minister apologises to Epstein victims](7fc846df-97e7-4773-8cf6-acad301442cc.md) · *ft*
-- [Starmer under mounting pressure as it happened — prime minister apologises to Epstein victims](8863d379-bf93-4abd-965a-db4df9a4344c.md) · *ft*
-- [Starmer under mounting pressure as it happened — prime minister apologises to Epstein victims](8ede046f-b23c-48f0-ab36-33878b3c15e6.md) · *ft*
-- [Starmer under mounting pressure as it happened — prime minister apologises to Epstein victims](acdca635-e3f4-439f-84a9-9ce3b984f48a.md) · *ft*
-- [Starmer under mounting pressure as it happened — prime minister apologises to Epstein victims](c804d3d6-1c3a-42d5-beab-472ceff3cfe8.md) · *ft*
-- [Starmer under mounting pressure as it happened — prime minister apologises to Epstein victims](c8d4a73d-337d-4988-8d31-a5258f015b3f.md) · *ft*
-- [Starmer under mounting pressure as it happened — prime minister apologises to Epstein victims](eb65a2e5-8ede-492f-b7ad-5fc967b11017.md) · *ft*
-- [Starmer under mounting pressure as it happened — prime minister apologises to Epstein victims](f3d6e235-cfc6-4405-b4dc-428346c1d15e.md) · *ft*
-- [Starmer under mounting pressure as it happened — prime minister apologises to Epstein victims](f3f140b0-200c-40ba-9742-41049c7346a4.md) · *ft*
-- [Starmer under mounting pressure as it happened — prime minister apologises to Epstein victims](f8545534-2b2d-422a-a872-4dda97a84221.md) · *ft*
-- [Starmer under mounting pressure as it happened — prime minister apologises to Epstein victims](f92da1a8-70de-4fbf-8b15-a988dfb659c5.md) · *ft*
 - [Mandelson and the money that never sleeps](1a296ae4-a19d-4650-bdf9-4a3a1d1b25f7.md) · *ft*
 - [Russia-linked hackers target Winter Olympics in Italy](ad09fe83-abfa-425a-9bb4-5b67ca107c82.md) · *technology*
 - [My Father’s Shadow film review — hallucinatory child’s-eye view of Lagos, politics and paternal love](9302f863-13c4-4da1-a4db-41182c86763d.md) · *ft*

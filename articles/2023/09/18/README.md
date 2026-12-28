@@ -1,6 +1,6 @@
 # 2023-09-18
 
-171 articles · [September 2023](../README.md)
+128 articles · [September 2023](../README.md)
 
 - [Letter: Don’t dismiss biofuels in transition to electric cars](e18ea655-17bf-457c-9f16-06acf162caf8.md) · *ft*
 - [Letter: A cowardly escape that recalls ‘flight to Varennes’](7559abe7-aae8-43a2-a590-415987049092.md) · *ft*
@@ -113,50 +113,7 @@
 - [SoftBank leads Mapbox fundraising as it pushes into AI](ba8b07ee-5aaa-4b07-b4e0-aefbc648e281.md) · *technology*
 - [Former GCHQ chief joins security investment group Gallos as chair](a62d4195-9858-4d3a-8149-57eda009441a.md) · *technology*
 - [FirstFT: Rift between Canada and India deepens](6b139e32-ca08-4a54-bacc-4f1f7d253a24.md) · *ft*
-- [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](0798564d-0f00-43eb-b47b-98894ac2e37e.md) · *ft*
-- [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](08d51251-c34b-4fd3-ae8e-cb3295716f4a.md) · *ft*
-- [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](0bba5f9e-6c27-4079-ad2c-f384c1a52aed.md) · *ft*
-- [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](1465a79b-098c-48a6-be29-a4fe8d5a03f7.md) · *ft*
-- [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](1b34cbb1-d318-4a53-8e63-9923eda5e478.md) · *ft*
-- [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](2a003c9a-a9a3-4520-a63f-c0909d13ecd5.md) · *ft*
-- [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](2b75de6f-2006-413f-a7bb-1a2042034f39.md) · *ft*
-- [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](2ed1ce3b-c37c-4e0a-a224-132db29894ab.md) · *ft*
-- [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](328d17b1-b260-4b49-a543-446abe977cb7.md) · *ft*
-- [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](38081eb8-c0b1-4290-913f-e948e6ed387a.md) · *ft*
-- [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](3bf32d19-7e2c-432a-8763-fe81351b8657.md) · *ft*
-- [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](3c0f88ed-e73d-4fb0-b17a-90f4d71f94fe.md) · *ft*
 - [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](3d5f148a-bc64-4a88-b592-5d67f67ad57e.md) · *ft*
-- [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](407eda8c-a329-49f8-ba4d-8069e25e263c.md) · *ft*
-- [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](419f643b-4581-4c6e-a6a6-b28d863bb37c.md) · *ft*
-- [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](51da95c6-9233-4be0-848a-e7e8fc5d233f.md) · *ft*
-- [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](57769628-782b-460b-add4-38a8c0d2573c.md) · *ft*
-- [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](5916adf6-7d2a-45cf-9f87-b439ac38ca84.md) · *ft*
-- [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](6091de92-0a92-4526-a512-a0d2cbb67037.md) · *ft*
-- [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](65e60f44-7c2c-4ca8-a8c9-1c64ee1678f3.md) · *ft*
-- [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](66f96768-c83b-4422-a6ef-3eeb98470435.md) · *ft*
-- [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](6b7098ef-60df-4932-8dc6-4ef2ff43f79d.md) · *ft*
-- [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](6f17a6a5-100d-49c8-8899-606343055265.md) · *ft*
-- [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](73f2bbf6-504f-4b29-bab2-293a5c744515.md) · *ft*
-- [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](7914614b-4e59-4c89-8176-118dabd4c522.md) · *ft*
-- [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](79dd859a-2d1e-48f9-bf37-48bdcab08ef2.md) · *ft*
-- [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](7dd371b9-797f-4399-9e9a-2ee7d112d023.md) · *ft*
-- [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](80b1c7ba-3a42-4618-a71e-fdcad9e7add2.md) · *ft*
-- [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](8bd73d28-9624-4249-8226-25fff5416b1a.md) · *ft*
-- [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](91b01176-9603-4bd2-b1a7-1476e17210f1.md) · *ft*
-- [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](9254afd8-597d-4e53-97ba-6dc132d1d764.md) · *ft*
-- [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](95a18a48-030a-4993-8725-4c42da4b7608.md) · *ft*
-- [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](9b8f95e3-5322-4618-b01b-5dad2b108ab2.md) · *ft*
-- [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](add5cb74-7a71-422e-8689-cf2872b99f17.md) · *ft*
-- [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](c4803760-c8b9-4522-9e20-fe670df05f88.md) · *ft*
-- [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](cbb60acd-709c-480e-9a8e-9b2bf50a1c78.md) · *ft*
-- [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](cbc6b945-b934-4e77-99b3-7462b9d3489e.md) · *ft*
-- [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](d25adc1f-0bac-4e06-94a2-620c6e062c61.md) · *ft*
-- [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](d9fcfdec-3f93-4662-8129-92a48a51712e.md) · *ft*
-- [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](e625704f-c28f-4275-ba1c-956013e54a4b.md) · *ft*
-- [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](e9af1c82-08f8-410b-bc8b-e3e5fa94a5b3.md) · *ft*
-- [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](f4eff3df-d64e-465f-91f5-53893e1a5a57.md) · *ft*
-- [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](f5182303-7d75-44a3-b1d5-ad8ab10e3bdf.md) · *ft*
-- [News updates from September 19: Oil rises above $95, FTX sues Bankman-Fried’s parents](fd78c686-4940-4612-968d-eb7b02a75009.md) · *ft*
 - [Justin Trudeau and Narendra Modi rift deepens after claim over Sikh activist’s murder](eca1a914-33a0-498e-955f-09f1b2fe887c.md) · *ft*
 - [Instacart prices shares at $30 as IPO market warms up](401a825d-d1ef-46b8-b24a-b8445a5daf62.md) · *markets* (equities, technology)
 - [Letter: Precision medicine has different economics at play](0f092e74-b561-4a7e-9738-f6ebb51f5753.md) · *ft*

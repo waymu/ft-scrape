@@ -1,6 +1,6 @@
 # 2024-10-28
 
-143 articles · [October 2024](../README.md)
+97 articles · [October 2024](../README.md)
 
 - [Letter: Clear from our polling the balance Reeves must strike](812ee4ec-5054-478d-8ec0-1cc22aa3bd82.md) · *ft*
 - [Letter: Be warned — cutting R&D funding hurts the economy](eb8e707f-1012-4e2a-9817-bdc7d6a97a00.md) · *ft*
@@ -97,51 +97,5 @@
 - [Microsoft accuses Google of ‘shadow campaigns’ to undermine its business](520bf847-7346-442a-8f70-5c4680ae2886.md) · *technology*
 - [FirstFT: Twin scandals hit PwC’s Asia profits](5cf0a11d-8d47-4d25-954c-b68a7e9e9983.md) · *ft*
 - [Israeli parliament passes law banning UN Palestinian refugee agency](c3257444-665e-42bc-adff-1f1c4fa6f9cd.md) · *ft*
-- [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](00e8c7ca-fec1-4131-80c5-b5b82ef06e38.md) · *ft*
-- [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](053357ef-c58d-4076-b25f-ab134f4fc2e6.md) · *ft*
-- [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](0b9abdf6-c19d-405d-8de9-663ca51321a4.md) · *ft*
-- [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](1e6d7c6c-5190-426d-ac2a-4cf96216d41e.md) · *ft*
-- [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](20acb77c-403d-4b98-bde5-204fe5cb7ec1.md) · *ft*
-- [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](24f8e2f3-ef94-4f7b-ba95-7cffc08bf5ce.md) · *ft*
 - [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](25a9ed99-f783-4844-833a-1cb448aaa57b.md) · *ft*
-- [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](26a35ebb-415a-4b31-ba79-16678b3c836a.md) · *ft*
-- [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](294a36b3-f864-4bcd-9a91-7cab5883c550.md) · *ft*
-- [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](2a296b1a-e318-4623-9158-e9d622af205a.md) · *ft*
-- [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](33101754-3a49-4413-8667-99515455b937.md) · *ft*
-- [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](4162f3be-87ae-4a14-bf62-7b67d0df8a40.md) · *ft*
-- [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](41842308-28a2-4958-b578-5552297821cb.md) · *ft*
-- [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](4815d392-5d65-4295-8bcd-6eac19bd9e9e.md) · *ft*
-- [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](514584e8-93ae-4356-b5b1-856c7c7f7495.md) · *ft*
-- [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](58d27266-3ead-4789-b107-642ab54f68aa.md) · *ft*
-- [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](5a345afc-60bf-42d2-b8c6-635a36acb3d0.md) · *ft*
-- [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](5b5812c3-4d75-4ba0-9df0-3254b43058d6.md) · *ft*
-- [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](5cc473b8-ac62-4ad0-aa31-02643c9ffde2.md) · *ft*
-- [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](69d34fef-d082-4c84-b26e-1c91ac629bb2.md) · *ft*
-- [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](6d840854-407c-4ca5-ad1b-0315dafcf701.md) · *ft*
-- [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](6e7bef50-c1ef-4ec9-849d-bbc976645760.md) · *ft*
-- [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](75de38df-f16b-48d0-8b63-23971a05bf41.md) · *ft*
-- [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](7ac0871c-8c13-4d97-b526-23cff7fa9d47.md) · *ft*
-- [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](7de36380-649d-4883-8fb1-12878a88efdc.md) · *ft*
-- [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](7f8ee49a-b94a-44a1-b261-f42b3ae6c71b.md) · *ft*
-- [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](89e1c913-0ae2-4932-bbc5-3e1aa4578f32.md) · *ft*
-- [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](8bb96069-e582-43aa-86b9-8cde0a5fa771.md) · *ft*
-- [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](957c5027-fc6e-4f8f-af28-d04a9fbd03d1.md) · *ft*
-- [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](9ac24190-a01f-4c21-a8d3-35861ae2e675.md) · *ft*
-- [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](a2afcb20-ee62-443c-b456-f60bfa8a6dc7.md) · *ft*
-- [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](a8c81a10-2698-4fc1-a755-2a2a2f98e75d.md) · *ft*
-- [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](b2f55662-e5ca-4d79-bf76-7c39157dfd45.md) · *ft*
-- [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](c70bfa25-64a4-43d3-a979-fead262de59d.md) · *ft*
-- [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](ce5b5120-89a3-436a-a654-18615d1fbf97.md) · *ft*
-- [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](d1ffdeb5-e693-4f89-a055-39dad4a5698d.md) · *ft*
-- [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](d3fa1169-b83f-4594-91a6-23a6a16ac979.md) · *ft*
-- [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](dc1eb259-0428-4765-9ca2-26b8919ed0b0.md) · *ft*
-- [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](df5b467b-2905-4e81-b8a3-2ab8438702f0.md) · *ft*
-- [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](e074ae1c-0d72-4823-b6d0-76e424dc8922.md) · *ft*
-- [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](e24bc83a-fe48-455c-9f45-2d6032e467ee.md) · *ft*
-- [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](e5983639-39cf-46d3-a1b1-2f7cf874626b.md) · *ft*
-- [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](e9e6afad-43a0-4c2e-b37d-2702e5acfe15.md) · *ft*
-- [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](efd8c9f5-1597-4887-b1c9-9a1c924fbf9d.md) · *ft*
-- [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](f1cb1beb-c9d6-4443-9d39-f7b3cf93e41d.md) · *ft*
-- [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](f4edf8d3-7784-4b96-84ae-95b15cd6eba7.md) · *ft*
-- [News updates from October 29: UK lenders warn of turmoil after car finance court ruling; Cloud growth boosts Google’s earnings](f9e3c8f2-e223-480d-9444-3026a09760b9.md) · *ft*
 - [NHS funding in Budget will help ‘turn ship around’, says Wes Streeting](c0dd420c-6bec-475a-8fbb-261f1033c461.md) · *ft*

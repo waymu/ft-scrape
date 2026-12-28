@@ -1,6 +1,6 @@
 # 2022-11-29
 
-150 articles · [November 2022](../README.md)
+103 articles · [November 2022](../README.md)
 
 - [Letter: Britons deserve more than bland Brexit optimism](34b68018-f02a-4071-ba2e-fecdcd1b41d9.md) · *ft*
 - [FT Crossword: Number 17,264](6652471f-9941-4d25-b023-ee658d1fb997.md) · *ft*
@@ -104,51 +104,4 @@
 - [Correction: Greentown China](d340d01d-244f-40a7-a566-9937d42df63e.md) · *ft*
 - [Starlink prices in Ukraine nearly double as mobile networks falter](f69b75cf-c36a-4ab3-9eb7-ad0aa00d230c.md) · *technology*
 - [Politics in the workplace: how to deal with opposing views](0aa8f2f5-1b0c-474b-b453-0bbd01aa1fab.md) · *ft*
-- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](0ae9a9d9-ec8d-4f3a-948f-ea4c32b12c45.md) · *ft*
-- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](0f059ef5-64dd-4e83-9ab6-ebb9a62ec0d5.md) · *ft*
-- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](10e4327e-275d-4657-b658-36a77e46a9b9.md) · *ft*
-- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](1451589d-eb8e-42bf-ae46-73c7907444d0.md) · *ft*
-- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](148e202b-4f85-483a-aef4-7f9ba3951cdb.md) · *ft*
-- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](16abab55-a55d-4160-b5d6-d16ac104c908.md) · *ft*
-- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](3519ae8f-742a-45b4-88dc-0fa7a250dd23.md) · *ft*
-- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](36638a59-6b33-4aa6-9583-7135930f3109.md) · *ft*
-- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](3c18216d-82d1-45f0-8fb0-cbb08bb8ca29.md) · *ft*
-- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](42beb4a1-f4d0-4b4d-a9ee-7585f912ee45.md) · *ft*
-- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](4678f939-7da9-45a7-ab9d-4e259c94fe59.md) · *ft*
-- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](47f0415c-ebf4-4114-b613-4d37592a6588.md) · *ft*
-- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](52b7ddae-f0c8-4199-af64-0e587544ba86.md) · *ft*
-- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](544c53b3-7272-4ee8-80f5-ecb76198c6b9.md) · *ft*
-- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](67bacc89-ee52-428e-ac87-e6d48c500a61.md) · *ft*
-- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](687bb034-e3c1-4a7f-8099-35ce875c18fb.md) · *ft*
-- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](6f1a48fc-dbe8-4071-9dc7-d48f0ce06235.md) · *ft*
-- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](759ff45a-3e5f-4bb2-8382-b795ecd8f1fd.md) · *ft*
-- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](7c4a8698-bc6b-4958-8593-9214d9e98869.md) · *ft*
-- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](8059d0b8-c61e-451e-8b3a-93963512b1e5.md) · *ft*
-- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](842ca952-a241-4ec8-8a37-858991c96489.md) · *ft*
-- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](8cbab91f-8522-4a09-a606-b93eabf6d35f.md) · *ft*
-- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](915ca2a8-d0e1-4772-b916-4abf5bd30d42.md) · *ft*
-- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](a687b0bb-2390-4ec1-b8f7-bf709cae4f0e.md) · *ft*
-- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](aa2c9a1e-f68b-4713-89d2-95ba77d4962d.md) · *ft*
-- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](ad716555-e820-43cd-a440-2bd86e8beb15.md) · *ft*
-- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](ae89626e-92a2-453a-b694-9db7e6be0b28.md) · *ft*
-- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](b63e1011-08e6-4ca5-8170-a108f8d01a2b.md) · *ft*
-- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](b97767fb-cf49-4460-91f0-8c6984cbdcab.md) · *ft*
-- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](bcb3bb6c-2aa7-4b0c-ab0d-23292f69e999.md) · *ft*
-- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](bd5399f5-a839-46f4-ac8d-0ee919a1274c.md) · *ft*
-- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](be27dc8c-606e-45aa-b185-a676d628282d.md) · *ft*
-- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](bfc8cb6e-2ccc-4467-8898-cf95a0e584ac.md) · *ft*
-- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](c418faab-c4f9-4504-87c7-e24518f75668.md) · *ft*
-- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](c611ff01-160e-4b89-83f4-1932e01e02ff.md) · *ft*
-- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](c8d187dc-5e5b-4810-bc41-7d14a9bdb7a7.md) · *ft*
-- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](cbf85ac6-3725-48dc-9b40-31c0c31655a7.md) · *ft*
-- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](cc482957-a5a6-427f-b531-11d1d7107464.md) · *ft*
-- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](ceeb3fc4-413d-4b28-a4d8-099eb31a2382.md) · *ft*
-- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](d382d559-f45f-4a84-b805-027b8d407fd3.md) · *ft*
 - [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](d3eb7eda-f72e-4069-a5e7-3ab67f639feb.md) · *ft*
-- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](d8098c51-eaa9-45d6-a7e1-419bf831cec1.md) · *ft*
-- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](d88c0615-8856-4a1f-92d7-ef2ef4cd6d97.md) · *ft*
-- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](db3e1a92-5d7e-4abf-a2f3-1624c46ec6a1.md) · *ft*
-- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](dd2d765d-131b-40a7-a1c8-e689756cb972.md) · *ft*
-- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](df15bafd-3bdc-4592-89a4-101c88b25673.md) · *ft*
-- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](eefd51c8-3981-422a-b10d-15594977f67f.md) · *ft*
-- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](f03c99c6-e290-43d6-ba73-3339ed86b169.md) · *ft*

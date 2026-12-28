@@ -1,6 +1,6 @@
 # 2025-10-17
 
-161 articles · [October 2025](../README.md)
+134 articles · [October 2025](../README.md)
 
 - [China a ‘national threat’ as spy case collapses](ef584682-2fa8-4c47-94af-979bd95f0b55.md) · *ft*
 - [Correction: Chart error](bb01b813-e3a4-4b63-aaa0-99ebc5e4e186.md) · *martin-wolf*
@@ -99,34 +99,7 @@
 - [Gloom shot](f8c53202-1b34-47d7-91f9-cef3a17bd7da.md) · *ft*
 - [Smiths shows conglomerates aren’t all bad](5a556c96-21bd-4239-b391-0541fb707ef5.md) · *lex*
 - [Andry Rajoelina, the Madagascar president ousted by Gen Z](1a75390a-281a-44cd-b45c-77be1f311a87.md) · *ft*
-- [Ukraine talks as it happened — Donald Trump urges Volodymyr Zelenskyy and Vladimir Putin to ‘make a DEAL!’ to end war](1a3cd958-81e5-422e-bc8e-fa5092e12ade.md) · *ft*
-- [Ukraine talks as it happened — Donald Trump urges Volodymyr Zelenskyy and Vladimir Putin to ‘make a DEAL!’ to end war](1e078f9a-6c19-4d2e-a3a5-6af6dff37bc8.md) · *ft*
-- [Ukraine talks as it happened — Donald Trump urges Volodymyr Zelenskyy and Vladimir Putin to ‘make a DEAL!’ to end war](30de9232-3498-4432-a69c-59560a7cda2b.md) · *ft*
-- [Ukraine talks as it happened — Donald Trump urges Volodymyr Zelenskyy and Vladimir Putin to ‘make a DEAL!’ to end war](3eca237f-e61e-4042-acac-e6d362972c1a.md) · *ft*
-- [Ukraine talks as it happened — Donald Trump urges Volodymyr Zelenskyy and Vladimir Putin to ‘make a DEAL!’ to end war](495bbf1b-c3f0-41f8-b9ac-2c21f3e86212.md) · *ft*
-- [Ukraine talks as it happened — Donald Trump urges Volodymyr Zelenskyy and Vladimir Putin to ‘make a DEAL!’ to end war](4c01ab34-22d6-4500-ba7c-428666a672d5.md) · *ft*
-- [Ukraine talks as it happened — Donald Trump urges Volodymyr Zelenskyy and Vladimir Putin to ‘make a DEAL!’ to end war](4ecba07c-5a87-4fe5-a0f8-eb10bd57be45.md) · *ft*
-- [Ukraine talks as it happened — Donald Trump urges Volodymyr Zelenskyy and Vladimir Putin to ‘make a DEAL!’ to end war](5ee6b0a1-08b9-4bf9-909b-a238e3ecdfb8.md) · *ft*
-- [Ukraine talks as it happened — Donald Trump urges Volodymyr Zelenskyy and Vladimir Putin to ‘make a DEAL!’ to end war](6e2ea292-5c84-4d2e-85f6-f1a3f7a1da88.md) · *ft*
-- [Ukraine talks as it happened — Donald Trump urges Volodymyr Zelenskyy and Vladimir Putin to ‘make a DEAL!’ to end war](6ffe26e8-ce06-4def-9476-9656bc3a6b43.md) · *ft*
-- [Ukraine talks as it happened — Donald Trump urges Volodymyr Zelenskyy and Vladimir Putin to ‘make a DEAL!’ to end war](75b3717f-21bd-451e-b191-0608f46f9bcc.md) · *ft*
-- [Ukraine talks as it happened — Donald Trump urges Volodymyr Zelenskyy and Vladimir Putin to ‘make a DEAL!’ to end war](964ab673-594a-470d-82f7-b15721273819.md) · *ft*
-- [Ukraine talks as it happened — Donald Trump urges Volodymyr Zelenskyy and Vladimir Putin to ‘make a DEAL!’ to end war](9f42161d-c499-4f48-97ab-c189385dfc63.md) · *ft*
-- [Ukraine talks as it happened — Donald Trump urges Volodymyr Zelenskyy and Vladimir Putin to ‘make a DEAL!’ to end war](a7432cfa-ee91-49ea-80e9-848f4d7a4a91.md) · *ft*
-- [Ukraine talks as it happened — Donald Trump urges Volodymyr Zelenskyy and Vladimir Putin to ‘make a DEAL!’ to end war](ae8fd54a-fa9c-4e81-92c2-23cbeec6fe0b.md) · *ft*
-- [Ukraine talks as it happened — Donald Trump urges Volodymyr Zelenskyy and Vladimir Putin to ‘make a DEAL!’ to end war](afc29a6d-c181-4354-afeb-5206a6e7e045.md) · *ft*
-- [Ukraine talks as it happened — Donald Trump urges Volodymyr Zelenskyy and Vladimir Putin to ‘make a DEAL!’ to end war](b4842e22-8e42-49a2-9b43-62b3632cf972.md) · *ft*
-- [Ukraine talks as it happened — Donald Trump urges Volodymyr Zelenskyy and Vladimir Putin to ‘make a DEAL!’ to end war](ce5a4f0e-1693-46ac-8abf-84f0f9ec1f2d.md) · *ft*
-- [Ukraine talks as it happened — Donald Trump urges Volodymyr Zelenskyy and Vladimir Putin to ‘make a DEAL!’ to end war](d2189edb-32c1-46d7-9309-bdf879b51069.md) · *ft*
-- [Ukraine talks as it happened — Donald Trump urges Volodymyr Zelenskyy and Vladimir Putin to ‘make a DEAL!’ to end war](d5c658b3-40c2-405f-9ef9-7007e46c5538.md) · *ft*
 - [Ukraine talks as it happened — Donald Trump urges Volodymyr Zelenskyy and Vladimir Putin to ‘make a DEAL!’ to end war](d5fe0471-f46a-43e1-9f86-03d089b05b16.md) · *ft*
-- [Ukraine talks as it happened — Donald Trump urges Volodymyr Zelenskyy and Vladimir Putin to ‘make a DEAL!’ to end war](d8b92aa0-9658-49a9-9aaa-02c74276cf87.md) · *ft*
-- [Ukraine talks as it happened — Donald Trump urges Volodymyr Zelenskyy and Vladimir Putin to ‘make a DEAL!’ to end war](db61e8f7-9a1d-4e64-af9d-b0dc2c3699fa.md) · *ft*
-- [Ukraine talks as it happened — Donald Trump urges Volodymyr Zelenskyy and Vladimir Putin to ‘make a DEAL!’ to end war](dbc6fce1-1413-4e39-8cb5-0bf03bafbc16.md) · *ft*
-- [Ukraine talks as it happened — Donald Trump urges Volodymyr Zelenskyy and Vladimir Putin to ‘make a DEAL!’ to end war](e4998c53-18f7-4cfd-b74b-e1fd96c6381f.md) · *ft*
-- [Ukraine talks as it happened — Donald Trump urges Volodymyr Zelenskyy and Vladimir Putin to ‘make a DEAL!’ to end war](e6248565-8342-4ecb-9ee1-733d062c1803.md) · *ft*
-- [Ukraine talks as it happened — Donald Trump urges Volodymyr Zelenskyy and Vladimir Putin to ‘make a DEAL!’ to end war](fab54358-1c46-4df4-a29c-41143a7c8985.md) · *ft*
-- [Ukraine talks as it happened — Donald Trump urges Volodymyr Zelenskyy and Vladimir Putin to ‘make a DEAL!’ to end war](fc8b40a5-c6e7-4d02-9a1f-9dc5a4ac7ee0.md) · *ft*
 - [Historic shipping climate agreement delayed after Trump attack](02936596-a403-4d02-aef6-1ed89deee984.md) · *ft*
 - [Directors’ Deals: Costigan cashes in on BAE’s defensive qualities](3cd74d76-a7f9-4657-8d1c-8254c75e1439.md) · *ft*
 - [Stockpickers: Volution, Bellway, Target Healthcare Reit](864444d3-7b18-4213-922e-40f9c15dae59.md) · *ft*

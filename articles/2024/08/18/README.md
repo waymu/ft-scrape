@@ -1,6 +1,6 @@
 # 2024-08-18
 
-63 articles · [August 2024](../README.md)
+38 articles · [August 2024](../README.md)
 
 - [India accuses Bangladesh’s interim leaders of failing to protect Hindus](8c4b5078-ca21-4132-aad6-5120e975fbdf.md) · *ft*
 - [UK driving test delays creep back up after extra slots fail to dent backlog](2e2aeed7-6d4f-4856-bd09-9cfa982ed1a8.md) · *ft*
@@ -39,29 +39,4 @@
 - [FirstFT: US start-up failures up by 60% despite AI funding frenzy](ddc9df71-b5a6-410a-a5b1-8095b815ea86.md) · *ft*
 - [FT Crossword: Number 17,818](f134074c-bf8c-49ad-bf4b-bf4a3d80713e.md) · *ft*
 - [Grant Thornton has ‘questions to answer’ over Birmingham council bankruptcy](0afe61eb-5dde-4962-94fa-ea07b289a381.md) · *ft*
-- [News updates from August 19: US stocks notch longest win streak of 2024; Mike Lynch among missing after yacht sinks off Sicily](00b25dd3-6860-4f8f-b16f-b93aaba2cb86.md) · *ft*
-- [News updates from August 19: US stocks notch longest win streak of 2024; Mike Lynch among missing after yacht sinks off Sicily](04d29aa6-f388-46d5-968e-527837413b37.md) · *ft*
-- [News updates from August 19: US stocks notch longest win streak of 2024; Mike Lynch among missing after yacht sinks off Sicily](13c58d35-2750-4dd1-8b94-a8d31e747d79.md) · *ft*
-- [News updates from August 19: US stocks notch longest win streak of 2024; Mike Lynch among missing after yacht sinks off Sicily](196c4a1d-0a8e-4ba2-8fe3-21da8453ce8e.md) · *ft*
-- [News updates from August 19: US stocks notch longest win streak of 2024; Mike Lynch among missing after yacht sinks off Sicily](30f35a41-e6ec-4dac-b604-d19ec5a631ec.md) · *ft*
-- [News updates from August 19: US stocks notch longest win streak of 2024; Mike Lynch among missing after yacht sinks off Sicily](4647d74f-eb9e-4f2d-a085-567356f5be12.md) · *ft*
-- [News updates from August 19: US stocks notch longest win streak of 2024; Mike Lynch among missing after yacht sinks off Sicily](5679b6cd-ac67-4492-a42a-a3ed95713c15.md) · *ft*
-- [News updates from August 19: US stocks notch longest win streak of 2024; Mike Lynch among missing after yacht sinks off Sicily](59c1561f-ec3e-471f-9bea-e884379e3111.md) · *ft*
-- [News updates from August 19: US stocks notch longest win streak of 2024; Mike Lynch among missing after yacht sinks off Sicily](5dfcdc6d-7ecd-4122-9c2b-a45edc2e64ea.md) · *ft*
-- [News updates from August 19: US stocks notch longest win streak of 2024; Mike Lynch among missing after yacht sinks off Sicily](7c50347e-6985-4529-8dda-b41f197d1e0f.md) · *ft*
-- [News updates from August 19: US stocks notch longest win streak of 2024; Mike Lynch among missing after yacht sinks off Sicily](7ea8ac0c-1921-4af4-b0bd-0f5fd8b31b6f.md) · *ft*
 - [News updates from August 19: US stocks notch longest win streak of 2024; Mike Lynch among missing after yacht sinks off Sicily](8ab41c18-8364-4e3c-b49d-1ad12b281063.md) · *ft*
-- [News updates from August 19: US stocks notch longest win streak of 2024; Mike Lynch among missing after yacht sinks off Sicily](95ff0200-1586-46ac-aa26-c2b069e0a725.md) · *ft*
-- [News updates from August 19: US stocks notch longest win streak of 2024; Mike Lynch among missing after yacht sinks off Sicily](96b47308-b11c-4ccf-999a-fc62ede62346.md) · *ft*
-- [News updates from August 19: US stocks notch longest win streak of 2024; Mike Lynch among missing after yacht sinks off Sicily](97e24588-6179-4840-ae51-2ccffa9b7159.md) · *ft*
-- [News updates from August 19: US stocks notch longest win streak of 2024; Mike Lynch among missing after yacht sinks off Sicily](9c5f9f2a-9718-4f57-9a99-9899b6cc2361.md) · *ft*
-- [News updates from August 19: US stocks notch longest win streak of 2024; Mike Lynch among missing after yacht sinks off Sicily](acde9ba7-cbb9-460e-9cea-51feedbaea63.md) · *ft*
-- [News updates from August 19: US stocks notch longest win streak of 2024; Mike Lynch among missing after yacht sinks off Sicily](b77edfea-11fb-4339-ac95-be6b52fdb2f5.md) · *ft*
-- [News updates from August 19: US stocks notch longest win streak of 2024; Mike Lynch among missing after yacht sinks off Sicily](c229467a-8570-4ba3-9880-8c4db4f44cb1.md) · *ft*
-- [News updates from August 19: US stocks notch longest win streak of 2024; Mike Lynch among missing after yacht sinks off Sicily](c33be025-14ea-4087-9ca8-da178413297e.md) · *ft*
-- [News updates from August 19: US stocks notch longest win streak of 2024; Mike Lynch among missing after yacht sinks off Sicily](c6627a83-6622-460f-87e3-891fb043b247.md) · *ft*
-- [News updates from August 19: US stocks notch longest win streak of 2024; Mike Lynch among missing after yacht sinks off Sicily](d2ea8abc-f0b0-4cb3-beef-62c5eecef80b.md) · *ft*
-- [News updates from August 19: US stocks notch longest win streak of 2024; Mike Lynch among missing after yacht sinks off Sicily](d926e8c6-a769-4800-91ff-cd3166255798.md) · *ft*
-- [News updates from August 19: US stocks notch longest win streak of 2024; Mike Lynch among missing after yacht sinks off Sicily](edb224f4-09a7-48dd-ac4b-7b51e277fcd2.md) · *ft*
-- [News updates from August 19: US stocks notch longest win streak of 2024; Mike Lynch among missing after yacht sinks off Sicily](f3946e39-6836-492b-aba2-672b6f8a7e91.md) · *ft*
-- [News updates from August 19: US stocks notch longest win streak of 2024; Mike Lynch among missing after yacht sinks off Sicily](f6310325-3bf5-4833-8fea-d83d63a9e175.md) · *ft*

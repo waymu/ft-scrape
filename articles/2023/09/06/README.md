@@ -1,6 +1,6 @@
 # 2023-09-06
 
-160 articles · [September 2023](../README.md)
+119 articles · [September 2023](../README.md)
 
 - [Miners’ hunt for copper takes Barrick to Pakistan’s western frontier](7a1db3cf-a61b-4ef5-b90d-ea98fe530295.md) · *markets*
 - [Inflation worries fuel Japanese rush to buy gold](f7a5f1fb-7882-4c43-975d-05b06518334c.md) · *markets*
@@ -111,48 +111,7 @@
 - [Lawsuit seeks to declare Donald Trump’s presidential bid unconstitutional](273943cb-8baf-4c89-832e-ee32cce7f2f5.md) · *ft*
 - [FirstFT: Lawsuit launched to declare Donald Trump’s 2024 presidential bid unconstitutional](e87ed2fb-92e1-4991-b888-29721796f693.md) · *ft*
 - [Joe Biden administration to restrict Alaska oil and gas drilling](857d2d39-5f9a-4282-abc0-d8a2ea0ecdae.md) · *markets*
-- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](005732bc-ade5-4ce9-a2bb-83cdfc507ceb.md) · *ft*
-- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](010fc159-b393-411e-8a81-b93feff7fd39.md) · *ft*
-- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](08289c21-93c3-45fc-b11b-59a592e6ee55.md) · *ft*
-- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](0fb24e49-4eb4-43cc-99e9-d967ac3f9d7f.md) · *ft*
-- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](11fe389c-afad-429e-b901-8a4ca311f354.md) · *ft*
-- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](17048316-d20f-4735-88a6-fff30e728c86.md) · *ft*
-- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](287c46a0-b97e-4ffb-aa0e-ef5b0aa9ce98.md) · *ft*
-- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](351b2779-7c77-4f10-8fee-98f6f5af11a5.md) · *ft*
-- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](351b3ddb-80da-4721-adc2-03a757d77a1f.md) · *ft*
-- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](3ce82eca-5c6c-49d6-9a2a-ba1f80119cae.md) · *ft*
 - [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](41ae8bd0-5102-4328-8f43-35547a2e9625.md) · *ft*
-- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](4a218756-b8f6-4c14-832f-04e24e4bad7d.md) · *ft*
-- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](4dc983e9-15df-4363-a6fa-2a9f2fcc6c1d.md) · *ft*
-- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](5e676806-f420-40f0-b81d-d92919085a12.md) · *ft*
-- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](62c0053e-05b6-4ade-8e41-f86e6e49fa32.md) · *ft*
-- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](63f06d50-77a9-4973-aa1e-2e69a0a22d68.md) · *ft*
-- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](6794a779-dfa2-4bea-8804-f5bbd3eae027.md) · *ft*
-- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](7b442ca0-875c-4a0f-8b97-7bb81a0955ce.md) · *ft*
-- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](7c03e46d-de43-4038-a535-81c826bd354a.md) · *ft*
-- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](7f625549-54ea-4761-ad93-b8d3f6647d88.md) · *ft*
-- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](81a865d7-6ece-4f98-93b6-3fdb9b440dc5.md) · *ft*
-- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](885f80f7-e9c4-4741-9667-f1f860d36d16.md) · *ft*
-- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](91e2e44a-bd80-453a-a908-c7c83dbf013a.md) · *ft*
-- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](9459ff96-e347-4be4-8843-4e55b0a9644f.md) · *ft*
-- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](957b448f-02c5-4635-ba3c-550d9940d94c.md) · *ft*
-- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](98262571-6844-4447-b0f7-5f9df121b352.md) · *ft*
-- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](a2155be4-e67c-4fb0-a866-e29cbd5a8465.md) · *ft*
-- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](b1e0f3df-d847-4d50-93ec-7891f156dbda.md) · *ft*
-- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](b2a10c0a-7d1e-49bc-be6d-e9c2d72d4c1a.md) · *ft*
-- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](b3a73c48-edc0-42be-9591-39b309366a12.md) · *ft*
-- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](baafe200-0949-412f-9fe6-1ccd330034cb.md) · *ft*
-- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](cc550e6e-6af7-46a2-bbf0-349a86b04ae2.md) · *ft*
-- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](cc65a409-deaf-4939-b3e5-e4a832c2c46e.md) · *ft*
-- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](d16218fe-d6d6-4b43-bf3d-a93a4efbdbf3.md) · *ft*
-- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](d5b212f7-5adc-477b-9b34-0a3771d96d19.md) · *ft*
-- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](d6d2b1ff-fe0d-409c-9ad0-30bf9327cd6e.md) · *ft*
-- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](d7d1d7d5-3aaf-4fcf-8d6b-ab1b2a03b915.md) · *ft*
-- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](de9484f2-bef2-4d5d-8592-a4b5a84a069c.md) · *ft*
-- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](eac90840-4a69-4885-bafa-87c59fe6c1a9.md) · *ft*
-- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](eee66de6-52f1-449d-84b7-02f096b48cb0.md) · *ft*
-- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](efdadeef-986d-4f59-9559-a24be635b429.md) · *ft*
-- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](f10a0bc6-e691-483c-851f-eca29b497006.md) · *ft*
 - [FT Crossword: Number 17,516](117d74aa-da27-4940-a6b0-aff367e4ff4f.md) · *ft*
 - [Letter: Tax income, dividends and capital gains as one item](fc8b0071-8691-404e-abb6-287bbe5f13fe.md) · *ft*
 - [UK tech tsar warns of AI cyber threat to NHS](bf6b81cb-9d36-4ddf-b16e-d74f2b1cd446.md) · *technology*

@@ -1,6 +1,6 @@
 # 2025-01-07
 
-131 articles · [January 2025](../README.md)
+95 articles · [January 2025](../README.md)
 
 - [Letter: Israel’s war with Hamas fuels a cycle of retribution and revenge](fa5fe07c-d3bf-4f39-8af1-17c097844c7b.md) · *ft*
 - [FT Crossword: Number 17,942](464775b2-eab8-4e1a-b928-13ca4c6e1dfd.md) · *ft*
@@ -94,42 +94,6 @@
 - [Transcript: The year ahead — tariffs, taxes and Trump](715f64e2-ebec-473e-9fe1-739489c26001.md) · *ft*
 - [FirstFT: California declares state of emergency as wildfires rage](37aab5c4-dce2-43f6-80ed-c1519a0e8e5b.md) · *martin-wolf*
 - [Why are some bosses infuriating (and others inspiring)?](e428a881-4991-49b0-9539-668c4e557008.md) · *ft*
-- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](04ff5e8b-d25c-4915-9c78-0cb66ffcab2f.md) · *ft*
-- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](0713d51a-5e6a-4ae9-9b94-bb54c8e3821f.md) · *ft*
-- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](072b8ae4-917b-46ba-a606-7977dd2492ec.md) · *ft*
-- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](37abe95d-d733-4778-bfc7-b31294555d42.md) · *ft*
-- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](3b310591-4248-4f13-9227-8207fc1d923c.md) · *ft*
-- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](46cdb55a-d248-4d3d-90cf-8f18bd19ee8b.md) · *ft*
-- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](4d6ea3b1-f9b5-4c4a-99b8-c247290fe906.md) · *ft*
-- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](57b93ab2-01d1-4bd1-93ce-f26255bd7b97.md) · *ft*
-- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](62f727c7-0850-4bb3-83bd-c08d74221f1d.md) · *ft*
-- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](6e3208ac-4db0-42f5-a7c1-a8d23d9234c7.md) · *ft*
-- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](6ecb08f9-bded-49ba-b83e-96b0ece669be.md) · *ft*
-- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](7b58baed-f850-434c-8da5-542b8f713ac1.md) · *ft*
-- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](7d689915-3d03-4c78-a6d4-45bfc78de792.md) · *ft*
-- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](7e485cdf-4221-4708-bbed-d44f85b43d1e.md) · *ft*
-- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](8c3b5418-6504-4215-ba84-a2f8c84e5a28.md) · *ft*
-- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](91e593c8-1ceb-4730-8d67-a1673c910ffa.md) · *ft*
-- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](9686c2f1-8f1c-4481-bb61-271fb797f627.md) · *ft*
-- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](97fd1200-1302-4db9-a41e-c7803e5d759f.md) · *ft*
-- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](a3aa5782-1f19-45ab-80a4-aa1b8258488f.md) · *ft*
-- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](a6912a78-f110-45e4-b4a8-e27cc228e96a.md) · *ft*
-- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](a8838d33-2d0d-4810-bfa7-641da7ee7a4a.md) · *ft*
-- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](ad184564-73c8-4309-ab03-ecbc56f92db8.md) · *ft*
-- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](afc37aa8-85b0-469f-b545-e4ceb51ea563.md) · *ft*
-- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](b7589e82-17ba-476f-9157-1a29c727845d.md) · *ft*
-- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](bbddc894-4b2c-480e-9b24-c587b459b00a.md) · *ft*
-- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](c3eedced-bfec-4314-90bc-a24a7c008000.md) · *ft*
-- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](cbc3e42e-8554-4140-b29f-dbb5e980006a.md) · *ft*
-- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](d001ccce-01f2-45a0-8444-b8883e03df22.md) · *ft*
-- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](d08eb5d0-95ee-4396-905a-1b652b8528cd.md) · *ft*
-- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](d40cd928-edd9-41c4-904c-9f4511bc9dcf.md) · *ft*
-- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](d6229b83-8428-40d6-ad41-061c7f3d6a0a.md) · *ft*
-- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](dfd7fafc-0be5-4d64-b38e-36dea340ea45.md) · *ft*
 - [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](e137d12f-e468-4d5b-948b-3618d1c0e58f.md) · *ft*
-- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](e1926f50-01b5-456a-a64b-6b672b9f27aa.md) · *ft*
-- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](e7c81c8c-d3c9-4db3-ac40-5681dd584f82.md) · *ft*
-- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](f57fa5cc-0422-4858-8966-69c77af70906.md) · *ft*
-- [News updates from January 8: UK 10-year gilt yields hit highest level since 2008; Mexican president calls for parts of US to be renamed](faf2c873-09d6-4d92-8055-90d687a3f9a4.md) · *ft*
 - [Transcript: Why are some bosses infuriating (and others inspiring)?](179f675d-d047-4f37-8b0f-5118430aa1e9.md) · *ft*
 - [Flutter profits hit as US gamblers win big on NFL games](554aaeb7-5e34-4eca-a60e-a61d07556b75.md) · *ft*

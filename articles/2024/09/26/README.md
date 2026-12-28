@@ -1,6 +1,6 @@
 # 2024-09-26
 
-156 articles · [September 2024](../README.md)
+115 articles · [September 2024](../README.md)
 
 - [New York mayor Eric Adams indicted after corruption probe](d4a79bc7-e3a3-4aea-8782-92e2c2634340.md) · *ft*
 - [Arooj Aftab is queen of the night](2d1bf350-8e76-4622-831b-73d6c6b297d5.md) · *ft*
@@ -109,48 +109,7 @@
 - [Keir Starmer meets Donald Trump in New York](1c44de45-2a8b-4d51-b188-12525bbf8794.md) · *ft*
 - [Japan’s prime minister race goes down to wire](000dc890-f664-430a-a9de-17d9191bd018.md) · *ft*
 - [FirstFT: Hurricane Helene hits Florida](2f0099f5-a4f5-4340-a8c9-ed2789359d4e.md) · *ft*
-- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](0490f68f-66c2-4eb2-bcf1-2ba7bbf1d02b.md) · *ft*
-- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](0788cafe-41b2-4d95-a927-a70b799d739e.md) · *ft*
-- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](0c1dd310-59df-4c59-94a8-3d20ff880008.md) · *ft*
-- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](0e70a643-36c9-41a2-866f-af9c057f414c.md) · *ft*
-- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](12de1f08-49c1-45b1-8b39-5896ce08e2a4.md) · *ft*
-- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](15df9591-e157-4d40-acd6-63865838ac50.md) · *ft*
-- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](29b126ee-1b6c-4d26-9656-b2a6f6ec5e97.md) · *ft*
-- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](2dd56fde-f940-4470-9c38-87eee769bef1.md) · *ft*
-- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](330d546b-ba9d-4680-87bd-cde901d8d884.md) · *ft*
-- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](382dd43b-4b6f-4407-b271-9414658b952c.md) · *ft*
-- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](3dd51f95-a3d5-44a0-b1dd-a58444849567.md) · *ft*
-- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](3e36cd9a-276c-4b2b-8936-b44e223bebfe.md) · *ft*
-- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](4514e69d-aa4c-427e-a2a7-99600110e35c.md) · *ft*
-- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](4834bafb-89b0-4780-8ae0-443bed9c47a8.md) · *ft*
-- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](53db5d6c-6cea-4f63-a26e-982f874fdf01.md) · *ft*
-- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](5af79248-2940-4d8a-99fa-84511720d43f.md) · *ft*
-- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](615dce6f-f496-454a-a69e-cffabdbce49f.md) · *ft*
-- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](6169d92f-a329-4dba-828b-d21f6ed3d83b.md) · *ft*
-- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](635f0029-fd94-4282-a746-3585d0013fa5.md) · *ft*
-- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](6e0f55ea-1a93-429f-a4b2-cf2e888c4a9a.md) · *ft*
-- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](762c6199-60a5-48dd-98f0-e4dc3438480b.md) · *ft*
-- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](7bb25600-2799-40db-99bf-df66e0e6a27e.md) · *ft*
-- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](81b2b072-f86c-41e7-ad5c-556df1eb88b2.md) · *ft*
-- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](8c53b0ca-b9f0-4c70-9e47-d454be5ee7e8.md) · *ft*
-- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](92d95ba6-a48b-44ea-90dd-7ce9e022789d.md) · *ft*
-- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](96f4e3d3-5da2-470b-855a-a40d19a6992e.md) · *ft*
-- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](9cae6a63-1363-42db-bb9a-f5092c15fc14.md) · *ft*
-- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](a482a5be-7a69-4b3f-84c4-e5fc0d13387b.md) · *ft*
-- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](aae25d09-6718-4667-a263-1ff2654b90a6.md) · *ft*
-- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](add9dcc5-104f-4188-9c7f-182639abfc0b.md) · *ft*
-- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](af02d699-1135-4cda-9fe3-964bb670fc5b.md) · *ft*
-- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](b0af1f7b-c3ff-44ff-8cab-60c0ad67585d.md) · *ft*
-- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](bb8342c9-c419-40ef-b476-550dce703a5b.md) · *ft*
-- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](ccbef245-59d4-49ae-8af8-68933ac33070.md) · *ft*
-- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](ce723e9d-3b77-43a9-ba94-1a1ae3158b94.md) · *ft*
-- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](d0abaad2-b9d1-4fa9-b844-0453e96fc590.md) · *ft*
-- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](d6062cd0-3919-4d84-a16a-63537dcbd80d.md) · *ft*
-- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](d6929941-e256-4661-96e4-83d2369a7f7b.md) · *ft*
-- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](dc3b4ba6-826c-4dce-98db-9d4cea76da1e.md) · *ft*
-- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](f2231875-efaa-420e-bc43-b60596ad0f31.md) · *ft*
 - [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](f797c92b-e1cf-4342-ba5e-2f8a97528003.md) · *ft*
-- [News updates from September 27: Israel says it hit Hizbollah headquarters; Fed’s preferred inflation gauge cools](f814746e-be9b-43a7-97fa-a370d579d911.md) · *ft*
 - [Letter: The missing tools in the fight against online fraud](e8f402f4-54eb-4786-88de-0ab81d286fa1.md) · *ft*
 - [Letter: That old joke about the two kinds of European](ee82fee9-d21d-4f0a-b7b5-6b4a1a9f4f07.md) · *ft*
 - [FT Crossword: Number 17,853](421e9f79-89cc-469b-b3aa-c1dc60dcb349.md) · *ft*

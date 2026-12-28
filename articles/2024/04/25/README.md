@@ -1,6 +1,6 @@
 # 2024-04-25
 
-162 articles · [April 2024](../README.md)
+123 articles · [April 2024](../README.md)
 
 - [Letter: Don’t blame water woes on my great great-grandfather](65850406-d3b9-434a-b8e5-8764a9eb86fc.md) · *ft*
 - [Letter: How proxy advisers really sell listed companies short](4d08d744-c474-4a34-acb4-cf4e368c9102.md) · *ft*
@@ -122,45 +122,6 @@
 - [Alphabet surges past $2tn valuation as search giant announces first dividend](23b4b384-5971-4f91-a9c9-8a779d10b6bc.md) · *technology*
 - [Transcript: The diamond market disrupted](f81b64b3-0b18-49ff-b6f1-b9c963ccdf4d.md) · *ft*
 - [FirstFT: Alphabet beats earnings forecast and announces first-ever dividend](fe672fb5-2a43-4f9b-9461-1289d61c9e66.md) · *gillian-tett*
-- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](16022d2d-ef38-4877-ad7f-f4dcfcd764f8.md) · *ft*
-- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](229300e6-4166-4196-9935-77a963c12444.md) · *ft*
-- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](291c0864-771d-4902-86a0-379e6d22c68e.md) · *ft*
-- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](2fa3e25c-deca-467f-911b-1fdd1b4a3ec0.md) · *ft*
-- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](3820e1d8-bf24-47de-8d74-2238864664f2.md) · *ft*
-- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](42b5b07b-eef0-4819-8500-e00d787021b9.md) · *ft*
-- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](435785c0-b824-482a-bfad-9ecd900b9121.md) · *ft*
-- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](492a9114-53eb-418c-a2fd-649c4c74a8e9.md) · *ft*
-- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](4a6b02ab-1518-4918-b442-fc26e935cbde.md) · *ft*
-- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](5222df6a-7b1c-4dc2-966d-65d24519e980.md) · *ft*
-- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](5271706e-a5ae-4cc6-bd4b-a7e2578323fb.md) · *ft*
-- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](52b1df14-4245-4daa-8f19-bd6774f742aa.md) · *ft*
-- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](59afdd98-7eb5-4f19-8332-0a9829052fb7.md) · *ft*
-- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](6e31dd7d-e726-48b9-88c3-b0d8c23c1be1.md) · *ft*
-- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](70112045-94fa-4f90-a018-2a7fef4f5e29.md) · *ft*
 - [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](712b2c1e-e9b2-430e-bcf6-ddc3c2874d4c.md) · *equities*
-- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](735dfa21-3523-4fed-a782-b23b1013c9b5.md) · *ft*
-- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](73b8caf4-1cd2-4685-a113-2ed75715e199.md) · *ft*
-- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](7e52c9ea-5c07-4a1a-8d1a-bdadd5faafc2.md) · *ft*
-- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](7f0937d4-9d19-4b5e-9cfe-7e91fb863a25.md) · *ft*
-- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](7f48f952-ed9d-44c1-9019-be1d7ecdcd36.md) · *ft*
-- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](7f847d97-b149-4bc5-adf5-9b4f908523d9.md) · *ft*
-- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](82d458f5-d02e-4de5-bbbb-de83452bcd6f.md) · *ft*
-- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](832db717-565a-43c4-8315-c386a3d939bf.md) · *ft*
-- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](881d2977-11bd-4e24-a587-d0808b875d41.md) · *ft*
-- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](8a1d9cf3-218d-492f-b2c2-49f69579a8d4.md) · *ft*
-- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](93ab4dd7-1e4a-425b-93d0-364579d7f917.md) · *ft*
-- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](95787ef9-c5a0-443c-bec9-b68ed8d48558.md) · *ft*
-- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](99d400b2-0535-4572-9eda-22f355a49706.md) · *ft*
-- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](a9966ec1-1d7f-41c1-80ad-d304eab81d71.md) · *ft*
-- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](b2768f2d-a43c-4c2d-a1ae-dca1c3c63b8a.md) · *ft*
-- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](b96177b3-ff18-4d26-b2d3-39f73355ad7b.md) · *ft*
-- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](c279067f-c46f-4dd6-86ac-0ee71dcdc49b.md) · *ft*
-- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](d1591a93-76a5-4c4d-acd2-d50d4d56ee6e.md) · *ft*
-- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](da7b6a7c-7f07-4813-9743-00e55bf08444.md) · *ft*
-- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](dadef397-e364-4bbe-9fcb-107c00ed35d2.md) · *ft*
-- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](ded9eedc-4fe1-4818-a530-9e41f49297ac.md) · *ft*
-- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](dee3d552-c841-4645-9669-08b9894c6dd4.md) · *ft*
-- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](ece9edb5-2e8b-494b-996e-8dd7696e517f.md) · *ft*
-- [News updates from April 26: US PCE rises 2.7% in March; Anglo American rejects BHP takeover bid](f025625d-ee8a-4d5f-8121-1102aba53c0b.md) · *ft*
 - [FT Crossword: Number 17,718](32a6669a-d5e8-4e37-9af3-aad53fb1cd32.md) · *ft*
 - [UK spending watchdog should probe Teesside freeport project, say MPs](dacafaf2-cd5d-406f-8793-fd59a990845a.md) · *ft*

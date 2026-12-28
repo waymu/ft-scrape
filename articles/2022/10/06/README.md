@@ -1,6 +1,6 @@
 # 2022-10-06
 
-160 articles · [October 2022](../README.md)
+126 articles · [October 2022](../README.md)
 
 - [Liz Truss makes key speech at Tory party conference](ab52ea52-be78-4059-93c4-00d05cec53d8.md) · *ft*
 - [Indian Premier League cricket team defends global expansion](d4b6fc24-f148-4d44-987f-77ee3e4b9e06.md) · *ft*
@@ -119,41 +119,7 @@
 - [Merck Covid antiviral pill did not cut hospitalisation risk, study finds](c3fe4791-72fb-4d01-ac59-707b39baa0b6.md) · *ft*
 - [FirstFT: Mass US pardon for ‘simple possession’ of marijuana](0fe24904-b566-4059-970e-27b59ed11703.md) · *ft*
 - [Tiger Global slows pace of investment with scaled-down fund](cb46c2fa-d5c8-4543-bb35-bbf37fc369cc.md) · *markets* (technology)
-- [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](042a7e47-d330-461e-b4fb-fdb9da6237b2.md) · *ft*
-- [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](0f48c6f6-c296-4e0c-82a8-a0a94af5c949.md) · *ft*
-- [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](473b453b-e0d4-4b06-bdd5-25fb44d1172e.md) · *ft*
-- [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](589c884c-f356-4d9a-90af-240cf4e6668d.md) · *ft*
-- [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](5c6c1622-0e10-47d8-b4e2-e473437c1ae7.md) · *ft*
-- [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](5f72163c-f39b-4df7-92fb-fc115cb876ad.md) · *ft*
-- [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](6030e709-a12c-4d61-aa16-a7b0dafeba02.md) · *ft*
-- [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](6b843eb9-9655-4ba2-bb49-2248b7e083b1.md) · *ft*
-- [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](6ffddd8e-0475-45a1-832d-1fea32fb3b69.md) · *ft*
-- [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](741f92bb-28ee-44bc-946c-e570de496456.md) · *ft*
-- [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](74793b73-902b-4f73-addb-da05dcc37184.md) · *ft*
-- [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](7d4d3844-a990-4fe8-95b2-45acb68bfc01.md) · *ft*
-- [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](87950b99-dd53-43cd-a70f-5177df4f22a2.md) · *ft*
-- [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](881251cf-9d93-46b0-b5d5-90bf42b638ca.md) · *ft*
-- [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](8aab9582-a9a0-4ee5-8e77-9a68b01e0b45.md) · *ft*
 - [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](8bf467c3-f00a-42e7-99e5-39d34fc2ac79.md) · *ft*
-- [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](8e17c404-3900-4ce4-a759-836fb03c13ee.md) · *ft*
-- [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](91887b6f-334e-46da-9e81-3c709620083b.md) · *ft*
-- [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](a75e586c-f99d-48c8-939b-9d4b1e3081b2.md) · *ft*
-- [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](a91ec327-0732-4563-a7c2-4cd3ef960da8.md) · *ft*
-- [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](abc4a792-c343-45d5-a1c6-9aa5de8bb9f1.md) · *ft*
-- [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](b3244cde-20c9-482e-bec8-1c932462a0dd.md) · *ft*
-- [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](c2adf2b2-61c1-455a-9ae3-b8ebfdd285cd.md) · *ft*
-- [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](c31e09d3-44c3-4b86-98d7-1034fe2061b9.md) · *ft*
-- [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](ccf77243-41df-48b1-81a8-39d54339e736.md) · *ft*
-- [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](d2e90bc2-c88e-4e64-a436-7bf24fa51463.md) · *ft*
-- [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](d5fcb9b6-480c-42d0-983f-8cdb6e27bd6e.md) · *ft*
-- [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](d6593bb6-881f-406d-8a7a-2c3979b63d1f.md) · *ft*
-- [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](d856dcd4-3a6b-4c13-bb8c-2e8c011eeccb.md) · *ft*
-- [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](df6ede63-e2d2-48eb-bba6-f2ff093c9656.md) · *ft*
-- [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](e9ca4d10-e399-47e7-b4be-48fbe471ada4.md) · *ft*
-- [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](ea22835f-b620-4233-bc25-c61783ef8f43.md) · *ft*
-- [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](f03512a0-130a-40e5-8ad8-812d792661c3.md) · *ft*
-- [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](fb5b1220-d943-4af3-b24d-613be423b661.md) · *ft*
-- [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](fddb587b-f483-4088-99ae-e453d096d5a1.md) · *ft*
 - [Letter: Some reasons why growth may prove elusive](cee61ef0-0b2e-4851-a68a-8c9c8f40be45.md) · *ft*
 - [Letter: Here’s the charge sheet for liability-driven investing](f9d24d0c-2c00-46aa-bc1d-0f91671267bb.md) · *ft*
 - [Letter: If Truss taxes land, she won’t need spending cuts](eee368ac-19f6-488c-bdd3-deb29473a426.md) · *martin-wolf*

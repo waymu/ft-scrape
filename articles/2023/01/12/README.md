@@ -1,6 +1,6 @@
 # 2023-01-12
 
-155 articles · [January 2023](../README.md)
+115 articles · [January 2023](../README.md)
 
 - [Letter: Critique of Ireland’s bid to woo immigrant investors](8031c15c-cb17-4648-8da0-3460ed0a74f7.md) · *ft*
 - [FT Crossword: Number 17,303](cc158777-c7b6-4cce-9b6f-8b66055958b5.md) · *ft*
@@ -113,47 +113,7 @@
 - [Carlyle sounds out Wall Street bankers over chief executive role](d6ee7fa8-763d-4b6c-b5e2-7d320870352a.md) · *markets*
 - [FirstFT: Biden faces probe over handling of files](2e4dd528-491f-4269-981e-1478cec465a1.md) · *ft*
 - [SEC sues Gemini and Genesis over crypto asset-lending programme](5a431910-6e2b-43c4-a587-6e89eac02205.md) · *markets*
-- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](05b59ed4-df93-4133-83d1-8b46a250de42.md) · *ft*
-- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](07245c46-597d-41f4-b79c-46a8ea8b1184.md) · *ft*
-- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](0deb9a7b-a171-4b83-8cee-8648b65486e3.md) · *ft*
-- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](0e370ee6-c9ed-459f-a3c6-5809eec55ae4.md) · *ft*
-- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](0f57a8e5-5662-42a8-88c6-810b12cc7321.md) · *ft*
-- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](11a1bf1c-810a-4d0c-a5c7-8ce3a9a863f3.md) · *ft*
-- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](1594b1a4-9864-46c9-adb9-bc573a914ddd.md) · *ft*
-- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](219cc68d-39b1-4b64-8a34-ab52bb2ddf55.md) · *ft*
 - [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](292a40d1-39c2-42bb-8b33-e0298c6f2338.md) · *ft*
-- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](2eeb2132-c39f-481f-b80a-0db0fb32bf1a.md) · *ft*
-- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](3b3855ca-7536-4141-8dde-d8e53ce44635.md) · *ft*
-- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](45ba1a06-6ba0-4e1a-b662-23f244b1619c.md) · *ft*
-- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](56740a07-8220-4330-a7c0-cdb0592ab540.md) · *ft*
-- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](5c1f8d8e-32d0-476d-af59-445b4f2d3907.md) · *ft*
-- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](5cdf9643-0ed0-446c-8970-698c1b1fe251.md) · *ft*
-- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](637a2833-b0c8-495d-bf50-45950475f146.md) · *ft*
-- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](65113fb6-7760-4dcd-ab19-012b81c328d5.md) · *ft*
-- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](6ddba7e5-d278-4d9b-84d9-ba90f1ee4100.md) · *ft*
-- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](73cc4054-ffd9-4efe-bab2-0a65362d3cde.md) · *ft*
-- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](83c2315c-8d2c-451b-b34a-78825259eb3d.md) · *ft*
-- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](84b5bcad-b352-462e-bc4a-c9fab292ddc7.md) · *ft*
-- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](87e2db14-bd89-4765-bb2d-0e856bdd1968.md) · *ft*
-- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](8ed24d8f-dd6b-4619-9de3-68aca2ca3a33.md) · *ft*
-- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](92d84d70-4a42-40b7-90ee-0968d342ed6e.md) · *ft*
-- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](9a58d268-a7b8-4657-aded-3ef4373b656d.md) · *ft*
-- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](a0100f65-340c-4063-9263-83d55d985121.md) · *ft*
-- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](ae6c2a34-d259-409a-bdea-2d963553d5d5.md) · *ft*
-- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](afe3d912-4e65-4d93-990d-430b13881324.md) · *ft*
-- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](b1e4d7c6-e340-4d6b-b16d-70bcce6209b1.md) · *ft*
-- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](b8854f0c-e381-4275-946b-f392ee359972.md) · *ft*
-- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](bc045f6e-35d3-4d67-8da6-0c4851c77529.md) · *ft*
-- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](c6eac550-6cec-4ed6-b1b5-cd22188be18c.md) · *ft*
-- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](cd44e559-8666-41c7-97b0-d2fa0ab63e26.md) · *ft*
-- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](cef71023-414d-46ba-933d-d13e71dc32d5.md) · *ft*
-- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](da1b7af8-399b-467c-ad15-58a0200df4e5.md) · *ft*
-- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](e389549e-85f0-45b6-ae5c-098a058359ed.md) · *ft*
-- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](e3c7bf76-a016-4c52-a2f2-99681ea0af49.md) · *ft*
-- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](e776d548-5d4b-4a81-9f03-330bdaafc99b.md) · *ft*
-- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](e8029b14-16e8-4a67-add0-4c0260dde0c1.md) · *ft*
-- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](e89ef49c-60c2-43d2-b295-9353fd9153b7.md) · *ft*
-- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](ed25b2ce-2db2-4047-88b4-bbe9d23d57b0.md) · *ft*
 - [Brazil seeks to tackle deficit with ambitious economic programme](1b297b16-5b19-4cb5-b0fd-de77f6f1f1a5.md) · *ft*
 - [Correction: Ahmedabad](4db60982-2aa1-438d-a4c8-6a61b64e918f.md) · *ft*
 - [Correction: Virgin Orbit’s cash balance](78d6ae85-0a80-4055-a7f6-f49cce6b4eb7.md) · *ft*

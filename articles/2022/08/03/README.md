@@ -1,6 +1,6 @@
 # 2022-08-03
 
-143 articles · [August 2022](../README.md)
+99 articles · [August 2022](../README.md)
 
 - [Letter: European politics and many a messy tale](67a569f6-8d03-4b75-8ef5-8b1925f708f9.md) · *ft*
 - [Nissan plans rental push for electric vehicles to keep precious metals in Japan](837a53fb-2c53-4f28-8483-4081f885457d.md) · *ft*
@@ -97,51 +97,7 @@
 - [FirstFT: SoftBank raises $22bn as it moves to sell down Alibaba stake](ecec1afa-542f-42b5-8ab3-c077f075766d.md) · *ft*
 - [Liz Truss to look at changing Bank of England mandate on inflation](a25dd145-7508-4fd4-afb9-312d1a0e58ac.md) · *ft*
 - [Washington ratifies Sweden and Finland’s Nato membership](a0b788d8-7dd6-4a61-a624-772e0516a41c.md) · *ft*
-- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](03a775a9-34d2-491c-9346-85697472488b.md) · *ft*
-- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](0b721672-2c16-43c0-95ba-6a7b94e925da.md) · *ft*
-- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](1f880491-40d4-40f3-afb4-b3e2bd7b22ff.md) · *ft*
-- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](2a27c75b-2be7-4d22-9835-1a4b876712f5.md) · *ft*
-- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](2a96f9df-837d-4feb-89af-a4e973bf0ffb.md) · *ft*
-- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](2c28312d-bb9c-42d7-bcc9-f6a2009407b1.md) · *ft*
-- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](3025f98e-5edb-4b28-b9e6-4899d2bc0664.md) · *ft*
-- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](320731f3-c6b1-450c-8481-99fd81c52d3f.md) · *ft*
-- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](32ac4037-afc6-4536-965e-6e80caffbd86.md) · *ft*
-- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](333fb9d0-fec8-42d0-81bb-f67e85190707.md) · *ft*
-- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](33aeccf2-e6cb-4b23-bd40-104d11522544.md) · *ft*
-- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](38d2e00b-bd8e-46cb-acba-de36d03c16e0.md) · *ft*
-- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](39c965ac-f7b1-4934-a1f6-7d8d44361dcd.md) · *ft*
-- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](49571cbb-cba4-4de8-aa70-1aea10c8e21f.md) · *ft*
-- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](4bd9c270-64c1-4487-97a4-a4774d541f5a.md) · *ft*
-- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](4e65c333-7029-47af-a0f5-81eacd2309dc.md) · *ft*
-- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](50210246-0cc8-47e2-b995-19a0c34122e2.md) · *ft*
-- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](5570b63e-7fdf-4b63-8075-8477f877337a.md) · *ft*
-- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](56430331-16a4-4776-b898-522adb8d7c8b.md) · *ft*
-- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](5bec1bd6-a1d0-4eea-8134-b60427d4e8d0.md) · *ft*
-- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](5caf1fe2-a680-4785-b867-eda93e9de196.md) · *ft*
-- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](6445ac36-a4ae-4555-8e74-cb2be4bbfd5c.md) · *ft*
-- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](6ba30106-315a-48ab-b531-9789506f5f8b.md) · *ft*
-- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](703059d6-8208-44e3-af07-d354765ad240.md) · *ft*
-- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](716b4fc0-b94e-47f1-ae8a-ad06d576710b.md) · *ft*
-- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](893a72ac-6513-4925-ac43-8a3187fb16ba.md) · *ft*
-- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](8cd712d9-433c-4466-91cb-e1e13f380811.md) · *ft*
-- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](92fa4d4a-8631-407e-82be-544bf34dd390.md) · *ft*
-- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](9c5f4d7c-3582-4e9d-a0ac-2f5d38697382.md) · *ft*
-- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](acefbaf2-b641-448c-9c44-c9dba0befc0e.md) · *ft*
-- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](b1813477-1570-4eae-9989-ca9a57680341.md) · *ft*
-- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](c6aa5315-6b90-42a6-ad9b-9e78aa63d35a.md) · *ft*
-- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](c9e71714-83c1-4e39-ab8f-a7970495d9de.md) · *ft*
-- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](ce7f07d8-5605-49f6-84e2-8cc27f6a5ef5.md) · *ft*
-- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](de3d525b-ef93-482a-b5d6-d5fb087c1027.md) · *ft*
 - [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](e28e6ac7-9b43-4020-9f75-eb2f21c2e585.md) · *ft*
-- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](e311e324-6246-44a8-9b70-0e2c7a5e79e4.md) · *ft*
-- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](e372d34d-b79b-4ba1-a2f9-afa7b4b129f4.md) · *ft*
-- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](eb7d22c9-78a7-4420-bdcf-5ce5466d8861.md) · *ft*
-- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](f0301ef5-e351-40d3-8409-42707f239a08.md) · *ft*
-- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](f3ff9d77-b02d-4b5d-bce8-facf907aaa27.md) · *ft*
-- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](f7ca5d94-46e9-4518-abbc-fcc7ab29ff7c.md) · *ft*
-- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](fa0e8c53-e3e9-4a89-9d73-5e80901d4d16.md) · *ft*
-- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](fb3781bd-05f9-453f-b634-607c73aeca88.md) · *ft*
-- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](fe9f604e-03b4-4844-8111-67ca3e17d086.md) · *ft*
 - [FT Crossword: Number 17,164](5b94467f-a90c-46dd-88ff-5b78fb2000de.md) · *ft*
 - [UK’s ‘science superpower’ goal will fail without change in strategy, warn reports](8ed46ea7-a542-4ff5-b474-1f75d9894535.md) · *ft*
 - [Support surges for campaigners urging non-payment of energy bills](fa013935-8199-4ebd-9683-e657ad91e309.md) · *markets*

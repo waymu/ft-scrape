@@ -1,6 +1,6 @@
 # 2023-04-18
 
-155 articles · [April 2023](../README.md)
+115 articles · [April 2023](../README.md)
 
 - [Japanese carmakers’ China sales hit by sluggish EV rollout](767b5d54-7781-400b-bcf3-16959ee7ec20.md) · *ft*
 - [Catholic envoy visits Beijing as China-Vatican tensions simmer](512230a8-3070-40c9-b6d7-e0221dcfd478.md) · *ft*
@@ -103,47 +103,7 @@
 - [FirstFT: Fox settles defamation case with $787.5mn payment](c42712f6-ac6d-441c-b9ea-3fb091d32c0c.md) · *martin-wolf*
 - [BBC chair’s position in balance over ‘grim’ conclusions of draft report](d2ee7d01-0fe4-48f9-b134-993395a1c5d2.md) · *ft*
 - [How to turn around a toxic workplace culture](0491669f-bbc3-447a-a323-005a8b108ea4.md) · *ft*
-- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](01791266-15c2-4bd7-8f6b-f96170ce5b6a.md) · *ft*
-- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](07cfd290-7639-4d8a-b640-01ee967e4d6c.md) · *ft*
-- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](0c742471-c6b9-4d0a-85f8-4e19642d810e.md) · *ft*
-- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](0dbbb141-7f50-438e-9274-2880dcf34595.md) · *ft*
-- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](13b7a0f7-dfd5-4878-9786-952fa952008c.md) · *ft*
-- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](249f9f29-4bd3-4665-b4be-69894cb9e953.md) · *ft*
-- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](2a391c72-2c68-4de3-a8c4-57633169832a.md) · *ft*
-- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](2b05c140-d0cd-4741-be37-92d017e8bfe6.md) · *ft*
-- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](3c86b362-c3a6-40ec-99f2-be1f3805a776.md) · *ft*
-- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](428c9700-41a4-4777-8f37-4c208dc1442a.md) · *ft*
-- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](46db2fbd-faee-4ea7-b9ab-84b87155a6aa.md) · *ft*
-- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](4bc18633-1b6a-4785-a630-5a55deee1300.md) · *ft*
-- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](4f96d34a-e261-4cb9-b3e5-49792d4084bc.md) · *ft*
-- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](52fd568e-ce0b-40e6-985d-b2f6a11af522.md) · *ft*
-- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](588a49bf-6f22-4bee-b12b-32b847ded80b.md) · *ft*
-- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](5e9c114c-f395-4d88-b02c-eb5c6916adee.md) · *ft*
-- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](5f55f873-bd3a-44c3-b27d-0620d3771c5f.md) · *ft*
-- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](65a1ecf6-0d52-4186-aa7c-454e42c5d2c3.md) · *ft*
-- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](6bd7f7e8-f6d9-4d05-9897-6f1bc6825968.md) · *ft*
-- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](727a06e6-2a7e-4df4-83a0-8808269c0e79.md) · *ft*
-- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](730e5d76-1da1-40b4-9a29-37e6dfec43cf.md) · *ft*
 - [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](74c6d6cc-05cc-451b-990d-cc68434197e2.md) · *ft*
-- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](7932d0ae-531d-4083-b973-5bfff06ea39a.md) · *ft*
-- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](7c839d30-8d6f-418b-b230-f893fddf9915.md) · *ft*
-- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](896f80f0-b01c-4044-875c-b3d004180b6f.md) · *ft*
-- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](8beb1bb1-d6f3-4b86-9996-5dd4db763c8f.md) · *ft*
-- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](8c617199-3396-4ec3-90be-ca0a0773c63b.md) · *ft*
-- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](95ca10c7-87c0-4c1d-8527-56d0d635f03b.md) · *ft*
-- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](98486b96-77b8-4cc6-aea8-85ddccaeced3.md) · *ft*
-- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](ab17efd8-5796-4730-8099-c673eacdb7b6.md) · *ft*
-- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](ada30f69-a52f-4d82-bf03-167977334f9b.md) · *ft*
-- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](b37c5be4-9539-4cc6-874f-a3c38c0302ec.md) · *ft*
-- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](b67f3a6c-6a0d-4639-903e-f146bdd2d083.md) · *ft*
-- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](ba30c9e3-e85d-4108-a67d-d240574c70db.md) · *ft*
-- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](bb7d42a8-326e-4b89-a48f-de824b01f77b.md) · *ft*
-- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](cd6fdbef-d2ab-450c-9d1a-0b73561f564c.md) · *ft*
-- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](d1aa460d-5eb2-43b0-ab38-d8214bd5dfe2.md) · *ft*
-- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](e8e2de61-95c8-4b89-a578-30d42e372f54.md) · *ft*
-- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](f3836120-b95f-44e6-b6dc-1103589b740d.md) · *ft*
-- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](fb11a831-3393-47b3-89be-e02d91f9b902.md) · *ft*
-- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](fe8bd4e9-b35c-4a96-a4ac-8633e41ef1bc.md) · *ft*
 - [Mexico’s leader criticises move to block military control of National Guard](cedc1b80-0991-4eea-9c73-b8203bddd62a.md) · *ft*
 - [Letter: Declining birth rate is not a cause for alarm](108f657a-0f1a-4c79-88bf-757207ba5649.md) · *ft*
 - [Meta encryption ‘blindfolds’ authorities to child abuse, crime agencies claim](8540f9c0-672f-4ef4-b6c4-e5f6c36b3b8b.md) · *technology*

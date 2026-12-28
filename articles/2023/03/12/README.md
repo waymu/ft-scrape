@@ -1,6 +1,6 @@
 # 2023-03-12
 
-105 articles · [March 2023](../README.md)
+64 articles · [March 2023](../README.md)
 
 - [China elevates general under US sanctions to defence minister](902745d6-3af4-440e-881d-4802b256c4a2.md) · *ft*
 - [Xi Jinping retains China’s central bank head in boost to markets](83148ad9-f9f7-4aa3-8560-12d1618efb3b.md) · *ft*
@@ -65,45 +65,4 @@
 - [SVB depositors will get all their money (feat. SBNY shutdown)](72c25414-aabe-432a-a785-a8b2bd6887f9.md) · *alphaville*
 - [Economics class: UK prosecutions of tax evasion enablers drop by 80 per cent](db94ff51-27e0-4993-8474-663381572c47.md) · *ft*
 - [Politics class: UK faces legal battle over plans to stop cross-Channel migrants](d3c1daee-f957-4523-bdf8-f022da5bb343.md) · *ft*
-- [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](03cc1979-901f-4fb8-b14a-ff3d5f3e93ca.md) · *ft*
-- [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](0a77e3ff-2813-4482-8342-43742e9cbf8b.md) · *ft*
-- [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](105575fa-f8b2-4769-8621-4b957682f682.md) · *ft*
-- [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](14db96cc-68e9-47b7-9e31-c6f4632b2ce3.md) · *ft*
 - [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](21d9c4c5-8877-44ef-91ca-12a2708e208e.md) · *ft*
-- [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](222dbdab-d445-4a6e-bf26-d05d1d9ca65a.md) · *ft*
-- [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](2e9cc22c-bf1a-4675-963c-835fe93d33bc.md) · *ft*
-- [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](3ee0687a-c82b-4f6e-bc77-48f723c15d1f.md) · *ft*
-- [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](3f973f32-6e2b-4e4e-929e-155dd68850d1.md) · *ft*
-- [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](41d3668a-f68d-48ad-8e25-fdd4444b2319.md) · *ft*
-- [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](4608c4d3-907f-4ae1-a457-5597762f0fc9.md) · *ft*
-- [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](50cc42be-f594-4173-86e7-96da6634d46d.md) · *ft*
-- [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](5ec0168d-a96c-4404-b38f-a3666a57e8db.md) · *ft*
-- [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](6114e77f-7f22-4320-95e5-d5384dfabbe7.md) · *ft*
-- [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](62714488-11a0-475e-8051-665e67b75dbf.md) · *ft*
-- [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](6751d230-7ffc-4a42-8cdf-59e0d2489f21.md) · *ft*
-- [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](67d16ff1-917d-4ded-8bc9-8039e7463f36.md) · *ft*
-- [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](717ed720-3f24-4041-85bf-19a161a78687.md) · *ft*
-- [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](719e87c6-3888-4807-8069-5fe6c8bf82e5.md) · *ft*
-- [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](78426b99-88fa-4352-b768-d774c23d91d8.md) · *ft*
-- [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](7abd79e8-084a-4b3c-b747-85f3483bea4e.md) · *ft*
-- [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](7ad2bff1-d9b4-42cc-ad2f-b06b055db534.md) · *ft*
-- [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](7f6fd0d4-83a1-40a7-a98f-eac772e18ce8.md) · *ft*
-- [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](8137f5b3-ec00-4d8c-97ec-42db62f70267.md) · *ft*
-- [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](82d5f38b-b0c2-437e-b9e1-6af30039ec64.md) · *ft*
-- [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](899230e6-9009-4078-8919-d0c12188cad1.md) · *ft*
-- [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](8c3002c6-cef5-44db-b3a4-3a40f58908de.md) · *ft*
-- [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](99534bcf-a495-41a1-aa82-f261afab1cae.md) · *ft*
-- [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](9f1ed146-4116-4c5e-b58f-e856d128635e.md) · *ft*
-- [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](b72e356c-f355-4f81-a489-8611c96cfb73.md) · *ft*
-- [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](b7f26f9a-eafc-42ec-a006-565da90d62d2.md) · *ft*
-- [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](c130a455-cd76-40a5-84d6-47ada3654cea.md) · *ft*
-- [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](d9d20989-76d2-4f01-94f5-3ffe547f6a8d.md) · *ft*
-- [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](db1a59c6-c4bf-48df-b377-84cca91e444b.md) · *ft*
-- [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](dcd4521c-a6e0-4526-a9e5-d28a7cdd649d.md) · *ft*
-- [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](dd78a4e1-2b38-4cc5-99f1-9cf12b24eea3.md) · *ft*
-- [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](de30c303-4701-4ad9-94f4-bb99c8717ef5.md) · *ft*
-- [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](de777423-a520-4ee8-9c56-1a9d3bc332b3.md) · *ft*
-- [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](dec9b63c-7794-4319-97d3-26bce3b6de41.md) · *ft*
-- [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](efa4bb17-37cb-41ab-9c87-c8ac79961c14.md) · *ft*
-- [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](f6afa658-18f2-472f-a296-8103edc02511.md) · *ft*
-- [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](fb95a836-bbf7-42ba-8d27-4b7c3b37074a.md) · *ft*

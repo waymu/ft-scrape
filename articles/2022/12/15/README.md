@@ -1,6 +1,6 @@
 # 2022-12-15
 
-145 articles · [December 2022](../README.md)
+113 articles · [December 2022](../README.md)
 
 - [FT Crossword: Number 17,278](187e14d7-54e2-4546-a002-56c10020d629.md) · *ft*
 - [Talk of army being called in as nurses go on strike for fair pay](32629f05-a654-4ed7-a832-ba78a48d3091.md) · *ft*
@@ -113,37 +113,5 @@
 - [Christine Lagarde’s hawkishness reflects Europe’s stickier inflation problem](01ee0fa6-fcb2-473e-8bdc-006a6cba89e6.md) · *ft*
 - [Slovakia’s minority government loses vote of no confidence](9b3912d2-9f5e-48c2-bddc-51aafd92205d.md) · *ft*
 - [FirstFT: Covid grips Beijing](7ee76a5b-74be-42c7-9de4-eb8bb8087226.md) · *ft*
-- [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](04847b5a-8f54-4cf8-91db-48a7f0f44b9c.md) · *ft*
-- [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](08011cb9-6eb0-4064-9e1f-e77e012f74f7.md) · *ft*
-- [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](11bd45ee-b7ca-425e-8a68-cd8de9753569.md) · *ft*
-- [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](2efb129e-f4b7-4fcf-8fac-3d4f822dfd64.md) · *ft*
-- [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](3dec6929-e08e-4e85-8fee-41f73d659819.md) · *ft*
-- [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](49d66711-c25c-4329-9d7b-adb170431b18.md) · *ft*
-- [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](4e25b507-ecc8-48d8-9097-b6597aaa46d8.md) · *ft*
-- [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](51da89e0-5600-4b33-9f39-761ff17e35a9.md) · *ft*
-- [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](524cc13a-6e7d-435d-a6d4-00bbddb9719b.md) · *ft*
-- [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](57f3be62-bb63-405b-a3c5-1fafae10f362.md) · *ft*
-- [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](5990732c-29bc-4d52-b91c-d32fca378e08.md) · *ft*
-- [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](757e8fcc-fbfc-484d-b050-ca2223aa1972.md) · *ft*
-- [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](7cc95593-de8b-4e38-bab1-80ab4670f931.md) · *ft*
-- [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](842c39f6-eeec-4584-b339-170042013b05.md) · *ft*
-- [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](8852f38d-b092-45a9-9584-c52d2b3ae0db.md) · *ft*
-- [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](8caed55c-45fc-4ba7-aff7-569b34864477.md) · *ft*
-- [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](98ad066d-8703-4f77-b9d0-5ee34cab8f18.md) · *ft*
 - [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](9bde8b35-aba8-4f95-a408-9a3789efd889.md) · *ft*
-- [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](a7771c63-9657-42df-a755-2256ba606657.md) · *ft*
-- [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](afb31e5c-cba8-4f3a-800a-abce4df7421d.md) · *ft*
-- [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](b9e6682a-6f9a-4d55-bfda-2650b90fb851.md) · *ft*
-- [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](ba47dd0c-fc20-4ee0-8e83-815161a18cf0.md) · *ft*
-- [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](bfc805f7-2a6f-4007-8b44-aa596a55b530.md) · *ft*
-- [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](c121f932-ff1a-4f73-8aef-1cbdeb8e9cee.md) · *ft*
-- [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](c1b3ad76-89ed-4180-9e8f-e8e7b767a0d3.md) · *ft*
-- [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](d069393e-5348-4489-8623-c69522cdb73b.md) · *ft*
-- [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](de96a423-ee2f-4bce-8360-1fd0ff0356c8.md) · *ft*
-- [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](def4852d-53f3-4460-b09d-c7c61c83249f.md) · *ft*
-- [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](e7908340-4cfa-4a84-86c5-e93ab9ee8950.md) · *ft*
-- [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](ecf200ed-a5f0-4be0-924b-bc661f237973.md) · *ft*
-- [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](f26681af-5181-44ff-b5b5-b2e4d38a1e27.md) · *ft*
-- [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](f826d1c2-cf49-40e8-926b-5f80f502feb1.md) · *ft*
-- [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](fc0354d6-5cda-4eb9-ade7-01d123e4c54d.md) · *ft*
 - [Burkina Faso latest to ‘hire Russian mercenaries’, Ghana alleges](8ff6b17e-a782-4345-9f0f-853d037fe63c.md) · *ft*

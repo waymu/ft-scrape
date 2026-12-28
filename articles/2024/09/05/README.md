@@ -1,6 +1,6 @@
 # 2024-09-05
 
-162 articles · [September 2024](../README.md)
+121 articles · [September 2024](../README.md)
 
 - [Letter: Enthusiasm gives human teachers the edge over AI](f6cddd42-90c6-4da9-ad5c-14df1cef011b.md) · *ft*
 - [Letter: Don’t let Big Tech distract attention from its climate inaction](4702c221-63a3-4806-89fc-91bf8f50ac5e.md) · *ft*
@@ -117,48 +117,7 @@
 - [Court puts block on sale of Raiffeisen bank’s Russian arm](6e7ea2fd-cfa3-4b23-9bda-5b8d5f256d30.md) · *ft*
 - [FirstFT: US sanctions fail to stop flow of chips to China](16ff8bf0-9139-4f9d-9d48-6d651d2c9278.md) · *gillian-tett*
 - [Hunter Biden pleads guilty in tax case to avoid trial](5f5887c6-be5a-49fd-9ef4-e64868bc448b.md) · *ft*
-- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](16b3db97-3fba-42f0-b543-2764fcc2fd3f.md) · *ft*
-- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](1c3a2416-800d-4c7c-9e37-a1d986638348.md) · *ft*
-- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](261bf8fc-a985-45f7-8dbb-631e79a1c2ba.md) · *ft*
-- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](3553f934-a811-4cdb-9b33-e84e8094be8e.md) · *ft*
-- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](3bf6066e-54bc-4728-9611-71f50e742f04.md) · *ft*
-- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](3e295af1-dc4a-4c7d-887f-ed3e4ab5b859.md) · *ft*
 - [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](42fc25ae-f6ef-4864-827b-3b52ed757e15.md) · *ft*
-- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](4868f3db-8d56-4cdd-be4c-e8033420c76c.md) · *ft*
-- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](4e0dec6b-b9e6-4e60-9ae7-8f71e2356259.md) · *ft*
-- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](5fc68fa4-269d-429e-85ac-1273d6b54fe2.md) · *ft*
-- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](758000bb-4705-4d12-bbd8-db3ebc0332c5.md) · *ft*
-- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](761c7884-e946-4e78-99c2-2e614e21ef07.md) · *ft*
-- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](78be10e6-250a-44da-9097-df1dd2435756.md) · *ft*
-- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](9126dd07-d65d-4dba-9eb4-3ae0af275da2.md) · *ft*
-- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](94d80325-01cc-4fbd-9b39-714da50d2ee8.md) · *ft*
-- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](9757b90a-719e-4d8b-88fa-dc1d30071277.md) · *ft*
-- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](994bbac6-fb74-4e3c-9205-f587151dc85b.md) · *ft*
-- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](a7b7e24c-d566-482a-b4a3-f357b058d497.md) · *ft*
-- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](ac435e9d-c558-46f5-baae-6d28ea095391.md) · *ft*
-- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](b625a563-a273-410a-833e-2513cbe7b7f2.md) · *ft*
-- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](b8172b8a-b7e2-4ba7-848d-9e2ba32333f2.md) · *ft*
-- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](b84e20fe-60eb-49c0-9382-1737ba5af014.md) · *ft*
-- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](c3c8ad97-3ada-4c91-99c9-8ba468f19818.md) · *ft*
-- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](cc2534a3-54c2-43be-8fd5-9c24ec2cb5b9.md) · *ft*
-- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](ccdf814b-1d0e-472d-b3ff-85a28107f436.md) · *ft*
-- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](cedd47ac-685d-43c5-a8e2-d57ed0617538.md) · *ft*
-- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](d50ef256-2826-453b-adc3-828fd0c8d450.md) · *ft*
-- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](d99d3ae3-7e2e-4e17-9b1c-c00d49390de2.md) · *ft*
-- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](da1bcddf-c226-496a-a031-96d804748b3b.md) · *ft*
-- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](dba1d13b-bf92-414d-866e-f4cc34de498b.md) · *ft*
-- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](e229d728-c31a-4278-86fd-8787559183d8.md) · *ft*
-- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](e2fce186-a0ad-4616-ae0a-896de5f684af.md) · *ft*
-- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](ecf6759f-5d38-4f9b-a48a-005d3c6dec8e.md) · *ft*
-- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](ee8fad5c-9693-49f9-8479-8fc61ef07233.md) · *ft*
-- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](f0f86bfd-a31a-4354-8aa4-53e9aa7ba1c0.md) · *ft*
-- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](f230d404-8583-4fc4-8110-4e292012411d.md) · *ft*
-- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](f4765a20-425a-4d44-a57f-4ad4a3525a0a.md) · *ft*
-- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](f4df75a8-d150-46c2-a46b-37fe11b7f2e9.md) · *ft*
-- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](f4f2252c-cb65-448e-a9d0-856938525042.md) · *ft*
-- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](fa09e859-f7ee-49e9-8faf-c1d015635561.md) · *ft*
-- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](fbbcf7e1-2c8a-4461-a75b-e4d28669c712.md) · *ft*
-- [News updates from September 6: US adds 142,000 jobs in August; Wall Street stocks turn in worst week in 18 months](fc5a4b22-047e-438d-87fd-caa13886f518.md) · *ft*
 - [Transcript: How to fix the housing market](ace907c6-b7b4-42dd-91bc-b4ab128fb65b.md) · *ft*
 - [Correction: Bill Ack­man](321b418e-bb29-4384-8119-9a2fa2cb2d5c.md) · *ft*
 - [FT Crossword: Number 17,835](639c3b1a-9af4-485c-abd7-95fbd0ee6ba4.md) · *ft*

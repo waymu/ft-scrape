@@ -1,6 +1,6 @@
 # 2022-08-08
 
-122 articles · [August 2022](../README.md)
+91 articles · [August 2022](../README.md)
 
 - [Letter: Money, machines and fundamental mistakes](477e713c-25af-4b7f-a4a4-be5f774b93fd.md) · *ft*
 - [Letter: Please explain](f976be4c-7ff5-4867-91bf-4866e8f15617.md) · *ft*
@@ -83,38 +83,7 @@
 - [FirstFT: Raid on Donald Trump’s Mar-a-Lago due to ‘sensitive material’](3dac5ec5-4960-46fc-948a-abf3f46e8689.md) · *ft*
 - [Toyota unit Hino admits falsifying engine data for nearly 20 years](89866830-4054-4139-b470-90e851874256.md) · *ft*
 - [Covid vaccine maker Novavax sinks after slashing revenue forecast](2128268a-b46e-48ea-b217-7b920ec6a27a.md) · *ft*
-- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](01d0fbd3-e936-4189-877f-c3890ed0941a.md) · *ft*
-- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](02f58974-ca4c-4b61-91f3-5d03bc58a5bd.md) · *ft*
-- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](04e1733f-ebcb-426a-8ae0-6fd34e61518f.md) · *ft*
-- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](0c77e545-9866-4b34-823e-cd20f7a3f276.md) · *ft*
-- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](0cbc83f3-8e58-4cbd-99a1-db409570f0d4.md) · *ft*
-- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](187229fe-12b5-4b96-974a-8488f9785f52.md) · *ft*
-- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](1ab5253d-123d-46bd-91ec-b1c2dc066189.md) · *ft*
-- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](262deb6d-8967-49af-b301-097b6cfc0665.md) · *ft*
-- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](35688f28-124b-4296-8ec5-f86a44ae5669.md) · *ft*
-- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](469257fa-805f-403f-9b71-dc68adfff92b.md) · *ft*
-- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](4ab6f445-fecf-4bec-ace3-5c98a19962f8.md) · *ft*
-- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](530a8d2d-e42e-4c3d-8461-f52c7e858a81.md) · *ft*
-- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](53141fc4-9df5-4985-a8f0-1d7089d65f50.md) · *ft*
-- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](5d20497c-ee11-49b9-816e-f0f321b3992a.md) · *ft*
-- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](67916c52-0c0f-4519-be72-8e189d5e1bc7.md) · *ft*
-- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](7989c292-d8d5-45e4-b167-8963efcd0a58.md) · *ft*
-- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](7c4815fb-c826-4681-9668-dd7ef2a48bb3.md) · *ft*
-- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](8892ed1d-6ea2-435b-a50c-ddd719260739.md) · *ft*
-- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](944c74a4-233c-43e1-aa32-8d105b8c9320.md) · *ft*
-- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](9536d2e0-0b22-458f-8e65-011cdb4429c1.md) · *ft*
-- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](990f427d-d909-40ac-9295-995426ee6e4b.md) · *ft*
 - [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](9bbb716d-5b59-4801-9b14-cd66bcf97198.md) · *ft*
-- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](9ec70fc7-c3d3-4271-927c-7b610fcd2634.md) · *ft*
-- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](ac7a32f4-6a26-40ef-829d-8c827ece354f.md) · *ft*
-- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](bc6ddc7c-7931-4de7-8fee-0758b804a0ac.md) · *ft*
-- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](bd29a116-024c-49fb-994b-37e6d4111740.md) · *ft*
-- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](c3dd6db3-74f9-4b02-bb84-adf46d0ac152.md) · *ft*
-- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](ccd54162-a12c-4d7d-b283-085fb714c2c1.md) · *ft*
-- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](ddc6bb06-6bea-4d3f-87b0-123a132627f7.md) · *ft*
-- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](df56c4d2-9006-42db-97d2-3bb887c0d076.md) · *ft*
-- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](ed77181a-3829-4ec8-8306-0f399b5dc069.md) · *ft*
-- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](f395ffb9-2e63-4364-8c60-d66d43018f38.md) · *ft*
 - [FT Crossword: Number 17,168](3b7d7b1f-61dd-47e4-b764-231eb91612d1.md) · *ft*
 - [Letter: A job too big for business and capital markets alone](6228bfc5-70bf-4362-9fd8-0e3e1231eed7.md) · *ft*
 - [Letter: Domestic politics was real trigger for the Pelosi trip](4f3d1b45-ec35-46c7-9493-8de72a328f13.md) · *ft*

@@ -1,6 +1,6 @@
 # 2024-08-01
 
-146 articles · [August 2024](../README.md)
+112 articles · [August 2024](../README.md)
 
 - [Letter: Apply­ing Muslim folk­lore logic to Ukraine’s Nato bid](a01301f1-c34f-4349-8985-2f2e14701b76.md) · *ft*
 - [Letter: Who do you think had the biggest US bond expos­ure?](a0fdfbee-171c-4588-8f8f-34af5e6ad79d.md) · *ft*
@@ -103,41 +103,7 @@
 - [Apple revenues rise on strong services business and iPad sales](db0b3798-5c5d-4279-9f26-38b0e23136b1.md) · *technology*
 - [Intel shares fall 26% on plans to cut 15,000 jobs](166d25c5-5d26-4a3e-bd37-d4394306b596.md) · *technology*
 - [Transcript: The case for Tesla](fb43bfc3-384b-4c18-a428-7119d193065e.md) · *ft*
-- [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](07be65d0-58fa-45a6-a018-cd84f1f51f8e.md) · *ft*
-- [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](1229bb68-5d7b-48f2-9881-08c599072e83.md) · *ft*
-- [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](153c6064-ba10-4e2e-bc6f-7e94fb2b3fc9.md) · *ft*
-- [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](2b846619-2c1e-4ec8-b40e-a17a5e1347b9.md) · *ft*
-- [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](2f29ac11-f9a7-494c-a975-66f54742d541.md) · *ft*
-- [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](2fa247ac-7a30-44ac-9ca4-79d8a3073536.md) · *ft*
-- [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](2fcd312d-9cd0-40fa-9005-7ba67a871084.md) · *ft*
-- [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](316941f7-a237-4951-a33a-b6b1378b28ee.md) · *ft*
-- [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](356bab20-af72-4704-abd0-e92da7ea3226.md) · *ft*
-- [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](373ae47c-18db-42b5-8f31-0b5cb382e2e2.md) · *ft*
-- [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](38afb112-2009-42cb-b250-87ae44ea483f.md) · *ft*
-- [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](3b372c76-7d79-435f-ab41-afa207ff47a7.md) · *ft*
-- [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](538fdbd9-643f-4b2a-af2f-58956d68fc09.md) · *ft*
-- [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](6415f373-5fc8-49f3-ada9-2abf4cb251d8.md) · *ft*
-- [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](6740a4ba-4492-4871-b164-ceb955cf37a8.md) · *ft*
-- [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](8441be08-a103-43dd-83ab-aa23b3bd5bad.md) · *ft*
 - [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](8c294acb-7836-4742-be8b-251fcb051856.md) · *ft*
-- [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](94223fb4-7e7d-455a-b779-ac8db798de99.md) · *ft*
-- [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](996704a5-0dce-4827-9a60-a847ff75ed76.md) · *ft*
-- [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](ad131ac1-2489-4ccd-b4b7-0fb947ace2ef.md) · *ft*
-- [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](ade78ef3-9ee9-4c45-afc1-8f14cf024079.md) · *ft*
-- [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](b621272c-5461-46ca-9955-28be434570d0.md) · *ft*
-- [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](bcc6245b-d41f-495b-aa1d-6e0c72518ec5.md) · *ft*
-- [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](bccefcd4-51ed-4450-aba1-0649a1c2cdef.md) · *ft*
-- [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](d0c0c672-0fd2-4cd6-9c4a-5f53a68faddb.md) · *ft*
-- [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](dc454e99-03c4-4500-8972-4ba1af6e44d1.md) · *ft*
-- [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](dd217f81-74ab-45a8-b83d-77fb52356ecf.md) · *ft*
-- [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](debadf5c-ec76-4ef8-a3d1-c731e4f4dde3.md) · *ft*
-- [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](e56b4a48-e86d-4738-9b98-f78640fa15c1.md) · *ft*
-- [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](ece8061a-5bed-4da3-bcad-5817b45538f3.md) · *ft*
-- [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](f4a2750a-05e6-4869-b601-7603f8ea4624.md) · *ft*
-- [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](f6666d76-f92f-41e8-be14-4670487f1107.md) · *ft*
-- [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](f667aa3b-3703-4f30-97b8-d1207450a8df.md) · *ft*
-- [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](f72201d8-0130-4079-b58e-f176f7993d0b.md) · *ft*
-- [News updates from August 2: Nasdaq enters correction as labour market cools; Kamala Harris clinches Democratic presidential nomination](fbf845db-af63-4573-b98b-ef83d9012279.md) · *ft*
 - [FirstFT: Global stock sell-off hits Asia and Europe](e7dd04b0-c91b-41a7-85a6-837560fe3f50.md) · *ft*
 - [Olympics chiefs blame ‘misleading information’ for women’s boxing row](a7066d5d-23fb-4abd-8ca5-03704f6ca3e2.md) · *ft*
 - [Correction: Mike Carr](f804b919-81d6-4dc2-a5f4-2471b5571f41.md) · *ft*

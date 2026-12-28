@@ -1,6 +1,6 @@
 # 2026-04-03
 
-101 articles · [April 2026](../README.md)
+73 articles · [April 2026](../README.md)
 
 - [Oil cargo prices surge as fears of supply shortage grip market](a121ee37-dc4f-44da-a6fe-ecbcd71110f3.md) · *markets*
 - [Robert Armstrong on coining the Taco trade](4e3e20c3-5ccf-44ce-9a62-037ff9305c32.md) · *markets*
@@ -37,35 +37,7 @@
 - [Transcript: How an energy crisis unfolds](86ed40d5-e44a-4b37-a9d6-621c4895a3f1.md) · *ft*
 - [The beautiful people of Saint Laurent](5611939d-51f7-4986-a5f7-7b2f758650e1.md) · *ft*
 - [The rebirth of the all-American diner](78133b58-e085-46d4-8736-f15eec7ac87c.md) · *ft*
-- [Middle East war day 35 as it happened: US in rescue operation for plane’s missing crew member, White House adviser says higher oil prices are ‘temporary’](07eaceb6-8543-469b-85c1-8c5b90ddc3e8.md) · *ft*
-- [Middle East war day 35 as it happened: US in rescue operation for plane’s missing crew member, White House adviser says higher oil prices are ‘temporary’](129c6d77-eb10-4f75-ab82-3409096c4e37.md) · *ft*
-- [Middle East war day 35 as it happened: US in rescue operation for plane’s missing crew member, White House adviser says higher oil prices are ‘temporary’](14247058-56cf-4322-840a-45ffed7e82fb.md) · *ft*
-- [Middle East war day 35 as it happened: US in rescue operation for plane’s missing crew member, White House adviser says higher oil prices are ‘temporary’](17875577-2674-40c9-b416-252acc22566d.md) · *ft*
-- [Middle East war day 35 as it happened: US in rescue operation for plane’s missing crew member, White House adviser says higher oil prices are ‘temporary’](19109bb4-205b-43c2-9085-a24c26a14546.md) · *ft*
-- [Middle East war day 35 as it happened: US in rescue operation for plane’s missing crew member, White House adviser says higher oil prices are ‘temporary’](1cc6655e-975e-4ae9-97b0-02c7850f2e0a.md) · *ft*
-- [Middle East war day 35 as it happened: US in rescue operation for plane’s missing crew member, White House adviser says higher oil prices are ‘temporary’](2b33e426-f78a-4036-8cf0-1cd5e292ba2b.md) · *ft*
-- [Middle East war day 35 as it happened: US in rescue operation for plane’s missing crew member, White House adviser says higher oil prices are ‘temporary’](2ccde560-69cc-4f14-9756-063b0aef49d3.md) · *ft*
-- [Middle East war day 35 as it happened: US in rescue operation for plane’s missing crew member, White House adviser says higher oil prices are ‘temporary’](37f13bee-adce-4832-aaa8-d0304cdbc725.md) · *ft*
-- [Middle East war day 35 as it happened: US in rescue operation for plane’s missing crew member, White House adviser says higher oil prices are ‘temporary’](3a8b5401-c33b-4b28-93a1-1e64a93f619b.md) · *ft*
-- [Middle East war day 35 as it happened: US in rescue operation for plane’s missing crew member, White House adviser says higher oil prices are ‘temporary’](425a3162-4c39-468a-9b53-c5e1ceb98373.md) · *ft*
-- [Middle East war day 35 as it happened: US in rescue operation for plane’s missing crew member, White House adviser says higher oil prices are ‘temporary’](42e4e00d-432f-4141-85ac-32b1a1c2c6d0.md) · *ft*
-- [Middle East war day 35 as it happened: US in rescue operation for plane’s missing crew member, White House adviser says higher oil prices are ‘temporary’](478a4002-3047-4af8-b67f-94e2f593c61f.md) · *ft*
-- [Middle East war day 35 as it happened: US in rescue operation for plane’s missing crew member, White House adviser says higher oil prices are ‘temporary’](4b3a9781-8d1d-471a-9f75-c60d68f10ced.md) · *ft*
-- [Middle East war day 35 as it happened: US in rescue operation for plane’s missing crew member, White House adviser says higher oil prices are ‘temporary’](666f9907-2369-421f-8e42-27f2e779a5bd.md) · *ft*
-- [Middle East war day 35 as it happened: US in rescue operation for plane’s missing crew member, White House adviser says higher oil prices are ‘temporary’](751bc029-60af-4f4a-8ced-b8f96aeca36a.md) · *ft*
-- [Middle East war day 35 as it happened: US in rescue operation for plane’s missing crew member, White House adviser says higher oil prices are ‘temporary’](7b6fe854-e17f-43c2-8abf-d94cbc80a6ad.md) · *ft*
-- [Middle East war day 35 as it happened: US in rescue operation for plane’s missing crew member, White House adviser says higher oil prices are ‘temporary’](7e7eee58-68e9-4c72-8169-c24daca7a1e1.md) · *ft*
-- [Middle East war day 35 as it happened: US in rescue operation for plane’s missing crew member, White House adviser says higher oil prices are ‘temporary’](86fb93f7-039e-45ee-beda-a23260034734.md) · *ft*
-- [Middle East war day 35 as it happened: US in rescue operation for plane’s missing crew member, White House adviser says higher oil prices are ‘temporary’](a377d0d3-458b-4190-bcbd-626fef4a35fc.md) · *ft*
-- [Middle East war day 35 as it happened: US in rescue operation for plane’s missing crew member, White House adviser says higher oil prices are ‘temporary’](a8dba141-9711-4ce6-a4bb-ff968237d02b.md) · *ft*
-- [Middle East war day 35 as it happened: US in rescue operation for plane’s missing crew member, White House adviser says higher oil prices are ‘temporary’](af06bf61-5110-453b-a059-11a4acd3bafc.md) · *ft*
 - [Middle East war day 35 as it happened: US in rescue operation for plane’s missing crew member, White House adviser says higher oil prices are ‘temporary’](c860846e-e7e9-42cf-9c26-15ca516169b0.md) · *markets*
-- [Middle East war day 35 as it happened: US in rescue operation for plane’s missing crew member, White House adviser says higher oil prices are ‘temporary’](c99eda00-8468-4017-b74e-da5dca661ba8.md) · *ft*
-- [Middle East war day 35 as it happened: US in rescue operation for plane’s missing crew member, White House adviser says higher oil prices are ‘temporary’](d4d527da-2156-4182-9c6c-ca4abbb4188e.md) · *ft*
-- [Middle East war day 35 as it happened: US in rescue operation for plane’s missing crew member, White House adviser says higher oil prices are ‘temporary’](f389a197-1625-4717-9385-8d47ab97862d.md) · *ft*
-- [Middle East war day 35 as it happened: US in rescue operation for plane’s missing crew member, White House adviser says higher oil prices are ‘temporary’](f64c6c92-470d-4a8f-b9aa-79afef3087a2.md) · *ft*
-- [Middle East war day 35 as it happened: US in rescue operation for plane’s missing crew member, White House adviser says higher oil prices are ‘temporary’](f8ab05bf-7693-4822-a8a4-43b897da7335.md) · *ft*
-- [Middle East war day 35 as it happened: US in rescue operation for plane’s missing crew member, White House adviser says higher oil prices are ‘temporary’](fec77b48-17ff-4d8f-89b4-6347b3502fb5.md) · *ft*
 - [I was barred from my father’s funeral. It made me rethink grief](8b4483a7-7b3b-4a9a-a3bd-aa59d03ba9a9.md) · *ft*
 - [What’s so sexy about vampires?](5b2ca594-b78d-4d4e-9fe7-8fd9012d4ab7.md) · *ft*
 - [23 ways to wear neon](6414a0a1-41a9-44c4-af4d-c7f7ec0b756b.md) · *ft*

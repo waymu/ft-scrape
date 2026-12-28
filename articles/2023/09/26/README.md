@@ -1,6 +1,6 @@
 # 2023-09-26
 
-126 articles · [September 2023](../README.md)
+96 articles · [September 2023](../README.md)
 
 - [How TSMC’s chip plant is shaking up Japan](09f0ae79-8935-4070-ab52-dc828b770dce.md) · *technology*
 - [Letter: Reminder why UK needs an industrial strategy](4db3e876-3dde-43f5-a4a4-1425d0e2b4f8.md) · *ft*
@@ -85,37 +85,7 @@
 - [FirstFT: Trump found guilty of ‘repeated fraud’](ff525fb7-8038-4696-8a9f-e47939b2634a.md) · *martin-wolf*
 - [Donald Trump committed ‘repeated’ fraud by inflating real estate value, New York judge rules](14be758b-b730-4981-807c-64a434978e37.md) · *ft*
 - [Correction: Has­bro](55c73e92-7265-4e7e-9ecb-d045218478d8.md) · *ft*
-- [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](034dfd9c-3d69-48a9-84c2-15b2a2f79ca9.md) · *ft*
-- [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](05fc08bb-73c2-4b92-ac8b-35d9b1cdc9b6.md) · *ft*
-- [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](0608e47f-33d5-46d1-8bc2-4fb1b27f4ece.md) · *ft*
-- [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](0614e183-f39e-4f20-ad16-a8f15ba7468b.md) · *ft*
-- [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](13598b42-0046-41e9-90ea-f844eb614084.md) · *ft*
-- [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](1a9be7c5-a9a9-4901-8cd1-1205058f9c90.md) · *ft*
-- [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](262d25d4-bf71-493e-9a76-c03fad62d49e.md) · *ft*
-- [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](291189e1-0b13-430e-b5c2-39c8a4cc0af0.md) · *ft*
-- [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](2afaf331-001c-47df-ba7a-17fe4d4b8fa1.md) · *ft*
 - [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](316a93a6-897c-42cc-a4cd-7af6b5de0a2f.md) · *ft*
-- [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](3cb844ae-4537-40ad-8df8-ec041f9cdfa0.md) · *ft*
-- [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](4e50da0d-f79d-420e-91c6-fa8c48e0f604.md) · *ft*
-- [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](53fc72d3-c2a0-46d2-af58-32b95fb1763b.md) · *ft*
-- [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](63003b0e-9e5e-49ba-a132-eddc3da2ec23.md) · *ft*
-- [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](79aa402c-c640-4888-a911-5252c2936b57.md) · *ft*
-- [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](7a1ec482-89bb-43ec-95df-b3ea8cdb7057.md) · *ft*
-- [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](7f7c567d-9ecc-41fe-8d0c-c340927dca17.md) · *ft*
-- [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](85cec879-ec12-4b9d-9816-a00e945d9beb.md) · *ft*
-- [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](89f21759-a06a-4d9f-8af5-46211cc71847.md) · *ft*
-- [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](8d6e5062-f03b-445f-bcf5-4c8d2572cb79.md) · *ft*
-- [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](962fd502-1fc2-4a6b-94eb-5efc2e89d952.md) · *ft*
-- [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](9f55e567-032e-4c46-8c15-293c1feb529a.md) · *ft*
-- [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](a491d0f7-2bdc-405a-b7e4-97819d5cf984.md) · *ft*
-- [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](b114a691-d667-433d-931f-41d7acd9f6c5.md) · *ft*
-- [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](cec36d7d-ddb0-4261-ab9b-65617e202f56.md) · *ft*
-- [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](d425ceac-c1a9-4992-a10b-1ca7cdec92d0.md) · *ft*
-- [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](de8fd9ac-3046-409f-8c9d-10f932f28444.md) · *ft*
-- [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](e8cc8fd5-c932-49ca-b736-75430003763d.md) · *ft*
-- [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](efbe44fa-af59-414f-8132-f1b75b181c40.md) · *ft*
-- [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](f3ee45bd-d866-49d2-8a76-b1f9da5fced0.md) · *ft*
-- [News updates from September 27: Soldier Travis King ‘in US custody’, Argentina’s poverty rate hits 40%](fc4870bc-6375-457f-91e4-2a7d7bb612c8.md) · *ft*
 - [Letter: How UK students can be assured of value for money](cfc7d3bb-19a1-48e6-abd9-5e4e11e2bf19.md) · *ft*
 - [Letter: China ‘de-risking’ in turn risks a wider global divide](0adfcc81-48b8-4edf-afba-bc46dc4797fc.md) · *ft*
 - [Letter: Osborne pigeons are coming home to roost](ed5de765-246d-4a31-b455-aa1f92cfcd05.md) · *ft*

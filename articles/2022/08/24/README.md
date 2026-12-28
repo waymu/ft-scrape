@@ -1,6 +1,6 @@
 # 2022-08-24
 
-127 articles · [August 2022](../README.md)
+95 articles · [August 2022](../README.md)
 
 - [Letter: Truss can only hope for a career like this Savoyard](fad19769-b8e1-4eb8-9b58-57be9e0f457d.md) · *ft*
 - [Letter: Changing agricultural practices helps farm incomes and the soil](a8931722-42ae-4a52-9094-8008ed1be10a.md) · *ft*
@@ -92,39 +92,7 @@
 - [Letter: Pots and kettles](bed6a278-95a3-4e85-a836-18b860b1046f.md) · *ft*
 - [FT Crossword: Number 17,182](d5120712-5fbe-41cf-886c-9d8640a49eb3.md) · *ft*
 - [Letter: Finnish PM’s drugs test did not warrant such coverage](c69742ca-9908-49bb-8a57-51fedd759792.md) · *ft*
-- [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](01e3b676-9470-47ba-b8c4-2ba147db53de.md) · *ft*
-- [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](130693e8-8c40-4840-9766-211ffb5594dc.md) · *ft*
-- [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](1dcc766b-4ecd-4d5b-9cad-1ab443c4ad56.md) · *ft*
-- [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](1e6f25fa-0f41-4ca3-8aaa-c70dc42a09de.md) · *ft*
-- [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](2004e5ec-c3bf-4687-9a23-e862a3e8a8cf.md) · *ft*
-- [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](247463ce-3025-46be-a278-94a61bfe3d0c.md) · *ft*
-- [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](2eaf99ef-ca6b-46fb-9b4e-ac14e13c67d7.md) · *ft*
-- [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](3a72242f-a80b-4231-ba4c-2e05914c4751.md) · *ft*
-- [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](4d895033-e60e-415e-a304-a9492c247e50.md) · *ft*
-- [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](655601b2-9204-45ca-9733-6dd25913c77f.md) · *ft*
 - [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](664595f6-611a-4831-aba1-914bc77a8f17.md) · *ft*
-- [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](673bcc09-fcc8-44ef-b7fe-015ff0c4c672.md) · *ft*
-- [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](755cec11-e0b4-4893-bbe8-9f4213c23d07.md) · *ft*
-- [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](7d8137fc-c42a-4cc1-8e65-dea2903689a7.md) · *ft*
-- [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](85360f52-88df-46ce-b73e-93b8929c0b36.md) · *ft*
-- [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](89e35c83-c186-4195-a04b-42860feb6c90.md) · *ft*
-- [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](945f4431-b513-4151-9bd4-e6e2f2154cf9.md) · *ft*
-- [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](9d5a89b4-d4a7-4264-9c2e-bff1bb0837bb.md) · *ft*
-- [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](a3291ad3-44dc-43e4-839b-01e271e3ad8f.md) · *ft*
-- [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](a3fd2bf5-c71b-4afd-9733-496bce4358a5.md) · *ft*
-- [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](a6261b7a-85a1-44d7-ac62-0db2c1f186ad.md) · *ft*
-- [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](accc3291-9ec3-423a-9a87-35a30ed52f04.md) · *ft*
-- [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](b3202b10-0c4e-47ed-b4b4-63423c662776.md) · *ft*
-- [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](b8201307-bdac-44fa-abb4-06c4cb291154.md) · *ft*
-- [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](cb66c010-a566-4ce2-9c16-0caf028e8ad8.md) · *ft*
-- [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](d7fd32f2-2061-4c27-bb92-335672fa1503.md) · *ft*
-- [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](dd168a25-0379-45c6-8ad2-c706b30fd0c2.md) · *ft*
-- [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](e4d84487-3f94-4b99-99f3-b1ba40bac682.md) · *ft*
-- [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](e523c673-c8b0-43b8-abb9-9d9e7d30f4d3.md) · *ft*
-- [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](f172ebd6-aab8-425c-8279-adb36e287a45.md) · *ft*
-- [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](f9ada808-b066-4b28-9940-3a42be6ef728.md) · *ft*
-- [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](fcefa679-d4f4-4f4b-801d-d72e917f4f4b.md) · *ft*
-- [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](feef96ff-84b1-43af-9753-3838f27b8dc7.md) · *ft*
 - [Letter: Liberal intellectuals tend to have poor war records](826f496e-306a-465b-ad25-920d47a0b098.md) · *ft*
 - [Letter: Why stop at tigers — what about mythical beasts?](fc651ce0-b0be-4ff7-9ec1-34aa67caf4f3.md) · *ft*
 - [UK faces ‘cost of doing business’ crisis as energy bills rise fourfold](8463707c-239a-4944-8d68-058a63e7898d.md) · *ft*

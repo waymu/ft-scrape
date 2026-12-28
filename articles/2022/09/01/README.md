@@ -1,6 +1,6 @@
 # 2022-09-01
 
-146 articles · [September 2022](../README.md)
+116 articles · [September 2022](../README.md)
 
 - [Letter: Short and sweet](4e4a2f2d-a2b4-4663-a506-4c8d9028f490.md) · *ft*
 - [Letter: I reject the idea you must be a narcissist to succeed](907bf245-7d42-40ff-a9a6-2216b7ff77ce.md) · *ft*
@@ -107,37 +107,7 @@
 - [FirstFT: Biden calls ‘extremist’ Republicans a ‘threat to America’](18f9efee-ad14-4fc0-89f2-5104af1dcf0a.md) · *ft*
 - [UK’s top chicken producer warns on spiralling CO₂ costs](bbb4e5d1-3c3e-41bc-a52a-61b378b2a9cf.md) · *ft*
 - [Starbucks names departing Reckitt Benckiser chief as next CEO](db04c6e3-0f2a-410e-b0a8-313dbd5271a6.md) · *ft*
-- [Live news updates from September 2: Russia suspends Nord Stream 1 indefinitely, FBI retrieves over 100 secret files from Mar-a-Lago](162dade3-0c14-4122-b8b1-dc17dc4473b8.md) · *ft*
-- [Live news updates from September 2: Russia suspends Nord Stream 1 indefinitely, FBI retrieves over 100 secret files from Mar-a-Lago](2524ff4c-e1f6-4beb-b8d4-c21cbb9f66b8.md) · *ft*
-- [Live news updates from September 2: Russia suspends Nord Stream 1 indefinitely, FBI retrieves over 100 secret files from Mar-a-Lago](264f1f72-7c12-46c3-bc5a-88bee16cc7cc.md) · *ft*
-- [Live news updates from September 2: Russia suspends Nord Stream 1 indefinitely, FBI retrieves over 100 secret files from Mar-a-Lago](3885c26c-456c-460f-a079-0053ec879958.md) · *ft*
-- [Live news updates from September 2: Russia suspends Nord Stream 1 indefinitely, FBI retrieves over 100 secret files from Mar-a-Lago](476490c4-9f71-4511-a4be-3b8bd59aa9cf.md) · *ft*
-- [Live news updates from September 2: Russia suspends Nord Stream 1 indefinitely, FBI retrieves over 100 secret files from Mar-a-Lago](53272af1-fe5a-4451-904e-98d23166ed1b.md) · *ft*
-- [Live news updates from September 2: Russia suspends Nord Stream 1 indefinitely, FBI retrieves over 100 secret files from Mar-a-Lago](5fc2626c-903a-40ec-80bd-e6ff098bb47f.md) · *ft*
-- [Live news updates from September 2: Russia suspends Nord Stream 1 indefinitely, FBI retrieves over 100 secret files from Mar-a-Lago](60c97f54-f39d-4183-9ad3-4e5d773cb6d8.md) · *ft*
-- [Live news updates from September 2: Russia suspends Nord Stream 1 indefinitely, FBI retrieves over 100 secret files from Mar-a-Lago](65a17c6b-273e-484f-982e-3e8b3fb0bd3f.md) · *ft*
-- [Live news updates from September 2: Russia suspends Nord Stream 1 indefinitely, FBI retrieves over 100 secret files from Mar-a-Lago](66ac95c9-a75b-4082-8047-76808a515e92.md) · *ft*
-- [Live news updates from September 2: Russia suspends Nord Stream 1 indefinitely, FBI retrieves over 100 secret files from Mar-a-Lago](6e683b34-05f4-4d57-abe6-e08deb792062.md) · *ft*
 - [Live news updates from September 2: Russia suspends Nord Stream 1 indefinitely, FBI retrieves over 100 secret files from Mar-a-Lago](7be48eed-33fd-43d8-b9a8-a52b5dbaaf0c.md) · *ft*
-- [Live news updates from September 2: Russia suspends Nord Stream 1 indefinitely, FBI retrieves over 100 secret files from Mar-a-Lago](7e2e2065-40b7-45d5-b5fa-e288ddf34d1c.md) · *ft*
-- [Live news updates from September 2: Russia suspends Nord Stream 1 indefinitely, FBI retrieves over 100 secret files from Mar-a-Lago](8571ca5b-5861-4855-9fef-4e89d3b287ba.md) · *ft*
-- [Live news updates from September 2: Russia suspends Nord Stream 1 indefinitely, FBI retrieves over 100 secret files from Mar-a-Lago](864a708d-06c9-4321-8126-d2a184d77b1e.md) · *ft*
-- [Live news updates from September 2: Russia suspends Nord Stream 1 indefinitely, FBI retrieves over 100 secret files from Mar-a-Lago](91895e9d-65be-4023-b90f-7738e42d86e2.md) · *ft*
-- [Live news updates from September 2: Russia suspends Nord Stream 1 indefinitely, FBI retrieves over 100 secret files from Mar-a-Lago](97aed6f2-9081-441a-9b27-64d977ff2ecb.md) · *ft*
-- [Live news updates from September 2: Russia suspends Nord Stream 1 indefinitely, FBI retrieves over 100 secret files from Mar-a-Lago](9869b2af-849d-4141-8aff-4f534a29e9b5.md) · *ft*
-- [Live news updates from September 2: Russia suspends Nord Stream 1 indefinitely, FBI retrieves over 100 secret files from Mar-a-Lago](9c8dfef3-198e-4e8e-ae45-f2ce9b6e69cb.md) · *ft*
-- [Live news updates from September 2: Russia suspends Nord Stream 1 indefinitely, FBI retrieves over 100 secret files from Mar-a-Lago](a987e5a3-4efb-4a2e-b66d-5c754dc294c9.md) · *ft*
-- [Live news updates from September 2: Russia suspends Nord Stream 1 indefinitely, FBI retrieves over 100 secret files from Mar-a-Lago](b1b8769b-0078-4894-a98a-bba73c8fd96d.md) · *ft*
-- [Live news updates from September 2: Russia suspends Nord Stream 1 indefinitely, FBI retrieves over 100 secret files from Mar-a-Lago](b4461ac0-4d40-452e-938b-2228810ecc94.md) · *ft*
-- [Live news updates from September 2: Russia suspends Nord Stream 1 indefinitely, FBI retrieves over 100 secret files from Mar-a-Lago](b54a972d-b1a9-4d64-b127-67f5d7e877dd.md) · *ft*
-- [Live news updates from September 2: Russia suspends Nord Stream 1 indefinitely, FBI retrieves over 100 secret files from Mar-a-Lago](b6472cfd-fdb6-48d7-8e1b-3f54ec32aeeb.md) · *ft*
-- [Live news updates from September 2: Russia suspends Nord Stream 1 indefinitely, FBI retrieves over 100 secret files from Mar-a-Lago](b7652add-a284-40e8-8265-84d00aa26f19.md) · *ft*
-- [Live news updates from September 2: Russia suspends Nord Stream 1 indefinitely, FBI retrieves over 100 secret files from Mar-a-Lago](c8eec6dc-d862-473d-bc70-6dc2f9dc71af.md) · *ft*
-- [Live news updates from September 2: Russia suspends Nord Stream 1 indefinitely, FBI retrieves over 100 secret files from Mar-a-Lago](cd213766-46f6-4a74-8e59-d1c1e0788d8a.md) · *ft*
-- [Live news updates from September 2: Russia suspends Nord Stream 1 indefinitely, FBI retrieves over 100 secret files from Mar-a-Lago](d1240608-fb38-49c2-97b3-d8a20c26166d.md) · *ft*
-- [Live news updates from September 2: Russia suspends Nord Stream 1 indefinitely, FBI retrieves over 100 secret files from Mar-a-Lago](d7c17562-a86d-4e54-9778-e22bbc7162d0.md) · *ft*
-- [Live news updates from September 2: Russia suspends Nord Stream 1 indefinitely, FBI retrieves over 100 secret files from Mar-a-Lago](ee7d1293-f6b3-458b-b4a6-8ec23756dec3.md) · *ft*
-- [Live news updates from September 2: Russia suspends Nord Stream 1 indefinitely, FBI retrieves over 100 secret files from Mar-a-Lago](fbcbbbc2-33fe-48f3-8af1-67e06654f227.md) · *ft*
 - [Letter: Why earlier globalisation theorists are also relevant](49de6985-2579-44e9-87f9-bb4312bfbb00.md) · *ft*
 - [FT Crossword: Number 17,189](50dcf665-379c-4f8f-a0fd-228443a40477.md) · *ft*
 - [Letter: If America’s is the Bolshoi, Chile’s is performance art](4089ddb4-8e11-4daf-800b-16cae26fd2fd.md) · *ft*

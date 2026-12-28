@@ -1,6 +1,6 @@
 # 2025-11-27
 
-144 articles · [November 2025](../README.md)
+109 articles · [November 2025](../README.md)
 
 - [FT Crossword: Number 18,224](f76449d7-5877-4c8e-a7be-71e189ff4307.md) · *ft*
 - [Japan needs to end its dangerous debt delusion](fc79f9b2-59ab-43af-be60-aafb642f797f.md) · *markets*
@@ -53,42 +53,7 @@
 - [Transcript: The voice of moderate America](67a0af5c-9141-40dc-b999-5d0bef6ac105.md) · *ft*
 - [Bank of Japan faces finely balanced December decision](496e1e4e-cb8d-435e-b4bd-f72ce7b26bc2.md) · *ft*
 - [Belgian minister warns about ‘dangerous’ frozen asset loan for Kyiv](2ccf6cda-701f-41dc-bbed-2fd42d82a0a0.md) · *equities*
-- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](04565ff5-606f-45b7-94df-2a5428774117.md) · *ft*
-- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](0f12dc22-7179-4deb-a177-abe32b898704.md) · *ft*
-- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](0f796e6b-60db-455e-9ae0-58962d49d565.md) · *ft*
-- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](17af12ac-9390-4cbd-9abd-6c22a176ba6c.md) · *ft*
-- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](1a7108f0-f22d-4ac7-9533-c34c523170e9.md) · *ft*
-- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](1f08d020-61a4-4a15-b047-0c211f3ff052.md) · *ft*
-- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](2269b656-1470-485e-b854-d0b37d935e08.md) · *ft*
-- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](38cb9ee0-46d8-4a44-96a7-2f97bfa2f8dd.md) · *ft*
-- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](6402bf8e-c6fa-4d10-b48f-b89e57051f37.md) · *ft*
-- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](65a4bbc8-7695-44c9-a803-f305a07d5d01.md) · *ft*
-- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](70006750-36e9-4bf3-9504-b2c2281de5a1.md) · *ft*
-- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](710008a9-71eb-4a6a-9ee7-0716ea700b1e.md) · *ft*
-- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](77adedce-2ca1-42f9-a38f-a94be79397d5.md) · *ft*
-- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](8988ae3c-d73a-4cb1-bfb5-442349ef4d4b.md) · *ft*
-- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](8e73a7c0-174f-49ed-8c1f-4c816cd575b9.md) · *ft*
 - [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](90317b8a-14e0-4170-874d-774e1dc8d54d.md) · *ft*
-- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](94536b6c-098c-4238-9f67-6d918ec6f29e.md) · *ft*
-- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](994b36cb-d9a3-444f-b28a-6daf1d0c4e50.md) · *ft*
-- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](99dc2439-223a-41f4-a02b-f6e966570183.md) · *ft*
-- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](aca9338e-1ac4-4993-aa38-7a360eeb7a07.md) · *ft*
-- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](b4e228b2-56e7-415a-af8c-107dae4804b0.md) · *ft*
-- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](bb2097ca-c0ab-48c5-91ff-ec0e858ef8c8.md) · *ft*
-- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](bf2be9a4-1e93-441e-ad9a-48d75478a137.md) · *ft*
-- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](ca20bf31-68d1-4276-ba3f-391c57319668.md) · *ft*
-- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](cd63a1bf-6d3c-4a68-a1f3-c8d569d9d41e.md) · *ft*
-- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](d4ed4ff0-54d4-4236-b029-9c3d7ec6e1c9.md) · *ft*
-- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](d5b71485-f612-4fcf-a744-31d4fd2724d0.md) · *ft*
-- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](e056c41f-0481-4dba-a107-edbc87a1c20a.md) · *ft*
-- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](e31d057f-fedd-4d67-b682-7310d350965f.md) · *ft*
-- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](e3e9a36f-6565-4899-980f-58908800dc78.md) · *ft*
-- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](e7175321-bd30-44b1-bef9-2cb1e443aaeb.md) · *ft*
-- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](ea780d2d-cc26-49b3-bbf0-c7c76bf25ad6.md) · *ft*
-- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](eec684a6-f317-4ea5-9a08-3b6c9f16bb70.md) · *ft*
-- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](ef47eea4-5041-4a09-931a-fa3964c56d78.md) · *ft*
-- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](f3c50c51-1682-424c-b214-a0e981da8527.md) · *ft*
-- [As it happened: Starmer denies breaking manifesto pledges on tax in the Budget](f51f3ffd-eafb-4905-b171-41bb0b29291a.md) · *ft*
 - [The man who changed Foxconn and graphite ambitions in the US](1690832c-eaed-4f83-b52b-cb363199a4b6.md) · *technology*
 - [FTAV’s further reading](9513b77a-2c05-4711-ab46-c232e209a9dc.md) · *alphaville*
 - [JPMorgan to build new Canary Wharf office tower](11358be2-1fd7-4cbc-a584-948c79576b02.md) · *ft*

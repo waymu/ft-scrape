@@ -1,6 +1,6 @@
 # 2024-05-01
 
-153 articles · [May 2024](../README.md)
+109 articles · [May 2024](../README.md)
 
 - [Brexit border checks on EU imports come into force](7caeb57d-4be7-48cc-ad0a-323f1e404060.md) · *ft*
 - [What triggered Noel Quinn’s shock exit from HSBC](6f1ff561-8dac-4b2e-b377-436cafd29bb7.md) · *ft*
@@ -103,51 +103,7 @@
 - [FirstFT: Fed to leave rates higher for even longer](281e7038-ede7-4034-bed2-53221fb3ecf6.md) · *ft*
 - [Manchester’s Co-op Live arena cancels opening concert a third time](204231e8-6125-4f21-8db1-3a5b8ec5bc61.md) · *ft*
 - [FTC accuses ex-Pioneer boss of seeking to collude with Opec](aac55afc-78a2-415b-bb1b-b6118fa5e2eb.md) · *markets*
-- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](02554077-9f6d-4ea2-9358-5238e2f902f6.md) · *ft*
-- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](0c472251-73ae-4266-ae69-24c2f8395618.md) · *ft*
-- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](1a817bc3-9c1b-4c0b-850f-6bf1e5574980.md) · *ft*
-- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](1d054ae6-c11c-47ed-bf4f-bd01202a43ad.md) · *ft*
-- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](2091aba8-0789-4ce4-ba76-215c54a41ffe.md) · *ft*
-- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](22b26234-94a4-48c8-910c-9c637271b270.md) · *ft*
-- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](2450f778-485e-4492-b784-7cfae2ffe60c.md) · *ft*
-- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](2d139ac7-9395-45a7-8350-10ad6d57ba4d.md) · *ft*
-- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](2ed131a9-53a5-4786-9cf0-1a4d14f7340f.md) · *ft*
-- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](3054066c-b9c3-4399-9937-66cfac381a7e.md) · *ft*
-- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](32388860-c1c8-4b9a-8607-f28cd869a2f7.md) · *ft*
-- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](32414e05-959e-46d7-8e62-5cf9cab306c0.md) · *ft*
-- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](37904f20-b3a8-4dfd-9b48-d0c93127e78a.md) · *ft*
-- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](38fa1455-6e9a-4afd-a1ee-35be61b263a2.md) · *ft*
-- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](3cd03e6d-be24-49f0-8cfb-92b9ef18d7be.md) · *ft*
-- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](41019ee5-a626-4092-9f9d-91365dd50c2d.md) · *ft*
-- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](5fd544b4-6b13-43b0-b4f4-b817afd4abf0.md) · *ft*
-- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](7f2e127f-3147-4060-9c80-21ad506d1257.md) · *ft*
-- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](802705cd-7bc7-463c-858f-316cbff01ae0.md) · *ft*
-- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](8576f4ad-6968-4715-9ac6-d6593e6dc781.md) · *ft*
-- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](8e15efec-3b55-4520-9e34-1180580a13e6.md) · *ft*
-- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](901a10b6-d17d-41d7-b25f-f8ab528b8e0a.md) · *ft*
-- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](98f022e4-fd45-4ff5-8ef9-41da9ec37770.md) · *ft*
-- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](9ea15bd7-c168-4735-b452-4331fc4fbcdd.md) · *ft*
-- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](a149c691-a3bd-4628-946c-85ab82023893.md) · *ft*
-- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](a291f9a8-f4f0-406b-9198-2715d9a0673e.md) · *ft*
-- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](b2625f75-4287-460c-b7d8-83e05d69998e.md) · *ft*
-- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](b318b896-c97b-4de2-aff5-15b763977a4a.md) · *ft*
-- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](b475e970-c037-499f-b69e-d9226fb021db.md) · *ft*
-- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](b5424499-9e3c-4c9f-b64a-b5440d1ec9ff.md) · *ft*
-- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](b5e6cc9d-de8d-4346-a36b-f6a21c5c08e5.md) · *ft*
-- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](bb0fbf8f-ecc8-4a4a-a175-06ffac5b2846.md) · *ft*
-- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](bcb2c295-952b-4686-8581-6c46d525949f.md) · *ft*
-- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](c110ceb9-1e03-4fec-a498-c9436988114a.md) · *ft*
-- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](c1375e0b-a81f-40ee-ae82-0a9447f603bd.md) · *ft*
 - [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](c2973eac-16c3-47b3-9e45-64d5da0e7e8a.md) · *equities*
-- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](cf248885-4380-4def-9f1e-f5d48483808f.md) · *ft*
-- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](d2a7fe96-53aa-4d40-a2f0-7a9d9ef55e6d.md) · *ft*
-- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](d2cf4a10-59f8-474a-86e1-6e40bddf1d43.md) · *ft*
-- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](d915f77f-1864-4da4-b801-fe0b2c04e140.md) · *ft*
-- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](e06c63d1-5d06-4e07-b271-6606af8de300.md) · *ft*
-- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](e134ec00-d838-45f3-be53-13e5c8571905.md) · *ft*
-- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](ed98ecdd-524b-4663-922b-c36b82204437.md) · *ft*
-- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](f642b129-4eb5-4b42-b6bd-bce18cd081b5.md) · *ft*
-- [News updates from May 2: Apple’s revenue hit by falling China sales; Gazprom plunges to $7bn loss](fd1973bb-fce1-4f9a-81b5-935765d78fbc.md) · *ft*
 - [Letter: Taking back control, but not as Leavers envisaged it](26e9dd5d-64b4-4912-aa8a-487a0135c3bc.md) · *ft*
 - [FT Crossword: Number 17,723](30a62fba-e8d7-4aa4-ba6b-9de05206a3bd.md) · *ft*
 - [Letter: Who can blame investors for going straight to the IRs](5ef88761-b478-40e6-9aaf-8e07d77821d7.md) · *ft*

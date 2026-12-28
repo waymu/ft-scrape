@@ -1,6 +1,6 @@
 # 2022-11-13
 
-81 articles · [November 2022](../README.md)
+43 articles · [November 2022](../README.md)
 
 - [BlackRock shelves China bond ETF](5bc4c8c6-ebac-4b2b-84a5-c918dc4de614.md) · *markets*
 - [Democrats retain control of US Senate after win in Nevada](06f72d0c-522f-4883-910a-189289a07f5a.md) · *ft*
@@ -44,42 +44,4 @@
 - [Joe Biden’s busy birthday week](aef0629c-e5a8-4d6b-8188-03ace66a4a61.md) · *ft*
 - [FirstFT: Crypto carnage](90e42b54-5356-4db6-8d8b-0f1dbd081eef.md) · *martin-wolf*
 - [Jeremy Hunt given warning of £70bn rise in UK government borrowing](133589fd-ba37-4963-9113-e1c47c28d4d7.md) · *ft*
-- [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](07d8b63d-f1c7-4260-8f41-8ea5d72e5c4f.md) · *ft*
-- [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](0d339bb9-1b88-4499-b918-933ba6ade159.md) · *ft*
-- [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](1b1ff382-d7b5-49c1-a467-e85edcfb0e3d.md) · *ft*
-- [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](24d402e4-a4da-4d5d-9fdd-f3a0a9072736.md) · *ft*
-- [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](2806ce80-dcd4-4208-9c1d-8241ff067e53.md) · *ft*
-- [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](2e1435b3-8ef3-457f-964b-f218f1c3e9a3.md) · *ft*
-- [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](32cbc91b-b447-4203-b42b-085cc4d22a2e.md) · *ft*
-- [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](3485947c-89ba-4a0a-9944-b419dc2c65f3.md) · *ft*
-- [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](3b073739-aadc-42a0-ae44-edd757825125.md) · *ft*
-- [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](3ca545b7-5eb8-4fc7-b17d-8eb4ed7862cb.md) · *ft*
-- [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](534c3c74-8ce0-46d7-b6b9-4ddbec36906a.md) · *ft*
-- [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](5e39a509-1d88-45de-af86-4ec31e27ab56.md) · *ft*
-- [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](5fef2cfd-456b-431b-b2f9-1376808ed84a.md) · *ft*
-- [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](633faf5c-caff-4e7f-8a21-15aff58376b6.md) · *ft*
-- [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](6bf67c16-b0e3-47dc-b9c5-f020447ef39a.md) · *ft*
-- [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](6de837cc-c862-4633-a196-dbd815784320.md) · *ft*
-- [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](7afb8230-c0a7-4d91-b3ba-89623ae32dc9.md) · *ft*
-- [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](803427cf-241b-48ff-a3ec-e61eec602cea.md) · *ft*
-- [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](8134ce3d-e232-442f-815d-97c8b92d0bf2.md) · *ft*
-- [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](82caa403-4392-46af-9028-4ce86ee768e8.md) · *ft*
-- [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](923d5917-a2d7-48de-9942-7324869a2556.md) · *ft*
-- [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](92450e95-0a16-4abe-bbb0-90268e9e511e.md) · *ft*
-- [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](aa4f97bf-9dd4-42bd-be12-0d6146e57c11.md) · *ft*
-- [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](b3851900-94e7-4510-afb9-46a557d706a4.md) · *ft*
-- [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](b49c4641-7004-4694-8eb3-dd746d2d8441.md) · *ft*
-- [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](bbd1d2fa-86b2-42dd-8d3b-126d332037ef.md) · *ft*
-- [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](c1957ed1-b7ee-4bd6-a6cc-c8a5b7119298.md) · *ft*
-- [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](c3821c74-cd4a-43dc-a103-a39a0173ab24.md) · *ft*
-- [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](c687227f-8ff6-4e91-8413-6bb3280ae9a1.md) · *ft*
-- [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](c7492220-51a6-42fe-94d0-727a20416f06.md) · *ft*
-- [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](cd2db975-82a1-43d9-a846-c41dfa50291a.md) · *ft*
-- [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](cf213951-b99e-4fd3-a83c-a40c587e6d5b.md) · *ft*
 - [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](df289921-1113-4aba-8016-ae64801b60ed.md) · *ft*
-- [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](e20ff22a-1318-421a-a469-3fd211f8b922.md) · *ft*
-- [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](e24f5c8e-a2c3-44ed-901b-041bca2ede6a.md) · *ft*
-- [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](e26f49f1-1f7d-45cf-a3b7-fad6e5e817fc.md) · *ft*
-- [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](fafabe04-b7cc-46a1-a01f-4b528c27db4c.md) · *ft*
-- [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](fddf0e6b-9eaf-43ed-a389-d0a360b6c5e0.md) · *ft*
-- [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](fedccd8f-e6fb-44a1-bef5-73bbc5122dd3.md) · *ft*

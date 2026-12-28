@@ -1,6 +1,6 @@
 # 2024-07-21
 
-96 articles · [July 2024](../README.md)
+58 articles · [July 2024](../README.md)
 
 - [Veuve Clicquot CEO: ‘Let’s break the chains to consuming champagne’](86702622-e1c1-42fe-91e6-c5a463a4c838.md) · *ft*
 - [Spy-linked Russians restart trade with German toolmaker](f01d7501-b940-4132-920f-22bd4707d812.md) · *ft*
@@ -45,45 +45,7 @@
 - [Cyber watchdogs warn on phishing scams as IT outage fallout lingers](603ff9be-a3e9-4c71-9391-4f1373cc4eca.md) · *technology*
 - [Start of the Paris Olympics and Netanyahu goes to Washington](4fc9b9c3-553c-45ea-ad22-686f0d965e26.md) · *ft*
 - [Joe Biden drops out of US election and endorses Kamala Harris](65395be8-2bd6-4f32-8af5-9a4a912e08ad.md) · *ft*
-- [Joe Biden’s withdrawal: as it happened](032e4a12-8235-4451-aacc-a23a3464839d.md) · *ft*
-- [Joe Biden’s withdrawal: as it happened](09926cd8-06fe-4745-8e50-4d2096324e85.md) · *ft*
-- [Joe Biden’s withdrawal: as it happened](19044205-7456-453b-a70a-b5c172575b83.md) · *ft*
-- [Joe Biden’s withdrawal: as it happened](225d9c8e-e802-4555-948c-37774c77f69c.md) · *ft*
-- [Joe Biden’s withdrawal: as it happened](2e011751-8871-43e6-a3a9-7f66730cdf41.md) · *ft*
-- [Joe Biden’s withdrawal: as it happened](318edeec-7244-49b5-848c-1018d6fcd7fc.md) · *ft*
-- [Joe Biden’s withdrawal: as it happened](332fd619-335b-4eb4-b745-dbca7c806f56.md) · *ft*
-- [Joe Biden’s withdrawal: as it happened](392b7604-2826-4df2-bcf0-a42d12a1b5b7.md) · *ft*
-- [Joe Biden’s withdrawal: as it happened](423f4bb5-cb41-402d-b61e-c2bc68ea72c4.md) · *ft*
-- [Joe Biden’s withdrawal: as it happened](425704e9-20ff-4572-83d4-d4f78ad7c857.md) · *ft*
-- [Joe Biden’s withdrawal: as it happened](495d007c-761d-48f4-80ce-642abf66596a.md) · *ft*
-- [Joe Biden’s withdrawal: as it happened](4a6db23a-7c5f-493e-b731-908102319436.md) · *ft*
-- [Joe Biden’s withdrawal: as it happened](52cf6eca-41bc-4a5d-8491-62d6eec328f0.md) · *ft*
-- [Joe Biden’s withdrawal: as it happened](530a51c1-0119-4d2a-aa13-ac5cce66d4e6.md) · *ft*
-- [Joe Biden’s withdrawal: as it happened](621a0287-74d1-4085-8df7-047c9bdfd2dc.md) · *ft*
-- [Joe Biden’s withdrawal: as it happened](644d47fa-16b5-4b86-89d7-3e07aa10dd9f.md) · *ft*
-- [Joe Biden’s withdrawal: as it happened](64aa575f-40d5-409d-8050-f276074e1122.md) · *ft*
-- [Joe Biden’s withdrawal: as it happened](653a6d15-5751-46d9-b49f-22780f9cef78.md) · *ft*
-- [Joe Biden’s withdrawal: as it happened](776ced40-0066-49df-84c5-0dfde82784eb.md) · *ft*
-- [Joe Biden’s withdrawal: as it happened](7b5e6d52-c8c4-4cdf-b4f0-a2191d18e254.md) · *ft*
-- [Joe Biden’s withdrawal: as it happened](7f17b97d-9528-44f6-9f77-b0574fd8bd43.md) · *ft*
-- [Joe Biden’s withdrawal: as it happened](8699a2e3-87ac-4547-9829-33687d3c605c.md) · *ft*
-- [Joe Biden’s withdrawal: as it happened](8c6d6d17-074f-41aa-9cd1-041a71ffdca5.md) · *ft*
-- [Joe Biden’s withdrawal: as it happened](8d48a751-24e0-4132-9a1e-a219312d119b.md) · *ft*
-- [Joe Biden’s withdrawal: as it happened](93b9da0a-e731-411c-9d66-17c24db58673.md) · *ft*
-- [Joe Biden’s withdrawal: as it happened](95f4d771-2aaa-4fa0-ad49-ad394e8156ad.md) · *ft*
-- [Joe Biden’s withdrawal: as it happened](97288518-d763-4d1f-be1a-a5c27b4729d8.md) · *ft*
-- [Joe Biden’s withdrawal: as it happened](97e8f98c-0f8c-4a1f-8da0-0631560579f8.md) · *ft*
-- [Joe Biden’s withdrawal: as it happened](9a791f69-26a6-4ae8-a726-9e243c7ab2e8.md) · *ft*
-- [Joe Biden’s withdrawal: as it happened](9b84de14-f32a-4ee1-beac-43407594ff75.md) · *ft*
-- [Joe Biden’s withdrawal: as it happened](ac804e4a-1f42-421a-973c-634b0107f40e.md) · *ft*
-- [Joe Biden’s withdrawal: as it happened](bc6b0dad-731e-4d0d-8c8b-8d4296094712.md) · *ft*
-- [Joe Biden’s withdrawal: as it happened](d634c371-2bad-41db-b979-b9123f7f9b7a.md) · *ft*
-- [Joe Biden’s withdrawal: as it happened](d7a6bb88-bdd6-420d-8c45-9cd0a9ab2a33.md) · *ft*
-- [Joe Biden’s withdrawal: as it happened](d8d12821-cd1d-4600-b4ee-f2a9e55d3960.md) · *ft*
-- [Joe Biden’s withdrawal: as it happened](dc9c9860-4f92-4cd4-ad56-a9cefca20321.md) · *ft*
 - [Joe Biden’s withdrawal: as it happened](e2309e66-8262-4640-adc6-6e038957161d.md) · *ft*
-- [Joe Biden’s withdrawal: as it happened](e34085b0-1a08-441f-929d-ac262abb979d.md) · *ft*
-- [Joe Biden’s withdrawal: as it happened](e4629365-41f3-4649-9711-16e788e48bd6.md) · *ft*
 - [Joe Biden’s historic decision puts Kamala Harris in uncharted territory](a74c1554-31da-4ee4-840b-d483e58f563c.md) · *ft*
 - [IB Geography class: Low traffic neighbourhood schemes drive wedge between communities across UK](56ec541b-1d0d-40ae-965e-348bb6511023.md) · *ft*
 - [IB Geography class: Japan earthquake death toll rises to 55 as military joins relief effort](8e791255-ffdb-4e07-9555-8e193f0acb21.md) · *ft*

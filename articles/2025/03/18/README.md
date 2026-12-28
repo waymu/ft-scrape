@@ -1,6 +1,6 @@
 # 2025-03-18
 
-116 articles · [March 2025](../README.md)
+115 articles · [March 2025](../README.md)
 
 - [FT Crossword: Number 18,002](4319d44d-06ed-490a-9d9b-d83d5b826349.md) · *ft*
 - [UK trade minister seeks to fend off threat of US tariffs](e3276eee-7225-458b-b5db-e3cc33d765df.md) · *ft*
@@ -69,7 +69,6 @@
 - [Whatever happened to the walk-in?](abad3812-b3c4-48cc-8e7d-6de851e595d4.md) · *ft*
 - [Costco leans on mainland China suppliers as US tariffs bite](48d9bce5-8969-4989-a41b-200f67142926.md) · *ft*
 - [The best rhubarb desserts for early spring](cdd0adf7-c032-485d-818a-24c6b854439a.md) · *ft*
-- [FT ranking: High-Growth Companies Asia-Pacific 2025](84152d38-923b-487f-9e88-8a3925217400.md) · *markets* (equities, technology)
 - [FT ranking: High-Growth Companies Asia-Pacific 2025](98982fa6-e6cc-4e3d-85b6-fce9adc50252.md) · *equities*
 - [Is credit cruising for a bruising?](823183c2-066b-48ad-8dc0-57537ba50e64.md) · *alphaville*
 - [The US establishment is scared of its own shadow](2ff86740-d46c-4cc2-9e84-73c6d0bf2f79.md) · *ft*

@@ -1,6 +1,6 @@
 # 2024-04-04
 
-148 articles · [April 2024](../README.md)
+114 articles · [April 2024](../README.md)
 
 - [Record amounts of sewage flow into UK rivers](3618be70-cb66-4ab6-8709-5c57c54f2055.md) · *ft*
 - [Letter: From online to print, with no withdrawal symptoms](45e12481-4353-4dba-b4e9-74d6c101f356.md) · *ft*
@@ -115,38 +115,4 @@
 - [Prostate cancer rise sparks calls for overhaul of testing](2af42c5f-2fe9-4326-a05a-663968723fb0.md) · *ft*
 - [Donald Trump dealt series of setbacks in efforts to stop criminal cases](78b32245-abe9-4bd5-83aa-e600b91391a5.md) · *ft*
 - [FT Crossword: Number 17,700](ff7e153f-280c-4c93-915e-195b5e19b626.md) · *ft*
-- [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](0b85deef-9893-47de-bd63-8d910819f44f.md) · *ft*
-- [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](0dd5f79c-07a5-45d0-910f-9c1f4dc56ee6.md) · *ft*
-- [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](0f9d72e9-1299-4439-acb1-cdbb02619c89.md) · *ft*
-- [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](105da32f-bbf0-4c2f-b105-786c72c91653.md) · *ft*
-- [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](17d1c4b4-827f-4d83-82e1-4c76d23d72f1.md) · *ft*
-- [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](3dc023fa-5885-4592-a4c4-88eb4e56b23b.md) · *ft*
-- [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](48f12d5b-b7a2-4a6a-9b35-026d0ba0e2c2.md) · *ft*
-- [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](57a8147d-89f1-4838-94af-e811620aaf8c.md) · *ft*
-- [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](5b0909d6-5f42-43f4-9098-237d28a6c828.md) · *ft*
-- [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](5c8d42ba-e636-41ce-9f5d-765cc39b62d9.md) · *ft*
-- [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](673a9715-4849-47aa-a5d4-040677e10108.md) · *ft*
-- [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](69f03e4a-0df3-4c2e-9db6-cb25c2cb41f3.md) · *ft*
-- [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](6c9983e4-c770-44b3-9bbf-532e2a27cd28.md) · *ft*
-- [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](6d5a53d0-7d72-4b16-b4d7-1306769c7293.md) · *ft*
-- [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](7367ae98-a1c5-4769-a553-4be1da1c6d46.md) · *ft*
-- [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](79fea377-827e-4dc9-9973-314837445666.md) · *ft*
-- [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](7fdb7855-1cf7-4163-a752-8df4d08083ee.md) · *ft*
 - [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](83aa6474-6362-4bbb-b920-64ef01ab643f.md) · *ft*
-- [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](88339d79-56b1-4d1b-95ea-2fa96233bb38.md) · *ft*
-- [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](966ceb37-8a36-4019-8412-c37beca9bed7.md) · *ft*
-- [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](aa3c0045-0016-4699-a7d5-0984e16e14b1.md) · *ft*
-- [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](b6051967-60a5-424a-b76d-f4ed8b040876.md) · *ft*
-- [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](b6f92ea5-9961-470d-bcd4-ab461b3ffc3a.md) · *ft*
-- [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](c487c9a5-a46d-40af-b5be-f2b8efde3b04.md) · *ft*
-- [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](d0b753a9-975e-4966-ba9b-b5433bb9e179.md) · *ft*
-- [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](d12d3321-a7e8-4e1d-907e-86ea74a2b980.md) · *ft*
-- [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](d5fb091d-b6d3-42bd-a1c2-202e8c2538c7.md) · *ft*
-- [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](d79a38d3-3dfb-41e5-a8e5-5ae0cbbf82ca.md) · *ft*
-- [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](e094ed2d-7bbf-47ef-9231-dcbccd2170ad.md) · *ft*
-- [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](ea56241d-ed22-4471-b36f-34a2bc333bd4.md) · *ft*
-- [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](ec1a66e9-53e3-4511-b693-5a52c21c29d7.md) · *ft*
-- [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](ee674882-0636-4723-a8d1-ab7570aecf9d.md) · *ft*
-- [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](f19b6805-1b45-48fd-9a38-99cf68c4e6f6.md) · *ft*
-- [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](f302cc7a-f27a-4d9f-ae69-8e639f851c81.md) · *ft*
-- [News updates from April 5: US jobs growth outstrips forecasts in March; Thames Water parent company defaults on debt](f7d8b866-7722-4fe6-8951-a04428f5bbd1.md) · *ft*

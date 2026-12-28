@@ -1,6 +1,6 @@
 # 2023-06-12
 
-138 articles · [June 2023](../README.md)
+98 articles · [June 2023](../README.md)
 
 - [AI ‘euphoria’ and EV bets drive South Korea market rally](4d00d49d-8738-4032-9431-24a2590400ac.md) · *markets* (equities, technology)
 - [Philosophy class: The threat and promise of artificial intelligence](866d351a-e7c4-44ec-ad4e-9721bd034b05.md) · *martin-wolf*
@@ -99,44 +99,4 @@
 - [FirstFT: Goldman Sachs and Morgan Stanley chiefs see ‘green shoots’ of recovery](7697bd1d-a442-4c62-a277-252c137c18ee.md) · *ft*
 - [FT Crossword: Number 17,441](e411b38b-5a4a-4558-8860-935b1d673745.md) · *ft*
 - [Judges in England to gain new powers in clampdown on abusive litigation](2a9607c5-c1be-47c8-8fcd-027b5cbf4c42.md) · *ft*
-- [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](02320783-9a7f-41db-8717-2fe14f1051e8.md) · *ft*
-- [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](070d69dd-c2bd-42dd-b5e3-d3e201706ed1.md) · *ft*
-- [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](1027e6b2-98af-4b60-9f37-fbd43dfcbb85.md) · *ft*
-- [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](18e4737f-059e-4a67-9253-1f5f61933d98.md) · *ft*
-- [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](24b235ff-eb7a-4bc8-a197-6446da7991fd.md) · *ft*
-- [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](26dbc28e-afa2-41ad-8fe7-9cbf95ed5159.md) · *ft*
 - [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](26ef0d2c-951a-43c7-8923-c81da4b49660.md) · *ft*
-- [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](303bae47-21da-4634-b489-f479348f68de.md) · *ft*
-- [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](36b46f9d-bfde-474c-84e1-69e094f8afb1.md) · *ft*
-- [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](382b13fa-4fa4-4633-8dfd-9ccf85cef1b2.md) · *ft*
-- [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](3e677e1f-9cb0-45d1-a1d2-6d8cf6e1fb25.md) · *ft*
-- [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](3f16ba91-8574-4a6c-803b-429ba3a26372.md) · *ft*
-- [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](45bf6a15-e765-4e4b-8167-c6ab5acac3e8.md) · *ft*
-- [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](596f8009-7c1d-41d2-9c94-a7c07e8fd0d2.md) · *ft*
-- [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](694c090a-5d4d-49c5-90c1-aa16572e939f.md) · *ft*
-- [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](6b07965c-8c5d-43af-ad75-d89639ab6fd8.md) · *ft*
-- [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](6e990025-071a-4eb9-a9c2-9a2fdb71e450.md) · *ft*
-- [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](7152a029-3dc4-4c8e-9895-10de83b1cbe1.md) · *ft*
-- [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](730208af-6627-4e25-9b45-750f8c0c63cd.md) · *ft*
-- [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](73211de4-847b-4310-a262-46770d63a76a.md) · *ft*
-- [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](77262716-bfd5-49a6-9df5-9fc94b8685fa.md) · *ft*
-- [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](7caa4bb8-9cea-4391-a70e-5626c99f8842.md) · *ft*
-- [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](8b0ed29f-f0c0-4dad-82ed-29e1c6b0d8fa.md) · *ft*
-- [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](8c44e201-e1de-40e7-b382-0525eba897a4.md) · *ft*
-- [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](927b2e1e-8143-47c7-943b-7b8f283e8816.md) · *ft*
-- [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](946d7c61-212f-4318-b380-8c219ec27da7.md) · *ft*
-- [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](a02ace84-9f13-449e-8a29-9850409285c9.md) · *ft*
-- [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](acf950b6-7d78-4a90-b5ec-b4e293c0987d.md) · *ft*
-- [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](b5824405-fba4-4eeb-9ef0-ef37a8270099.md) · *ft*
-- [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](b8219d69-049c-4eb9-8b39-0e18e3ba57a7.md) · *ft*
-- [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](ba5faca7-73d8-42e0-9908-1b11fa78a75c.md) · *ft*
-- [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](babe504a-9286-44e9-9f4d-e043e5215a76.md) · *ft*
-- [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](c163120d-4040-496e-9bcb-781ad76b747f.md) · *ft*
-- [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](c267b45a-b1f2-43f0-bf23-74756cfe0c4e.md) · *ft*
-- [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](cd2d358a-9bfe-4da2-8cae-c33a2b25c538.md) · *ft*
-- [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](d917a5df-3bb8-4a25-9e9a-6880239af443.md) · *ft*
-- [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](de996ea7-d1da-43d6-9d61-c639ecc88875.md) · *ft*
-- [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](e1ab419d-56c5-4035-bd5a-17e7985ec6be.md) · *ft*
-- [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](e9bd361f-96a1-4c7b-9958-ec073d9af6d4.md) · *ft*
-- [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](efac291b-8817-4b04-98eb-c42ce0da61d8.md) · *ft*
-- [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](f75350d7-1442-45fe-92be-3ba7434ac1bf.md) · *ft*

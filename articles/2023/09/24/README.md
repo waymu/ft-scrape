@@ -1,6 +1,6 @@
 # 2023-09-24
 
-94 articles · [September 2023](../README.md)
+67 articles · [September 2023](../README.md)
 
 - [‘What adjectives describe Xi Jinping?’ China’s new English textbook asks](0fe35beb-cb08-482b-a1b2-23a1de93fa25.md) · *ft*
 - [Singapore banks tighten scrutiny of clients after money-laundering scandal](8d1a9820-05ac-4f90-9417-8efd2222c42c.md) · *markets*
@@ -56,34 +56,7 @@
 - [Geography class: Earth outside ‘safe operating zone’ for humans in crucial areas, scientists find](87c9714f-98d7-4112-90ca-9c607fec3eba.md) · *ft*
 - [Business class: John Lewis warns of 2-year delay to turnaround plan](63b64ac4-9425-4992-8fb1-c4659f698e94.md) · *ft*
 - [FirstFT: Hollywood writers agree deal to end strike](72ae377d-8435-4d34-92b6-f55c47a662c4.md) · *ft*
-- [News updates from September 25: Nissan boss says ‘move on’ from petrol cars, Global trade contracts](0232f097-a570-440d-aed6-0f7d2c3d3e80.md) · *ft*
-- [News updates from September 25: Nissan boss says ‘move on’ from petrol cars, Global trade contracts](0d80429c-3d14-45b1-a257-710d720ac52b.md) · *ft*
-- [News updates from September 25: Nissan boss says ‘move on’ from petrol cars, Global trade contracts](0f3ee01b-b170-4379-978c-b011f25caafd.md) · *ft*
-- [News updates from September 25: Nissan boss says ‘move on’ from petrol cars, Global trade contracts](15907669-78b8-4beb-b43a-f6289801f1b3.md) · *ft*
-- [News updates from September 25: Nissan boss says ‘move on’ from petrol cars, Global trade contracts](1812bf72-f8f4-4880-af88-f3c0ff1306de.md) · *ft*
-- [News updates from September 25: Nissan boss says ‘move on’ from petrol cars, Global trade contracts](217aaaa5-010e-41bf-a7d0-c7259d084846.md) · *ft*
-- [News updates from September 25: Nissan boss says ‘move on’ from petrol cars, Global trade contracts](253d5f39-8ba7-479d-9ed3-281fde864a5b.md) · *ft*
 - [News updates from September 25: Nissan boss says ‘move on’ from petrol cars, Global trade contracts](2ecc94a5-a5fd-415c-8753-0cafeff6acbc.md) · *ft*
-- [News updates from September 25: Nissan boss says ‘move on’ from petrol cars, Global trade contracts](33271a98-57aa-4eff-9e48-3e8b1b4dfec7.md) · *ft*
-- [News updates from September 25: Nissan boss says ‘move on’ from petrol cars, Global trade contracts](41895945-9bf7-455f-abdb-00a1f0f58ba2.md) · *ft*
-- [News updates from September 25: Nissan boss says ‘move on’ from petrol cars, Global trade contracts](54624667-27eb-4bb3-9c16-9dd466bb61c4.md) · *ft*
-- [News updates from September 25: Nissan boss says ‘move on’ from petrol cars, Global trade contracts](7ffd4c16-1dfd-47ea-b66d-95c5e84062f1.md) · *ft*
-- [News updates from September 25: Nissan boss says ‘move on’ from petrol cars, Global trade contracts](82668d15-4ebd-466b-b56d-27957a36e989.md) · *ft*
-- [News updates from September 25: Nissan boss says ‘move on’ from petrol cars, Global trade contracts](8636c2a9-6304-4ea9-bec1-ee98f1d7c4ab.md) · *ft*
-- [News updates from September 25: Nissan boss says ‘move on’ from petrol cars, Global trade contracts](89213e36-a27b-4767-a4de-49f405fb418c.md) · *ft*
-- [News updates from September 25: Nissan boss says ‘move on’ from petrol cars, Global trade contracts](8d9c3a07-832a-4ebc-a48b-c944d1bdc93e.md) · *ft*
-- [News updates from September 25: Nissan boss says ‘move on’ from petrol cars, Global trade contracts](935ea892-2fdc-4b9d-ae4b-ea80788b42e5.md) · *ft*
-- [News updates from September 25: Nissan boss says ‘move on’ from petrol cars, Global trade contracts](9716a1e9-9228-4088-87a9-43cf1e0afec8.md) · *ft*
-- [News updates from September 25: Nissan boss says ‘move on’ from petrol cars, Global trade contracts](9bd732ce-9388-4683-9b2e-13c683e900c8.md) · *ft*
-- [News updates from September 25: Nissan boss says ‘move on’ from petrol cars, Global trade contracts](a5abc683-eda4-4105-9394-ea5f9c5ddbcb.md) · *ft*
-- [News updates from September 25: Nissan boss says ‘move on’ from petrol cars, Global trade contracts](b8cd6a63-7027-4445-a65f-c6baa309cc96.md) · *ft*
-- [News updates from September 25: Nissan boss says ‘move on’ from petrol cars, Global trade contracts](b95f03ef-f7cb-4392-a6a5-e37027a631ea.md) · *ft*
-- [News updates from September 25: Nissan boss says ‘move on’ from petrol cars, Global trade contracts](c6718a0b-8e3f-49a7-9aeb-2049aec7bdb4.md) · *ft*
-- [News updates from September 25: Nissan boss says ‘move on’ from petrol cars, Global trade contracts](ceb2b3c9-50f0-41ad-a312-d8e103e4acbe.md) · *ft*
-- [News updates from September 25: Nissan boss says ‘move on’ from petrol cars, Global trade contracts](eb9f3539-a9d2-41c7-b747-44bacfd3f11c.md) · *ft*
-- [News updates from September 25: Nissan boss says ‘move on’ from petrol cars, Global trade contracts](ec7ffbe0-9dd5-41b5-9d87-05e8f82296f2.md) · *ft*
-- [News updates from September 25: Nissan boss says ‘move on’ from petrol cars, Global trade contracts](ef8a1d1b-5f88-48d5-9e9d-d50956bc54bc.md) · *ft*
-- [News updates from September 25: Nissan boss says ‘move on’ from petrol cars, Global trade contracts](fdf5e918-25ed-4cad-8440-06d05e82d0d8.md) · *ft*
 - [Letter: An anti-corruption court cannot just serve the west](26961c50-91e6-4bdc-8f11-36b261fe230d.md) · *ft*
 - [FT Crossword: Number 17,531](4069588e-1a1b-4744-a312-92a66d6acd48.md) · *ft*
 - [Letter: Parochialism of politicians — yes, in Germany too](81ddf9df-6b66-40d8-8a07-84d8fafa4918.md) · *ft*

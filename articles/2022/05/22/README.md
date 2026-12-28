@@ -1,6 +1,6 @@
 # 2022-05-22
 
-92 articles · [May 2022](../README.md)
+55 articles · [May 2022](../README.md)
 
 - [‘Very sensitive’ US-China rift poses challenge for Hong Kong stock exchange chief](3f50e937-cf08-4a4d-b225-f0a7204023c5.md) · *ft*
 - [Why US abortion rights are under attack](b3ed4114-d4a9-4e2b-a605-1235a6a8bffa.md) · *ft*
@@ -49,44 +49,7 @@
 - [Economics class: Rise in UK minimum wage helped narrow inequality but failed to lift productivity](3240a953-e093-4991-bd7f-550370a9aab4.md) · *ft*
 - [Geography class: ‘Megadrought’ threatens water and power supplies to millions in US](cccc1dba-96e6-4879-8f8b-598eeb4bb3f5.md) · *ft*
 - [Politics class: Boris Johnson’s Downing Street shake-up needs to succeed — and fast](a08a3c0f-a77e-40fa-b530-842b6c040c03.md) · *ft*
-- [Live news updates from May 23: US to defend Taiwan if China invades, Zelensky floats reconstruction plan using frozen Russian assets](0112d126-08d1-4189-9fee-8acb2f76e670.md) · *ft*
-- [Live news updates from May 23: US to defend Taiwan if China invades, Zelensky floats reconstruction plan using frozen Russian assets](02a2aff2-8f7d-4609-9773-acef8d422c30.md) · *ft*
-- [Live news updates from May 23: US to defend Taiwan if China invades, Zelensky floats reconstruction plan using frozen Russian assets](033f49fb-10da-4e7b-91cd-b1299a457227.md) · *ft*
-- [Live news updates from May 23: US to defend Taiwan if China invades, Zelensky floats reconstruction plan using frozen Russian assets](035af913-f003-433d-b26c-2512ad04e949.md) · *ft*
-- [Live news updates from May 23: US to defend Taiwan if China invades, Zelensky floats reconstruction plan using frozen Russian assets](05140cd1-cf03-4992-a3d5-015d08348942.md) · *ft*
-- [Live news updates from May 23: US to defend Taiwan if China invades, Zelensky floats reconstruction plan using frozen Russian assets](0a19a86a-c46c-41f9-91d3-4815bdab12d4.md) · *ft*
-- [Live news updates from May 23: US to defend Taiwan if China invades, Zelensky floats reconstruction plan using frozen Russian assets](0da0adee-557a-4e87-ad00-a922e219d9e2.md) · *ft*
-- [Live news updates from May 23: US to defend Taiwan if China invades, Zelensky floats reconstruction plan using frozen Russian assets](11ac8ada-6bee-4b74-ab55-8e866a9360dd.md) · *ft*
-- [Live news updates from May 23: US to defend Taiwan if China invades, Zelensky floats reconstruction plan using frozen Russian assets](1711dd6d-4d74-46be-b588-59d55f4400a8.md) · *ft*
-- [Live news updates from May 23: US to defend Taiwan if China invades, Zelensky floats reconstruction plan using frozen Russian assets](173c49ed-3def-408f-98f4-a2bf0fe16148.md) · *ft*
-- [Live news updates from May 23: US to defend Taiwan if China invades, Zelensky floats reconstruction plan using frozen Russian assets](1cc024b0-60ed-4ab5-a05c-85f5ad84d560.md) · *ft*
-- [Live news updates from May 23: US to defend Taiwan if China invades, Zelensky floats reconstruction plan using frozen Russian assets](1f6c8aca-e1c9-444a-8422-03e9db32f2a1.md) · *ft*
-- [Live news updates from May 23: US to defend Taiwan if China invades, Zelensky floats reconstruction plan using frozen Russian assets](245d624e-ba17-481b-a4ea-f93ffb80be34.md) · *ft*
-- [Live news updates from May 23: US to defend Taiwan if China invades, Zelensky floats reconstruction plan using frozen Russian assets](3d2b7606-38e2-4ae2-a013-572af070b021.md) · *ft*
-- [Live news updates from May 23: US to defend Taiwan if China invades, Zelensky floats reconstruction plan using frozen Russian assets](4773eedf-c54c-4b1d-91ca-bc78be537159.md) · *ft*
-- [Live news updates from May 23: US to defend Taiwan if China invades, Zelensky floats reconstruction plan using frozen Russian assets](51cdaaca-fe85-42b0-8fca-b84ae8b3a69f.md) · *ft*
-- [Live news updates from May 23: US to defend Taiwan if China invades, Zelensky floats reconstruction plan using frozen Russian assets](531a1082-d8fb-4ce3-9e01-6cf2c59292e8.md) · *ft*
-- [Live news updates from May 23: US to defend Taiwan if China invades, Zelensky floats reconstruction plan using frozen Russian assets](53716e14-c421-487e-8a5f-e1b403ed6767.md) · *ft*
-- [Live news updates from May 23: US to defend Taiwan if China invades, Zelensky floats reconstruction plan using frozen Russian assets](66409653-b132-4c60-85f0-2ca90bd8074d.md) · *ft*
-- [Live news updates from May 23: US to defend Taiwan if China invades, Zelensky floats reconstruction plan using frozen Russian assets](66623fd7-9ada-4f01-9af0-4d21f0a1681e.md) · *ft*
-- [Live news updates from May 23: US to defend Taiwan if China invades, Zelensky floats reconstruction plan using frozen Russian assets](6b3c10ad-4f63-4078-a863-568cef34a65e.md) · *ft*
-- [Live news updates from May 23: US to defend Taiwan if China invades, Zelensky floats reconstruction plan using frozen Russian assets](70be653d-054d-4611-aa01-3febbc6f5b15.md) · *ft*
-- [Live news updates from May 23: US to defend Taiwan if China invades, Zelensky floats reconstruction plan using frozen Russian assets](78cf8882-1a34-4ef0-b31a-770999eb3ef5.md) · *ft*
-- [Live news updates from May 23: US to defend Taiwan if China invades, Zelensky floats reconstruction plan using frozen Russian assets](78e3679e-c641-4209-996a-d0188ba4bb1d.md) · *ft*
-- [Live news updates from May 23: US to defend Taiwan if China invades, Zelensky floats reconstruction plan using frozen Russian assets](801ef25b-422a-4b55-a446-daba2721bd51.md) · *ft*
-- [Live news updates from May 23: US to defend Taiwan if China invades, Zelensky floats reconstruction plan using frozen Russian assets](8b0cb4ff-7443-4f87-96d8-4351b1b5b0bd.md) · *ft*
-- [Live news updates from May 23: US to defend Taiwan if China invades, Zelensky floats reconstruction plan using frozen Russian assets](9171250c-cdeb-4a03-b332-4b69555845be.md) · *ft*
-- [Live news updates from May 23: US to defend Taiwan if China invades, Zelensky floats reconstruction plan using frozen Russian assets](9dfe4b62-abe2-4137-8f93-c597f87eeab6.md) · *ft*
-- [Live news updates from May 23: US to defend Taiwan if China invades, Zelensky floats reconstruction plan using frozen Russian assets](a88b32ad-9e69-419d-a699-5f8729ac2b68.md) · *ft*
 - [Live news updates from May 23: US to defend Taiwan if China invades, Zelensky floats reconstruction plan using frozen Russian assets](ab665086-37e9-4be8-8292-2f9d24d1e337.md) · *ft*
-- [Live news updates from May 23: US to defend Taiwan if China invades, Zelensky floats reconstruction plan using frozen Russian assets](aeccf327-bd18-4bb8-aae6-64df1737da30.md) · *ft*
-- [Live news updates from May 23: US to defend Taiwan if China invades, Zelensky floats reconstruction plan using frozen Russian assets](b087d465-703c-49f5-9a01-fa58506b3088.md) · *ft*
-- [Live news updates from May 23: US to defend Taiwan if China invades, Zelensky floats reconstruction plan using frozen Russian assets](b1a90fcb-0d63-42ba-b590-4f91d839517d.md) · *ft*
-- [Live news updates from May 23: US to defend Taiwan if China invades, Zelensky floats reconstruction plan using frozen Russian assets](b8e47300-760e-41ef-97ad-b321ef7a026d.md) · *ft*
-- [Live news updates from May 23: US to defend Taiwan if China invades, Zelensky floats reconstruction plan using frozen Russian assets](d8a03c10-462c-40d1-9e8b-e465a3dd90da.md) · *ft*
-- [Live news updates from May 23: US to defend Taiwan if China invades, Zelensky floats reconstruction plan using frozen Russian assets](e102975d-f677-459e-a928-e9e2f81f023b.md) · *ft*
-- [Live news updates from May 23: US to defend Taiwan if China invades, Zelensky floats reconstruction plan using frozen Russian assets](e6a859a7-a42a-422f-9d06-cb2f5b2df514.md) · *ft*
-- [Live news updates from May 23: US to defend Taiwan if China invades, Zelensky floats reconstruction plan using frozen Russian assets](f83ea13f-6453-4c6d-b5e2-e77325f22b8c.md) · *ft*
 - [FT Crossword: Number 17,101](5cac5e1d-a8c2-41a5-8dd9-248926893d4b.md) · *ft*
 - [Letter: BlackRock and offsetting the ‘green groupthink’](a5821664-192c-4fcc-8672-5f2fb54b0784.md) · *ft*
 - [Green investment could help UK levelling-up, says think-tank](4066afc1-aa57-4343-8f83-d2e7efb57d95.md) · *ft*

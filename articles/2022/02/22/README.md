@@ -1,6 +1,6 @@
 # 2022-02-22
 
-140 articles · [February 2022](../README.md)
+105 articles · [February 2022](../README.md)
 
 - [Letter: Labour’s windfall tax on oil companies is a bad idea](59dc3a61-42cb-4ced-94f3-815adc4720ac.md) · *ft*
 - [Letter: How Cockney rhyming slang can rescue Pennon](3c1f48ae-87c7-4333-93b5-2908efb46dfc.md) · *ft*
@@ -104,41 +104,6 @@
 - [Slim’s América Móvil launches 5G rollout in Mexico](ebbc2d41-05b0-42c1-b215-c2e3b1ecdde5.md) · *ft*
 - [FirstFT: Biden imposes sanctions on Russia for Ukraine ‘invasion’](b4c8114e-6417-45d5-aac1-cda100604f4b.md) · *martin-wolf*
 - [Why does my boss write such rude emails?](5943fe5d-739c-49cd-8061-c65af48eb61f.md) · *ft*
-- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](09c615ea-6f9f-4976-94ab-fe84e06110e3.md) · *ft*
-- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](0d4ed402-10ab-4411-8769-0658c08b6913.md) · *ft*
-- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](1fa3626b-54d6-4b5d-9337-830a027e1f5b.md) · *ft*
-- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](296c1845-69bf-4f4f-a5a9-deb72c04acdf.md) · *ft*
-- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](2ec3e55b-53ed-4265-96e1-a161f5279796.md) · *ft*
-- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](331a7830-8895-45e9-910b-12544b4b77fb.md) · *ft*
-- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](3406ce9c-fde4-449d-934e-341866e2b8f3.md) · *ft*
-- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](349f0d0d-26da-4ac9-85ff-1994687d2519.md) · *ft*
-- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](492d8c8d-61d5-43d5-b298-760860ffad4b.md) · *ft*
-- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](591a70c9-d8ac-4641-a847-319fd1e33731.md) · *ft*
-- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](59543606-b7b2-497a-a545-e74d7a7833e0.md) · *ft*
-- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](5a6fb439-4929-4833-882b-ccae67484a49.md) · *ft*
-- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](62b7f265-05de-418b-a4cc-1f290b2ab699.md) · *ft*
-- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](63596124-9d6d-4978-b5dc-4f64c4f68f09.md) · *ft*
-- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](64feb603-a9b4-4c10-bbf3-ad4329fe0735.md) · *ft*
-- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](65504117-0010-469e-8db2-3cf414833d8a.md) · *ft*
-- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](68dc414b-4c0b-4de4-8660-c4297f1ca361.md) · *ft*
-- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](6d94a40e-db44-42d1-9292-0234f1dfd08c.md) · *ft*
-- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](71cdf2ac-47b7-4733-8c69-d7c864eb8487.md) · *ft*
-- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](7939a96d-f526-4b75-b2bf-9871aeec6ce7.md) · *ft*
-- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](7d3e63e6-5eb8-45f5-8a66-eabae8d33baa.md) · *ft*
-- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](854d5308-2e30-4648-96be-77e7f65aa58d.md) · *ft*
-- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](8626339a-e010-4f95-9bba-65e8a37e8596.md) · *ft*
-- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](8dc9d726-45c3-4144-b58d-26b981716375.md) · *ft*
-- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](8e8f4991-a1a7-4f8b-97d4-6eeefd2c5b2b.md) · *ft*
-- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](96bec7c1-c105-4f96-965c-bfeae748027a.md) · *ft*
-- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](9b886c2b-1aac-4490-b9e0-bf28347e7677.md) · *ft*
-- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](a9b28f9e-5e54-45b9-abdb-7717f386da18.md) · *ft*
-- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](b5e0ee12-4c21-4bbf-b6a4-5cd905e72946.md) · *ft*
-- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](bb22fa4f-8db4-47a4-a121-1fb42a30d92a.md) · *ft*
-- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](c26e74ca-baf4-42be-949a-c016248d254a.md) · *ft*
-- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](c3650ecf-32ed-4456-b2cc-eb66c6012e2f.md) · *ft*
-- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](c4bd675e-a4e0-40ab-9dfd-c3706aaadbf4.md) · *ft*
 - [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](e1b56151-1dbb-460d-90eb-2f55e9e44214.md) · *ft*
-- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](f8fa056b-7785-4b58-8f67-19a5460fcbac.md) · *ft*
-- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](f9fd4998-0295-4fa7-a433-e47b58fe12b5.md) · *ft*
 - [Correction: BP](3a974640-682c-4b9b-93a0-f256937e4582.md) · *ft*
 - [West’s first wave of Russia sanctions over Ukraine ‘just the beginning’](40b149bd-cbaa-418c-90df-00fa861e22f4.md) · *ft*

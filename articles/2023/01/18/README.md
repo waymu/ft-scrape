@@ -1,6 +1,6 @@
 # 2023-01-18
 
-171 articles · [January 2023](../README.md)
+127 articles · [January 2023](../README.md)
 
 - [Letter: An invitation to the FT to share its quantum insights](67f692b3-7817-4c27-88bc-7f1063887430.md) · *ft*
 - [FT Crossword: Number 17,308](53eb3115-c508-47c1-a2ee-f5f8139be1a1.md) · *ft*
@@ -127,49 +127,5 @@
 - [Eden Project of the North wins levelling-up funding](e835b900-e4f0-41c3-96b5-29fc71dc1c83.md) · *ft*
 - [Crypto broker Genesis prepares to file for bankruptcy as soon as this week](2a163bd2-3cd3-4869-bfc0-c0364eb27937.md) · *markets*
 - [Chesapeake Energy offloads Texas oil acreage in pivot to natural gas](908e123e-59c5-4786-989d-f7bb86642441.md) · *markets*
-- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](01e668ed-c855-4c1a-86bf-9b0f3ce15631.md) · *ft*
-- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](01f1d194-75cd-479f-afc9-d6d249d7a947.md) · *ft*
-- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](08ba099f-082a-42d4-8dd5-ccc2a83245b8.md) · *ft*
-- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](0a89997a-125f-478f-b0ad-26e2b547150f.md) · *ft*
-- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](0df74a67-6298-4da3-9ebe-ecace6f1ad13.md) · *ft*
-- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](1341ec77-8e42-4d77-aee5-012025a5ba5a.md) · *ft*
-- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](1a0469cb-ce0c-4976-a2fa-5f5708f42bad.md) · *ft*
-- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](1dd3c65b-9e81-4170-a2d8-6edd796e3184.md) · *ft*
-- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](29011b80-3c27-482b-a953-8c1a7bf63455.md) · *ft*
-- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](31002ae0-162d-4f84-8a8b-0ccc8835bf55.md) · *ft*
-- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](3e78c58b-a45e-45ff-b05d-b95bc201dcdb.md) · *ft*
-- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](3e870f4a-bccc-4804-9af4-aeda38f0ef85.md) · *ft*
-- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](49fb9d5f-89a4-40f3-8531-f45998c445b5.md) · *ft*
-- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](4d99e7a0-6d4f-40a1-be01-e1d942453b1f.md) · *ft*
-- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](4dfc623e-676a-4745-98a9-58845f2da573.md) · *ft*
-- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](55944c3d-63e0-4e78-867e-da5d9f0f6898.md) · *ft*
-- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](590b28bb-29b6-4efc-b963-e8b3c384d915.md) · *ft*
-- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](5c45e900-d1c7-4d18-b210-dc533af9c720.md) · *ft*
-- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](5d60113a-1c32-4fc2-8801-9d42d34ad0eb.md) · *ft*
-- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](60d7166b-675a-413e-86c4-d69de4d4bc12.md) · *ft*
-- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](658ee59e-acc3-41f9-a35c-732088f351be.md) · *ft*
 - [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](6b494549-041f-4767-8c79-cac51c746f22.md) · *ft*
-- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](7988f3b0-9121-450d-8421-b9bdc5ef59d5.md) · *ft*
-- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](7a368779-b2ed-4b48-8f36-5e52e6603b50.md) · *ft*
-- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](7e1815c4-4d1e-4a22-9970-72ebe04f60e7.md) · *ft*
-- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](88f271f5-9040-4c4c-9b22-af66f31e6e70.md) · *ft*
-- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](8edbd61a-dc68-4cfe-b342-26d2883f8058.md) · *ft*
-- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](9d036780-cb9f-463c-82b9-84bc84167513.md) · *ft*
-- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](a3e16256-37ba-445d-9f92-2da525ecc200.md) · *ft*
-- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](a64e66e2-6759-4499-93cc-0a8d3961e215.md) · *ft*
-- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](a8c09cfd-017a-4b0a-9c9b-b5673a00b468.md) · *ft*
-- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](a9334899-0f5e-4e10-a85d-7ba640a048f7.md) · *ft*
-- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](b2a91fad-eb57-4759-b7ec-36b2d91d7675.md) · *ft*
-- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](b4b317e2-c095-4500-8b3f-ce2649ffd890.md) · *ft*
-- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](bd89b3fb-0d4a-430c-b7fc-ae8293627c36.md) · *ft*
-- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](be0ad69d-30c6-4a04-8a61-091b652b06b2.md) · *ft*
-- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](be1cbd14-a098-4da7-b43a-2582a6a1d1fd.md) · *ft*
-- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](c1dc7ea3-e08a-4b26-9ca2-f646bf6de647.md) · *ft*
-- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](c5b9139e-7213-4f7f-9358-320801180ce2.md) · *ft*
-- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](c8d98d78-87db-4107-9a80-6dfd202e254d.md) · *ft*
-- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](d25def82-f14d-48b2-b8b4-31dda2a14c3d.md) · *ft*
-- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](d48f5059-bff1-408c-a164-f0189ce8020e.md) · *ft*
-- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](e4d5cd16-c561-4b53-a70d-6e3db3f322ab.md) · *ft*
-- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](ea455600-dd72-406e-954f-93fddf6a89df.md) · *ft*
-- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](f4829acc-c39a-47ff-9b8c-f895fe194cbc.md) · *ft*
 - [Defendant in ‘$100mn deli’ case arrested in Thailand](4eeea56c-4660-4232-8fbe-f60de9c61771.md) · *ft*

@@ -1,6 +1,6 @@
 # 2023-01-11
 
-168 articles · [January 2023](../README.md)
+126 articles · [January 2023](../README.md)
 
 - [Letter: For Google and Facebook, capital efficiency was key](a5404b7e-0ab2-4417-bc7e-95e4cb3c1837.md) · *ft*
 - [FT Crossword: Number 17,302](2ced32ec-1672-4022-b145-f2801441b082.md) · *ft*
@@ -125,48 +125,6 @@
 - [Apple promises to disclose more details about app removals](678ee20b-8e11-443b-8bfe-a37162ab727f.md) · *technology*
 - [Goldman Sachs makes ‘brutal’ job cuts in quest for lower costs](df3ec355-4221-468d-980c-63f170382d17.md) · *ft*
 - [Walt Disney picks new chair as it prepares for proxy battle with Nelson Peltz](50c993e0-92f0-4459-8e76-eaaf3e7291c1.md) · *ft*
-- [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](02143b72-5364-43f6-8ac9-1712559451e6.md) · *ft*
-- [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](04962a15-9e38-484c-a005-442c8507f14c.md) · *ft*
-- [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](0a29f4ed-b432-4dd8-9c1e-be9bca06c335.md) · *ft*
-- [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](10e581bc-4277-477e-9274-d09e5245c0cb.md) · *ft*
-- [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](180775dc-2c82-4f10-9e89-f0ef217d795d.md) · *ft*
-- [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](19c4470d-6554-46ad-81ff-738cb064b61f.md) · *ft*
-- [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](2250195c-faff-4ef8-b1b0-38249e5e94a8.md) · *ft*
-- [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](22e49038-0121-4757-9307-4157d51d13e2.md) · *ft*
-- [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](26bac5e9-9d0a-43c6-8c03-4fd9a26e3c6b.md) · *ft*
-- [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](2bd219fb-5c42-40a9-b151-9cc262fe80b9.md) · *ft*
-- [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](2bdef9f7-4113-45a7-9c26-79c0fca628eb.md) · *ft*
-- [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](43f231b7-d6e4-441c-9a66-2cbd98f82634.md) · *ft*
-- [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](50e5ff7b-4550-4510-bfca-71a3d266dc60.md) · *ft*
-- [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](539e0196-5ef9-4383-b798-8b57e0d9167a.md) · *ft*
-- [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](565a5b03-6c74-48b2-930d-0eb1bcbfecd2.md) · *ft*
-- [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](58d07b73-46a2-43bf-b780-7ed3479b7426.md) · *ft*
-- [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](5cbe1a23-eaa2-4b01-8e15-15b7a567d39f.md) · *ft*
-- [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](5e012e39-d7ac-4d10-a6f8-81944f78dde0.md) · *ft*
-- [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](646fc124-7cc6-42fe-a1cf-8248c3a0eafe.md) · *ft*
-- [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](67f97b56-6104-45d8-a19c-1b8b86f5ef18.md) · *ft*
-- [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](6bf71c01-f756-461c-9b6e-e2f8670099cc.md) · *ft*
-- [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](78acdaf7-f6d1-47b1-9308-4409cd344771.md) · *ft*
-- [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](87a0e7ea-7d97-43e8-8378-966b7c01a28b.md) · *ft*
-- [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](8e287024-d43c-47fd-8486-96bbd5d16963.md) · *ft*
-- [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](919b8aed-befd-4593-948e-d81db7139480.md) · *ft*
-- [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](91a8b0d5-1d7f-4536-b9c5-b2c774e85530.md) · *ft*
-- [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](98938b44-f3ba-464e-9b44-0d3f0808551e.md) · *ft*
-- [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](9f359e2f-dfc1-422a-8bb7-dab0e1d9b879.md) · *ft*
-- [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](a5193683-4eee-4ed8-9768-1b2f48398b28.md) · *ft*
-- [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](a82ab348-2fd9-4433-8e82-dc3fb882c73e.md) · *ft*
-- [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](ada39fd9-9438-4a9e-b189-f824ae5b7140.md) · *ft*
-- [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](b02eedc3-ebdf-495f-b43b-528df19457c2.md) · *ft*
 - [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](bb5b1f91-c96d-4d23-8c3a-7ce6145d8ce7.md) · *ft*
-- [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](bcc79ad8-edba-4ecc-87cc-2f3431681160.md) · *ft*
-- [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](c3c203f8-d1ab-4b3a-9f06-bac76ba75879.md) · *ft*
-- [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](d1daae88-e12f-4b9d-96c6-cf6dcb6abaa0.md) · *ft*
-- [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](df5225cd-6eae-4c6f-b093-ba62176e52d2.md) · *ft*
-- [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](e20d9a7a-f0c2-463c-84cc-08f588f9209f.md) · *ft*
-- [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](e6c0419b-0ee1-4f10-bcde-932fff68c1bc.md) · *ft*
-- [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](ea29c10d-e002-4416-898c-d75c933d63db.md) · *ft*
-- [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](f0a5e3d0-2e0b-4fbd-9e24-13d6db6ed340.md) · *ft*
-- [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](f1e6b3fa-5744-4315-b8a8-a60f2487f551.md) · *ft*
-- [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](fcbad3c4-e8f9-4fcf-af11-197ece8adc56.md) · *ft*
 - [Dell looks to phase out ‘made in China’ chips by 2024](68acc2a1-071a-46c2-90d7-e4c9af7d1dfc.md) · *technology*
 - [Vietnam’s Trong consolidates power with dismissal of deputy prime ministers](16a765ef-cdc7-4439-acaf-8d4beb17fd28.md) · *ft*

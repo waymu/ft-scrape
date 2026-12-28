@@ -1,6 +1,6 @@
 # 2024-01-08
 
-151 articles · [January 2024](../README.md)
+112 articles · [January 2024](../README.md)
 
 - [Letter: Here’s a challenge from a professor of econometrics](ef2e9241-c3a5-44e1-b530-37f9732178b9.md) · *ft*
 - [FT Crossword: Number 17,623](3338dad3-b4ff-44ea-8018-b856db24afcf.md) · *ft*
@@ -113,43 +113,4 @@
 - [Correction: Microsoft](f367d730-3cd3-4365-8b49-9556aeb2bd68.md) · *ft*
 - [Correction: Guinea map](0b2412d4-b646-4631-aa0c-806a9e9db537.md) · *ft*
 - [Senior Hizbollah and Hamas figures killed as fears grow of regional war](e2dadba8-6184-47c2-8c3e-190011f831b4.md) · *ft*
-- [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](034da487-3c12-4e0d-8dd5-ac3ebea8be8f.md) · *ft*
-- [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](03c37f0b-1ede-4c2c-8537-4d461d015689.md) · *ft*
-- [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](0fe9a303-4d69-4181-a28a-00db8a807d9c.md) · *ft*
 - [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](172124b5-415b-4e4f-b661-c4bac27df5c4.md) · *ft*
-- [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](2c184bc5-ce8c-4327-9d0f-86bf8ea320d9.md) · *ft*
-- [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](2fb506eb-fd86-42e7-8606-978a544b88e0.md) · *ft*
-- [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](32818332-0561-459d-9d29-6de1df71c254.md) · *ft*
-- [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](3399c848-11af-4eb2-b4db-3b6e0b49a19f.md) · *ft*
-- [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](49d5935b-d2be-445b-a901-f4d5ec55af21.md) · *ft*
-- [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](4a3c63bc-4de8-49ae-a674-add331b3ab69.md) · *ft*
-- [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](5000a3ff-d448-42ba-8486-09c17a96a14a.md) · *ft*
-- [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](5dc87c81-29a7-4832-8fc6-9bffc06ad771.md) · *ft*
-- [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](60574b3f-5ca5-4afe-a14a-adf008c288ae.md) · *ft*
-- [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](66995a01-9417-4f92-9c57-dcfd3fd8bada.md) · *ft*
-- [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](6b4a9408-3b33-4af2-8897-f0ce8fed5c4e.md) · *ft*
-- [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](75c10467-608a-4041-bee8-7eb14b8d6304.md) · *ft*
-- [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](7fa336f6-e640-42f2-ab81-dfa6f4d8701f.md) · *ft*
-- [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](7fead76b-4e67-491b-a0ff-c5f5cafa384b.md) · *ft*
-- [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](83ff5c2a-70ca-466c-a704-738e9be28ca6.md) · *ft*
-- [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](8b384b91-9289-41f6-afa4-f0a5446405ff.md) · *ft*
-- [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](929d20b9-ed0e-435a-a60b-a37e9293248e.md) · *ft*
-- [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](95109e68-e3c8-4d55-bf8c-48e71d124ec2.md) · *ft*
-- [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](9516d5a2-8a10-43b3-bad7-cfcd226711f1.md) · *ft*
-- [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](99ab5fb1-1c75-4d20-bc46-275c05c206b0.md) · *ft*
-- [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](9a1a1e9c-dd83-4126-a4d8-3ae9d68c4ee9.md) · *ft*
-- [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](9b7db04b-d4ca-494a-b555-7810ebc530f6.md) · *ft*
-- [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](9d34fb61-3f15-4fa8-8a13-1d4b5d654a4e.md) · *ft*
-- [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](a9dfc0e3-161f-4baf-bc57-1fd820266a03.md) · *ft*
-- [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](af2d684b-34fb-483b-940f-d5148614bdf6.md) · *ft*
-- [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](b1b4f5e6-bf41-422a-a5d7-771d2dd2001f.md) · *ft*
-- [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](b9fa032b-c085-4a01-b800-4eacf77270f5.md) · *ft*
-- [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](bec1f415-4ee5-4b7d-85b2-a523b5227b70.md) · *ft*
-- [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](c18bb158-b86e-4be2-986d-1b0ef7dc11f4.md) · *ft*
-- [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](c5f98251-a60e-4478-8c82-bb6a378b647f.md) · *ft*
-- [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](c82e124f-d9b0-4518-8cc3-ed323c00e3ad.md) · *ft*
-- [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](d26d9f4b-2ea5-43ee-a833-9dbc68495397.md) · *ft*
-- [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](d38a8def-9e98-4bcc-913f-7f3808e2866d.md) · *ft*
-- [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](d504d8f4-702b-475a-a894-4aa22199b602.md) · *ft*
-- [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](f15dd7f0-bc82-46ba-90cb-d264bbc8a547.md) · *ft*
-- [News updates from January 9: False SEC post swings bitcoin price, Eurozone unemployment falls to record low](ffa9f8bb-c3d3-4e9c-8da0-4cac9abee212.md) · *ft*

@@ -1,6 +1,6 @@
 # 2024-12-10
 
-166 articles · [December 2024](../README.md)
+122 articles · [December 2024](../README.md)
 
 - [FT Crossword: Number 17,916](3f5e462f-3707-48d7-9364-2ed2a9761e98.md) · *ft*
 - [Letter: Budget’s careless oversight](f868a5f2-c24f-4248-923c-70a377a3dd23.md) · *ft*
@@ -121,50 +121,6 @@
 - [Janet Yellen warns Donald Trump’s sweeping tariffs could ‘derail’ inflation progress](9f2a8d3d-0ec3-49db-8a18-e6ecd5a2a537.md) · *ft*
 - [FirstFT: Qatar’s sovereign fund plans to deploy cash ‘aggressively’](719096eb-6e82-490a-91a4-15e09e042e4f.md) · *martin-wolf*
 - [Transcript: Geopolitics? What geopolitics?](19771e84-b68a-416f-a298-dde55aabdae3.md) · *ft*
-- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](06dc384d-96c3-4925-ab67-b2ea6d97cc04.md) · *ft*
-- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](08058752-091d-43f4-8f52-37aeab2630c0.md) · *ft*
-- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](0d539d5d-06ef-42f2-a91c-f3558e0035bf.md) · *ft*
-- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](0eeca3bc-ca00-4643-91f1-b74d14de3c09.md) · *ft*
-- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](10a9df76-fa45-41a8-b34f-222667b6bdfe.md) · *ft*
-- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](10ed2430-d88e-4543-8c60-dd2e3032003e.md) · *ft*
-- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](11435330-4b61-44b2-8483-d9180c183d1b.md) · *ft*
-- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](1605510d-bf2a-42ce-a27a-20e33e3db9a1.md) · *ft*
-- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](20062c7a-63a4-41a9-8a3e-0a69c15fb1fe.md) · *ft*
-- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](207a11e6-6439-4c45-9cd0-f41d7331b888.md) · *ft*
-- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](23fa690f-33b2-42f4-bc27-dd1e92c9ef51.md) · *ft*
-- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](240f24cd-4e2e-4625-84bd-759c8ccf653c.md) · *ft*
-- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](241e9142-2b81-42b1-848f-9c1d8ea68bc6.md) · *ft*
-- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](282d1660-deed-4004-9157-448885deba55.md) · *ft*
-- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](292ddb00-628d-465d-9e76-689fada73b93.md) · *ft*
-- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](43714506-7668-44ea-b594-b054ca33e734.md) · *ft*
-- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](4a8c55d9-1a18-4f54-a6d9-9ebefe5f4724.md) · *ft*
-- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](4c71cd18-9126-4888-aebc-2889de558615.md) · *ft*
-- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](57604311-28e0-4664-9440-d6249e2b9415.md) · *ft*
-- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](5b089a67-7f89-4850-bdb7-27608adcdee5.md) · *ft*
-- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](5d0f8051-8bdc-4f74-ba6b-769c7981f99f.md) · *ft*
-- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](75fa9b31-a18f-4b3e-bb8e-bc8a3b2538a9.md) · *ft*
-- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](791ab943-5295-4961-b733-67ef64d02f7a.md) · *ft*
-- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](7d68110c-647a-4188-973d-7d9910d85418.md) · *ft*
-- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](82ff81cd-85a5-4e9f-b231-c7fce8c6e1b2.md) · *ft*
-- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](83a44acb-c3f2-426b-9b4b-b36a03de360e.md) · *ft*
-- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](8988a7e6-6e6a-4e20-8e87-8822ebb0e725.md) · *ft*
-- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](8b10aeb9-0a13-4253-aaf0-5e07bf13e807.md) · *ft*
-- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](8f24f626-22b5-4c42-900b-0772cf56e71b.md) · *ft*
-- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](a6f038df-0a1d-4766-bcaf-76b43ed5234d.md) · *ft*
-- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](ac239f4d-507b-41ad-8e83-71967d44a1f4.md) · *ft*
-- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](b457c3ee-5e55-44cf-bff6-5e66c625e64a.md) · *ft*
-- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](b908422d-1317-4c22-8977-6a573b302885.md) · *ft*
-- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](bdc11fd1-4df8-4198-8b4b-573e098e19f1.md) · *ft*
-- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](caa5c998-261f-4ed6-bfad-e6f695a05875.md) · *ft*
-- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](d5c5bdcb-5d9a-41dc-a792-b298ca604c23.md) · *ft*
-- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](d7d7ff60-4cdf-4808-bd9e-a61156a64fcb.md) · *ft*
-- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](e32b19a5-c80d-445b-b3ec-d76f33c1fe69.md) · *ft*
-- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](e396c8b5-8603-4400-81e0-69c215d1b250.md) · *ft*
-- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](e88d7c0c-1229-493d-bdda-a78d6c77477b.md) · *ft*
-- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](ec3eb488-f136-41a9-95d4-d84836eb2518.md) · *ft*
-- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](f9432013-040c-449e-beab-806ca325ebf7.md) · *ft*
-- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](f98978cd-e17d-46de-b073-c1a34102096f.md) · *ft*
 - [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](fc72f2d4-f1a5-4e5f-aaa2-772fc05c5e67.md) · *ft*
-- [News updates from December 11: US inflation rose to 2.7% in November; Nasdaq closes above 20,000 for first time](fd59f51c-f0a6-4e36-b192-90ce4c13baae.md) · *ft*
 - [Best of: How to survive the office Christmas party](9e210312-71e6-4255-a68d-87ca5caf713e.md) · *ft*
 - [Bausch + Lomb buyout teeters as Blackstone balks at price tag](76830f75-392e-4017-b257-a45951041612.md) · *markets*

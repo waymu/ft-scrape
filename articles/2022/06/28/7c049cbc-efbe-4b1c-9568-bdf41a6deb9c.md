@@ -9,7 +9,7 @@ rss_pub_date: "2022-06-28T22:50:27.250Z"
 barrier: null
 word_count: null
 paragraphs: 6
-fetched_at: "2026-12-16T18:01:22.388Z"
+fetched_at: "2026-12-16T17:10:23.199Z"
 sections: []
 tags: []
 source: "sweep"
@@ -19,7 +19,7 @@ source: "sweep"
 
 *[ft.com](https://www.ft.com/content/7c049cbc-efbe-4b1c-9568-bdf41a6deb9c) · Published 2022-06-28T22:50:27.250Z*
 
-![image](https://images.ft.com/v3/image/raw/ftcms%3Af11c4e4e-4d58-4368-a1d3-2fd33e0f5c58?source=next-article&fit=scale-down&quality=highest&width=700&dpr=1)
+![image](https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Ff11c4e4e-4d58-4368-a1d3-2fd33e0f5c58.jpg?source=next-article&fit=scale-down&quality=highest&width=700&dpr=1)
 *© REUTERS*
 
 The Biden Administration has agreed a $3.2bn deal to buy 105mn doses of the BioNTech/Pfizer vaccine, including a proposed new jab targeting the Omicron variant for an autumn booster campaign.

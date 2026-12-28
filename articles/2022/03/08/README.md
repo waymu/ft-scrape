@@ -1,6 +1,6 @@
 # 2022-03-08
 
-168 articles · [March 2022](../README.md)
+126 articles · [March 2022](../README.md)
 
 - [Letter: Ordinary Germans are ready for energy embargo](96d270fa-f6db-4277-848f-8e3f90d88cb2.md) · *ft*
 - [FT Crossword: Number 17,037](6c22cd6a-1a23-4348-b110-18d9b5e4d8ae.md) · *ft*
@@ -125,48 +125,6 @@
 - [UK targets online scams in latest internet safety drive](5095d033-c17d-48cd-9670-b1a06500501c.md) · *technology*
 - [Why menopause is such a hot topic at work](779e0e69-ead6-4500-abb1-e0a8d0ac4a37.md) · *ft*
 - [Correction: Chinese imports from Ukraine](6813fbf2-f5f1-40a9-bbbe-b0a7d373bf97.md) · *ft*
-- [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](00f3d693-f6e9-467a-9219-3b1ef11149b6.md) · *ft*
-- [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](028f6954-bf33-4626-b595-3d38e7a60431.md) · *ft*
-- [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](02ed6a08-9770-448c-b880-914c12ad67ab.md) · *ft*
-- [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](05a800c2-be79-4a4f-bc85-92173c716cbf.md) · *ft*
-- [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](15144d20-1fe1-4084-a907-179d4b56fc43.md) · *ft*
-- [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](18e1e766-613b-466a-b5dd-508bab5c5b92.md) · *ft*
-- [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](25ae640c-9388-4396-8248-c7c510f3d5eb.md) · *ft*
-- [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](2cbdca1d-d93f-4a13-ae0d-79484b55750a.md) · *ft*
-- [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](366403c9-55ba-4799-85b6-b8ff910bd220.md) · *ft*
-- [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](3e778dfd-2f2c-4f95-94a0-3b93898f1437.md) · *ft*
-- [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](3fcc9ab0-990f-4413-b00b-703d116f4789.md) · *ft*
-- [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](43fabd9b-5841-43aa-8dbd-d613c3ec5934.md) · *ft*
-- [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](46153044-1bef-4b5f-9fdf-0451809e840e.md) · *ft*
-- [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](4dc81c07-8cf1-4dac-b0be-474442109042.md) · *ft*
-- [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](4f5db7df-3621-4d38-be43-0d33b1c1b3e4.md) · *ft*
-- [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](5073ef1b-cddd-4219-9dcf-26ed716a5bde.md) · *ft*
-- [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](5327eba1-5da1-4532-90ac-bf19d8d18e2f.md) · *ft*
-- [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](5333fc24-a1ac-4507-9bea-00374c4562ce.md) · *ft*
-- [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](55ca2fe5-70e6-43ad-81bf-c91c08edad3c.md) · *ft*
-- [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](5bb5767a-81bc-4cc3-939c-789d7288fbd3.md) · *ft*
-- [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](63aded7c-2282-43b2-bd66-ef0185c92839.md) · *ft*
-- [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](6ea4bf12-e363-4efd-821c-42b7e3a36372.md) · *ft*
-- [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](7488a1a8-d734-49f5-a5f0-fb54635d0166.md) · *ft*
-- [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](7be344b5-529f-463e-a5b5-b0688116c958.md) · *ft*
-- [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](80b46551-c8e5-4410-92a3-41f99849f8fa.md) · *ft*
 - [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](81630924-deb4-4ee8-abed-006a90972bb0.md) · *ft*
-- [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](8b8e3d38-d329-4dba-a07e-8a62bc0c006f.md) · *ft*
-- [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](a2f76f7c-6057-4872-9fc7-bbdb37be35dc.md) · *ft*
-- [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](ae91923c-30ec-472f-a802-2b4988981fa8.md) · *ft*
-- [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](b91ff316-c88c-4312-94e0-af20b4307c4d.md) · *ft*
-- [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](ba40ed0c-5616-46a0-b0a0-87932a0c9bf0.md) · *ft*
-- [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](bc3ccbd1-62e2-410a-8874-4460c5a732ff.md) · *ft*
-- [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](c0aa5d5b-ffa0-46ca-9be3-4b3597137a7e.md) · *ft*
-- [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](cbcf62a9-9b08-462f-90ba-b199e957587d.md) · *ft*
-- [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](dcc945f6-12b7-4884-bcd7-3711f1cd1915.md) · *ft*
-- [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](debe5a2f-6d42-4c0f-93ef-383730b9adeb.md) · *ft*
-- [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](e05a252c-39bb-4e35-9e3b-517c1da38be1.md) · *ft*
-- [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](e4841e5a-fefb-4044-8ee3-57379b8aec37.md) · *ft*
-- [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](e5298810-a724-45e4-961b-34fc15a833e3.md) · *ft*
-- [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](e769fe14-b62f-4c25-921d-2e2340553c9b.md) · *ft*
-- [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](f4ac2b60-02b6-43c5-823b-dfd56b01326f.md) · *ft*
-- [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](fa0d65b7-e826-4261-9acd-dedfe469011d.md) · *ft*
-- [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](ff0c4a50-24a9-403c-8091-8d005d0f9201.md) · *ft*
 - [Correction: Whiting Petroleum and Oasis Petroleum](0c7dfb3d-4250-4d3e-91b7-7b26ff1a4355.md) · *ft*
 - [Correction: EU LNG imports](1108078b-e2eb-4502-80da-fb5e6ead9d98.md) · *ft*

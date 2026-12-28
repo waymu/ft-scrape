@@ -1,6 +1,6 @@
 # 2024-04-22
 
-164 articles · [April 2024](../README.md)
+121 articles · [April 2024](../README.md)
 
 - [Geography class: Dubai battles flood waters as historic storm causes chaos](46c7f948-48be-4fd8-bdd7-73627784ac4f.md) · *ft*
 - [Economics class: UK rental costs rise at record 9.2%](3c91d965-f4fb-47ed-9617-f2c4f97ec0d0.md) · *ft*
@@ -115,50 +115,7 @@
 - [FirstFT: Traders build up bets of Fed interest rate rise](1fe03f39-ecb9-499d-9fc2-b511f4fcc611.md) · *ft*
 - [FTC sues to block $8.5bn deal between the makers of Michael Kors and Coach](d20de96f-0a01-4629-9d77-4ff83bb9ea9f.md) · *ft*
 - [Israel has not provided evidence to support UNRWA claims, report says](f6e67368-15b5-4b8f-92f0-a349810411bc.md) · *ft*
-- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](0056bbe3-af4e-4d57-b0f0-be7dc0c4f6ba.md) · *ft*
-- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](05336502-cb97-450e-a83c-b62bef77783a.md) · *ft*
 - [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](068301b0-9f35-4dda-8d25-21482983bfcd.md) · *equities*
-- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](09e7147b-e34d-441d-9ad7-ed008b75bb34.md) · *ft*
-- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](1dec5616-6d73-4dc5-b615-a1f81733c88f.md) · *ft*
-- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](22e2cf36-d618-47d3-b91d-9f96f963b58d.md) · *ft*
-- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](282ced9f-b0ba-4626-bcf5-9f05bfb8a436.md) · *ft*
-- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](37384cbe-78de-41bf-881c-8e08c8f6ac43.md) · *ft*
-- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](38e94ad2-cf75-4669-8d00-54eeb5cf01b7.md) · *ft*
-- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](3be61388-be64-40b2-8103-9984efee2bad.md) · *ft*
-- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](3d2bb576-8668-4894-9ea6-e51a729e8b27.md) · *ft*
-- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](3ddf1541-8ca0-4a66-af24-2aa64c3e585a.md) · *ft*
-- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](41531a91-61bd-46ff-abb8-75874585a2bc.md) · *ft*
-- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](47245569-703a-45df-874a-cb5c7df48216.md) · *ft*
-- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](4cb19af9-278c-425e-9c97-6c714529202a.md) · *ft*
-- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](516579e8-708e-488e-8d25-0d133c2eb78a.md) · *ft*
-- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](5dabf886-8b0d-401b-af3a-b4135e062093.md) · *ft*
-- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](627c3595-5408-4d84-bf26-8eaf662d7a63.md) · *ft*
-- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](630dc9da-a40f-4049-b8ca-c21dfd7910b2.md) · *ft*
-- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](67f57bd8-41b6-4136-8c45-de22540693e6.md) · *ft*
-- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](681526d8-f4e3-4b7d-a0fd-3eac92a5a978.md) · *ft*
-- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](6c36973f-a824-4bcd-84f5-99f7369cc1c8.md) · *ft*
-- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](6dc7f4a3-7151-4970-9f11-c1cde72c1180.md) · *ft*
-- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](71a03932-033c-412b-acc2-75af5f6ba673.md) · *ft*
-- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](72b42cc2-0a43-49e5-af40-d2d18854305f.md) · *ft*
-- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](77a29705-cf65-412e-90b0-764f62f17bde.md) · *ft*
-- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](7f3d770c-6d04-4eba-bd99-46fb47165ccc.md) · *ft*
-- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](82ed1a42-5ec1-4aa0-9f02-100a48e8c6c7.md) · *ft*
-- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](85b56e88-2b88-4d8c-b923-270d401ea2f7.md) · *ft*
-- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](9458789f-12b0-470d-b75e-6c1ac7d148b6.md) · *ft*
-- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](97aac311-69c1-4ecb-bf23-09cc2b044113.md) · *ft*
-- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](9c5e716d-4b7b-43a7-aa6b-38a2ad971e8e.md) · *ft*
-- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](b06b435e-f884-4b7b-9dcc-6e99929dee25.md) · *ft*
-- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](bd03416e-1f1e-4fbd-b5e9-853b2f921ad2.md) · *ft*
-- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](bf01b749-746a-4a88-9809-65fb862762df.md) · *ft*
-- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](bfc9e5e6-c4b9-435a-b48d-0ca388ab04a3.md) · *ft*
-- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](c048a766-2357-4150-803d-47f6b8d33262.md) · *ft*
-- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](c82f0a00-6c4d-48b4-900b-5cdcf257dbea.md) · *ft*
-- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](ce12dd41-87ef-4af3-bb99-084f4f8e1b39.md) · *ft*
-- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](d0f3256a-daea-49b5-8714-d0be319ad20d.md) · *ft*
-- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](e96de0de-5a9a-48a9-8a97-59665bb774a0.md) · *ft*
-- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](eaab17e9-e827-4f7e-ac89-9a2b7a67981c.md) · *ft*
-- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](eb98687d-d16f-437e-85bd-a3895617fb65.md) · *ft*
-- [News updates from April 23: Tesla to speed up launch of ‘affordable’ models; US regulator bans non-compete agreements](f28c3dbf-66fd-43a9-b5a8-cd7d2bd68ff0.md) · *ft*
 - [Joe Biden tells Volodymyr Zelenskyy US weapons will arrive ‘quickly’](742be420-1bb2-4c94-9684-fb8a7f20186b.md) · *ft*
 - [FT Crossword: Number 17,715](21569b60-d4ea-4ef3-a8f5-f4d460ffb269.md) · *ft*
 - [Letter: Ukraine analysis conjures Shakespeare comparison](f4b43ece-1c7f-43de-afa9-ed31d0c48d4f.md) · *ft*

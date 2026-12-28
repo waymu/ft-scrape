@@ -1,6 +1,6 @@
 # 2023-01-26
 
-148 articles · [January 2023](../README.md)
+114 articles · [January 2023](../README.md)
 
 - [Letter: Be warned — transparency on pay causes more misery](93514ad2-e087-463a-b624-5cabd48909d4.md) · *ft*
 - [Amazon workers take industrial action for better pay and conditions](2759bd2a-4c58-4a87-a775-fbe160b6e02f.md) · *ft*
@@ -115,38 +115,4 @@
 - [Bed Bath & Beyond says it received default notice from JPMorgan](9d44cb8c-f296-4a63-8ad7-5352689c24d9.md) · *ft*
 - [Best of the FT: student picks](f2a219c0-aa95-4af7-aa00-5439729d26a1.md) · *ft*
 - [Jeremy Hunt to defy rightwing Tory MPs by rejecting calls for Budget tax cuts](1377df71-4f36-49b3-9467-2ed5ee0a9a49.md) · *ft*
-- [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](0ae516b1-ed72-4912-bf54-330f97f9ad39.md) · *ft*
-- [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](0b062bbc-ab9f-42c6-b6b0-50bfbd65db92.md) · *ft*
-- [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](105080cd-55a8-4481-9384-1f0b82e7e46c.md) · *ft*
-- [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](11cdbdd3-0994-4d58-9948-371ea3da0c9d.md) · *ft*
-- [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](1711750a-599b-4149-ac8d-537dd11773be.md) · *ft*
-- [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](1852d00a-19d5-4e2c-af07-71298eb428f8.md) · *ft*
-- [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](20884c05-56e8-4dae-8f8d-d2c678ad08aa.md) · *ft*
-- [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](215d7710-1b9f-42f0-9b2b-d0ef89308df3.md) · *ft*
-- [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](27e69362-cc0a-4cc7-a6ef-0830aad011d0.md) · *ft*
-- [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](31eef610-73d5-4986-96e2-ae66841dd6a2.md) · *ft*
-- [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](3b10c8d2-e133-4635-801b-69257f3bb63b.md) · *ft*
-- [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](443f04fd-ce5e-4547-9e3f-c28b61b0a0a2.md) · *ft*
-- [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](457fc151-b90b-42ad-8c19-2a0853f21a37.md) · *ft*
-- [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](582d0c97-e5f4-4a69-bb15-0ead382f2797.md) · *ft*
-- [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](5beba556-1de5-4a2c-94da-2f9091fa90d1.md) · *ft*
-- [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](5bfcf860-04a2-44c1-98b5-4d7f5bc3da69.md) · *ft*
-- [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](5ef22086-3849-4d12-a301-eb4d44e2d17d.md) · *ft*
-- [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](61e2ccc5-be86-484e-8ad4-e4d60873ba19.md) · *ft*
-- [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](63964bc3-9e26-40e5-ae7f-167e5eaca3b1.md) · *ft*
-- [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](67ee5b45-5023-4b37-ab2f-2492a498bc4b.md) · *ft*
-- [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](7cd53ae0-2ab2-4da7-ad07-1f24784e1854.md) · *ft*
-- [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](82736698-cd8f-4a71-8c26-adc94ea5ace1.md) · *ft*
-- [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](8d9565d1-847a-4255-b41c-f629301b4ea5.md) · *ft*
-- [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](90673d69-eda5-45af-af3d-08fdd34d87d1.md) · *ft*
-- [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](969af95b-c5fe-4ebc-8ea0-a6168c75cfad.md) · *ft*
 - [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](a0b7e0cd-6351-4438-a891-bd6771145b0f.md) · *ft*
-- [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](b722392c-1b7f-4357-87a3-c87b2f0778a3.md) · *ft*
-- [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](b7dddcd1-38dc-4914-aac3-68ab62e2d6a1.md) · *ft*
-- [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](bddf7cc3-a6b1-471a-b135-390c84f13646.md) · *ft*
-- [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](bffdb002-7ebb-4935-87f6-21b5a001cced.md) · *ft*
-- [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](c45073c7-c630-4d47-87e9-e29fc23cb223.md) · *ft*
-- [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](dfa97555-af92-4197-ac69-279327691daa.md) · *ft*
-- [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](e79a7f6e-7c95-47b3-99f6-67944e3e30d6.md) · *ft*
-- [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](e7fc9d13-5390-4499-8494-0fe89ebbe023.md) · *ft*
-- [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](f37a8dc1-e17f-4b49-b510-e1c99c887f7b.md) · *ft*

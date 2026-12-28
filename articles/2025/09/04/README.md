@@ -1,6 +1,6 @@
 # 2025-09-04
 
-140 articles · [September 2025](../README.md)
+118 articles · [September 2025](../README.md)
 
 - [Zack Polanski shifts UK Green party to left as he is elected leader](509bcc1e-61eb-48e1-978f-f9b813f5c1b0.md) · *ft*
 - [Letter: A markets analysis that’s logical and also intuitive](2427ac6a-882c-496d-8838-292783e3271e.md) · *ft*
@@ -85,29 +85,7 @@
 - [Trump-ally Stephen Miran makes his case to be confirmed as Fed governor](564c440b-dc2d-4941-913d-aed9f76bef00.md) · *ft*
 - [Political ructions in France highlight chronic fiscal weakness](b89a6e13-e967-4162-be3e-7d685856c3c5.md) · *ft*
 - [Giorgio Armani, fashion designer and businessman, 1934-2025](462274c8-530a-44e1-9ac6-f44efa192566.md) · *ft*
-- [Stephen Miran hearing as it happened: Donald Trump’s nominee to join Federal Reserve board vows to uphold central bank independence; Miran says US president ‘entitled’ to a view on monetary policy](0edcfe9a-9567-46ad-8562-682a00b10576.md) · *ft*
-- [Stephen Miran hearing as it happened: Donald Trump’s nominee to join Federal Reserve board vows to uphold central bank independence; Miran says US president ‘entitled’ to a view on monetary policy](10328d9c-8493-4e15-a9f4-c6eb86090359.md) · *ft*
-- [Stephen Miran hearing as it happened: Donald Trump’s nominee to join Federal Reserve board vows to uphold central bank independence; Miran says US president ‘entitled’ to a view on monetary policy](1622b75b-6127-446a-b35b-801d1e08746b.md) · *ft*
-- [Stephen Miran hearing as it happened: Donald Trump’s nominee to join Federal Reserve board vows to uphold central bank independence; Miran says US president ‘entitled’ to a view on monetary policy](1b4682e0-4048-4e14-80fa-0d02036bc470.md) · *ft*
 - [Stephen Miran hearing as it happened: Donald Trump’s nominee to join Federal Reserve board vows to uphold central bank independence; Miran says US president ‘entitled’ to a view on monetary policy](3866e5a2-f033-4fd5-a1da-2a106744f655.md) · *ft*
-- [Stephen Miran hearing as it happened: Donald Trump’s nominee to join Federal Reserve board vows to uphold central bank independence; Miran says US president ‘entitled’ to a view on monetary policy](4a8c987f-6713-4bed-aa7e-0c611757c06e.md) · *ft*
-- [Stephen Miran hearing as it happened: Donald Trump’s nominee to join Federal Reserve board vows to uphold central bank independence; Miran says US president ‘entitled’ to a view on monetary policy](4e0c153c-9ef0-4afa-8d63-70255eefc58d.md) · *ft*
-- [Stephen Miran hearing as it happened: Donald Trump’s nominee to join Federal Reserve board vows to uphold central bank independence; Miran says US president ‘entitled’ to a view on monetary policy](54ef1200-6227-49bc-944e-fd67fc157c2b.md) · *ft*
-- [Stephen Miran hearing as it happened: Donald Trump’s nominee to join Federal Reserve board vows to uphold central bank independence; Miran says US president ‘entitled’ to a view on monetary policy](58f14b79-965a-4ba1-87e1-84e54c5b6512.md) · *ft*
-- [Stephen Miran hearing as it happened: Donald Trump’s nominee to join Federal Reserve board vows to uphold central bank independence; Miran says US president ‘entitled’ to a view on monetary policy](5cc7c9ac-be09-47d7-9a6b-fe99c1dc0c80.md) · *ft*
-- [Stephen Miran hearing as it happened: Donald Trump’s nominee to join Federal Reserve board vows to uphold central bank independence; Miran says US president ‘entitled’ to a view on monetary policy](65553df2-7259-4979-b11b-5bfb932e8501.md) · *ft*
-- [Stephen Miran hearing as it happened: Donald Trump’s nominee to join Federal Reserve board vows to uphold central bank independence; Miran says US president ‘entitled’ to a view on monetary policy](7668f3be-b33b-4987-90b2-b072ab882030.md) · *ft*
-- [Stephen Miran hearing as it happened: Donald Trump’s nominee to join Federal Reserve board vows to uphold central bank independence; Miran says US president ‘entitled’ to a view on monetary policy](94a47f7f-2770-4bb8-a4af-71c01da4e207.md) · *ft*
-- [Stephen Miran hearing as it happened: Donald Trump’s nominee to join Federal Reserve board vows to uphold central bank independence; Miran says US president ‘entitled’ to a view on monetary policy](a41c204a-bac1-4aea-a64b-c1d594b41995.md) · *ft*
-- [Stephen Miran hearing as it happened: Donald Trump’s nominee to join Federal Reserve board vows to uphold central bank independence; Miran says US president ‘entitled’ to a view on monetary policy](a6f8abb0-3177-49c0-a4ee-e26f77c946c9.md) · *ft*
-- [Stephen Miran hearing as it happened: Donald Trump’s nominee to join Federal Reserve board vows to uphold central bank independence; Miran says US president ‘entitled’ to a view on monetary policy](bbdaa68c-3f40-4ce7-bfdf-657d6a9288aa.md) · *ft*
-- [Stephen Miran hearing as it happened: Donald Trump’s nominee to join Federal Reserve board vows to uphold central bank independence; Miran says US president ‘entitled’ to a view on monetary policy](c694c0a2-7bd2-46c7-92bc-6aaca9945f78.md) · *ft*
-- [Stephen Miran hearing as it happened: Donald Trump’s nominee to join Federal Reserve board vows to uphold central bank independence; Miran says US president ‘entitled’ to a view on monetary policy](ce9b50f0-b770-4252-8411-a0a8522c271d.md) · *ft*
-- [Stephen Miran hearing as it happened: Donald Trump’s nominee to join Federal Reserve board vows to uphold central bank independence; Miran says US president ‘entitled’ to a view on monetary policy](d39f9101-f3d3-4eb6-8d87-3978b411f2c3.md) · *ft*
-- [Stephen Miran hearing as it happened: Donald Trump’s nominee to join Federal Reserve board vows to uphold central bank independence; Miran says US president ‘entitled’ to a view on monetary policy](dd670a48-cf56-449f-aaa6-d91e5ce265a6.md) · *ft*
-- [Stephen Miran hearing as it happened: Donald Trump’s nominee to join Federal Reserve board vows to uphold central bank independence; Miran says US president ‘entitled’ to a view on monetary policy](e017e00f-ec02-45df-973f-89ea465bfa6c.md) · *ft*
-- [Stephen Miran hearing as it happened: Donald Trump’s nominee to join Federal Reserve board vows to uphold central bank independence; Miran says US president ‘entitled’ to a view on monetary policy](e43df2f0-280b-4015-84aa-1c1ffafd45bc.md) · *ft*
-- [Stephen Miran hearing as it happened: Donald Trump’s nominee to join Federal Reserve board vows to uphold central bank independence; Miran says US president ‘entitled’ to a view on monetary policy](f9ebb6b9-17bb-411a-abe3-abf553444abe.md) · *ft*
 - [Ørsted sues Trump administration for halting $1.5bn offshore wind project](575dac25-3304-4aef-b537-d4994076c22e.md) · *ft*
 - [Is commercial property’s revival the real deal?](c6d2421c-81ee-4b86-9c3f-5df690dcbc58.md) · *lex*
 - [Xi Jinping and Kim Jong Un hold talks as west fears emergence of ‘autocratic alliance’](92034af3-77c0-449c-865a-5fac38e88f66.md) · *ft*

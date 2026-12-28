@@ -1,6 +1,6 @@
 # 2022-07-03
 
-71 articles · [July 2022](../README.md)
+46 articles · [July 2022](../README.md)
 
 - [Special treatment for Tesla not in India’s ‘interest’, Ola says](aaf5bb36-6e74-49e8-bba4-4d164e8353c8.md) · *technology*
 - [China’s self-styled Warren Buffett haunted by Fosun’s $40bn debt](6e070719-6c4e-492d-8215-c050c4fd8068.md) · *ft*
@@ -40,32 +40,7 @@
 - [Jeff Bezos clashes with Biden administration again over inflation](b7ac1a47-c42c-4eb1-90e6-f10b18693c72.md) · *markets*
 - [Labour ready to fight Boris Johnson over effects of Brexit, says Keir Starmer](3d2217f4-916d-411b-ba6a-866f26607cb1.md) · *ft*
 - [FirstFT: Bezos and Biden again clash over inflation](43f8345b-801b-472f-98b1-fff14b8b90a5.md) · *ft*
-- [Live news updates from July 4: Ukraine’s national recovery plan to cost $750bn, inflation in Turkey nears 80%](05b180d9-bb3b-467d-821f-8fc9df0d4dde.md) · *ft*
-- [Live news updates from July 4: Ukraine’s national recovery plan to cost $750bn, inflation in Turkey nears 80%](203109f5-a9f5-4bfa-a9b1-cd861e54b7e6.md) · *ft*
-- [Live news updates from July 4: Ukraine’s national recovery plan to cost $750bn, inflation in Turkey nears 80%](259cc1f4-c162-4901-b7d7-473e3d1931c9.md) · *ft*
-- [Live news updates from July 4: Ukraine’s national recovery plan to cost $750bn, inflation in Turkey nears 80%](2fc13cfe-739e-4da0-9f7a-edb5d63a0610.md) · *ft*
-- [Live news updates from July 4: Ukraine’s national recovery plan to cost $750bn, inflation in Turkey nears 80%](360ed5ef-d55d-4c45-8bd6-8fac157f0177.md) · *ft*
-- [Live news updates from July 4: Ukraine’s national recovery plan to cost $750bn, inflation in Turkey nears 80%](38c9ca0a-7c18-4e89-9a62-6493017ccc6f.md) · *ft*
-- [Live news updates from July 4: Ukraine’s national recovery plan to cost $750bn, inflation in Turkey nears 80%](3d7fdef6-d0ef-45a4-9963-a01826596e16.md) · *ft*
-- [Live news updates from July 4: Ukraine’s national recovery plan to cost $750bn, inflation in Turkey nears 80%](44a77dcb-2221-4055-828d-b43b457285e2.md) · *ft*
-- [Live news updates from July 4: Ukraine’s national recovery plan to cost $750bn, inflation in Turkey nears 80%](4938f8c9-a8e6-4891-ac1a-dd266dc3d21c.md) · *ft*
-- [Live news updates from July 4: Ukraine’s national recovery plan to cost $750bn, inflation in Turkey nears 80%](4db38eb3-a7f3-47d3-af04-f18b30ead6c9.md) · *ft*
-- [Live news updates from July 4: Ukraine’s national recovery plan to cost $750bn, inflation in Turkey nears 80%](64929c25-d310-4888-8411-71dd066ad9f8.md) · *ft*
-- [Live news updates from July 4: Ukraine’s national recovery plan to cost $750bn, inflation in Turkey nears 80%](65395112-4047-426c-842c-0cdbb652d147.md) · *ft*
 - [Live news updates from July 4: Ukraine’s national recovery plan to cost $750bn, inflation in Turkey nears 80%](67f14a1b-54f8-4bb4-8861-12002b834a06.md) · *ft*
-- [Live news updates from July 4: Ukraine’s national recovery plan to cost $750bn, inflation in Turkey nears 80%](6be442d2-7925-4404-bf78-6aec2674a415.md) · *ft*
-- [Live news updates from July 4: Ukraine’s national recovery plan to cost $750bn, inflation in Turkey nears 80%](7769c79f-7332-4080-b8b2-f6c83f687dda.md) · *ft*
-- [Live news updates from July 4: Ukraine’s national recovery plan to cost $750bn, inflation in Turkey nears 80%](7b1d9737-c69c-49e5-ae63-050879b8c739.md) · *ft*
-- [Live news updates from July 4: Ukraine’s national recovery plan to cost $750bn, inflation in Turkey nears 80%](8dc13631-351a-4510-ac25-c46f2bd0f465.md) · *ft*
-- [Live news updates from July 4: Ukraine’s national recovery plan to cost $750bn, inflation in Turkey nears 80%](92e426a0-3785-4afe-9494-4d20ddaab987.md) · *ft*
-- [Live news updates from July 4: Ukraine’s national recovery plan to cost $750bn, inflation in Turkey nears 80%](a7bf67de-6a41-4e73-bcad-21d908a936d3.md) · *ft*
-- [Live news updates from July 4: Ukraine’s national recovery plan to cost $750bn, inflation in Turkey nears 80%](a9a3e8f7-d9d3-4d4b-9625-2986e594f997.md) · *ft*
-- [Live news updates from July 4: Ukraine’s national recovery plan to cost $750bn, inflation in Turkey nears 80%](d01cf76a-bf28-4a1e-8b51-1f357409a425.md) · *ft*
-- [Live news updates from July 4: Ukraine’s national recovery plan to cost $750bn, inflation in Turkey nears 80%](e412e215-c37a-4f1c-87d8-866beb219c07.md) · *ft*
-- [Live news updates from July 4: Ukraine’s national recovery plan to cost $750bn, inflation in Turkey nears 80%](ead51769-5c94-46aa-8287-8bde074dfeb7.md) · *ft*
-- [Live news updates from July 4: Ukraine’s national recovery plan to cost $750bn, inflation in Turkey nears 80%](ead5b9f1-71d8-4808-867d-86a89c5f0152.md) · *ft*
-- [Live news updates from July 4: Ukraine’s national recovery plan to cost $750bn, inflation in Turkey nears 80%](ef64a4b4-e766-48e6-9729-b7186d0814ce.md) · *ft*
-- [Live news updates from July 4: Ukraine’s national recovery plan to cost $750bn, inflation in Turkey nears 80%](f25ee2ff-b2d8-4bce-9b1e-4819ad77be27.md) · *ft*
 - [FT Crossword: Number 17,137](3b7dec29-c3c0-407a-ae38-02cea5810699.md) · *ft*
 - [Letter: N Ireland protocol’s biggest problem is that it works](01ba98fd-34a4-4ad4-864f-770671553999.md) · *ft*
 - [Letter: Ask voters for a mandate on rejoining the EU](b73af721-8c0d-4ad0-bb4e-217abf8fde2a.md) · *ft*

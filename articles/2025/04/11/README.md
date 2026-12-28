@@ -1,6 +1,6 @@
 # 2025-04-11
 
-158 articles · [April 2025](../README.md)
+114 articles · [April 2025](../README.md)
 
 - [Letter: Hank Paulson’s stab at mortgage reform recalled](26eb509b-282a-49fe-b0a5-ce306ac0a446.md) · *ft*
 - [Letter: Volatility driving margin calls across the board](4488ea34-4bc7-45a1-9a69-6a1015b62bdd.md) · *ft*
@@ -12,51 +12,7 @@
 - [Letter: Political access: US, Brexit Britain and the Licence Raj](287af3e3-b9ce-4351-a68c-f68347768a56.md) · *ft*
 - [Letter: What needs to happen to save steelmaking at Scunthorpe](5f904048-7f80-432f-9c75-0ca9d0af4d3a.md) · *ft*
 - [US government fails to comply with court order on wrongly deported migrant](2466c0d1-8da5-4cf6-957f-acbea63c7377.md) · *ft*
-- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](012fb944-985d-4f98-9f7e-738bea4b3ac7.md) · *ft*
-- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](074c2e74-5386-457a-a336-dce50b51c79c.md) · *ft*
 - [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](0ab1e680-5099-4e2e-b2bb-84a3a4a02674.md) · *ft*
-- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](18498722-0755-45ea-94f8-4220bc3bc9ff.md) · *ft*
-- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](2b8c085b-753f-4804-847b-e14998065061.md) · *ft*
-- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](2de9d97c-b984-497f-b8ec-00cf3b2c474e.md) · *ft*
-- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](2f41f2cc-5052-4110-9476-f0ca7a8ec50f.md) · *ft*
-- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](4f81e9fc-f5d9-43bf-9722-631355604c80.md) · *ft*
-- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](4f94d729-5d93-4d9b-87da-c660bc1255bf.md) · *ft*
-- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](54ac21d4-e7ae-44db-9f3f-c4d886ccf841.md) · *ft*
-- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](56e27142-beed-41f8-b49d-892ed0f5afd4.md) · *ft*
-- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](5eb9ada9-846c-4be6-800b-f8545088ffbd.md) · *ft*
-- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](6066679e-a69c-44d0-bd88-810d9d66b8b7.md) · *ft*
-- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](68cfcedf-27b3-419b-93b2-b05076c17145.md) · *ft*
-- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](6f88efc2-3832-44ee-bdf2-938b460c7ba3.md) · *ft*
-- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](751302f3-c16e-4475-85f8-b4d14bb1845b.md) · *ft*
-- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](7c014623-0727-4c99-a3e4-ab4600260622.md) · *ft*
-- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](7c37076f-af80-4f2b-9ce0-9ae328b35922.md) · *ft*
-- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](7ccf578c-25fb-40f7-b4b7-4402d1828fe5.md) · *ft*
-- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](7f3a40e1-12cf-484b-b340-b5828425e743.md) · *ft*
-- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](89ad5229-1241-442f-b3ec-c1301e959d8f.md) · *ft*
-- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](8a410864-6694-4ad3-87bc-3e4354ceb231.md) · *ft*
-- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](9d214c75-d2f5-4442-a7da-459304851a85.md) · *ft*
-- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](a53aef8c-4ba0-456a-94bd-8889b6c40680.md) · *ft*
-- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](a81dcd40-9160-4a4a-ae71-5844716c45b1.md) · *ft*
-- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](b000e7ae-8982-4060-ac2c-53f2855b132f.md) · *ft*
-- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](bbb35583-9fd0-4d3d-9f64-33199798be0b.md) · *ft*
-- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](bd64fe21-d10f-4637-b464-8ce423fa7b7a.md) · *ft*
-- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](be50b52e-25c5-4e64-8bb6-978ff9f444eb.md) · *ft*
-- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](c58030f7-a804-4b6e-89c4-4d8f868875fb.md) · *ft*
-- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](c6f0397c-256b-463c-af1c-2b65a4778282.md) · *ft*
-- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](ceb02e89-9012-4a28-91a9-5a537fd2d157.md) · *ft*
-- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](d6c4eb1d-b555-4952-8593-fe0d8b671d94.md) · *ft*
-- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](d757898f-8e10-4b61-b600-d5f12865837d.md) · *ft*
-- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](d7e6ca83-111b-4231-8079-aa4954b55d48.md) · *ft*
-- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](ec8e1473-4bb1-4462-9cec-775d6a48e0fc.md) · *ft*
-- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](f0332955-34cd-46bb-905e-d56d8c64491c.md) · *ft*
-- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](f17596d6-2631-4a81-a26a-8bcf5dd66f95.md) · *ft*
-- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](f6d5a968-e513-4a06-a4e5-fdb53941c667.md) · *ft*
-- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](f6dc8867-2ad3-4537-ae3c-389bfe934f56.md) · *ft*
-- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](f7005c8d-7efd-40c2-9802-2f20d430aa0e.md) · *ft*
-- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](fc115518-d3fb-4340-a34d-1f7346f59a5a.md) · *ft*
-- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](fe60ec43-02e5-4d5d-9434-f49b66a21107.md) · *ft*
-- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](fe8cff4e-ab52-42f9-9d06-e6225264dc45.md) · *ft*
-- [Trump tariffs day 8 as it happened: China increases retaliatory tariffs on US imports to 125%; US stocks close higher after late rally](feb34294-9b69-4046-84f6-721aaa6886af.md) · *ft*
 - [Australian miners benefit from new Chinese restrictions on rare earth exports](61508e6a-bf1b-4d0c-8b92-37e7b20702e8.md) · *markets*
 - [India rebuffs China’s BYD as Trump trade war creates openings](323784f9-3849-448d-a1d0-f3e1fd9b397b.md) · *ft*
 - [Transcript: The real cost of a trade war](860abb8d-5592-4431-b1cd-4eda054e8063.md) · *ft*

@@ -1,6 +1,6 @@
 # 2022-02-16
 
-153 articles · [February 2022](../README.md)
+113 articles · [February 2022](../README.md)
 
 - [FT Crossword: Number 17,020](20444da8-dfcd-489e-8205-a90fbc60ecdc.md) · *ft*
 - [Letter: Choice of McCarthy makes a Peloton sale less likely](057e3ebb-101b-40eb-b502-cb6ed0dc27d1.md) · *ft*
@@ -114,44 +114,4 @@
 - [DoorDash shares jump as appetite for food delivery remains strong](859a897d-0f72-4664-8a73-0cba83f54949.md) · *technology*
 - [Correction: Bluebell Capital Partners](4c79c7a3-026c-468d-8c4c-622ccf1a6ae9.md) · *ft*
 - [Silver Lake to invest in New Zealand rugby after convincing players](109df132-ae0d-4654-a8cb-e11ad9322e23.md) · *markets*
-- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](053afa01-9284-4785-b18b-2598e2f8dfbf.md) · *ft*
-- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](0922558b-7708-4219-9dd4-3495562456c1.md) · *ft*
-- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](0be74704-7c78-4db0-8aed-526fc78084a2.md) · *ft*
-- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](0ec55a45-0dc1-458e-bf7d-4b6ec21e2f3e.md) · *ft*
-- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](1722fb8a-8b33-4802-a1fb-4bfc51874441.md) · *ft*
-- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](23ca41a4-cad0-4529-8945-63917ee97b77.md) · *ft*
-- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](2a898cdb-cbc0-410c-a205-9532fed45235.md) · *ft*
-- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](32e98f66-df51-42bf-b5b4-32a69e57f63a.md) · *ft*
-- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](38f6d482-c025-482c-b4ac-9ab66ed3e599.md) · *ft*
-- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](3d5445b0-f6b2-4b18-b358-f88c4ca931c9.md) · *ft*
-- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](42678351-d6b6-4856-9ed9-1d0d26076a9d.md) · *ft*
-- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](43f64ada-5ab9-415c-9a82-62d919470538.md) · *ft*
-- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](4c147b8a-b521-4ddd-a210-6882d38909b3.md) · *ft*
-- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](63d2fca2-ee6d-4dd6-8481-29bf5718982c.md) · *ft*
 - [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](64719b1e-f0f6-4983-9118-7bd41c3eefab.md) · *ft*
-- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](67a25de2-642c-46f2-8605-fa1239f94d53.md) · *ft*
-- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](74423e44-ef64-40f9-a172-cb1d626efb70.md) · *ft*
-- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](76be37e5-6dc2-47fc-9a83-27c8b94cc874.md) · *ft*
-- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](7a5969e5-7f01-4427-8da6-1729fc50e567.md) · *ft*
-- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](7acdff93-dd13-4c1a-a627-e6d364032282.md) · *ft*
-- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](8040d201-be28-4c54-a785-b78d50b3e621.md) · *ft*
-- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](834a9a73-b173-4ece-a2cc-39f3874cf5e1.md) · *ft*
-- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](8462b00a-274b-4745-902d-531f20eb7dde.md) · *ft*
-- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](8aa47c40-2115-402e-814b-5358443db139.md) · *ft*
-- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](8cd20ff1-96e0-4e5d-abd1-83105b21a362.md) · *ft*
-- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](8f932f96-a99c-4bbc-81af-666536f35b84.md) · *ft*
-- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](9d382f1c-8a73-4e48-bdb9-5373c74f3e56.md) · *ft*
-- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](a41d6449-c5be-4c89-a6c5-ac604ade77e2.md) · *ft*
-- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](c06f3c97-fdbb-4591-a72f-ee5055754b83.md) · *ft*
-- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](c8526375-714e-4b95-a27b-a2e8e68638b6.md) · *ft*
-- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](cb28ce36-91da-4456-bacb-27d54aed4ba6.md) · *ft*
-- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](d0130e05-ef1e-473e-911a-b2cabae01481.md) · *ft*
-- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](d418b599-dc57-4c59-bcab-7c137a335c9d.md) · *ft*
-- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](d474776d-1ba5-40c1-a508-45dae620ea67.md) · *ft*
-- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](d58e2c00-81f6-4768-910c-cd75c46c7334.md) · *ft*
-- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](dcefd825-4dc6-4b3a-8a53-1f8e0130f2ef.md) · *ft*
-- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](ea845893-89fe-4449-8cde-d9cdbd3787a5.md) · *ft*
-- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](eecb11c6-c04e-403c-aa91-72196ee9b4e7.md) · *ft*
-- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](ef064126-02a9-4692-9d45-89d3676935da.md) · *ft*
-- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](f052bff3-eac4-417f-8555-dd95d6acbfea.md) · *ft*
-- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](ffd39577-a33c-48a1-81e3-52924469d903.md) · *ft*

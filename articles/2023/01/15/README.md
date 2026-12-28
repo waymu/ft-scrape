@@ -1,6 +1,6 @@
 # 2023-01-15
 
-73 articles · [January 2023](../README.md)
+45 articles · [January 2023](../README.md)
 
 - [The Xi nobody saw coming](f6c47c54-b928-46ee-aa63-fb903e74b2e6.md) · *ft*
 - [Politics class: How much of a threat is Reform UK to the Tories?](4f2eb5c4-5907-4d5f-bdf3-7418135e093d.md) · *ft*
@@ -46,32 +46,4 @@
 - [UK to tighten anti-protest measures, despite criticism from rights groups](57730f56-6966-4c35-8d32-67a52f5efe6e.md) · *ft*
 - [Kwarteng rebuked for scrapping industrial policy plan](d508ea67-5d7a-47a1-a636-5f6e88227ea5.md) · *ft*
 - [Geography class — Climate graphic of the week: ‘alarming’ trends revealed in weather reports](1a11fe01-987d-4897-a99b-dd7c025ab28a.md) · *ft*
-- [Live news updates from January 16: Sicilian mafia boss arrested; German defence minister quits; UK faces more strikes; Scotland’s transgender bill prompts Sunak-Sturgeon clash](074b9972-ea50-4800-901c-ff89b5aeefae.md) · *ft*
-- [Live news updates from January 16: Sicilian mafia boss arrested; German defence minister quits; UK faces more strikes; Scotland’s transgender bill prompts Sunak-Sturgeon clash](085aeac0-01a6-4a52-8ef0-f7ef6dee4a5d.md) · *ft*
-- [Live news updates from January 16: Sicilian mafia boss arrested; German defence minister quits; UK faces more strikes; Scotland’s transgender bill prompts Sunak-Sturgeon clash](0cb1aed7-d1ae-44a0-92eb-168b842295a4.md) · *ft*
-- [Live news updates from January 16: Sicilian mafia boss arrested; German defence minister quits; UK faces more strikes; Scotland’s transgender bill prompts Sunak-Sturgeon clash](153ad79a-e12f-4189-b034-2a18f7dca00b.md) · *ft*
-- [Live news updates from January 16: Sicilian mafia boss arrested; German defence minister quits; UK faces more strikes; Scotland’s transgender bill prompts Sunak-Sturgeon clash](1ccaae6e-ecfa-4ff7-9253-064298101e76.md) · *ft*
-- [Live news updates from January 16: Sicilian mafia boss arrested; German defence minister quits; UK faces more strikes; Scotland’s transgender bill prompts Sunak-Sturgeon clash](27e06bdd-141e-4c8f-b405-71693eb8b6fe.md) · *ft*
-- [Live news updates from January 16: Sicilian mafia boss arrested; German defence minister quits; UK faces more strikes; Scotland’s transgender bill prompts Sunak-Sturgeon clash](2cce37be-c9de-46d3-ab5b-af0b0e059d13.md) · *ft*
-- [Live news updates from January 16: Sicilian mafia boss arrested; German defence minister quits; UK faces more strikes; Scotland’s transgender bill prompts Sunak-Sturgeon clash](2eae6a64-9615-4f33-aaf3-7256d5cb8a04.md) · *ft*
-- [Live news updates from January 16: Sicilian mafia boss arrested; German defence minister quits; UK faces more strikes; Scotland’s transgender bill prompts Sunak-Sturgeon clash](343fcd10-3f9b-4167-a4fe-8338c029a074.md) · *ft*
-- [Live news updates from January 16: Sicilian mafia boss arrested; German defence minister quits; UK faces more strikes; Scotland’s transgender bill prompts Sunak-Sturgeon clash](3d858288-cbaf-40b9-aca6-bee7d2b89d0b.md) · *ft*
-- [Live news updates from January 16: Sicilian mafia boss arrested; German defence minister quits; UK faces more strikes; Scotland’s transgender bill prompts Sunak-Sturgeon clash](461880b6-0eb4-4aa8-bfa6-3a085c7f8da7.md) · *ft*
-- [Live news updates from January 16: Sicilian mafia boss arrested; German defence minister quits; UK faces more strikes; Scotland’s transgender bill prompts Sunak-Sturgeon clash](4892009d-9efd-4784-bd1d-bd9eaafdd67e.md) · *ft*
-- [Live news updates from January 16: Sicilian mafia boss arrested; German defence minister quits; UK faces more strikes; Scotland’s transgender bill prompts Sunak-Sturgeon clash](4a06aa1d-d85a-49a6-96ac-32aa9fe9b4f5.md) · *ft*
-- [Live news updates from January 16: Sicilian mafia boss arrested; German defence minister quits; UK faces more strikes; Scotland’s transgender bill prompts Sunak-Sturgeon clash](51ea2556-2b6a-41a8-81a9-4927db9d5dbd.md) · *ft*
-- [Live news updates from January 16: Sicilian mafia boss arrested; German defence minister quits; UK faces more strikes; Scotland’s transgender bill prompts Sunak-Sturgeon clash](72dec023-11bc-4542-9a06-eb31ab892c77.md) · *ft*
-- [Live news updates from January 16: Sicilian mafia boss arrested; German defence minister quits; UK faces more strikes; Scotland’s transgender bill prompts Sunak-Sturgeon clash](852b278d-1723-45c6-9d10-ea82c4718c85.md) · *ft*
-- [Live news updates from January 16: Sicilian mafia boss arrested; German defence minister quits; UK faces more strikes; Scotland’s transgender bill prompts Sunak-Sturgeon clash](8cd15a76-3944-4547-b2ca-b53d3cec036a.md) · *ft*
-- [Live news updates from January 16: Sicilian mafia boss arrested; German defence minister quits; UK faces more strikes; Scotland’s transgender bill prompts Sunak-Sturgeon clash](9b4b6620-eba1-4534-bec1-3b752e0cafa0.md) · *ft*
-- [Live news updates from January 16: Sicilian mafia boss arrested; German defence minister quits; UK faces more strikes; Scotland’s transgender bill prompts Sunak-Sturgeon clash](a600a0e3-a36a-4ef6-8359-70bc5b47e62f.md) · *ft*
 - [Live news updates from January 16: Sicilian mafia boss arrested; German defence minister quits; UK faces more strikes; Scotland’s transgender bill prompts Sunak-Sturgeon clash](ace203f0-cc4c-4b16-b798-9d7297a0e8d6.md) · *ft*
-- [Live news updates from January 16: Sicilian mafia boss arrested; German defence minister quits; UK faces more strikes; Scotland’s transgender bill prompts Sunak-Sturgeon clash](b106370e-87ce-465f-9fb7-f71722590517.md) · *ft*
-- [Live news updates from January 16: Sicilian mafia boss arrested; German defence minister quits; UK faces more strikes; Scotland’s transgender bill prompts Sunak-Sturgeon clash](be5f4449-dd1a-4244-9c9a-d9e5c306155c.md) · *ft*
-- [Live news updates from January 16: Sicilian mafia boss arrested; German defence minister quits; UK faces more strikes; Scotland’s transgender bill prompts Sunak-Sturgeon clash](c80d1325-0ae4-4e16-a89c-9e72f9a6d41d.md) · *ft*
-- [Live news updates from January 16: Sicilian mafia boss arrested; German defence minister quits; UK faces more strikes; Scotland’s transgender bill prompts Sunak-Sturgeon clash](dd345444-7ee5-4e06-beee-77809c57c147.md) · *ft*
-- [Live news updates from January 16: Sicilian mafia boss arrested; German defence minister quits; UK faces more strikes; Scotland’s transgender bill prompts Sunak-Sturgeon clash](ee845c93-3f89-49c3-b267-a4477d31b318.md) · *ft*
-- [Live news updates from January 16: Sicilian mafia boss arrested; German defence minister quits; UK faces more strikes; Scotland’s transgender bill prompts Sunak-Sturgeon clash](f9f3e967-5f68-409a-97f1-fea7ced655a4.md) · *ft*
-- [Live news updates from January 16: Sicilian mafia boss arrested; German defence minister quits; UK faces more strikes; Scotland’s transgender bill prompts Sunak-Sturgeon clash](fb9c1598-2618-461b-8f0f-a3c5ae9a6efc.md) · *ft*
-- [Live news updates from January 16: Sicilian mafia boss arrested; German defence minister quits; UK faces more strikes; Scotland’s transgender bill prompts Sunak-Sturgeon clash](ff7d86d4-bc84-4481-9e68-fede211e793f.md) · *ft*
-- [Live news updates from January 16: Sicilian mafia boss arrested; German defence minister quits; UK faces more strikes; Scotland’s transgender bill prompts Sunak-Sturgeon clash](ff8798eb-9e32-4300-a738-962c263851da.md) · *ft*

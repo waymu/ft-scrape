@@ -1,6 +1,6 @@
 # 2022-07-10
 
-86 articles · [July 2022](../README.md)
+55 articles · [July 2022](../README.md)
 
 - [Australian pension funds will keep relying on miners for returns, says ex-minister](50b038cb-a8fd-4d0a-b5db-29eba7be6ade.md) · *markets*
 - [‘This is all because of the politicians’: rising prices anger Indians](229af9f4-3e00-41f9-9fb5-df54df9e9f4f.md) · *ft*
@@ -51,38 +51,7 @@
 - [Economics class: China’s ice cream brands outpace inflation with soaring prices](94d041da-ccec-4713-ad02-ee85fb0dac8c.md) · *ft*
 - [Economics class video: Can we avoid climate-related food shocks?](0454ad1e-0f52-4563-a000-ece3cd670a04.md) · *ft*
 - [Politics class: Boris Johnson: the entertainer who tried to defy political gravity](e86c0336-7b2f-47a8-876d-77c9d8d731e2.md) · *ft*
-- [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](03455ee4-ad59-4520-93de-ab1e2793d30b.md) · *ft*
-- [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](20ecbf03-5e93-40ee-8d9d-52fc7a58a1c6.md) · *ft*
-- [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](21d9a729-6e34-4c4a-a877-0db47ca4b96e.md) · *ft*
-- [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](25b285e9-3f68-4b78-8b24-bd65cb32ee8f.md) · *ft*
-- [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](291c63ee-a79f-4c33-a5d0-fdece49203fb.md) · *ft*
-- [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](3200ed00-4b94-4833-8653-4ac84ba84267.md) · *ft*
-- [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](32c79ee4-59ff-4c5a-94e7-c45f0e5fb14b.md) · *ft*
-- [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](3d57f2c2-1441-4e25-8cae-722aecbd3d14.md) · *ft*
-- [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](3df9d784-592c-423f-87c2-beb47aa8e344.md) · *ft*
-- [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](4e17f1a1-96b1-49ac-936f-8fdb71cbba0f.md) · *ft*
-- [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](4ef58217-0c56-4f06-b69a-1b266dc12e12.md) · *ft*
-- [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](50c7e100-76a8-42cb-b7d6-975ad1d92cc8.md) · *ft*
-- [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](59177e08-233e-4709-a5e5-c3e73017e143.md) · *ft*
-- [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](5bc68a5a-cf9d-4d4c-808a-657200b229e2.md) · *ft*
-- [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](6583022c-50c4-4c81-83fb-164ed6a3884c.md) · *ft*
-- [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](6832d12c-b27c-406e-98e7-eebba2665c7d.md) · *ft*
-- [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](68c87500-b25e-4156-a288-07ea828f26e4.md) · *ft*
-- [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](74b4046a-b9b9-4652-a852-6718ac4d0fe2.md) · *ft*
 - [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](778b5220-23fa-4041-9f80-7fa29ee27906.md) · *ft*
-- [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](7a263727-93be-4a17-b31c-8c0f5e777a33.md) · *ft*
-- [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](7b351dfc-2319-4f3d-a8a3-edf9dabeb6c7.md) · *ft*
-- [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](827023b9-775b-41be-8c74-21e55979337b.md) · *ft*
-- [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](b175487c-a606-4157-bb46-44664b96bda0.md) · *ft*
-- [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](c0a79d36-dea5-4407-b65a-d4f1d62c2731.md) · *ft*
-- [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](cafe1ddb-5959-4468-9bcb-9e75067287cf.md) · *ft*
-- [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](d04687c1-4bed-4bcb-9936-8b22099f421a.md) · *ft*
-- [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](dff9fbde-c86f-4e0a-89c3-ca104c998376.md) · *ft*
-- [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](edddc74f-b156-4a0c-93f0-95e2f2c36505.md) · *ft*
-- [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](ee90dd44-c9e8-406a-bd42-0e398613d8e9.md) · *ft*
-- [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](eecb7ff7-41dd-4799-841f-f843adfbb7cf.md) · *ft*
-- [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](ff392f18-1b60-4423-b6a7-76c847844da4.md) · *ft*
-- [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](ffc224c5-159d-4ade-9ee2-2eea6d104878.md) · *ft*
 - [Letter: Challenge assumptions, don’t rely on groupthink](9dde2083-d3d3-4c91-97f4-24b79b72efc6.md) · *ft*
 - [Letter: Board diversity should be a win-win for companies](53aa0996-210e-4848-9b91-d807fc8bba17.md) · *ft*
 - [Letter: Make Ryanair boss come clean on flying’s future](8f68329c-3e3d-48e3-b656-8a720a159ca1.md) · *ft*

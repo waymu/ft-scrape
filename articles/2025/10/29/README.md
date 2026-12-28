@@ -1,6 +1,6 @@
 # 2025-10-29
 
-149 articles · [October 2025](../README.md)
+126 articles · [October 2025](../README.md)
 
 - [Rachel Reeves faces £20bn budget black hole](84f7bf87-bede-4bfc-a613-783a7fcb70af.md) · *ft*
 - [Hedge funds invoke antitrust laws in new frontier of distressed debt wars](a674a1cd-946b-4c1e-998a-5e6da6673598.md) · *markets*
@@ -117,30 +117,7 @@
 - [Frank Bisignano’s increasingly great escape](075e268d-1ec9-47e0-bd78-dec2d9f95004.md) · *alphaville*
 - [Airbus sticks to jet delivery target despite supply chain disruptions](f50482bc-0d3d-43e0-8537-161f62bc000a.md) · *ft*
 - [Fiserv’s Argentine adventure results in tears](148bceaa-eaa3-4ffc-8278-da784cbec595.md) · *lex*
-- [Tech results as it happened: Meta shares knocked by huge AI spending while Alphabet rallies on record revenue](1751b26c-bee7-4a48-8b03-b2eac26f9976.md) · *ft*
-- [Tech results as it happened: Meta shares knocked by huge AI spending while Alphabet rallies on record revenue](2850f26b-99ef-4127-a1d5-5f7e95f241f8.md) · *ft*
-- [Tech results as it happened: Meta shares knocked by huge AI spending while Alphabet rallies on record revenue](2c3b37db-8c50-44c7-9fd9-4a53b9d7461f.md) · *ft*
 - [Tech results as it happened: Meta shares knocked by huge AI spending while Alphabet rallies on record revenue](32615d88-91a9-4fa8-8ad8-e6abb8e83397.md) · *technology*
-- [Tech results as it happened: Meta shares knocked by huge AI spending while Alphabet rallies on record revenue](4846d441-67b1-4f03-b4c7-223799bd08c4.md) · *ft*
-- [Tech results as it happened: Meta shares knocked by huge AI spending while Alphabet rallies on record revenue](488c6ddb-71f6-4769-906b-386b50c5bbcc.md) · *ft*
-- [Tech results as it happened: Meta shares knocked by huge AI spending while Alphabet rallies on record revenue](4c00b165-d432-425c-a5fb-96d88795181d.md) · *ft*
-- [Tech results as it happened: Meta shares knocked by huge AI spending while Alphabet rallies on record revenue](4cbfdc16-3307-44e1-8cff-10347d9e3c73.md) · *ft*
-- [Tech results as it happened: Meta shares knocked by huge AI spending while Alphabet rallies on record revenue](58f960df-3b6e-4553-b758-231df5e2c551.md) · *ft*
-- [Tech results as it happened: Meta shares knocked by huge AI spending while Alphabet rallies on record revenue](5c7f0062-848f-45ed-a143-e4682c62afc6.md) · *ft*
-- [Tech results as it happened: Meta shares knocked by huge AI spending while Alphabet rallies on record revenue](5e8dbd9b-4b90-4148-aa2e-d0ec264f5037.md) · *ft*
-- [Tech results as it happened: Meta shares knocked by huge AI spending while Alphabet rallies on record revenue](783990b1-ebf6-4623-a4eb-b9631e9316a3.md) · *ft*
-- [Tech results as it happened: Meta shares knocked by huge AI spending while Alphabet rallies on record revenue](82122092-8ecd-4641-acc9-067b8dbcf4e0.md) · *ft*
-- [Tech results as it happened: Meta shares knocked by huge AI spending while Alphabet rallies on record revenue](88477ecd-2b7d-49b3-a4ca-2c8d9dde203c.md) · *ft*
-- [Tech results as it happened: Meta shares knocked by huge AI spending while Alphabet rallies on record revenue](955571d9-b144-4570-9ce1-5173cc96e735.md) · *ft*
-- [Tech results as it happened: Meta shares knocked by huge AI spending while Alphabet rallies on record revenue](9964761f-0fa5-4e40-9188-616af0fe90ff.md) · *ft*
-- [Tech results as it happened: Meta shares knocked by huge AI spending while Alphabet rallies on record revenue](acc29643-e6b3-4e57-adef-4414460128e0.md) · *ft*
-- [Tech results as it happened: Meta shares knocked by huge AI spending while Alphabet rallies on record revenue](b3dc33b4-15a3-4dd3-95be-944e4944ba81.md) · *ft*
-- [Tech results as it happened: Meta shares knocked by huge AI spending while Alphabet rallies on record revenue](bcda8fb3-64b6-4d34-8d7e-102daeba5a34.md) · *ft*
-- [Tech results as it happened: Meta shares knocked by huge AI spending while Alphabet rallies on record revenue](beaaadd2-51b8-47c9-bf87-9340a8130ae5.md) · *ft*
-- [Tech results as it happened: Meta shares knocked by huge AI spending while Alphabet rallies on record revenue](c07f1bfd-586d-4783-9e49-ba214c30ac77.md) · *ft*
-- [Tech results as it happened: Meta shares knocked by huge AI spending while Alphabet rallies on record revenue](c7f2da8a-25a0-40aa-a122-bd09087c66cb.md) · *ft*
-- [Tech results as it happened: Meta shares knocked by huge AI spending while Alphabet rallies on record revenue](da0e250e-8cfc-476d-968c-fb8913168034.md) · *ft*
-- [Tech results as it happened: Meta shares knocked by huge AI spending while Alphabet rallies on record revenue](ff152c43-02ed-464e-b1da-cd1b97bbec51.md) · *ft*
 - [Thikra is an intriguing swansong for the Akram Khan Company](c70ab691-d5b3-4134-8b73-9a93fc8b1193.md) · *ft*
 - [Rachel Reeves looks at early scrapping of windfall tax on UK oil and gas sector](3a44080e-3331-4cdd-9c3c-408225e3632f.md) · *markets*
 - [Starbucks arrests sales decline as turnaround builds steam](eb78abea-5ee0-47db-8179-69551d87aee4.md) · *ft*

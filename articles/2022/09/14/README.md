@@ -1,6 +1,6 @@
 # 2022-09-14
 
-160 articles · [September 2022](../README.md)
+119 articles · [September 2022](../README.md)
 
 - [Letter: Cosset kids with creativity, learning and friendships](78d37ed0-575a-4c6c-952a-b7954e1e9f6d.md) · *ft*
 - [‘Under tremendous pressure’: the battle behind the UN report on China’s Xinjiang abuses](0d69e178-8f56-4153-84b2-7ca2d4fa80a4.md) · *ft*
@@ -113,47 +113,6 @@
 - [Hanoi’s ‘train street’ cafés reopen after three-year hiatus](efb05aa5-94c5-418f-9340-234dfd0073ae.md) · *ft*
 - [Covid response of governments and WHO was ‘too slow’, says report](3851ddff-09f3-4832-a800-eb69d50c0113.md) · *ft*
 - [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](034473b1-2589-4318-b033-2603f3099938.md) · *ft*
-- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](08fdf1bc-135f-4187-9cfe-0e6b657f8b90.md) · *ft*
-- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](09cf3efe-6e17-4d35-a415-088f66ada0bd.md) · *ft*
-- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](236eff80-acf5-4b8a-b4ae-87fd6a6dc40b.md) · *ft*
-- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](27d02cc1-2866-4ddc-88a0-f1ca6053b2a8.md) · *ft*
-- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](302899a0-8b09-48c1-a857-3adef7f06cb4.md) · *ft*
-- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](3ce939f5-03a5-4a15-9853-0705e1cc639a.md) · *ft*
-- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](415d5360-0829-45f4-977a-e6630483d655.md) · *ft*
-- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](43c05c57-e404-4bc8-a7ce-44284f5d1921.md) · *ft*
-- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](4a56e8f9-9962-4f21-bd1f-56ff8763c0ee.md) · *ft*
-- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](4adfa510-30b5-4269-ad8f-46ae80f5de63.md) · *ft*
-- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](5086a4b3-9f71-49d3-99b6-7873e045806b.md) · *ft*
-- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](5859ea0b-f0e0-4c4f-bae6-127b81b4a202.md) · *ft*
-- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](5a5dcf6f-1361-4b00-a312-29b4c0178c9f.md) · *ft*
-- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](5d8cc0a4-43d1-4484-a6cc-16d1183dfca4.md) · *ft*
-- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](6201f725-0304-4417-b328-6c264e5ab40b.md) · *ft*
-- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](630915ff-3a66-4842-b071-c341971736b8.md) · *ft*
-- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](647fdc42-e72c-4aff-b78b-ba24433867ee.md) · *ft*
-- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](6c8333ab-0a05-485b-936a-1e8827c5c047.md) · *ft*
-- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](7264a431-5fd4-4908-bfdb-8a88eb16e1a0.md) · *ft*
-- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](7dbeea4c-aea4-4a34-ad81-90570edad9cc.md) · *ft*
-- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](903a8417-82ef-4f35-bc4f-0810bdb22afc.md) · *ft*
-- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](904b30dc-405c-48ac-9d31-f83b387ae94f.md) · *ft*
-- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](91489570-e50d-479c-95af-499feccc4d26.md) · *ft*
-- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](92fe193b-3627-4b16-93cb-33336abfbf2d.md) · *ft*
-- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](a2ea70ac-8d85-4301-9126-ab9199038a15.md) · *ft*
-- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](b48fc670-74c8-4acc-90e6-58c18228e011.md) · *ft*
-- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](b5abdf58-c2e7-4a82-92e3-f0967b34be4d.md) · *ft*
-- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](bccb1071-af60-43e8-b6eb-3ec17f9a1152.md) · *ft*
-- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](c3dfd065-5c5c-4284-9022-0ff87794c3c8.md) · *ft*
-- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](c579004a-7833-40b6-b6df-8b2b017375c6.md) · *ft*
-- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](c6d28d97-30d6-4171-8d55-a4753253b4aa.md) · *ft*
-- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](d3a37325-2eb5-4496-9291-8995fe14e26f.md) · *ft*
-- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](d7742b85-620a-4139-ae02-eb320d034651.md) · *ft*
-- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](d8f68bd0-cc44-437c-adff-e019bada069a.md) · *ft*
-- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](da22187f-6045-46ed-9016-15b81d010f2e.md) · *ft*
-- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](df228a2e-a13a-49a1-b56f-4090dbe3c80c.md) · *ft*
-- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](e02d14a6-e70c-42f1-9519-d529112a35a5.md) · *ft*
-- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](e24c0bb7-6bff-4c8c-a338-4f22b09e0d06.md) · *ft*
-- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](f5d1eea5-2e62-451b-8512-950eb1c7e83e.md) · *ft*
-- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](f810c8df-df44-4b70-98de-1dc0739dad61.md) · *ft*
-- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](fb0fe34e-30c6-4ba0-a1bc-dfbe63f69794.md) · *ft*
 - [Correction: League party](96df530a-7d7c-41ff-949d-96b6deaebb16.md) · *ft*
 - [US Senate panel approves $6.5bn bill to fund weapons for Taiwan](6db3ca59-6495-47e8-8885-3f90c40900ae.md) · *ft*
 - [Letter: Not my King, literally!](d711ac1c-6947-48b2-8d2c-7a311c0978f2.md) · *ft*

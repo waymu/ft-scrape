@@ -1,6 +1,6 @@
 # 2024-01-14
 
-73 articles · [January 2024](../README.md)
+44 articles · [January 2024](../README.md)
 
 - [The City grandees who let the Post Office fight to the bitter end](43b6006e-cf0c-4333-a78f-cd0837b71067.md) · *ft*
 - [Short cuts: Paris hikes its tourist tax and BA returns to Stansted](b8ef3c23-be8b-4e99-a916-1d0e0b65ff34.md) · *ft*
@@ -45,33 +45,4 @@
 - [Psychology class: Behold the Ozempic effect on business](561d401f-cdcd-4f56-9b89-17fc78f9b6fb.md) · *ft*
 - [Economics class: Chile](96fe32d0-ac95-4812-b84c-cac7d1dcfdfd.md) · *ft*
 - [Geography class: UK life expectancy falls to 2010 levels](8e6f6df1-2d4d-4c0a-8d6b-38d34ae281dc.md) · *ft*
-- [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](00d51d52-39d7-47d9-b415-6a248ca01f98.md) · *ft*
-- [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](05119e00-472a-4f6a-9d6a-d567c6a49443.md) · *ft*
-- [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](0dcac7b7-eaa2-46f7-b6a7-aeee600838ad.md) · *ft*
-- [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](1c99b8d1-b9ca-4900-a963-3c161d5c0543.md) · *ft*
-- [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](1d24dd3b-1f17-40f9-9f51-b842fd0fab6b.md) · *ft*
-- [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](1f26cdc9-3da2-4fcf-bf00-c508d22df9ae.md) · *ft*
-- [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](374af3b7-ca95-45b5-b94a-f8dbba0f69f8.md) · *ft*
-- [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](378451cb-d9bd-44c3-8ba2-c252cff82b76.md) · *ft*
-- [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](3c6f6ad4-c17a-4760-a25a-5b4aec81e7cb.md) · *ft*
-- [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](4984a707-0c22-4e1c-8485-07d8643d5539.md) · *ft*
-- [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](4dfab1e3-af9e-4c02-9be8-929e6ca01a01.md) · *ft*
-- [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](4eb9e129-c607-4018-8e8a-d3afb8aac0e2.md) · *ft*
-- [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](51412b5c-c8af-4b24-baaa-87b8292e2ef9.md) · *ft*
-- [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](5c6fc5b1-bf8a-42e3-bff8-16a23ff40237.md) · *ft*
-- [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](609290f2-cf7c-4cce-ac88-c37b289f4267.md) · *ft*
-- [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](679478ff-cecb-4555-ad77-f4326dc6ec00.md) · *ft*
-- [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](6834a018-4df1-4cca-be25-05f594d4ecff.md) · *ft*
-- [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](7f04864a-f5b3-48bd-93a1-e075370075e7.md) · *ft*
-- [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](a55436ee-fec0-45d3-b831-3fa6e354c60b.md) · *ft*
 - [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](a69a042a-9f92-4121-9a80-d2be62dde2a0.md) · *equities*
-- [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](a9ca5b47-033f-4495-9703-04d9d4f237c3.md) · *ft*
-- [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](adcaa112-519e-4ec2-81ce-ff3ed8c7b048.md) · *ft*
-- [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](aed32ea9-218e-4370-8201-0ab31ff835a3.md) · *ft*
-- [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](b0ec9161-6e16-4817-aca4-17654bd80e61.md) · *ft*
-- [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](bf7b3151-846a-46f1-92d2-57e80c186b30.md) · *ft*
-- [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](c04d060c-8134-4650-b260-bcc84c03667a.md) · *ft*
-- [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](d822ab80-f4e3-4ee8-923b-99c706678096.md) · *ft*
-- [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](ecc501a9-7dbb-49bf-bb98-7e8cf0093aee.md) · *ft*
-- [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](f1b4608d-7e82-4ec1-9e15-21a7212cecc7.md) · *ft*
-- [News updates from January 15: US-owned commercial ship hit by missile off Yemen, German output contracts 0.3% in 2023](fa260442-dafc-4b5b-b21f-20d5204befe4.md) · *ft*

@@ -1,6 +1,6 @@
 # 2025-12-02
 
-125 articles · [December 2025](../README.md)
+106 articles · [December 2025](../README.md)
 
 - [FT Crossword: Number 18,228](88b81d80-4db6-494a-b469-9abd94f091ed.md) · *ft*
 - [Chair of OBR resigns in wake of premature publication of Budget economic forecast](6aeb9895-f85d-41e8-8bae-82d40a04d329.md) · *ft*
@@ -53,26 +53,7 @@
 - [India demands installation of government app on all smartphones](fe70b9ec-755b-44c6-a024-edbf4e178e52.md) · *technology*
 - [Just Eat Takeaway chief to step down weeks after Prosus deal](596ee19d-dc2d-4ad3-be17-3b7b2f8b1e94.md) · *ft*
 - [Budget foundations starting to wobble](85144230-0c01-49fe-8abc-6cffc617b8e9.md) · *ft*
-- [As it happened: OBR says Reeves did not mislead public over Budget forecasts](12d3bbc1-e037-458d-be9c-894a4d3c7c45.md) · *ft*
-- [As it happened: OBR says Reeves did not mislead public over Budget forecasts](1c8298e6-3ee8-4a6c-be04-0a6bb97a0b4e.md) · *ft*
-- [As it happened: OBR says Reeves did not mislead public over Budget forecasts](2af486cf-0a63-4645-bfc8-20324b64a79d.md) · *ft*
-- [As it happened: OBR says Reeves did not mislead public over Budget forecasts](2c225bf5-a5cb-406f-b013-0e5bb7815041.md) · *ft*
-- [As it happened: OBR says Reeves did not mislead public over Budget forecasts](2e0e26c7-b6ff-41e2-8e7a-c311fb14cccb.md) · *ft*
-- [As it happened: OBR says Reeves did not mislead public over Budget forecasts](31597e9c-c34b-466e-9b3a-1f05af4a32fd.md) · *ft*
-- [As it happened: OBR says Reeves did not mislead public over Budget forecasts](3196c06e-4f6b-4bed-aae2-8e29ed6e21ea.md) · *ft*
-- [As it happened: OBR says Reeves did not mislead public over Budget forecasts](4752d4c9-bbdf-4f26-ac43-d117cda41b7a.md) · *ft*
 - [As it happened: OBR says Reeves did not mislead public over Budget forecasts](48c29b11-deca-423c-bfbd-06968f43867d.md) · *ft*
-- [As it happened: OBR says Reeves did not mislead public over Budget forecasts](59e0ef06-4cf4-4130-aa0a-51dd7f109dad.md) · *ft*
-- [As it happened: OBR says Reeves did not mislead public over Budget forecasts](6fe87eeb-b36d-4683-86de-82c9db970664.md) · *ft*
-- [As it happened: OBR says Reeves did not mislead public over Budget forecasts](7fdb722b-880c-49b7-ad2a-53e4effe9184.md) · *ft*
-- [As it happened: OBR says Reeves did not mislead public over Budget forecasts](84cbf2fd-9dc2-45c0-893a-18cdb1abd301.md) · *ft*
-- [As it happened: OBR says Reeves did not mislead public over Budget forecasts](9742fe9c-d9a4-4522-94cc-10b7a6b9754b.md) · *ft*
-- [As it happened: OBR says Reeves did not mislead public over Budget forecasts](b0d5a0c2-4114-43be-84ba-bd83c9b68d7b.md) · *ft*
-- [As it happened: OBR says Reeves did not mislead public over Budget forecasts](cc70c3d0-a863-4f8a-8d3b-8c82eb94dadd.md) · *ft*
-- [As it happened: OBR says Reeves did not mislead public over Budget forecasts](d035f1db-5c6b-496f-8e89-c1a83ba19a48.md) · *ft*
-- [As it happened: OBR says Reeves did not mislead public over Budget forecasts](dd258820-3b53-4425-b154-833d5b8d69c9.md) · *ft*
-- [As it happened: OBR says Reeves did not mislead public over Budget forecasts](df0c6ce5-a646-41f0-ae29-4a183af44b13.md) · *ft*
-- [As it happened: OBR says Reeves did not mislead public over Budget forecasts](ecc9413e-78cc-4216-9e02-69050533db02.md) · *ft*
 - [Vladimir Putin accuses Europeans of sabotaging Ukraine peace push](c75d976f-e22a-4c95-9a14-fc6677511b15.md) · *ft*
 - [Monkeys to be spared in some US drug trials](5a14beae-0eb6-4eec-ad36-0f13d4fc4a56.md) · *ft*
 - [Rate cuts will end in leading economies next year, says OECD](2d7634d0-bc69-42e5-91c4-68b1fb250f58.md) · *ft*

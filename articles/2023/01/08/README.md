@@ -1,6 +1,6 @@
 # 2023-01-08
 
-72 articles · [January 2023](../README.md)
+42 articles · [January 2023](../README.md)
 
 - [Casino mecca Macau gambles on becoming a global tourist attraction](c997ce4b-f818-40ed-a0c5-752f32799a9c.md) · *ft*
 - [Japan’s reckoning with religious threats, real and imagined](adbb7357-bd37-480c-8dbd-fa75db0b6ba3.md) · *ft*
@@ -41,36 +41,6 @@
 - [Brazil police arrest 300 after pro-Jair Bolsonaro rioters storm Congress](313d1eff-0ca0-4a32-9371-a583a17373a2.md) · *ft*
 - [US military deepens ties with Japan and Philippines to prepare for China threat](bf5362de-60a6-4181-8c2a-56b50be61383.md) · *ft*
 - [FirstFT: Bolsonaro supporters storm parliament complex](0d1f6700-30ba-4183-89bb-579aa6ae668e.md) · *ft*
-- [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](002faafb-e741-4251-85b2-485b88987c38.md) · *ft*
-- [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](09328758-c53c-4013-971b-267df08263d8.md) · *ft*
-- [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](1320b2be-5493-4734-bd75-c4a0e5c567fa.md) · *ft*
-- [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](17b158fc-2127-4d64-81d9-1ef93edbef5c.md) · *ft*
-- [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](26dc907d-7ac7-4beb-897d-dab64ac8b662.md) · *ft*
-- [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](283feedf-ae75-47b6-b57c-6390d9b52db0.md) · *ft*
-- [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](2a779fc5-d043-4de3-a0d4-c68f190e5bf5.md) · *ft*
-- [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](2e2c3988-77ce-4218-a150-81e0183fb060.md) · *ft*
-- [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](3ae8f3fd-30c4-4de3-bee2-329552f0dea5.md) · *ft*
-- [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](3bf1fbec-3b44-4f38-b565-c39cb5e9674b.md) · *ft*
-- [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](423f0731-dfae-42ec-93c8-efd4b650a9a6.md) · *ft*
-- [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](44c0dc90-5591-4780-854d-7838d124e5cb.md) · *ft*
-- [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](4f2b6b05-45ba-46c4-ad11-60b061cb40dc.md) · *ft*
-- [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](528cc938-3b35-4870-b1cb-6ea3c1189e71.md) · *ft*
 - [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](5f5981c6-8ec4-4241-9abf-2bd9fcfcc4b8.md) · *ft*
-- [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](60844972-f97a-40d0-bac2-4a28b1cc9799.md) · *ft*
-- [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](6feda5da-bac6-4e29-bb4e-d9678ad6721d.md) · *ft*
-- [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](7b4c28ea-2e99-46ff-802d-c243a1a11057.md) · *ft*
-- [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](7d556eea-0f5b-40aa-bc79-17796720e435.md) · *ft*
-- [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](8473d4cd-d312-45c5-9ac0-6cbc6558edc3.md) · *ft*
-- [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](a48cad89-4d64-4042-b24b-6f648c687b9a.md) · *ft*
-- [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](a9b5589c-3a90-486b-b87a-59f06a29eae4.md) · *ft*
-- [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](b065dfea-01a2-4d5b-86ba-4b3bdd6c3ab9.md) · *ft*
-- [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](b0ae9228-da21-4061-a93a-c1c9fd3a8a03.md) · *ft*
-- [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](d7a2227e-ad9d-4f35-9537-d6a2e3dcea2d.md) · *ft*
-- [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](e0fb58a1-4f24-46b5-8710-43f5ebd9765c.md) · *ft*
-- [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](e919d350-ef5e-4e35-85fb-e842f5660bcb.md) · *ft*
-- [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](f067bb95-6027-4409-bee3-1afa5370fca9.md) · *ft*
-- [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](f904fefd-8684-4ae9-8b84-7236aaced8a0.md) · *ft*
-- [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](fc25efe2-c476-4c5c-8c5a-28ef0c4f7ba7.md) · *ft*
-- [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](ff3c3857-6fe5-485d-93b6-50e637683c2e.md) · *ft*
 - [Geography class: Scientists study how wavy jet stream plus ‘extra warmth’ fuels extreme weather](f69db276-30a2-43ce-8f28-103d37e9b4c1.md) · *ft*
 - [Who are the rioters who stormed Brazil’s government offices?](6e5b9478-c9f2-4df2-a4fb-339411f41c38.md) · *ft*

@@ -1,6 +1,6 @@
 # 2024-03-10
 
-85 articles · [March 2024](../README.md)
+56 articles · [March 2024](../README.md)
 
 - [Joe Biden says Benjamin Netanyahu is ‘hurting Israel’ with high death toll in Gaza](71af0378-82a0-49c0-a68c-3ced557e7c89.md) · *ft*
 - [China’s indebted provinces meet state bankers to discuss debt relief](d91153fd-a1f0-425a-910b-722b1b104150.md) · *markets*
@@ -57,33 +57,4 @@
 - [Geography class: Warmer, wetter, hotter, drier — February caps unending stretch of record temperatures](abb3e441-c910-4b36-a517-0b451bfd35c3.md) · *ft*
 - [Geography class: Sweden joins ‘Nato lake’ on Moscow’s doorstep](3cd0069e-69f5-4ea7-bc8b-d970c6e317dd.md) · *ft*
 - [EU warned of rising risk of systemic financial shocks from continent warming](fcff8bcc-ed54-4e11-86ed-ef8e74506841.md) · *ft*
-- [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](07017270-70be-4933-96fa-f507d993648f.md) · *ft*
-- [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](085dfae1-7ae3-4a68-ab91-92891286cbf2.md) · *ft*
-- [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](12e1d990-fad4-4142-bf01-2ecabdfebb86.md) · *ft*
 - [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](353d8205-4cd3-4237-88ea-9b2f1cd7da08.md) · *equities*
-- [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](392d7cda-cd31-4b0a-8674-0cb59c3b084c.md) · *ft*
-- [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](3cc4a2b4-2b63-423a-9826-20ef2cb918a9.md) · *ft*
-- [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](3ed1af5c-2484-437b-9e01-b423039d571a.md) · *ft*
-- [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](4a3c8a4e-45fd-4fb0-88fb-235c04c492a2.md) · *ft*
-- [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](4c35b7d7-77c8-4130-b9da-dc7bc96dc589.md) · *ft*
-- [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](54d6c9d0-c713-4523-b3d0-0f8e3dcc0a3f.md) · *ft*
-- [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](5cf71a1d-f862-4135-8aca-03faf0515609.md) · *ft*
-- [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](602e87cf-3086-449b-94ad-cb5d92a6e26c.md) · *ft*
-- [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](6e624f57-c7d7-4bc5-b9df-8b4665d225dd.md) · *ft*
-- [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](6efde101-bf34-4caf-8616-d122b87672ad.md) · *ft*
-- [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](7070fed9-4e04-480a-a49f-ce0cf5634cd4.md) · *ft*
-- [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](86ab07b4-33a0-4524-835c-efe4a67413e4.md) · *ft*
-- [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](a7af3e43-5381-4583-acd3-d7b9527b673b.md) · *ft*
-- [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](ac18261a-fe7e-46e2-9bef-0cae968578fe.md) · *ft*
-- [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](b680e3ff-14f4-4ceb-b4b4-7c0f9cc880b9.md) · *ft*
-- [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](be0be49c-48d4-4703-b3f4-1f059ffa5e96.md) · *ft*
-- [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](c285abe6-35a7-4684-904c-df537cacc4ff.md) · *ft*
-- [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](c581403b-4167-454b-91d3-954aad54e17b.md) · *ft*
-- [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](c58d18f7-5d0e-4d48-ac88-4c2df43c8f17.md) · *ft*
-- [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](c6e5f718-6eb3-452b-9c4f-1161cf4805f3.md) · *ft*
-- [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](c9d8951c-3a49-4084-8eac-9a92bf4f4af1.md) · *ft*
-- [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](d6f11db0-5b30-42bd-bd55-92ac4a56fbeb.md) · *ft*
-- [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](e960ddce-26a4-45aa-9b41-70c931046ab3.md) · *ft*
-- [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](f3e6269c-8be0-49ed-b705-6289c190ad58.md) · *ft*
-- [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](f9ac8504-28cd-4247-b590-2a1216452416.md) · *ft*
-- [News updates from March 11: Brussels eyes up to €3bn in frozen Russian assets for Ukraine; Biden proposes higher taxes](fd956978-432f-42ed-9a6b-50c9100f9bd9.md) · *ft*

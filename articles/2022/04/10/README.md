@@ -1,6 +1,6 @@
 # 2022-04-10
 
-91 articles · [April 2022](../README.md)
+49 articles · [April 2022](../README.md)
 
 - [Japan’s titanium makers expected to gain more US business from Ukraine war](c8a3d527-0348-498f-b31c-9a12d978e03c.md) · *markets*
 - [Trump backs Mehmet Oz in closely watched Pennsylvania Senate race](360f3d59-aea0-4646-87fe-1a0d8c99759e.md) · *ft*
@@ -50,46 +50,4 @@
 - [A day of design inspiration in Singapore with hotelier Gaurang Jhunjhnuwala](a72c7f16-667e-41e9-bab6-1a4d26d137ce.md) · *ft*
 - [UK health bosses accuse government of ‘abandoning interest’ in Covid](ccce4f95-b09b-4611-81cd-d0c583e4ba7b.md) · *ft*
 - [Rematch for the Elysée: Emmanuel Macron battles to hold ‘republican front’ against Marine Le Pen](164a5f81-712f-482c-8369-7c8ca22dcfb0.md) · *ft*
-- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](07be91b5-253a-4cbd-9e1f-ac6bafff84f8.md) · *ft*
-- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](10dc4143-e7ba-41cf-82a1-caf89b78f319.md) · *ft*
-- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](14b21c52-221f-4ab5-a59a-cc2ea90bda01.md) · *ft*
-- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](2056fa4c-80f1-49e3-8e44-068dbec3d396.md) · *ft*
-- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](22c90910-5762-4a25-9d73-8ecd53d4c4f5.md) · *ft*
-- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](2b36ebfa-0021-4f3e-aa32-f74898b1bc2a.md) · *ft*
-- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](3a9f731c-81e3-4d8a-91b3-451d633d9b60.md) · *ft*
-- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](40c7798a-ef80-4176-91ce-7af804d61fc6.md) · *ft*
-- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](4134f207-90e3-4b2b-a05d-70464810f1dc.md) · *ft*
-- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](437e06e2-1778-492d-bc34-d22cf0e9478e.md) · *ft*
-- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](45dd0d0f-15c4-42d2-9388-37f64821c888.md) · *ft*
-- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](49ffa126-6afe-4871-8225-87190425cd46.md) · *ft*
-- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](4fa6248e-db6a-44a7-8a83-de4179ee1ffa.md) · *ft*
-- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](5163bc57-541f-4565-b306-6ec4818217c6.md) · *ft*
-- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](55f473f8-f5a8-4368-93dd-dfe0d2f1cebd.md) · *ft*
 - [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](56df1dc0-6cf3-41f8-a644-d44be5085ee8.md) · *ft*
-- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](627662dc-19e5-49dc-91bd-da4c0622019f.md) · *ft*
-- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](66a22e0c-2fd9-4915-bc66-3aa654e9cd25.md) · *ft*
-- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](6a768bcd-3f62-430e-be39-1287050fa66a.md) · *ft*
-- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](6ca4a994-62a7-44e1-8024-a58e24854cfc.md) · *ft*
-- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](77221d1c-1b95-4955-a875-a0ab8bd35830.md) · *ft*
-- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](8047fc37-5a97-4b38-b69a-59b625a1b375.md) · *ft*
-- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](80a6e648-2859-4ca1-a3df-fec95e9d8966.md) · *ft*
-- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](86f530f5-0215-4d65-bfb7-0681d102511d.md) · *ft*
-- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](8bf6fae4-d6db-4cff-8b60-976ac8405c96.md) · *ft*
-- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](91066e19-f99c-4dbb-90fe-20ffafebbf1f.md) · *ft*
-- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](9584fc31-33ad-4cb8-8c99-34cb08225c8f.md) · *ft*
-- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](9792f0d6-4090-43a5-ad0f-11cf7a4a99f7.md) · *ft*
-- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](99b56483-5afe-4ec4-a728-fa612c527c8a.md) · *ft*
-- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](9a4c235d-5382-40f9-8314-e0c19152ac92.md) · *ft*
-- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](9d6c0659-283d-4ebf-9f9a-c0a01cec35f3.md) · *ft*
-- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](a600f8e6-05ce-4cd5-b96b-254b61dc3adb.md) · *ft*
-- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](ac25de89-66ec-4251-a4fd-5b7727afa759.md) · *ft*
-- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](af7a4ecf-ff28-45fe-be19-064d29033b33.md) · *ft*
-- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](d2b001d0-0b60-4c6a-839f-68787b807e7d.md) · *ft*
-- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](da4cfd81-fcd7-4d24-b9f2-fbf8d0bb91f9.md) · *ft*
-- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](dcfe4a22-692c-4bcc-accf-732cac1a872d.md) · *ft*
-- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](ddb066c1-003f-4f81-aa7d-84e5ddd4f75c.md) · *ft*
-- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](e1672819-4130-479d-a1f1-794f7bcd2b7c.md) · *ft*
-- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](e561c6c5-750a-4af6-a121-075220c124c3.md) · *ft*
-- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](e5f3a7cf-dc4d-40de-80bf-7cc64ec23cd5.md) · *ft*
-- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](ee93902c-a5c9-4150-a801-6f7641a2699b.md) · *ft*
-- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](fec7d1f8-8fb1-4655-8210-414f623a87c5.md) · *ft*

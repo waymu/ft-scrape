@@ -1,6 +1,6 @@
 # 2024-12-19
 
-147 articles · [December 2024](../README.md)
+108 articles · [December 2024](../README.md)
 
 - [Trump threatening more tariffs](340e4573-010b-4f12-b24d-ddd94d70a764.md) · *ft*
 - [Donald Trump’s tariff threat adds to fears over China growth](5e5aaef6-1f40-40ea-9cc9-1a4d0088101a.md) · *ft*
@@ -107,45 +107,6 @@
 - [Rate drop, market drop](c8ba34a6-aca5-4da8-a71b-bd89cb3bee4f.md) · *markets*
 - [Walmart pushes back climate change targets](6e736f15-e1c6-4e29-ad4c-1f7b3d68258a.md) · *ft*
 - [FirstFT: US government on brink of shutdown](ed6ccd63-ee2c-4df3-b683-4651f1a93140.md) · *gillian-tett*
-- [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](03cca11a-f110-47ad-b879-886474f31236.md) · *ft*
-- [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](078b41f3-8c8c-4036-94fe-828cf1162550.md) · *ft*
-- [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](0bc4866f-1dd3-4908-a372-4f8b82df9b80.md) · *ft*
-- [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](11035373-8274-44ef-b8c4-200251973a84.md) · *ft*
-- [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](13f57620-92d9-40bf-b6fd-851618058e9e.md) · *ft*
-- [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](204f3f35-dc89-4978-a9d2-e3b78aa0eb64.md) · *ft*
-- [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](20563faa-dda7-4014-9b2e-f756a82d312d.md) · *ft*
-- [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](2270df7f-7f56-41ee-b8a7-da70e1fcd86a.md) · *ft*
-- [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](28d4c2d4-6bbd-4002-a7ca-0e17fcdd23a0.md) · *ft*
-- [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](42f52d6e-81a7-4e71-b658-a2532fe94480.md) · *ft*
-- [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](4aae44eb-70ad-455f-a5f2-712d38aac646.md) · *ft*
 - [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](51e2cafa-407b-4118-a17e-97ad6d2af228.md) · *ft*
-- [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](52cf7106-d83f-431b-abf8-d98759464c53.md) · *ft*
-- [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](54e03093-89a0-4af6-afd3-e143712890bb.md) · *ft*
-- [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](56bd74a4-a1ed-48e2-ac95-290dcf3e0f0b.md) · *ft*
-- [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](5d9e1e49-e13f-4b85-9a69-9d870bb10ea6.md) · *ft*
-- [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](61e38d70-d344-4f19-b966-6427d135bb05.md) · *ft*
-- [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](6ab525cb-bcbe-492c-904b-1591caa77682.md) · *ft*
-- [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](6b333323-886b-4ace-a585-dd9d0ff62254.md) · *ft*
-- [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](75a66b23-1281-4eaa-9881-2038e3e7b8f8.md) · *ft*
-- [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](794f58f5-ff3e-42e6-9ff9-a409363399eb.md) · *ft*
-- [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](7bc93c69-bea1-421b-b351-cc64d3af6ba5.md) · *ft*
-- [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](86b9ca0d-d810-458f-8e21-4b2d92ffadfe.md) · *ft*
-- [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](89a1e74b-59a2-4404-aa05-5e02ef1fecb6.md) · *ft*
-- [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](9988364f-5507-4206-a82f-7b146e573f6f.md) · *ft*
-- [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](a278c727-1353-4566-87e2-84bea27c3fa6.md) · *ft*
-- [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](a813baf3-74f6-4da9-8335-7abef1c7a833.md) · *ft*
-- [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](b6c20aa6-f6b0-462c-bdc6-b798ec57346c.md) · *ft*
-- [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](bc2f65cd-0dca-4128-909b-07f1b408733e.md) · *ft*
-- [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](be9ca78a-8c3f-4681-9787-457f2be11b54.md) · *ft*
-- [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](c287dfd7-b517-4335-b487-a6ff41d5f2c1.md) · *ft*
-- [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](ce6a31b1-c653-4b65-b4ad-e2f3a03a6976.md) · *ft*
-- [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](cfe95733-76ee-429a-bc34-30fa6b7bb206.md) · *ft*
-- [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](d4cb2e2e-bede-4b64-beb5-0a53d6ac3ad0.md) · *ft*
-- [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](d998fb22-b65d-4498-9833-c41544827a04.md) · *ft*
-- [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](edc1676c-0964-4430-95d7-23d04bc12b20.md) · *ft*
-- [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](ee836102-929a-49ac-aedb-8e58b34ac232.md) · *ft*
-- [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](f9eb6ed7-55bb-45c0-9e1d-6ed284198150.md) · *ft*
-- [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](fa073773-f951-4dc2-8881-e9284dd26f5e.md) · *ft*
-- [News updates from December 20: US House approves stop-gap bill to keep government open; Car ploughs into German Christmas market](fd72ba17-27fd-4fba-9166-3d07e09d716e.md) · *ft*
 - [Transcript: Rate drop, market drop](a7519d59-1ad1-47d7-be9b-b786672b3dc8.md) · *ft*
 - [Sigourney Weaver stars in a bleakly spectacular The Tempest — review](00e3e54e-ba2f-4413-9c52-fbe1da1c81d4.md) · *ft*

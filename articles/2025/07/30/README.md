@@ -1,6 +1,6 @@
 # 2025-07-30
 
-147 articles · [July 2025](../README.md)
+113 articles · [July 2025](../README.md)
 
 - [Women’s England team celebrate Euro 2025 win](73a3d89a-19d6-4574-97ac-ff783f766b8a.md) · *ft*
 - [Jeffrey Epstein co-conspirator Ghislaine Maxwell asks for clemency in exchange for testimony](8f923af7-98ea-4dda-9990-ee707faecc3b.md) · *ft*
@@ -66,41 +66,7 @@
 - [Pan — a strange and original portrait of teen chaos](af7c2fcc-e231-4dd7-a859-54a0d6a0ef35.md) · *ft*
 - [Investors take aim at fossil fuel bond financing](29a52a0d-8e0d-436e-a1df-f219715c53d2.md) · *markets*
 - [Canadian maple syrup finds itself in a sticky tariff situation](30f378ab-9a00-44fb-ab42-a45b09a52c36.md) · *markets*
-- [Fed decision as it happened: Dollar surges after Powell signals no imminent rate cut](02c69a72-5181-445e-86db-85c9d0c5911f.md) · *ft*
-- [Fed decision as it happened: Dollar surges after Powell signals no imminent rate cut](09d40913-3d17-4efb-ba5a-8391226156db.md) · *ft*
-- [Fed decision as it happened: Dollar surges after Powell signals no imminent rate cut](0aa2fcfa-fd83-4be6-8884-2ffbcec73ceb.md) · *ft*
-- [Fed decision as it happened: Dollar surges after Powell signals no imminent rate cut](101fb9ef-3dd4-45b5-b77c-d52904f93c57.md) · *ft*
 - [Fed decision as it happened: Dollar surges after Powell signals no imminent rate cut](12701f0c-746a-4437-b7c9-7538e6d57689.md) · *equities*
-- [Fed decision as it happened: Dollar surges after Powell signals no imminent rate cut](1d26469f-9f07-48d9-9cc4-35d9de77bbb2.md) · *ft*
-- [Fed decision as it happened: Dollar surges after Powell signals no imminent rate cut](1d31670b-820d-4e3c-b4a3-b1076e294032.md) · *ft*
-- [Fed decision as it happened: Dollar surges after Powell signals no imminent rate cut](2f17bb73-2156-4346-85de-a2d3363caebe.md) · *ft*
-- [Fed decision as it happened: Dollar surges after Powell signals no imminent rate cut](309bd321-b2f0-4fba-bd1a-bec1f10170a5.md) · *ft*
-- [Fed decision as it happened: Dollar surges after Powell signals no imminent rate cut](34157488-cc3a-4843-b4cc-68dcd9a88b96.md) · *ft*
-- [Fed decision as it happened: Dollar surges after Powell signals no imminent rate cut](3a78ee64-4f98-4d86-a962-9b5d96d3c249.md) · *ft*
-- [Fed decision as it happened: Dollar surges after Powell signals no imminent rate cut](42d43df1-b3d7-4249-b311-b239dfd1a390.md) · *ft*
-- [Fed decision as it happened: Dollar surges after Powell signals no imminent rate cut](49e2d12b-cf5c-4b8b-964d-61b90ffa2acb.md) · *ft*
-- [Fed decision as it happened: Dollar surges after Powell signals no imminent rate cut](4bac12c7-7259-4a08-b3d0-eb12643a99e6.md) · *ft*
-- [Fed decision as it happened: Dollar surges after Powell signals no imminent rate cut](5d40bef0-82f9-43e4-8f7c-efb6b37cfced.md) · *ft*
-- [Fed decision as it happened: Dollar surges after Powell signals no imminent rate cut](6b21e9c8-7e8a-41a4-aedb-24243fe507cc.md) · *ft*
-- [Fed decision as it happened: Dollar surges after Powell signals no imminent rate cut](72902088-60af-41d0-a8be-a32bee3ecb1d.md) · *ft*
-- [Fed decision as it happened: Dollar surges after Powell signals no imminent rate cut](751ca79a-a372-4e11-aeb1-ec59e1677b21.md) · *ft*
-- [Fed decision as it happened: Dollar surges after Powell signals no imminent rate cut](77833bac-2d78-4652-8b05-44a78814bd03.md) · *ft*
-- [Fed decision as it happened: Dollar surges after Powell signals no imminent rate cut](77d5a59b-e4b2-4bfc-8fc9-8d4d2d2f143d.md) · *ft*
-- [Fed decision as it happened: Dollar surges after Powell signals no imminent rate cut](79d7d865-89d4-42ad-a65f-3f4d2218441c.md) · *ft*
-- [Fed decision as it happened: Dollar surges after Powell signals no imminent rate cut](86d3ee51-1a70-49e9-a91e-4854370af2fc.md) · *ft*
-- [Fed decision as it happened: Dollar surges after Powell signals no imminent rate cut](96bf519e-ec46-488a-a93c-4cdeef5dcde5.md) · *ft*
-- [Fed decision as it happened: Dollar surges after Powell signals no imminent rate cut](99af5b2d-7c9d-4af0-82d6-5fc302e75a5d.md) · *ft*
-- [Fed decision as it happened: Dollar surges after Powell signals no imminent rate cut](af652d1a-3da3-4935-89e7-2a93a1f15877.md) · *ft*
-- [Fed decision as it happened: Dollar surges after Powell signals no imminent rate cut](b6043977-abfa-42ce-9211-cd26cb68fa1c.md) · *ft*
-- [Fed decision as it happened: Dollar surges after Powell signals no imminent rate cut](c3f7dc80-30a7-4b78-8dd6-13caff5a100a.md) · *ft*
-- [Fed decision as it happened: Dollar surges after Powell signals no imminent rate cut](c44cb833-3e64-4673-b8a4-c5a4a600ab08.md) · *ft*
-- [Fed decision as it happened: Dollar surges after Powell signals no imminent rate cut](df9307cd-464e-4d5b-9269-a23254e91aea.md) · *ft*
-- [Fed decision as it happened: Dollar surges after Powell signals no imminent rate cut](ea0b6ef1-7573-4f98-83fa-a84d9b6b0d8b.md) · *ft*
-- [Fed decision as it happened: Dollar surges after Powell signals no imminent rate cut](eb8878ef-ca74-4ffa-b3dd-7b575eb68050.md) · *ft*
-- [Fed decision as it happened: Dollar surges after Powell signals no imminent rate cut](f2133d5f-52d5-45ab-a897-e018f0c395b8.md) · *ft*
-- [Fed decision as it happened: Dollar surges after Powell signals no imminent rate cut](fe679557-5401-4869-a559-db6215591cc5.md) · *ft*
-- [Fed decision as it happened: Dollar surges after Powell signals no imminent rate cut](fe9f327c-ae00-4240-9190-3258e8262976.md) · *ft*
-- [Fed decision as it happened: Dollar surges after Powell signals no imminent rate cut](ffd72d87-0bcf-4094-a270-052861faa15a.md) · *ft*
 - [Volodymyr Zelenskyy’s moves against anti-graft bodies had chilling effect, warns official](bdb94ef0-600e-4108-93ae-041ac7ac91b0.md) · *ft*
 - [What could a Trump appointee do at the Fed?](73f82c7a-2484-4b27-a7c0-c8bc426e2849.md) · *ft*
 - [Donald Trump announces 25% tariffs on India, then says talks continuing](d2f52819-db79-4cb9-a4f0-43820643cda1.md) · *ft*

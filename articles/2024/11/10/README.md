@@ -1,6 +1,6 @@
 # 2024-11-10
 
-83 articles · [November 2024](../README.md)
+46 articles · [November 2024](../README.md)
 
 - [Sunday Number 66: Numbers Puzzle](13833d7b-c2b4-4122-90d3-881424951f39.md) · *ft*
 - [Trump rules out jobs for Mike Pompeo and Nikki Haley in administration](a745e736-b9fe-4244-aa17-e577764bcfbd.md) · *ft*
@@ -46,42 +46,5 @@
 - [FirstFT: Bitcoin hits a record high](3cc5c046-666e-415b-a412-efc5d3ee1162.md) · *martin-wolf*
 - [Donald Trump’s allies coalesce behind Rick Scott’s bid to lead Senate](b2042fe1-efd6-47c6-a90b-ecd88468da99.md) · *ft*
 - [Clarification: Litasco](4e207e48-975b-47d9-aa45-9ead41fae599.md) · *ft*
-- [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](06970620-a54c-4d14-965b-1f02f43c1019.md) · *ft*
-- [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](0ebbb42d-cc0a-4eb9-aabe-a86e3e932ec3.md) · *ft*
-- [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](18c0d043-339e-4616-82cc-26f42d2a6386.md) · *ft*
-- [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](1cab156d-e673-4e33-81e5-2d44503b6dbf.md) · *ft*
-- [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](2073e1c1-55a1-4b73-93d3-50e3bce9281a.md) · *ft*
-- [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](243c95da-6e34-4837-8842-08969bd392e1.md) · *ft*
-- [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](2dde733d-02a0-43c5-95c6-c7ccbaf3b60f.md) · *ft*
-- [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](34fffdc3-7ff6-4fe8-ba86-31158cbc7761.md) · *ft*
-- [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](39f1071a-466b-4b90-9459-ffa8f2a24906.md) · *ft*
-- [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](3d7fd6ac-ec2a-47c5-8210-048f70b3ac6a.md) · *ft*
-- [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](4517451b-2d3e-4b61-b587-aebc2d8d1dfb.md) · *ft*
-- [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](45e69073-2059-4e85-8864-0f3c055c4f66.md) · *ft*
-- [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](4770a433-d016-49fb-8cca-9754b5b51b04.md) · *ft*
-- [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](48097eb1-1881-4fa7-a7cc-621f21c31a7f.md) · *ft*
 - [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](4e304f28-4caf-4fbf-987c-17fc6de4fc4a.md) · *ft*
-- [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](5040e16c-58a6-4514-ae58-832a0fb68373.md) · *ft*
-- [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](65f201d1-e87e-4bee-af6e-c814fdfb32df.md) · *ft*
-- [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](750dc538-aa94-4e31-8755-ddcf434a6928.md) · *ft*
-- [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](835450da-c873-44a4-b681-bd88c4e0ba33.md) · *ft*
-- [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](8b6971df-1352-4f65-b21b-3607213a44bc.md) · *ft*
-- [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](966ccc28-830a-4fe5-8638-982817028b70.md) · *ft*
-- [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](9d28f1bf-26e9-400f-8607-a7efa1eb65d5.md) · *ft*
-- [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](a7328bf3-35a7-4a5d-8344-0b4607c8f6c4.md) · *ft*
-- [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](b5e77ff8-73d8-4873-8883-0f2ce2537f17.md) · *ft*
-- [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](baf920a1-6730-45c5-85b4-4aecc8d971a2.md) · *ft*
-- [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](bbb30e54-2232-4222-b57a-6e8da22b033e.md) · *ft*
-- [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](c1ba8b9d-1280-4af6-a3fe-549d706494dc.md) · *ft*
-- [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](ca6163be-ad93-4a18-825f-076fb827c098.md) · *ft*
-- [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](df1a53a3-c63e-45ec-be08-fcaf1a4c69ab.md) · *ft*
-- [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](e52dc395-be73-4843-b692-afdfb7d1ae8b.md) · *ft*
-- [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](eb5e5fb0-0d91-4f95-8749-81d7647efede.md) · *ft*
-- [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](edb7f54e-1a57-489e-b647-092038246a80.md) · *ft*
-- [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](edb9e5b2-6746-419e-a91f-882e07f62f4b.md) · *ft*
-- [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](f027eec9-f2ba-4edd-b8ae-295acb6bc80a.md) · *ft*
-- [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](f74795ee-8426-42c3-8541-07baee38e2ef.md) · *ft*
-- [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](f8531c2d-d289-448c-8140-a8d94c38c8a2.md) · *ft*
-- [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](fb1fd662-7ffa-48cb-b623-696675f2cbce.md) · *ft*
-- [News updates from November 11: Value of global crypto market tops $3tn for first time in three years; Trump picks Stefanik for UN role](ffadc5f6-a634-4dcc-85bd-2f01d66d7866.md) · *ft*
 - [Business class: Greggs shares fall as analysts predict near-£100mn Budget hit](8aeef922-f007-4ec8-bf37-a6ee645e1b57.md) · *ft*

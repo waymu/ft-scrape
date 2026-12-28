@@ -1,6 +1,6 @@
 # 2023-08-14
 
-146 articles · [August 2023](../README.md)
+108 articles · [August 2023](../README.md)
 
 - [Letter: If only my new washer performed like my old car](f6a99947-b5ed-4be5-a679-ede631b64566.md) · *ft*
 - [Letter: Ministers must look again at offshore wind regime](2632fcfb-f4d8-406d-8c0e-19cda4d64357.md) · *ft*
@@ -103,45 +103,7 @@
 - [UK ministers miss small business procurement spending target](2cb5afa5-6ed2-4141-a028-4c327704fc7e.md) · *ft*
 - [Youth activists win landmark US climate legal victory in Montana case](801d100a-6854-421d-a570-4d1b4c4b29bc.md) · *ft*
 - [Warren Buffett’s Berkshire builds $814mn stake in housebuilders](ad109048-15d2-4f5d-b2b5-8d4335ffb809.md) · *markets* (equities)
-- [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](0e284d1f-975d-4339-8448-75d740951c47.md) · *ft*
-- [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](10546c1e-3123-464b-96dd-1fe3083d84df.md) · *ft*
-- [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](11f41c1e-00c1-4dc6-89a7-85ccc8871289.md) · *ft*
-- [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](1381fabd-41df-4ba1-bcc4-609a6281b717.md) · *ft*
-- [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](159cb5b6-a014-4310-b175-fe4661b98ded.md) · *ft*
-- [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](276ed03c-faa0-4b64-b4d9-4820977eed3e.md) · *ft*
-- [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](2fdb5cbb-7dd2-4f7b-859e-51e8ebf184bd.md) · *ft*
-- [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](36a34a46-1d05-4897-b3d0-29b4461d6f92.md) · *ft*
-- [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](3982c5b1-633a-49c3-9a58-c90dfc6e2678.md) · *ft*
-- [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](411b3cd2-8258-45a8-ae88-a9b569a525b7.md) · *ft*
-- [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](538bfb82-2389-4dbf-b1f6-1df233ed6793.md) · *ft*
-- [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](53a50485-2311-44a5-b0d3-f4d00890d084.md) · *ft*
-- [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](5e5bcbd9-52a2-472f-8290-3fab1a1658a0.md) · *ft*
-- [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](70145171-0664-41b6-8609-505b995d33b6.md) · *ft*
-- [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](74573c3c-52d6-430e-adb6-bf14317aff97.md) · *ft*
-- [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](7897d80c-996c-4ed3-80c4-ea80b53c266f.md) · *ft*
-- [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](7d53b21c-05ce-435d-b3e0-03738f58453a.md) · *ft*
-- [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](8311788d-03bb-48a8-b66d-f9be60c42ed8.md) · *ft*
-- [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](84847201-a0c0-4ced-bd60-4dc525246e70.md) · *ft*
-- [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](894d59bb-c739-4f1e-a19d-1135496f8d44.md) · *ft*
-- [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](8a4aa769-3fdc-41de-be39-5e3894f0a0f5.md) · *ft*
-- [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](8f8771b8-ed4f-43eb-a24c-333f014cc7c5.md) · *ft*
-- [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](9382df90-3e6f-44af-a6e2-5e1d8ff89a60.md) · *ft*
-- [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](a3c7254a-489f-4e4e-9a6f-0f030f8d8794.md) · *ft*
-- [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](a886d81a-58cc-4953-911c-999c252dcf0d.md) · *ft*
-- [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](b2a914ea-3fb3-4a1c-8bdf-859f2631dbdc.md) · *ft*
-- [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](bbc55052-3c38-4572-b230-3abca46581a4.md) · *ft*
-- [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](c37ef563-ed89-4789-8813-6494546d68d9.md) · *ft*
-- [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](ca5dc994-40ee-4c86-94c1-7849561bc379.md) · *ft*
-- [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](da92870c-2fa5-4123-9fc3-9e5ff61e812e.md) · *ft*
-- [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](db6e1c72-00bb-4d22-abc0-c430c796d47d.md) · *ft*
-- [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](e0598dbd-b0d4-4038-b844-f48bb1ff5f7a.md) · *ft*
-- [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](e377ce32-685e-467a-aee3-e69fc5d65bc6.md) · *ft*
-- [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](e8c8908b-1a2b-4690-a728-d877a9021441.md) · *ft*
 - [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](e9120603-b6bc-4e7f-864c-ae26c591a191.md) · *ft*
-- [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](f51e54a6-6aa3-4549-b916-59eaf502fae9.md) · *ft*
-- [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](fa4d0915-b66a-4a1f-8206-6591b0186a61.md) · *ft*
-- [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](fb2144ff-0181-41b0-b013-8e152e649e8e.md) · *ft*
-- [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](ff457459-7b68-47a5-9515-0caad03d4841.md) · *ft*
 - [Letter: Imagine an FT column with phoney product ads](4ed8d582-bfdd-4e4c-88ed-8246ebb2429f.md) · *ft*
 - [FT Crossword: Number 17,495](4b073745-b3af-4222-bd83-c2c6c9fdc3b6.md) · *ft*
 - [Letter: Trump’s legal travails don’t deserve front page photos](4ddd5d78-2120-4664-87ce-69145ce28b8a.md) · *ft*

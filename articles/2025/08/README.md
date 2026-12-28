@@ -1,6 +1,6 @@
 # August 2025
 
-2732 articles · [2025](../README.md) · [manifest.jsonl](manifest.jsonl)
+2474 articles · [2025](../README.md) · [manifest.jsonl](manifest.jsonl)
 
 | Day | Articles |
 |---|---|
@@ -17,25 +17,25 @@
 | [2025-08-21](21/) | 96 |
 | [2025-08-20](20/) | 93 |
 | [2025-08-19](19/) | 85 |
-| [2025-08-18](18/) | 171 |
+| [2025-08-18](18/) | 92 |
 | [2025-08-17](17/) | 31 |
 | [2025-08-16](16/) | 48 |
-| [2025-08-15](15/) | 170 |
+| [2025-08-15](15/) | 100 |
 | [2025-08-14](14/) | 96 |
-| [2025-08-13](13/) | 116 |
+| [2025-08-13](13/) | 88 |
 | [2025-08-12](12/) | 92 |
 | [2025-08-11](11/) | 98 |
 | [2025-08-10](10/) | 31 |
 | [2025-08-09](09/) | 43 |
-| [2025-08-08](08/) | 127 |
-| [2025-08-07](07/) | 147 |
+| [2025-08-08](08/) | 110 |
+| [2025-08-07](07/) | 112 |
 | [2025-08-06](06/) | 105 |
 | [2025-08-05](05/) | 90 |
 | [2025-08-04](04/) | 95 |
 | [2025-08-03](03/) | 40 |
 | [2025-08-02](02/) | 47 |
-| [2025-08-01](01/) | 146 |
+| [2025-08-01](01/) | 117 |
 
-**By section** (an article can be in several): (none) 2036 · markets 242 · technology 217 · alphaville 79 · lex 63 · equities 57 · ft-view 26 · unhedged 15 · gillian-tett 9 · martin-wolf 3
+**By section** (an article can be in several): (none) 1778 · markets 242 · technology 217 · alphaville 79 · lex 63 · equities 57 · ft-view 26 · unhedged 15 · gillian-tett 9 · martin-wolf 3
 
-**By source**: sweep 2490 · listing 242
+**By source**: sweep 2232 · listing 242

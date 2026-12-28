@@ -1,6 +1,6 @@
 # 2023-03-01
 
-160 articles · [March 2023](../README.md)
+122 articles · [March 2023](../README.md)
 
 - [Elon Musk lays off 10% of staff in mass sackings](5f63bac8-55f7-46c5-ad88-9bf2f2f3cc8b.md) · *ft*
 - [Letter: One-China principle red line ‘shall not be crossed’](4953088e-1121-4079-b569-a857c487883b.md) · *ft*
@@ -122,43 +122,5 @@
 - [West presses UAE to clamp down on suspected Russia sanctions busting](fca1878e-9198-4500-b888-24b17043c507.md) · *ft*
 - [Joe Biden expected to issue first presidential veto in anti-ESG vote](ba4d0028-eaec-47df-82c4-2c8d9298e9be.md) · *markets*
 - [FirstFT: CRH delivers fresh blow to London’s capital market](797265cc-8a8e-4438-8d3b-75fc2d3dc6ae.md) · *ft*
-- [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](03f751e3-ebcb-40b1-9825-bfbeb26544e6.md) · *ft*
-- [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](0bd696ba-be73-4656-8da9-57cf3be70394.md) · *ft*
-- [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](13c3ac0f-00ba-47cf-9210-b1410ba6efae.md) · *ft*
-- [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](141ac065-2c8b-4ca2-9f8d-c0b44c77504f.md) · *ft*
-- [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](175f67b2-201f-4669-89e7-9414ab8007bb.md) · *ft*
-- [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](1b47137a-ef60-4357-b578-e0bc902107b0.md) · *ft*
-- [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](2bbd76d6-5e21-4677-8ce7-61d7558e2512.md) · *ft*
-- [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](2fe1d7d5-9920-4478-9a63-c77790598051.md) · *ft*
-- [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](37815c33-ef10-4fdd-ad4c-1be8e86ccd98.md) · *ft*
-- [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](39002f78-aa45-4f51-b056-23100ad7cb7a.md) · *ft*
-- [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](39499f3c-1681-4e5b-91e3-171889a3a890.md) · *ft*
-- [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](394f8c4f-ca95-44da-aed2-0fd7049be7e8.md) · *ft*
-- [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](4738aa6b-11af-4965-98f6-5e4f23543010.md) · *ft*
-- [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](47f2313a-3808-4b10-8038-25bf840fa3d8.md) · *ft*
-- [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](4b4fc587-cb7f-42de-baa6-7ff09f2b7e8d.md) · *ft*
-- [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](4ee7bb7c-dfd8-49b5-b24f-0915d9a2b3fb.md) · *ft*
-- [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](6cf12a54-08b3-4c9d-bb4a-982393c74649.md) · *ft*
-- [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](77a7ff8f-6721-4ef8-b9bf-c1e5b6f8ddc2.md) · *ft*
-- [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](7a580e73-ec69-45f3-9323-9f2ab96e5fa9.md) · *ft*
-- [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](7b4ffa0f-0654-4d91-bc5d-4272bf188c3f.md) · *ft*
-- [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](7d46daf9-968a-406c-b38a-30d420652a95.md) · *ft*
-- [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](891ec5b9-2a62-47d0-b3de-efd5dcc3bfdd.md) · *ft*
-- [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](8e3d7e9c-10c5-44bb-9d5b-06674a004a4c.md) · *ft*
-- [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](92f90603-62f8-49d6-b24c-0205a868466a.md) · *ft*
-- [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](98da0731-e7bf-4686-a32d-61d6d797fb64.md) · *ft*
-- [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](a074fb32-ecf4-448d-b3f4-c39152c89c82.md) · *ft*
-- [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](a08ef81d-f1e4-4537-9453-6d7a144a0f40.md) · *ft*
 - [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](a18ce3af-1860-41b4-b3fd-12670ab195e5.md) · *ft*
-- [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](a862d3a1-c82d-46c0-b1a2-53c5686d3311.md) · *ft*
-- [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](bbe6ed75-3c19-4357-aa30-872c6ec95081.md) · *ft*
-- [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](cb1e6b27-1fae-4605-b530-c770a951e3ed.md) · *ft*
-- [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](cdbc071c-7fe3-4132-b8e9-f8320c0d0111.md) · *ft*
-- [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](d0c031a8-60b6-4722-b00a-313a4027bc37.md) · *ft*
-- [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](d4c0de45-2a2e-42a5-acc6-788b326e0b2d.md) · *ft*
-- [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](d793f89f-6960-430c-91c1-61cc151085d2.md) · *ft*
-- [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](d96058f5-61e8-4302-8ee2-4031dfd98c86.md) · *ft*
-- [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](e4dad7ed-579f-456c-92cd-62e1ad02b972.md) · *ft*
-- [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](f2da65a5-f18b-4654-9d2e-37b28110b542.md) · *ft*
-- [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](fe8382d3-3c12-454d-b31e-3813f5a21555.md) · *ft*
 - [A theory on the mystery trader who took out Terra’s stablecoin . . .](fe50b2ce-2c14-4919-8efa-dd5866a2ce96.md) · *alphaville* (markets)

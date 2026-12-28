@@ -1,6 +1,6 @@
 # 2022-06-23
 
-162 articles · [June 2022](../README.md)
+118 articles · [June 2022](../README.md)
 
 - [Investors crank up bets on BoJ surrendering yield curve controls](01cc68ca-c22d-4b27-aaef-b3db7f95ef78.md) · *markets*
 - [She was loved for standing up to China. She may die in jail](439fb015-8fc7-4d2d-9c7f-8764863090ae.md) · *ft*
@@ -112,51 +112,7 @@
 - [From China to India, Asia braces for EU plan to kill fast fashion](e8439ef1-c588-4ad2-9579-0eac0d5d07a0.md) · *ft*
 - [Correction: Sam Smith](3f9f25a4-86c9-4525-81c2-7a3c8d69b0ca.md) · *ft*
 - [Covid vaccines prevented 20mn deaths globally, study finds](105733ed-2912-45ef-a961-d37f45bd8723.md) · *ft*
-- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](006d7073-75d6-499d-bfe5-18ba30990c04.md) · *ft*
-- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](00bf90f2-7c7d-49fd-9181-693a896f7b3d.md) · *ft*
-- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](04f43e92-6687-47f4-be56-204c17af6e23.md) · *ft*
-- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](07510408-8a80-489a-9eef-9c8a25e46371.md) · *ft*
-- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](19f6bbe5-7eb8-48d8-82cc-452575e2d855.md) · *ft*
-- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](1c42188f-da7f-404b-8fd1-c5939986f945.md) · *ft*
-- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](1f35b1d9-b74e-4661-bcc6-eaa826b251b3.md) · *ft*
-- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](21177bc8-76fa-4c2c-ada1-8f642f180360.md) · *ft*
-- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](21886326-4ba7-4bf9-8444-272c955454e5.md) · *ft*
-- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](247da47d-990b-4dce-8eab-9a0b3afd5330.md) · *ft*
-- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](2520c5cb-2970-4611-aad2-f295ef45a6e9.md) · *ft*
-- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](294420b9-8902-47f3-a0f3-f50e5779e538.md) · *ft*
-- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](29566fd5-7057-4d52-a838-8a86bb0e6602.md) · *ft*
-- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](3136f151-bea0-4400-b1e4-dc9c24089363.md) · *ft*
-- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](41382f4a-adf0-4807-90fe-79a187bee637.md) · *ft*
-- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](42950769-61a3-46cd-b0e9-3359024e408d.md) · *ft*
-- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](501627c5-04e4-41da-a636-e5bc8a167d46.md) · *ft*
-- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](5627321a-a7c2-40a7-a43f-9a92e74736b4.md) · *ft*
-- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](59ed8414-16db-47e7-8c89-df5b7dca3619.md) · *ft*
-- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](6fb7a71a-36df-41d3-9350-329854c7b3f4.md) · *ft*
-- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](710c40c1-f912-47aa-b83c-d78675dee5c3.md) · *ft*
-- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](727c9c8c-8438-476b-8685-1473bfff9f08.md) · *ft*
-- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](7f16a8d7-2783-4c96-b09b-e38b806a0619.md) · *ft*
-- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](7fef0d62-6ad8-42b6-b343-53051d089c5f.md) · *ft*
-- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](829f7ec4-b99d-4821-a778-24f2bce99db9.md) · *ft*
-- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](85f9fbf5-9a4d-4ee7-8078-01e96b5db5e8.md) · *ft*
-- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](87b08182-94e4-4fef-a037-6f59aec66b13.md) · *ft*
-- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](88b42276-0d07-46fa-9fe3-b1c01048b836.md) · *ft*
-- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](916828fb-1662-4b43-9e93-3886989de32e.md) · *ft*
-- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](9494b33a-0243-4a49-9704-28c48cd069f0.md) · *ft*
-- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](96cfe4e5-7911-4114-bedc-de75ee7308fc.md) · *ft*
-- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](96ebdc21-848a-4413-8ba9-da68f32737f1.md) · *ft*
-- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](a12d75d7-b58e-4442-81b8-1b984f310296.md) · *ft*
-- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](a44f8274-074d-40ca-9011-5aac7628fcab.md) · *ft*
-- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](a79319d0-f3a7-4488-ac42-198b2e0a5fa6.md) · *ft*
-- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](ad660f2f-5487-4da2-81f7-8ca15567467c.md) · *ft*
-- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](ad928522-41f5-40b3-8532-27ffa242d37f.md) · *ft*
-- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](b43e2f88-3519-48d3-b6dd-2e686b4fdf99.md) · *ft*
-- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](bb12c1cb-613c-40f4-b772-2849f786c0d4.md) · *ft*
 - [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](c1fbc7ac-4ad9-429f-be7a-01ad4268f72c.md) · *ft*
-- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](dbdffb78-7ce2-4db4-83ce-cf60a2bea81e.md) · *ft*
-- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](df37da39-92af-4d86-b8ab-a3da4bb4c25b.md) · *ft*
-- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](e61929cc-0bfe-49ba-9fce-a3a67b36c434.md) · *ft*
-- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](f31bc7ce-6322-46bf-b3fe-cff47c15d18b.md) · *ft*
-- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](f8f9412c-4e37-47be-901d-bc27e1689f0a.md) · *ft*
 - [Letter: Brexit holds warning for Scottish referendum](6c460f0b-03e5-4cea-91eb-2e16707e86e6.md) · *ft*
 - [Letter: Life without full health is still worth living](b729642e-a0aa-41d8-a841-eac6fb8b6a2e.md) · *ft*
 - [Letter: You don’t see Berlin trying to reclaim Kaliningrad](4397fa8d-1e89-4df5-84bb-bc8da98e1f8a.md) · *ft*

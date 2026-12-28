@@ -1,6 +1,6 @@
 # 2022-12-08
 
-146 articles · [December 2022](../README.md)
+110 articles · [December 2022](../README.md)
 
 - [Letter: Why Ukraine should be wary of negotiations](fbf93cd2-d947-4856-b4c8-5a13a7b31256.md) · *ft*
 - [FT Crossword: Number 17,272](043b0535-d484-4bc0-9f9c-fa164a399cd2.md) · *ft*
@@ -112,39 +112,3 @@
 - [City minister sets out post-Brexit reform of financial services](93c92b43-32c5-47d2-83b9-7e9450ab6dfa.md) · *markets*
 - [City set for boost as Hunt loosens financial services rule book](7fd1b000-774a-45a2-bf89-611fde48f7ba.md) · *markets*
 - [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](0a0be2ce-3428-4a41-ad13-96179010e3b3.md) · *ft*
-- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](0b4d148f-fafe-4aca-bf06-4cfb7c8db755.md) · *ft*
-- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](0fd61a20-198d-406f-9abc-509b9c3848c6.md) · *ft*
-- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](1f9ad5d6-7c3a-4b64-9fcd-0cf20ed9a00c.md) · *ft*
-- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](2ab35678-a460-476e-98c1-95230602904b.md) · *ft*
-- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](3cb9231d-d6e9-45e8-a21f-c3c8a8e1c8b5.md) · *ft*
-- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](43af4ab7-6b4d-41ec-9735-a1451ece1b78.md) · *ft*
-- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](51b7f0dd-b6ba-47b0-99d8-aa99d5075cd8.md) · *ft*
-- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](524ebdd5-ec1f-4a5c-872d-036d4cd7d9ef.md) · *ft*
-- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](5af2055b-0106-4b53-a1e4-ab99a32a7c4c.md) · *ft*
-- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](5b172f7d-f934-4090-9365-31ed2a962193.md) · *ft*
-- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](68404a8a-1b9a-479b-a2ac-b74e88d736f1.md) · *ft*
-- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](7c56feb7-e80c-468d-a75e-4bfb1e15e20c.md) · *ft*
-- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](8000b024-9509-4897-b0f1-a76506c6f1b7.md) · *ft*
-- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](8b1ab8e4-4176-4b4a-8e46-2ecabef0b427.md) · *ft*
-- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](8b57c894-7408-46a4-80d8-7e91110e9e52.md) · *ft*
-- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](998a0342-336e-40c9-92f2-a4316f13db9b.md) · *ft*
-- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](9bddfbb1-6e11-4044-be31-eb99872604cc.md) · *ft*
-- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](ac7f4d45-c50f-43c9-bb91-e3b307414e08.md) · *ft*
-- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](b1d1645c-2d96-4f3a-86f9-94f42d01d9de.md) · *ft*
-- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](bb086e49-1d99-4f36-882e-b5e72bb089fc.md) · *ft*
-- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](bb5c2cfe-f1f2-4af2-b6c9-0b818f498367.md) · *ft*
-- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](be0c15e6-5e36-4390-8bf9-8cd6ee27a45a.md) · *ft*
-- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](c355382a-3fee-4da6-885b-6546b7d0d2c5.md) · *ft*
-- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](c5440bda-b1ce-4139-8aa0-e953f96f517f.md) · *ft*
-- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](cf2b02ef-65d9-407b-bfd7-b0427ce75ca3.md) · *ft*
-- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](d1d7d9af-8874-429e-b3f5-da5d808d6d0f.md) · *ft*
-- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](d2fa3442-80d3-4ffa-a84b-36d89565cb19.md) · *ft*
-- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](dc155039-4978-4b70-8a43-094fb7c973f9.md) · *ft*
-- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](dd52bdb4-efdc-4e62-9611-92755647f254.md) · *ft*
-- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](df6000e8-72d3-48fc-941c-6bb6f50f39ee.md) · *ft*
-- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](e246e3e6-b21e-4eb2-b518-aa1584ef15b3.md) · *ft*
-- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](e3e9550c-38e7-45e9-b91a-06fd03a2d743.md) · *ft*
-- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](e861c73f-5e88-4233-9343-edfbff317099.md) · *ft*
-- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](ed3d24e6-0646-40ec-8513-2ff2f4f1cf33.md) · *ft*
-- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](f61f84c2-a08d-4f0b-a51d-c1131c3566dc.md) · *ft*
-- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](fbd0797a-7ddf-4cc7-bb61-8ab593b1e660.md) · *ft*

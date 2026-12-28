@@ -1,6 +1,6 @@
 # 2024-01-02
 
-122 articles · [January 2024](../README.md)
+83 articles · [January 2024](../README.md)
 
 - [FT Crossword: Number 17,618](09de6a58-d72c-4967-9791-cd40286c7cc4.md) · *ft*
 - [China’s ‘dinosaur’ state-owned enterprises make a green pivot](7c9dcd6c-79dc-48da-9255-c40b15b48af8.md) · *technology*
@@ -81,46 +81,7 @@
 - [US EV clampdown will mean shake-up for Asia’s battery makers](470ca89d-3adb-4c98-9532-de3962ea12b5.md) · *lex*
 - [Correction: EU asylum applic­a­tions chart](41994078-d664-4bae-be5e-ebe52cb04e3f.md) · *ft*
 - [Best of: How to be more productive at work](bd9f157b-5434-4c03-820b-bda381b48744.md) · *ft*
-- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](08da8373-28ba-4553-9363-47dc11f95351.md) · *ft*
-- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](0916cad9-2f85-42db-8b36-bccf60fc207a.md) · *ft*
-- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](0d84f1d2-bce7-4c05-9b1f-ff5f9beab29b.md) · *ft*
-- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](165806bc-c9b9-4928-a2b8-5fe5051f83e9.md) · *ft*
-- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](1fe55164-bcd6-4f57-a86a-7f0579a03823.md) · *ft*
-- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](22bcf8ca-c61b-4bfb-a2c4-0233b4d84536.md) · *ft*
-- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](25b79f61-7e98-4692-9f27-3b92fd094eca.md) · *ft*
-- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](294ae89f-4d37-48e9-8bcc-bf280eb4b9f7.md) · *ft*
-- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](31a5ca42-7358-48d6-852e-441c4a6be0a3.md) · *ft*
-- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](320bd3ff-8055-4369-860c-b90ec26600b6.md) · *ft*
-- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](38449bf7-dcc2-4490-8403-f065eea8dce2.md) · *ft*
-- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](3e5133c7-0dd3-4516-aa95-2c67387a52f2.md) · *ft*
-- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](447686d6-9f96-4f8f-841b-485e3b985583.md) · *ft*
-- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](4cb7e00c-dfb9-40ae-a00c-084b6c0b4c3b.md) · *ft*
-- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](53ed286a-d12b-4970-82d6-a374dde50fcf.md) · *ft*
-- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](58b1167d-5b35-43c7-9df7-63302e3e8d55.md) · *ft*
-- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](6314dbdc-17d6-41b2-bd9c-42033500d695.md) · *ft*
-- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](684b1b65-de6b-4e0e-ab0d-294760cbb582.md) · *ft*
-- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](69788283-8b59-432d-bcdf-110f2c78df1e.md) · *ft*
-- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](6de3da0e-4d59-4193-a7e2-c5e45b8cc541.md) · *ft*
-- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](6fa51ceb-0088-4c2d-89f8-2eca743a1ee0.md) · *ft*
-- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](774e2960-ce4c-4fae-8bce-cb0b493be616.md) · *ft*
 - [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](79320a70-ccae-4568-8c8b-948e813a2e75.md) · *ft*
-- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](7ca19873-e03e-44d4-85b8-80e8ff1afed0.md) · *ft*
-- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](873efef2-1697-42a7-ae71-2c78c0a51d14.md) · *ft*
-- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](8af717f4-4cee-4fbc-97e2-5ac6649d6b1d.md) · *ft*
-- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](8c3a45a3-2ea7-4090-b377-1ac4c0eb2501.md) · *ft*
-- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](8cbe376c-28e6-4be0-90e4-43084d9d162f.md) · *ft*
-- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](8ec5b45b-fe0b-453e-89e8-bf27e816c042.md) · *ft*
-- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](948ae724-f017-41ab-ae6c-e40e2343988d.md) · *ft*
-- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](a17370e1-f4c7-4d0c-946c-2037fdd7a0ca.md) · *ft*
-- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](a46b9eb2-9771-4df5-8112-ddfb977b6bf9.md) · *ft*
-- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](a64584f2-3c07-4da7-b38a-884e2ea4c29e.md) · *ft*
-- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](ae2e163a-2547-45d7-848e-e1ca935dd512.md) · *ft*
-- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](af13d8de-7b71-4b8d-b3d7-4f767ea0bedf.md) · *ft*
-- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](bae78b07-03c9-4051-ada8-f74e8b7ae3bd.md) · *ft*
-- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](cc68ebcf-f45d-4045-ae84-5523bc970b39.md) · *ft*
-- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](d8557a88-931f-44e2-8d25-6affc1bac482.md) · *ft*
-- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](db91a4a9-035e-4829-9087-0c6b31fc18d7.md) · *ft*
-- [News updates from January 3: US job openings fall to 32-month low, Blasts kill about 100 in Iran](fc322216-cc5f-4200-9c55-f5f8d2936d18.md) · *ft*
 - [Transcript: Best of — How to be more productive at work](9e752da9-e65a-4af7-995b-2ea707433c87.md) · *ft*
 - [Donald Trump seeks to overturn decision barring him from Maine’s primary ballot](ba1d78bb-ba5c-48ac-9ee9-a34b5bc62513.md) · *ft*
 - [US prosecutors allege senator Bob Menendez took bribes to help Qatar](cb69c9b1-774d-442c-97a1-00057f4e98a9.md) · *ft*

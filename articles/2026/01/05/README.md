@@ -1,6 +1,6 @@
 # 2026-01-05
 
-125 articles · [January 2026](../README.md)
+86 articles · [January 2026](../README.md)
 
 - [FT Crossword: Number 18,259](faa5e07d-dc06-4498-94a0-e8186d981f1c.md) · *ft*
 - [Letter: West Nally’s Olympics: setting the record straight](b7697f3c-cbd1-4a5a-8cfd-13b33a49e0a1.md) · *ft*
@@ -39,46 +39,7 @@
 - [EU deference to Trump contorts response to brazen Venezuela attack](e8239be6-fb07-4301-bad6-986349dcde70.md) · *ft*
 - [Bridgepoint agrees to buy former KPMG restructuring unit at £800mn valuation](a14d7f39-2d22-47ad-b3d3-76a2f25196b0.md) · *markets*
 - [Trump, Venezuela and the limits of the Taco trade](7adb1f03-4ff4-4ccc-b25b-26b299f84659.md) · *unhedged*
-- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](014b1a5b-bb0a-46ec-b4b3-e832d44b8b3d.md) · *ft*
-- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](0506eddb-de77-4c38-bcf7-4068462ab4ca.md) · *ft*
-- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](051c7fbf-81fb-4875-a3b4-e5315abb5c16.md) · *ft*
-- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](06babe22-3e73-4b35-a853-6d111b04bdb4.md) · *ft*
-- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](0b7a1d68-b2e0-47b4-a4d4-388b25e70578.md) · *ft*
-- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](0f9e7716-b1c9-450b-8ae2-0470e264e63e.md) · *ft*
-- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](239b902a-61c5-4060-80b2-9d7ab0b3c061.md) · *ft*
-- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](264a49a0-8810-4d50-8b33-5e74a198bc14.md) · *ft*
-- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](2e08b005-430e-4998-8f76-d162d660dd3f.md) · *ft*
-- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](458611ba-4db0-4d19-8a7a-b81f697fdafb.md) · *ft*
-- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](524f251c-9ca6-4caa-941b-409829e0b7a4.md) · *ft*
-- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](5db6ca89-4e2f-4dd3-97f8-730a806bc53f.md) · *ft*
-- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](6620722c-bb83-4124-bbaa-ae1daaf43e9c.md) · *ft*
-- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](6f13f0d8-65de-4f18-a9da-2d94b967784c.md) · *ft*
-- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](6f85a1ad-b54b-442c-b119-667d0aad7587.md) · *ft*
-- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](723a8449-f26f-40ab-9888-6f9d315b816e.md) · *ft*
-- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](7d9ce34b-002f-4279-9590-b00d69aa2aaf.md) · *ft*
-- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](801c21a7-ebc9-4cdb-bf23-ae7e1ee57483.md) · *ft*
-- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](84715b02-b6fb-42e3-9cc4-1e6059df2d6f.md) · *ft*
-- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](8671b44b-8664-4ed2-9a8b-346adae6ffdc.md) · *ft*
-- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](8f2ff420-5767-4127-8aca-1376f0801f64.md) · *ft*
-- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](9a2c625d-ca96-4dad-b18d-e3bbfa3abfec.md) · *ft*
-- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](9f70bd77-227f-4257-b803-23d1a4f094ce.md) · *ft*
-- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](a3e0954d-5c6b-4ec0-9019-e0a51a5d19fb.md) · *ft*
-- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](a9b747b9-3005-4e59-9dc5-4828cf36ef3a.md) · *ft*
-- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](b0c1529b-7024-4862-af62-18fc3046e205.md) · *ft*
-- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](b5630bfb-b0bc-477b-a05b-bbc68334c1f0.md) · *ft*
-- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](c71f467b-e71c-48a0-851c-fa82bb11c88f.md) · *ft*
-- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](d3d7fce9-df7e-4813-ba91-66d0485add2c.md) · *ft*
-- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](d474bd04-79fc-485c-83d5-1a6887b6b81e.md) · *ft*
-- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](da2186b7-8221-4802-8bbe-bfd94d2ff4a9.md) · *ft*
-- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](dc804722-17a6-4aa1-b528-7e1e90da338a.md) · *ft*
 - [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](e4d84f5f-0e7c-423d-8026-33f78331f06e.md) · *ft*
-- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](e59208ee-893e-4c31-8df4-88e6e10b8f8d.md) · *ft*
-- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](e6fd9c60-ae24-4f55-ac84-e4daad82b211.md) · *ft*
-- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](eb9f7c41-7fef-4dca-95f1-a0fea0de87fb.md) · *ft*
-- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](edb90a6e-90ee-4d83-bfec-530de84c9a7f.md) · *ft*
-- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](eef23a1f-463c-417e-abce-a152c85f7257.md) · *ft*
-- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](f35c64ec-965f-4385-a6c4-9121525bb2f1.md) · *ft*
-- [Venezuela politics as it happened: Nicolás Maduro pleads not guilty to narco-terrorism in New York court](f8b2a95e-b657-4f6c-8801-e3981eb15837.md) · *ft*
 - [Deutsche Bank shares exceed book value for first time since 2008](8708d72c-940f-4f44-b5b8-b683e85fdcda.md) · *ft*
 - [Trump’s Venezuela punt could turn into an oil-drilling own goal](b6d029d3-51cd-4cb5-9173-c24bae327daf.md) · *lex*
 - [Moment of truth for Britain’s Trump diplomacy](b2e8bf80-dc5c-44e8-8912-2bd39b824861.md) · *ft*

@@ -1,6 +1,6 @@
 # 2026-05-05
 
-128 articles · [May 2026](../README.md)
+102 articles · [May 2026](../README.md)
 
 - [Letter: Adding a zero to Virgil’s timeframe](d4721b71-993f-41b7-94cd-13270ce4d2e8.md) · *ft*
 - [Letter: How the City attracts talent is misallocation of resources](768dea32-6360-4617-8ed2-402821e931ec.md) · *ft*
@@ -10,33 +10,7 @@
 - [Holiday makers face cancellations and surcharges in face of airline fuel shortages](a2d90bc7-847d-4bc2-87fe-c73ea66969c4.md) · *ft*
 - [Australia becomes a trade deal champion to counter Donald Trump and China](6fe66fe6-3392-4bec-b81d-eafb7aa78e18.md) · *ft*
 - [Middle East war hits the Indian economy](dc7aaeb5-c72f-4ef1-8cc7-919cbfc88853.md) · *ft*
-- [Middle East crisis day 67 as it happened: Trump says US will ‘pause’ plan to guide ships through Strait of Hormuz](02629e88-f304-4496-aa5a-6de5bc2b7189.md) · *ft*
-- [Middle East crisis day 67 as it happened: Trump says US will ‘pause’ plan to guide ships through Strait of Hormuz](046e4f81-5635-4df5-9b5d-6420d13fdd43.md) · *ft*
-- [Middle East crisis day 67 as it happened: Trump says US will ‘pause’ plan to guide ships through Strait of Hormuz](0a9306ba-303f-40aa-bde5-2e0c49bc47f1.md) · *ft*
-- [Middle East crisis day 67 as it happened: Trump says US will ‘pause’ plan to guide ships through Strait of Hormuz](1576b2f6-acd6-4bc7-8b8b-c3e3a325a5a7.md) · *ft*
-- [Middle East crisis day 67 as it happened: Trump says US will ‘pause’ plan to guide ships through Strait of Hormuz](172d360b-f9c9-4e10-ac67-a10dae2ffbc8.md) · *ft*
 - [Middle East crisis day 67 as it happened: Trump says US will ‘pause’ plan to guide ships through Strait of Hormuz](2e483f6e-4ecc-4063-acac-9e2509ccda98.md) · *markets*
-- [Middle East crisis day 67 as it happened: Trump says US will ‘pause’ plan to guide ships through Strait of Hormuz](4bb3b31e-5688-4fbc-b1e2-ca6badbce7ac.md) · *ft*
-- [Middle East crisis day 67 as it happened: Trump says US will ‘pause’ plan to guide ships through Strait of Hormuz](4c547864-e189-4070-b5ee-c16d4a3f5581.md) · *ft*
-- [Middle East crisis day 67 as it happened: Trump says US will ‘pause’ plan to guide ships through Strait of Hormuz](59337286-cecf-4eec-849c-a15d234fd6fa.md) · *ft*
-- [Middle East crisis day 67 as it happened: Trump says US will ‘pause’ plan to guide ships through Strait of Hormuz](661f2eff-1497-4bd4-bf86-3e5fadf3bdf3.md) · *ft*
-- [Middle East crisis day 67 as it happened: Trump says US will ‘pause’ plan to guide ships through Strait of Hormuz](81319708-ed49-40c8-b7c4-f33e19dc2c6f.md) · *ft*
-- [Middle East crisis day 67 as it happened: Trump says US will ‘pause’ plan to guide ships through Strait of Hormuz](82c81372-3981-4635-b178-ba614ab58d1e.md) · *ft*
-- [Middle East crisis day 67 as it happened: Trump says US will ‘pause’ plan to guide ships through Strait of Hormuz](82f6f951-9bc9-46fa-8c2b-55b946a98b3b.md) · *ft*
-- [Middle East crisis day 67 as it happened: Trump says US will ‘pause’ plan to guide ships through Strait of Hormuz](8dcdd483-db9c-4356-81b3-318e8db1c435.md) · *ft*
-- [Middle East crisis day 67 as it happened: Trump says US will ‘pause’ plan to guide ships through Strait of Hormuz](972fe450-7362-43a1-b56c-e00881209e03.md) · *ft*
-- [Middle East crisis day 67 as it happened: Trump says US will ‘pause’ plan to guide ships through Strait of Hormuz](9aeeb769-da47-42c5-978c-2f805a8dde29.md) · *ft*
-- [Middle East crisis day 67 as it happened: Trump says US will ‘pause’ plan to guide ships through Strait of Hormuz](b008adf9-553b-48c5-84ab-250e2d39cb55.md) · *ft*
-- [Middle East crisis day 67 as it happened: Trump says US will ‘pause’ plan to guide ships through Strait of Hormuz](c6450ef2-7440-48ac-9c6d-614bfbd6194a.md) · *ft*
-- [Middle East crisis day 67 as it happened: Trump says US will ‘pause’ plan to guide ships through Strait of Hormuz](cb7cc4da-ee88-48d2-8fab-7917b201aefa.md) · *ft*
-- [Middle East crisis day 67 as it happened: Trump says US will ‘pause’ plan to guide ships through Strait of Hormuz](ce8b539d-6474-4ec4-b2ac-b43671261414.md) · *ft*
-- [Middle East crisis day 67 as it happened: Trump says US will ‘pause’ plan to guide ships through Strait of Hormuz](cee1b919-d621-46d3-826e-8fbfc1815958.md) · *ft*
-- [Middle East crisis day 67 as it happened: Trump says US will ‘pause’ plan to guide ships through Strait of Hormuz](e1dd6c14-dcf1-404f-97ba-88be98e91cb2.md) · *ft*
-- [Middle East crisis day 67 as it happened: Trump says US will ‘pause’ plan to guide ships through Strait of Hormuz](e3569247-09a8-4764-b0f4-c16387daa975.md) · *ft*
-- [Middle East crisis day 67 as it happened: Trump says US will ‘pause’ plan to guide ships through Strait of Hormuz](e5e4c7e2-8b31-42f8-91f4-cb310c6dee96.md) · *ft*
-- [Middle East crisis day 67 as it happened: Trump says US will ‘pause’ plan to guide ships through Strait of Hormuz](e7c1f4b2-6f4f-4b62-a6a2-d7adfa98b1d5.md) · *ft*
-- [Middle East crisis day 67 as it happened: Trump says US will ‘pause’ plan to guide ships through Strait of Hormuz](e9b57793-4572-4bfc-be3e-0bb3f3552fea.md) · *ft*
-- [Middle East crisis day 67 as it happened: Trump says US will ‘pause’ plan to guide ships through Strait of Hormuz](f842bfe1-f6b4-4700-9fb7-496fa8d08876.md) · *ft*
 - [Disney’s new CEO faces first challenge](d9fba510-a610-45ad-b202-1926f008fb45.md) · *technology*
 - [Slovakia classes hospitals as Nato defence spending to hit 2% target](94a68844-8c6e-4349-8767-83b483bab019.md) · *ft*
 - [EU Commission spending on energy consultants jumps 400% over decade](586c175a-80d8-439e-9183-b5851361963a.md) · *ft*

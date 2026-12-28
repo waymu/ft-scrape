@@ -1,6 +1,6 @@
 # 2023-06-22
 
-149 articles · [June 2023](../README.md)
+117 articles · [June 2023](../README.md)
 
 - [In-house lawyers grapple with ESG demands](6e094e6d-b97d-45dd-941f-39f5b5fa1f14.md) · *markets*
 - [Modi tries to deepen US tech ties](d32d9759-3eab-4a62-8cd9-5b9cea6f7e19.md) · *ft*
@@ -103,39 +103,7 @@
 - [TikTok operating chief Vanessa Pappas to step down after five years](5e77c28e-193e-44b0-8e2d-5160b1d57b8c.md) · *technology*
 - [FirstFT: ‘Catastrophic implosion’ kills five aboard submersible](e9d47511-9909-4022-8958-58f7b0dee12e.md) · *ft*
 - [What’s going on with car insurance?](38e58ce1-bffd-43f8-b07d-0d2a1ca1d0d5.md) · *ft*
-- [News updates from June 23: Wagner chief calls for attack on Russian army, Moody’s warns of private credit market challenges](08e6542f-9d7f-4bcb-94c0-261bb943692b.md) · *ft*
-- [News updates from June 23: Wagner chief calls for attack on Russian army, Moody’s warns of private credit market challenges](0bf4f893-33f5-4e4d-ba4b-67be63d4b414.md) · *ft*
-- [News updates from June 23: Wagner chief calls for attack on Russian army, Moody’s warns of private credit market challenges](0d1ad855-b044-4223-80d0-c0f40ea71466.md) · *ft*
-- [News updates from June 23: Wagner chief calls for attack on Russian army, Moody’s warns of private credit market challenges](0d77492b-28a9-4435-90e6-14e18cae9027.md) · *ft*
-- [News updates from June 23: Wagner chief calls for attack on Russian army, Moody’s warns of private credit market challenges](21e2c3dc-f81f-485d-8f19-bdb94cecf35f.md) · *ft*
-- [News updates from June 23: Wagner chief calls for attack on Russian army, Moody’s warns of private credit market challenges](32667438-d2f5-4be8-b5b7-b76b1063f6bb.md) · *ft*
-- [News updates from June 23: Wagner chief calls for attack on Russian army, Moody’s warns of private credit market challenges](33f8f9e5-f5d2-440c-b5ac-b470cb5df54d.md) · *ft*
-- [News updates from June 23: Wagner chief calls for attack on Russian army, Moody’s warns of private credit market challenges](368e63eb-5599-4c53-847b-354ad777d422.md) · *ft*
-- [News updates from June 23: Wagner chief calls for attack on Russian army, Moody’s warns of private credit market challenges](3dcac49b-ce60-4d34-aebe-667948fdacbe.md) · *ft*
-- [News updates from June 23: Wagner chief calls for attack on Russian army, Moody’s warns of private credit market challenges](3fdb1793-68a5-47da-9977-705ac43d4997.md) · *ft*
-- [News updates from June 23: Wagner chief calls for attack on Russian army, Moody’s warns of private credit market challenges](42b9202e-e67b-4cac-800a-cc05a4754c28.md) · *ft*
-- [News updates from June 23: Wagner chief calls for attack on Russian army, Moody’s warns of private credit market challenges](4cf90bf5-7bc1-4cac-ad5f-d61f8a54c47d.md) · *ft*
-- [News updates from June 23: Wagner chief calls for attack on Russian army, Moody’s warns of private credit market challenges](51f35879-d3e9-4e1f-8613-4e6cf761c41c.md) · *ft*
-- [News updates from June 23: Wagner chief calls for attack on Russian army, Moody’s warns of private credit market challenges](5389d6b2-6aa2-4e5f-89e6-a0d628a641e3.md) · *ft*
-- [News updates from June 23: Wagner chief calls for attack on Russian army, Moody’s warns of private credit market challenges](666ad9f3-ce65-44b9-a604-7f6eccd4d7c6.md) · *ft*
-- [News updates from June 23: Wagner chief calls for attack on Russian army, Moody’s warns of private credit market challenges](74a05185-12ad-476f-8cca-79e0e9e0deae.md) · *ft*
-- [News updates from June 23: Wagner chief calls for attack on Russian army, Moody’s warns of private credit market challenges](7c9917c6-69e9-46dd-a52b-695e77e45c72.md) · *ft*
-- [News updates from June 23: Wagner chief calls for attack on Russian army, Moody’s warns of private credit market challenges](7d589655-5492-48d1-bd18-2d2b406d1369.md) · *ft*
-- [News updates from June 23: Wagner chief calls for attack on Russian army, Moody’s warns of private credit market challenges](84d60acf-6e73-40ed-b952-5ecef43e6a3e.md) · *ft*
-- [News updates from June 23: Wagner chief calls for attack on Russian army, Moody’s warns of private credit market challenges](90328676-bf92-4853-b756-368329f976cb.md) · *ft*
-- [News updates from June 23: Wagner chief calls for attack on Russian army, Moody’s warns of private credit market challenges](94a1a7aa-646d-4922-9d79-d98591987065.md) · *ft*
-- [News updates from June 23: Wagner chief calls for attack on Russian army, Moody’s warns of private credit market challenges](9910a1e9-0a0b-42f1-8f8b-9fe45f9cf94e.md) · *ft*
-- [News updates from June 23: Wagner chief calls for attack on Russian army, Moody’s warns of private credit market challenges](992630f0-e5d2-4a58-a5bf-be014b295ef5.md) · *ft*
-- [News updates from June 23: Wagner chief calls for attack on Russian army, Moody’s warns of private credit market challenges](a7b8415d-0195-4326-b9bd-4adbaa0d3f30.md) · *ft*
-- [News updates from June 23: Wagner chief calls for attack on Russian army, Moody’s warns of private credit market challenges](befbb46f-1cae-4f69-b459-e62838008630.md) · *ft*
-- [News updates from June 23: Wagner chief calls for attack on Russian army, Moody’s warns of private credit market challenges](c2337e43-c835-4425-860f-f1160ae27af9.md) · *ft*
-- [News updates from June 23: Wagner chief calls for attack on Russian army, Moody’s warns of private credit market challenges](c26e9967-7637-42ef-8573-d64617e26774.md) · *ft*
-- [News updates from June 23: Wagner chief calls for attack on Russian army, Moody’s warns of private credit market challenges](d20405ec-7655-4b47-a291-fd29bb544e26.md) · *ft*
-- [News updates from June 23: Wagner chief calls for attack on Russian army, Moody’s warns of private credit market challenges](daec1ced-c12b-4058-848f-7970a88246a0.md) · *ft*
-- [News updates from June 23: Wagner chief calls for attack on Russian army, Moody’s warns of private credit market challenges](e24185ef-9c54-4d6b-a1a8-fc9411ca685f.md) · *ft*
 - [News updates from June 23: Wagner chief calls for attack on Russian army, Moody’s warns of private credit market challenges](eb5471c8-cd22-4255-a3e1-7114b1a6c5be.md) · *ft*
-- [News updates from June 23: Wagner chief calls for attack on Russian army, Moody’s warns of private credit market challenges](ef540be9-0b45-4617-aee4-fc3a7e34ed77.md) · *ft*
-- [News updates from June 23: Wagner chief calls for attack on Russian army, Moody’s warns of private credit market challenges](fc19829e-5ba2-4646-80ec-01d22a5d16d2.md) · *ft*
 - [Letter: FT Lunch bill doesn’t add up. We should be told why](8e4d6740-ac72-417b-a01c-be988996c68f.md) · *ft*
 - [Letter: Johnson saga shows the strength of UK democracy](721abb2f-00fb-4e03-a68c-8e7f12d74b3f.md) · *ft*
 - [Letter: Public finances need a fiscal course correction](86853dbe-14ed-42f2-8ed6-6cc44086fb74.md) · *ft*

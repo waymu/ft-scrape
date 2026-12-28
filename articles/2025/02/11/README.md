@@ -1,6 +1,6 @@
 # 2025-02-11
 
-145 articles · [February 2025](../README.md)
+111 articles · [February 2025](../README.md)
 
 - [Letter: Should I pack T-shirts or thick Arctic woolies?](750ecd59-459e-4e71-be75-0502947a19b2.md) · *ft*
 - [Trump lashes out with new tariffs on aluminium and steel](1182ff61-598c-4e9d-8767-976f2a361f18.md) · *ft*
@@ -86,41 +86,7 @@
 - [Tui shares drop 10% as bookings slow](0a81b569-c635-4eea-ad6a-0aea4bae1573.md) · *ft*
 - [UniCredit posts record profit as Andrea Orcel ups dealmaking stakes](f266a167-8fb9-461a-8db1-87386236f76d.md) · *ft*
 - [Donald Trump widens his attack on global trade with steel and aluminium tariffs](467e6c73-e673-442b-8296-5592a1afdfaf.md) · *ft*
-- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](01541188-fda0-48fb-8561-354a09a234be.md) · *ft*
-- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](044dd3f4-ff59-4214-bc31-debd6217eef0.md) · *ft*
-- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](0e42172a-89af-4865-9136-0e84d2c029d2.md) · *ft*
-- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](15cecf10-f73c-4522-9822-1cfa27ae8983.md) · *ft*
-- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](208e555c-e58c-4cc4-8a3d-b5ef7a45d5fc.md) · *ft*
-- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](243f5737-02b0-4c3b-b354-116ccabb7950.md) · *ft*
-- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](490864be-03cd-4bd6-b2d4-e090c224f9ce.md) · *ft*
-- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](4e6bb97d-1ec0-405f-bb06-c516071aa66f.md) · *ft*
-- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](50426e7b-01fc-45af-a6d6-0c58f5da4546.md) · *ft*
-- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](5155b725-23e6-46f3-9dfc-3d62694acc39.md) · *ft*
-- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](54d3d11f-6c7e-4d85-b22e-8255e9353953.md) · *ft*
-- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](5b69a419-b88d-4aa0-a335-be2298ede808.md) · *ft*
-- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](5d137949-32a9-4f60-91e0-e3115583dc82.md) · *ft*
 - [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](62d9179a-7cd8-4b87-b587-c22fa0b2288b.md) · *ft*
-- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](63b88b3a-874b-45fe-afc1-08dc1c90e1c9.md) · *ft*
-- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](64e2fc3b-80ea-4cc0-887b-c6441c5e426c.md) · *ft*
-- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](771cebdf-08c2-4732-b28d-09b2a914ea98.md) · *ft*
-- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](80b96585-cfdd-49ac-a8af-83a546d29272.md) · *ft*
-- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](812406a7-eca1-41e4-8b71-fe6a6d6c1956.md) · *ft*
-- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](81b059de-bd79-4e7b-a483-4ab0ab095037.md) · *ft*
-- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](8b284953-a873-42b9-ba85-3709265ee57d.md) · *ft*
-- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](8fce564d-7d22-4643-989b-6fdaac40b91c.md) · *ft*
-- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](9b0d854e-a744-4cf5-8f04-af2dbcd0614f.md) · *ft*
-- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](9c5ada32-ac7d-4fc6-aa98-92020bb55788.md) · *ft*
-- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](afb77321-6acf-4492-b0a6-fac81e770b7f.md) · *ft*
-- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](b06a3d06-5640-4963-97ba-43d1a026b37d.md) · *ft*
-- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](b47ea607-419e-4ef4-9655-551c7b58b3c3.md) · *ft*
-- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](b6572f2b-33fc-40d0-b37e-80b8c2483e3b.md) · *ft*
-- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](b8a6c524-98e4-497d-8e8c-c8707b0cba43.md) · *ft*
-- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](c4a0ee90-0f09-448b-8f1c-228135bc98cf.md) · *ft*
-- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](d444b3d2-fcb9-42a0-8fa8-a8b043797eac.md) · *ft*
-- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](d97941e6-541f-41ae-9697-996f00d7fa0e.md) · *ft*
-- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](dac375aa-566c-4998-a6a5-3081d9683d3f.md) · *ft*
-- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](eb04a451-f498-4915-a716-89ca2c881055.md) · *ft*
-- [Powell testimony as it happened - Fed chair gives few clues on next rate move and avoids being drawn on response to Trump policies](f40e4ac9-44ee-4f49-8f6c-1c9bb884dbf5.md) · *ft*
 - [Italy carries out biggest crackdown against Sicilian mafia in decades](a449280b-dfb2-4083-866d-7107768aa9b2.md) · *ft*
 - [China’s carmakers shift up a gear](609288b6-6ec2-4087-a341-d026d4dce3e9.md) · *lex*
 - [Greenpeace sues US energy group in test of new EU freedom of speech rules](b0c1fcfa-558f-45ff-aa59-ba2df42a1f7d.md) · *markets*

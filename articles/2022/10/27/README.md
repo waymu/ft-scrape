@@ -1,6 +1,6 @@
 # 2022-10-27
 
-166 articles · [October 2022](../README.md)
+128 articles · [October 2022](../README.md)
 
 - [German exporters rethink €100bn ‘love affair’ with China](cfea4a58-eec5-410a-92c8-47bc8a7dace3.md) · *ft*
 - [Suella Braverman reappointed as Home Secretary following past breach of ministerial code](dc4fb182-50b5-4c97-974c-c73521aa3f79.md) · *ft*
@@ -129,42 +129,4 @@
 - [British business and universities demand R&D be spared cuts](8038eac5-69a5-474f-a972-a23da089d1c3.md) · *ft*
 - [Gojek superapp founder uses tech-style reforms to ‘disrupt’ Indonesia’s schools](d3e5b05a-f714-4465-821d-2970a0aea3e1.md) · *ft*
 - [The great decoupling with China will reshape markets](766e5c91-be46-4ac3-8089-96d5b760bd4d.md) · *markets*
-- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](015409fa-f52c-484f-80bd-846800c7f061.md) · *ft*
-- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](248f37d7-31d0-499a-92d1-269fb134aa56.md) · *ft*
-- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](2594eace-7320-4629-b7b0-4ac5c42162ed.md) · *ft*
-- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](278f0bb1-a7ab-4ef4-b4c8-1b38db1e03ca.md) · *ft*
-- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](31334343-a029-467d-b1ce-c98203200e41.md) · *ft*
-- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](33d405c2-b602-4118-a0ac-79d03ebe7e8a.md) · *ft*
-- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](34ded15c-7b7f-4185-a4ef-17fdbb299f42.md) · *ft*
-- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](3d63f6dd-ed0e-4e4f-b469-55296ef56f06.md) · *ft*
-- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](3eb959b1-be04-47d0-ba7d-ed2a581316b6.md) · *ft*
-- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](40a59ace-54ca-4d1b-859e-f095abf67605.md) · *ft*
-- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](44314128-4e0c-451e-99d9-93fe6554e051.md) · *ft*
-- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](549020d9-755b-42bf-a215-3eae5abe6e2b.md) · *ft*
 - [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](55f64afc-34d7-4df2-b769-f00fcf1df4f2.md) · *ft*
-- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](5dd5f4f7-ff75-4b18-8921-ac6214ff35ed.md) · *ft*
-- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](5ea48994-57ed-4226-b817-700657967040.md) · *ft*
-- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](613b747f-3589-4d75-8953-95b964258d34.md) · *ft*
-- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](6ed25807-34d5-4dd1-b423-b8447a3582c0.md) · *ft*
-- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](715b2271-2ca1-4b40-a361-835e2504f1f4.md) · *ft*
-- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](7f2becb3-d170-4bef-89f3-a1bf26447b01.md) · *ft*
-- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](87558429-32de-4a36-8276-0a27c208ed45.md) · *ft*
-- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](9f99355d-762a-4ed7-a1b9-061e4be7524f.md) · *ft*
-- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](a0b3d859-969b-4f54-9a09-e6dbb15e3321.md) · *ft*
-- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](a4ab1321-9774-4c58-9a7d-286ded6cc408.md) · *ft*
-- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](a649e1db-bef5-4144-8a93-d55508fc036a.md) · *ft*
-- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](ae8641e3-d458-438c-9804-c5d488bece2d.md) · *ft*
-- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](afe868ec-5d30-4067-a28a-7fa4a990c108.md) · *ft*
-- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](b213711a-af57-4c36-9cca-77992a2e2955.md) · *ft*
-- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](b4120822-d0c8-497f-a1d6-ed3bbae63552.md) · *ft*
-- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](bb8b4d60-6a71-4c0f-a9f4-4ee312c39166.md) · *ft*
-- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](c1dca686-a4a7-464a-9460-e3315990181e.md) · *ft*
-- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](de3d3df0-1931-4bad-9beb-340a028f0b53.md) · *ft*
-- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](de57e5ca-3f50-421c-abd6-c843c7de1f88.md) · *ft*
-- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](ea963a08-bfba-4488-b9a1-d92ee3ec5a31.md) · *ft*
-- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](eb5c6c15-58a8-431e-a006-b6fb2cf58f04.md) · *ft*
-- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](ef29b2ef-0d16-4a4b-af60-e59e697e3548.md) · *ft*
-- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](f05ec2f8-9472-477a-9478-f4fb7d417894.md) · *ft*
-- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](f0c999ce-ac67-4f30-aa4c-07ebd06a30c3.md) · *ft*
-- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](f7a72604-029a-4ec5-97f9-97d79ce0b3b0.md) · *ft*
-- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](ff497770-8722-4c41-a1ec-f08a64be186e.md) · *ft*

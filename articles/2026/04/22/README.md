@@ -1,6 +1,6 @@
 # 2026-04-22
 
-165 articles · [April 2026](../README.md)
+130 articles · [April 2026](../README.md)
 
 - [Letter: Spare a thought for private jets and yacht marinas](be899d05-9806-4939-b5a0-32e33b272beb.md) · *ft*
 - [Letter: Why Anglo-Saxon business mindset struggles in the EU](61b3583a-8605-46a4-a935-b05749cadf1e.md) · *ft*
@@ -16,42 +16,7 @@
 - [Can EVs kill off petrol cars in China?](c78e0368-cc57-4f92-ad62-a073e01ba73d.md) · *ft*
 - [BHP strikes China iron ore deal after months of talks](3f83c4be-3b32-418f-92f9-b5f69c8357ab.md) · *markets*
 - [Prudential Financial extends Japan sales pause after mis-selling scandal](47b0553f-466a-480f-a074-98177c3b30f6.md) · *ft*
-- [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](0530cf2d-6f84-4ad9-9ccf-0ce77a16b999.md) · *ft*
-- [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](083763d2-c3c9-4130-b49d-be004ea09eac.md) · *ft*
-- [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](0c103bf5-e861-4f5f-b4f3-7a0d1772fe42.md) · *ft*
-- [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](1e5c05c5-8b6e-4787-b31a-a07d67ed1746.md) · *ft*
-- [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](3694e664-fcf9-4969-899e-2ddddaf49b7b.md) · *ft*
-- [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](38e71a43-8b97-44a0-a61a-2898e18a77d0.md) · *ft*
-- [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](3c363f3d-2fb4-4e7e-9dc5-145d066fc259.md) · *ft*
-- [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](490588af-eb0a-4842-aa7a-b68168a836eb.md) · *ft*
-- [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](4c988feb-8e14-4d86-b464-997b9ea9aff3.md) · *ft*
-- [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](4e424202-3618-4f36-ad5d-a5e8b9d13ac8.md) · *ft*
-- [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](5932e2ac-1dfa-47d4-ba58-c8e2a78917f6.md) · *ft*
-- [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](5bb47244-8f80-43b5-ba2d-e9b5709964f5.md) · *ft*
-- [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](5c745ff1-2a5d-4188-bc58-2a9dca6fe2f7.md) · *ft*
-- [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](5faa2145-5f66-4525-a58e-3aa736451b9e.md) · *ft*
-- [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](82a8e615-8a16-4cd1-ba99-6670111b535b.md) · *ft*
-- [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](838e1a78-88eb-4faa-9e92-f8b93434ef20.md) · *ft*
-- [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](89b0c819-db13-490b-8fd3-62c18b12633b.md) · *ft*
-- [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](8f1e8a2f-bf29-466d-8732-4226bd9137cf.md) · *ft*
-- [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](90e036de-126b-426d-a8f5-aedb431b4d40.md) · *ft*
-- [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](9284381d-c543-4237-982c-1d78c9a88fb0.md) · *ft*
-- [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](9da5c8de-1fca-458c-83fb-a8d5fc85c11a.md) · *ft*
-- [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](b142be47-50f5-4cb2-946e-07fdc6d0728f.md) · *ft*
-- [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](b21f9ff4-f112-4c71-8d6c-971ea161a55e.md) · *ft*
-- [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](b51f84e4-f51b-487e-b882-fc08152e750d.md) · *ft*
-- [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](b6f8b758-b18f-4087-a730-a280a6de466b.md) · *ft*
-- [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](b7e25494-719e-4a98-a35c-d05503f77f7f.md) · *ft*
-- [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](ca33da61-fea1-4d48-a2f9-37a12f69d5db.md) · *ft*
-- [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](cdf38a39-b23c-483f-b99d-660a35a39c16.md) · *ft*
-- [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](d68d277a-5909-4106-95e3-d54036f90efa.md) · *ft*
-- [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](d7bc4b3c-a4e4-4ded-a2a8-b729002fd023.md) · *ft*
 - [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](da5f559c-f340-4091-95ca-dd930627f292.md) · *markets*
-- [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](e5b57d97-d42e-419e-9244-369729654ad2.md) · *ft*
-- [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](ea71ae2e-fbbb-48ce-8644-18394150162f.md) · *ft*
-- [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](eb869396-7fe8-4944-928e-c7c543e2fe70.md) · *ft*
-- [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](f13cfbfb-c44e-45e6-bc18-267cd024efd0.md) · *ft*
-- [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](f558c408-0e01-4e8e-97d0-67597615cec0.md) · *ft*
 - [How ancient Mesopotamians solved runaway debt](007c047e-7446-458a-8c59-f73e8f093283.md) · *gillian-tett*
 - [Senators grill Kevin Warsh in Fed chair hearing](4fec1eb2-06b4-419c-bebe-51d69f3cc1ed.md) · *ft*
 - [They are history’s geniuses. But were they any good at investing?](c0fb7ea3-2b99-4659-9710-9a5c7351be66.md) · *gillian-tett*

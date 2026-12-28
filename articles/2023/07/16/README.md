@@ -1,6 +1,6 @@
 # 2023-07-16
 
-79 articles · [July 2023](../README.md)
+45 articles · [July 2023](../README.md)
 
 - [Hong Kong’s leader casts a wide net in hunt for pro-democracy ‘street rats’](5808b46b-3200-41bd-b6ad-24dfdae65294.md) · *ft*
 - [Multinationals in China accelerate push to decouple data](2f52965f-3bdb-4223-891b-e2208ad2e16e.md) · *technology*
@@ -46,38 +46,4 @@
 - [Tory pledge to build 40 new hospitals will fail, says report](c8c75537-b32d-4113-91c2-e9e2fa86ccd5.md) · *ft*
 - [Interest rate rises drive biggest postwar fall in UK household wealth](dc08f54b-7851-4447-a266-09b9e62af695.md) · *ft*
 - [Over 25% of European financial services board members hold 4 or more posts](365cf3ac-6230-45a8-87a6-39c8dff69364.md) · *ft*
-- [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](082fe8cd-9c64-43d9-b734-0f3569475248.md) · *ft*
-- [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](0fafdc7c-8d28-489c-9c9b-3edf06d59608.md) · *ft*
-- [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](13dda922-47c6-496e-89e6-85b64398e7c3.md) · *ft*
-- [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](176f630f-c751-4e5c-8003-38d134392fc4.md) · *ft*
-- [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](1e09b31d-c28b-405c-966d-73dadebcf820.md) · *ft*
-- [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](1ff22a1f-fa59-42a4-9c3e-38cda9b95b44.md) · *ft*
-- [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](296197e4-7f84-4267-9a74-f80a1db51b49.md) · *ft*
-- [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](31f2ddd8-e8c4-4744-8833-f1d877eba8e4.md) · *ft*
-- [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](3abe31fd-49dd-4848-8b0d-d0c58f4c6fbf.md) · *ft*
-- [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](3b0849d1-cc3e-439b-89a1-a8a6ff53851b.md) · *ft*
-- [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](40eb40a7-a156-490e-8875-79a81c118b3e.md) · *ft*
-- [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](47ec0318-3816-44e7-aaef-8ccbcfefee19.md) · *ft*
 - [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](4efddb55-010e-4e91-92ad-61afd54abd68.md) · *ft*
-- [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](4f2b0e5b-dd94-43b3-89ed-826c75298ae0.md) · *ft*
-- [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](5bde1522-49fa-4398-a80a-d1da2d64601e.md) · *ft*
-- [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](5d7dd35a-2560-45ac-94c1-0ca8614c7841.md) · *ft*
-- [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](6b7206b8-d2fa-4add-bbf0-0d3243b4f72c.md) · *ft*
-- [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](739f764e-a289-4f4d-8fc8-25cac74b903a.md) · *ft*
-- [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](7b10b5d2-bcfc-4b0c-89e4-d2461349f6a6.md) · *ft*
-- [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](96b3f876-3897-483f-9d52-9d76e961b4fa.md) · *ft*
-- [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](9e6c1309-4533-4cb8-968d-28a896b7afd0.md) · *ft*
-- [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](a08d53da-6fd2-4b9c-8f03-3f4fb5e85b34.md) · *ft*
-- [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](ac499208-c86c-45e1-8f04-807698dc6a92.md) · *ft*
-- [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](b5a5fcb7-aea6-47e7-8704-c1a6e7f701a8.md) · *ft*
-- [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](bd4c61e0-a686-4dcd-aa7b-53f46dd7cfec.md) · *ft*
-- [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](c6416f4e-d477-4446-b2e9-a307dbc24f9a.md) · *ft*
-- [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](c762f033-13cd-46d8-ac5d-d5b59791b99d.md) · *ft*
-- [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](d2bd5d2b-6e59-496c-995b-7920ebc9c0a2.md) · *ft*
-- [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](d47f5676-2c9c-4cca-9c4c-88c79fe06e61.md) · *ft*
-- [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](df911352-a71c-4c45-9a24-ddd15dcb9d1b.md) · *ft*
-- [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](e921fdeb-0317-413e-8ecc-070de181984f.md) · *ft*
-- [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](ea84735d-acc7-4fcd-b61d-bd6abae2f347.md) · *ft*
-- [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](f084474f-d117-4685-87cf-75122a4ee3a3.md) · *ft*
-- [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](f3f8fb74-9299-4ac3-8716-5b131566db6a.md) · *ft*
-- [Live news updates from July 17: Russia exits Black Sea grain deal, Chinese GDP slows in Q2](f9a391dc-4402-4ea8-a92d-5c90b7a8aa09.md) · *ft*

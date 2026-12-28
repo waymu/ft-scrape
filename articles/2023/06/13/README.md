@@ -1,6 +1,6 @@
 # 2023-06-13
 
-145 articles · [June 2023](../README.md)
+101 articles · [June 2023](../README.md)
 
 - [Johnson resigns in wake of privileges committee's verdict](aa72cda2-5039-48a4-80b0-9d0e237ac91d.md) · *ft*
 - [Insight Partners cuts size of $20bn fund amid ‘great reset in tech’](cccc80cc-efe0-41c2-bf27-54c69bac28d4.md) · *technology*
@@ -98,51 +98,7 @@
 - [FirstFT: Federal Reserve prepares to ‘skip’ interest rate increase](f141e854-dfa1-4b5b-9a37-872d2bb1eacc.md) · *martin-wolf*
 - [How to be more productive at work](29ba2d31-0523-47e2-a030-8b99c626f0ef.md) · *ft*
 - [How to be more productive at work](463f8fe8-d89e-4710-8d7b-679a0df291c0.md) · *technology*
-- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](068758da-2bae-45f2-bdc1-c3a9f6afe49e.md) · *ft*
-- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](075db8a1-c584-48d0-b1b3-236f615a723a.md) · *ft*
-- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](0b4c5fec-cc61-44df-9ad8-b92a89f91897.md) · *ft*
-- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](1cddc4de-8eca-4b08-96ec-0d7c56c5b5af.md) · *ft*
-- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](24565133-4ec9-45cd-b9af-20fc3bf588b9.md) · *ft*
-- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](2f6ca12c-b9a8-44cc-90fe-61820945a1c8.md) · *ft*
-- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](34cccd93-1daf-4c34-906c-17fdfdccfa4e.md) · *ft*
-- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](3bbc3547-8248-428c-8b04-692ec74f8c7a.md) · *ft*
-- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](41c5a6e7-573c-4653-82e8-93aac20d36ef.md) · *ft*
-- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](43f5bc19-9820-46de-a070-d25801ea2334.md) · *ft*
-- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](43fe2284-03f2-404e-8cf5-f4e79e8ed3fb.md) · *ft*
-- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](447d47cd-b5f7-4859-8642-78bc4024fcaa.md) · *ft*
-- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](47d5e822-5add-4cd7-9d64-be35e8ac8161.md) · *ft*
-- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](4aa3c627-0a47-42d6-93a9-882dca3a46c9.md) · *ft*
-- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](5301ed70-0e9a-49dc-bd4c-899e3ba23073.md) · *ft*
-- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](53f33543-e7d1-4c25-acfd-a932d2aeb036.md) · *ft*
-- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](5502057a-df90-4978-b293-b344f3807f82.md) · *ft*
-- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](55dd1b4e-26a5-4d38-a36a-4776913ce01e.md) · *ft*
-- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](578c9f33-32ff-4fe7-9530-985affc110ab.md) · *ft*
-- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](580566b0-e27e-4718-bd63-70ed78055a76.md) · *ft*
-- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](5976b697-da65-49e1-bc57-ad434da3dbda.md) · *ft*
-- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](5cb853b9-1cf4-474a-aa66-3d749eada49b.md) · *ft*
-- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](5f41ca81-dcdf-4d6b-a553-4bc10be858e6.md) · *ft*
-- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](60353fc8-fb03-4cd1-9027-c675a9ac027c.md) · *ft*
-- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](60766119-f5d4-4b6e-b060-95e534f1ddda.md) · *ft*
-- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](63699891-410d-4395-ad36-2a658130c1b3.md) · *ft*
 - [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](7578be34-c95f-4731-ad4d-8e30c849836f.md) · *ft*
-- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](7b294d2b-11bd-4691-b1d1-3ab1f8f9296e.md) · *ft*
-- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](7fba1a48-651d-4dd7-a9bc-5fe8fe63db2d.md) · *ft*
-- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](8a15f689-951f-4428-826d-8300957e896d.md) · *ft*
-- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](979c22ae-f9a7-42f5-b1f0-55e10f3236fe.md) · *ft*
-- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](98919476-a249-4216-a16a-0373f881c0cd.md) · *ft*
-- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](9b791ea0-786e-47b5-84dd-cd4a7e239bc1.md) · *ft*
-- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](a374fd42-9725-421e-81c3-6f2b9c37d971.md) · *ft*
-- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](a5c3f747-b8c0-4425-823a-e5bc340e98f0.md) · *ft*
-- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](a82e8689-49b1-4d56-bd66-aec5c38b44c0.md) · *ft*
-- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](acc66bc4-4a35-4663-a126-88f2d0e5799f.md) · *ft*
-- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](b7feae71-16a1-479a-b6cc-76f468814462.md) · *ft*
-- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](b95924c7-14f5-4f50-8e59-07c8c9e83acf.md) · *ft*
-- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](c08149e1-ab98-46cc-9e16-312d34001c90.md) · *ft*
-- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](c404b677-f21d-4b66-9805-03216b391fa0.md) · *ft*
-- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](cffa066c-eb3d-4f75-8f16-53ff94a1d0fa.md) · *ft*
-- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](d4c3a29f-657c-4ee6-912e-297c2c760dc3.md) · *ft*
-- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](d5a51941-d53a-4aaf-913a-c1467c1a1cfb.md) · *ft*
-- [Live news updates from June 14: Fed signals more rate rises, Brussels hits Google with fresh charges](de8a0ed0-531f-4042-ba0e-dd4a09285ebb.md) · *ft*
 - [FT Crossword: Number 17,442](37d848b0-a526-41de-a74c-170a05ea51b2.md) · *ft*
 - [Singapore’s listing ambitions hit by woes of data centre operator](5979ec8b-f956-4e8d-ab87-7817cbe7f45a.md) · *ft*
 - [UK junior doctors must ‘move significantly’ on pay claim, says Barclay](4b26bc73-f0bf-42e0-be8a-88ec0c709c78.md) · *ft*

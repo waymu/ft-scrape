@@ -1,6 +1,6 @@
 # 2022-11-27
 
-76 articles · [November 2022](../README.md)
+41 articles · [November 2022](../README.md)
 
 - [Turtlenecks and nuclear power return to favour in Japan](1fb5b3b7-fb63-47bf-8282-9c9632b997a5.md) · *ft*
 - [Japanese chip company Ferrotec rejigs supply chains to access US and China](119d90c8-2e58-474b-bc05-4e62afd6c0cb.md) · *technology*
@@ -40,41 +40,6 @@
 - [Politics class: Labour explores replacing House of Lords with elected chamber](479efa50-e86b-4a08-bd89-2bafe1d569b1.md) · *ft*
 - [Business class: How cricket-crazy Pakistan became a major football factory](ca3c6a1c-5ae1-40bb-9873-54ad84325444.md) · *ft*
 - [Economics class video — The Brexit effect: how leaving the EU hit the UK](58b6f2af-9171-46ed-97bd-4a4a0f7c0500.md) · *ft*
-- [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](03366ec4-be87-4097-b0cf-d55b2c055d8c.md) · *ft*
-- [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](10040d95-af55-4f44-ace3-beef650ac0bb.md) · *ft*
-- [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](12c2ae7b-8beb-4424-bfe0-7634647346f3.md) · *ft*
-- [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](169154e3-1215-4055-9c6f-589b03264633.md) · *ft*
-- [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](1c3b3482-85ac-4a25-be41-ba9629643dec.md) · *ft*
-- [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](20a2cdf6-1ca9-49bc-a684-c47d4eafc547.md) · *ft*
-- [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](269fb1ea-743c-4143-b5dc-19a4a3173d0a.md) · *ft*
-- [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](40328f05-8977-439d-a4e7-8a8c287e3686.md) · *ft*
-- [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](56a0a7f2-f494-40d3-b640-59eb054869f9.md) · *ft*
-- [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](594d50e4-f568-4570-8a80-1331d8f5c8a8.md) · *ft*
-- [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](677fcd00-d1ae-4e41-a3c0-2f81fdd90853.md) · *ft*
-- [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](703fa0f9-b009-45ca-9d7a-e84490efcc76.md) · *ft*
-- [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](71c46901-630b-4115-a23e-8b719f7445f1.md) · *ft*
-- [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](88247d8a-8ac3-46d0-a489-1a0c0e1026f6.md) · *ft*
-- [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](8b359ee3-c3b7-402c-9ea3-e56a4bb63852.md) · *ft*
-- [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](91e132f4-79cc-40be-be30-e5eda5607fbf.md) · *ft*
-- [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](92a16e45-c392-4138-8f31-16f44228c1c6.md) · *ft*
-- [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](9388c706-1536-457b-a0eb-9791c44bfa14.md) · *ft*
-- [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](93c2cd70-94ab-453b-895a-15b4f28ed294.md) · *ft*
-- [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](95ba8469-d347-4c30-99d2-c07131832de0.md) · *ft*
-- [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](9fa362b6-ed3c-4f5a-a5d9-1c2bc269a181.md) · *ft*
-- [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](a5489c6c-b0e5-42fa-a13a-8d58815fb4f4.md) · *ft*
-- [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](a89d15b6-b541-42a6-a5af-cd042c07b9f1.md) · *ft*
 - [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](a92ee1a0-d8b7-45fa-afce-5e3b1615d74f.md) · *ft*
-- [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](ac313e8d-1426-4934-8916-d90ffcc7f740.md) · *ft*
-- [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](b35112b6-3c32-49a9-8ae5-b7896cb2b247.md) · *ft*
-- [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](b69f575d-0e0d-45aa-84df-b9212bb616af.md) · *ft*
-- [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](bada30f1-0214-4ad4-91d5-eaabc0c3ddb9.md) · *ft*
-- [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](bd5b587a-f2c2-4683-a95c-3c6243a7e2b1.md) · *ft*
-- [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](c1cee7f2-cbc0-4f09-9e73-48c101a8ae1e.md) · *ft*
-- [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](ccd019e3-db15-413e-9b2d-df8079a8a93d.md) · *ft*
-- [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](d50a7ddc-41f4-424a-81ec-90ccbf0f01ff.md) · *ft*
-- [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](d70985d4-e9a3-4bd1-a600-1b9b87b3f099.md) · *ft*
-- [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](de9fe53c-6e33-41a8-8e68-77aa34f93706.md) · *ft*
-- [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](f0dbc4a5-b7b9-4d20-86d4-2fc5d5f85fc4.md) · *ft*
-- [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](fe4ace72-5ee0-4e57-aa5a-3ce286ebd9fe.md) · *ft*
 - [Geography class: Global floods and droughts will intensify sooner than expected, studies show](68fd93eb-109f-4d2c-8596-56ece50dc233.md) · *ft*
 - [Philosophy class: ‘Degrowth’ — Marxism is back for the modern age](8174ef76-080b-413c-97e0-d2287f56d1aa.md) · *ft*

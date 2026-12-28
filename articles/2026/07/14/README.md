@@ -1,6 +1,6 @@
 # 2026-07-14
 
-124 articles · [July 2026](../README.md)
+100 articles · [July 2026](../README.md)
 
 - [Letter: The growth trap for liberal democracies](e2abecbb-2a07-4b90-8a19-41667c4d3964.md) · *martin-wolf*
 - [Wildfires rage across Europe](538c41c7-61b4-495f-8c65-9316620d4ed7.md) · *ft*
@@ -51,31 +51,7 @@
 - [Andy Burnham’s theory of government](f73abf34-1bdc-4458-8dfd-5fbc5e2222f1.md) · *ft*
 - [UK borrowing costs hit highest level since May as oil surges](107fc895-14db-4003-baa0-d81ed29c477f.md) · *markets*
 - [ECB recruits digital euro critics for pilot](0ddbf3c0-bbe9-4d83-95c0-40e9ccb14b9b.md) · *markets*
-- [US banks results as they happened: Wall Street banks post blockbuster profits as equities trading booms](07897b34-e12f-4b06-ae23-f7da02c70666.md) · *ft*
-- [US banks results as they happened: Wall Street banks post blockbuster profits as equities trading booms](14ee1117-b36a-4ba0-9d74-e653cbdd2a49.md) · *ft*
-- [US banks results as they happened: Wall Street banks post blockbuster profits as equities trading booms](28846b44-d449-438b-b048-a3a3c1cd3ae8.md) · *ft*
-- [US banks results as they happened: Wall Street banks post blockbuster profits as equities trading booms](303f19a7-1254-4c01-b5ab-a3889160dc26.md) · *ft*
-- [US banks results as they happened: Wall Street banks post blockbuster profits as equities trading booms](377d9e0e-f7c0-4202-a95e-4b65951b4a42.md) · *ft*
-- [US banks results as they happened: Wall Street banks post blockbuster profits as equities trading booms](3dc2e248-616e-420d-aace-a649e445f000.md) · *ft*
-- [US banks results as they happened: Wall Street banks post blockbuster profits as equities trading booms](3fa92b27-fe65-4691-b6b8-710c9b8deb11.md) · *ft*
-- [US banks results as they happened: Wall Street banks post blockbuster profits as equities trading booms](46846d46-1f69-4825-9b29-c72cde5121c0.md) · *ft*
-- [US banks results as they happened: Wall Street banks post blockbuster profits as equities trading booms](475e84f5-5f3a-4723-92c4-81ea434f253c.md) · *ft*
-- [US banks results as they happened: Wall Street banks post blockbuster profits as equities trading booms](503a3804-ca61-4fad-bd38-3cb3903035e7.md) · *ft*
-- [US banks results as they happened: Wall Street banks post blockbuster profits as equities trading booms](63c08fcb-6ebc-48b2-afa9-12b12eb26b08.md) · *ft*
-- [US banks results as they happened: Wall Street banks post blockbuster profits as equities trading booms](6e9e863c-c158-409b-842a-0e0b8762cd2c.md) · *ft*
-- [US banks results as they happened: Wall Street banks post blockbuster profits as equities trading booms](72906989-4f0d-42a3-b4dc-d1d78a787c6c.md) · *ft*
-- [US banks results as they happened: Wall Street banks post blockbuster profits as equities trading booms](7c0a5af4-76a4-42d7-889e-9bf5bc2929f4.md) · *ft*
-- [US banks results as they happened: Wall Street banks post blockbuster profits as equities trading booms](7e268a49-cc99-4f06-bfc1-ded51820b1b7.md) · *ft*
-- [US banks results as they happened: Wall Street banks post blockbuster profits as equities trading booms](7fd1c939-ab67-4897-84b2-1ebe73f45b27.md) · *ft*
-- [US banks results as they happened: Wall Street banks post blockbuster profits as equities trading booms](83f02a12-09b9-403b-9898-816fa540c953.md) · *ft*
-- [US banks results as they happened: Wall Street banks post blockbuster profits as equities trading booms](85d93ab3-8c7e-4eff-8845-b9af0db833b1.md) · *ft*
-- [US banks results as they happened: Wall Street banks post blockbuster profits as equities trading booms](b12e1827-d0c4-4777-adfc-5d5866e4cb68.md) · *ft*
-- [US banks results as they happened: Wall Street banks post blockbuster profits as equities trading booms](e6042a87-60ca-4307-a6ed-40bcc7019169.md) · *ft*
-- [US banks results as they happened: Wall Street banks post blockbuster profits as equities trading booms](ea7ad607-72aa-4018-8ac5-6a35c4fa139d.md) · *ft*
-- [US banks results as they happened: Wall Street banks post blockbuster profits as equities trading booms](f2cad1b2-a583-4687-89be-6d8e7693d373.md) · *ft*
 - [US banks results as they happened: Wall Street banks post blockbuster profits as equities trading booms](f4231724-bb67-4cfd-81e2-d20f4badb82e.md) · *ft*
-- [US banks results as they happened: Wall Street banks post blockbuster profits as equities trading booms](f8960f42-e963-4e30-9a95-5ce639408ffc.md) · *ft*
-- [US banks results as they happened: Wall Street banks post blockbuster profits as equities trading booms](f97f767a-a80c-4dc5-b617-6ef48173151b.md) · *ft*
 - [We are not on course for a Nato divorce — yet](ba19dfcb-c4a6-4a8c-8638-ef7e351eb91a.md) · *ft*
 - [World Cup shows US is ‘golden market’ for football, says Major League Soccer boss](9e493472-2f1f-4421-9b4b-508720044d81.md) · *ft*
 - [Are these the greatest crisps on earth?](2cb89bce-48dc-466c-9430-091f232ef6fa.md) · *ft*

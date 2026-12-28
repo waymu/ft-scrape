@@ -1,6 +1,6 @@
 # 2025-01-17
 
-151 articles · [January 2025](../README.md)
+126 articles · [January 2025](../README.md)
 
 - [Letter: Done well, AI could be a boon for UK productivity](f2c5ded4-4ff4-40c4-b5f8-6b3886c9d620.md) · *ft*
 - [FT Crossword: Number 17,951](8682262c-1778-42e6-88ea-101f2b07266b.md) · *ft*
@@ -15,32 +15,7 @@
 - [Silicon Valley defence start-up Shield AI hits $5bn valuation](ba8d0057-7a5c-47d4-b0ce-b12617305340.md) · *technology*
 - [Pakistan’s bet on Taliban backfires as violence surges](85935c21-6973-4956-af5e-282aacd05294.md) · *ft*
 - [NHS recruiting nurses to work in corridors](bc4a59f9-ce68-4edf-9170-e3d3e5daa132.md) · *ft*
-- [China’s 2024 economic data as it happened: growth hits 5% target; population falls for third year](0184ed71-938d-404d-86f4-199c1cc4bca3.md) · *ft*
-- [China’s 2024 economic data as it happened: growth hits 5% target; population falls for third year](39ee0112-1fed-435c-b36d-d58a9d7c1a5a.md) · *ft*
 - [China’s 2024 economic data as it happened: growth hits 5% target; population falls for third year](45c3f4ee-2825-45f3-aa4f-1d3615d06e3e.md) · *ft*
-- [China’s 2024 economic data as it happened: growth hits 5% target; population falls for third year](4a2879b4-af69-414e-b259-36c005faa12e.md) · *ft*
-- [China’s 2024 economic data as it happened: growth hits 5% target; population falls for third year](54dfa119-b1d1-4946-b022-827af2a61f2d.md) · *ft*
-- [China’s 2024 economic data as it happened: growth hits 5% target; population falls for third year](5a7745e9-3b52-40b8-bcea-bbee37306af9.md) · *ft*
-- [China’s 2024 economic data as it happened: growth hits 5% target; population falls for third year](6cab7bf7-6325-41a2-80f9-b96f17e2bc44.md) · *ft*
-- [China’s 2024 economic data as it happened: growth hits 5% target; population falls for third year](73ec0f98-6679-4c7a-a079-22d15d6c019d.md) · *ft*
-- [China’s 2024 economic data as it happened: growth hits 5% target; population falls for third year](7fa501f3-b214-46f8-9642-89397c89d486.md) · *ft*
-- [China’s 2024 economic data as it happened: growth hits 5% target; population falls for third year](85216f2e-e9a4-4132-9923-04ff207184b1.md) · *ft*
-- [China’s 2024 economic data as it happened: growth hits 5% target; population falls for third year](863973c3-78a2-40c1-bc46-7ebbe33eb036.md) · *ft*
-- [China’s 2024 economic data as it happened: growth hits 5% target; population falls for third year](8d1dc85a-d5c4-4e86-91c9-132ce1fec4e9.md) · *ft*
-- [China’s 2024 economic data as it happened: growth hits 5% target; population falls for third year](92e882a9-b3ee-4aef-92f8-87bdc703f6cb.md) · *ft*
-- [China’s 2024 economic data as it happened: growth hits 5% target; population falls for third year](9de345d0-e307-4200-9792-38b9242dcec1.md) · *ft*
-- [China’s 2024 economic data as it happened: growth hits 5% target; population falls for third year](b541202d-daac-46ec-81ae-b94f42a4bc57.md) · *ft*
-- [China’s 2024 economic data as it happened: growth hits 5% target; population falls for third year](c0dc89d1-f4a6-4925-8d13-54801209dd71.md) · *ft*
-- [China’s 2024 economic data as it happened: growth hits 5% target; population falls for third year](d346bfe1-5198-4e1b-af9e-1776c6048f05.md) · *ft*
-- [China’s 2024 economic data as it happened: growth hits 5% target; population falls for third year](dfa835f5-10a1-403b-bda2-8dccedc63282.md) · *ft*
-- [China’s 2024 economic data as it happened: growth hits 5% target; population falls for third year](e09aa8b7-332f-4981-ba67-b3f2730eec71.md) · *ft*
-- [China’s 2024 economic data as it happened: growth hits 5% target; population falls for third year](e5e4ae2d-e868-4e62-aa3d-53c10af7f1da.md) · *ft*
-- [China’s 2024 economic data as it happened: growth hits 5% target; population falls for third year](ed0ffef2-9b13-42ba-a287-571c883f3bce.md) · *ft*
-- [China’s 2024 economic data as it happened: growth hits 5% target; population falls for third year](f069fbe0-143f-4b3d-8fd2-8b811bbfc061.md) · *ft*
-- [China’s 2024 economic data as it happened: growth hits 5% target; population falls for third year](f0831b5c-e785-4b67-95c7-710799e2599f.md) · *ft*
-- [China’s 2024 economic data as it happened: growth hits 5% target; population falls for third year](f165eb48-1bcf-4225-ba40-16c506697099.md) · *ft*
-- [China’s 2024 economic data as it happened: growth hits 5% target; population falls for third year](fc437f78-85b0-4fd4-a695-dffe4e3dddd7.md) · *ft*
-- [China’s 2024 economic data as it happened: growth hits 5% target; population falls for third year](fea531be-1341-41d5-a161-24ea796fd7d1.md) · *ft*
 - [India’s best cities to work in?](8681ada6-0b38-4494-bbf2-779e415b559a.md) · *ft*
 - [Back in Action film review — Cameron Diaz and Jamie Foxx in limp suburban spy yarn](748e77d4-d2f6-4a0b-8c65-e39f909303fc.md) · *ft*
 - [Our final episode: thank you](2b46a22c-e98c-4967-9db4-c20ceb4492b2.md) · *ft*

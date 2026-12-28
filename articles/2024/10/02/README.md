@@ -1,6 +1,6 @@
 # 2024-10-02
 
-156 articles · [October 2024](../README.md)
+113 articles · [October 2024](../README.md)
 
 - [Letter: Perhaps what the UK needs is a reboot?](fb583400-39d5-48a4-8ef0-2cb56ef0f6c2.md) · *ft*
 - [Letter: How to avoid a flood of claims from renters’ bill](80b99ab8-5c4e-450c-8db9-e340a1126fae.md) · *ft*
@@ -108,50 +108,7 @@
 - [OpenAI feels competitors breathing down its neck](ceb09314-179c-4208-ab0b-4d24de706716.md) · *technology*
 - [FirstFT: DoJ accuses Trump of ‘private criminal effort’ to overturn 2020 election result](b1de4624-266c-40c3-a8b4-ade9053e521c.md) · *ft*
 - [DoJ accuses Donald Trump of ‘private criminal effort’ to overturn 2020 election result](aed2a333-5314-41a3-85db-09da79277ccc.md) · *ft*
-- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](01a13198-3ad0-469e-9572-0760beb23f2b.md) · *ft*
-- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](11755fef-6c1a-4c44-b5f8-2521154e67c3.md) · *ft*
-- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](2260e003-3cdd-4d82-9a73-3574ce36aa13.md) · *ft*
-- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](27a4a83b-9d99-4215-b738-b5519a498029.md) · *ft*
-- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](319439d5-e35f-47dd-abd4-641785627861.md) · *ft*
-- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](37134dbf-f45f-4a70-a564-d1bde445fcff.md) · *ft*
-- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](39b16180-230f-4532-bee7-b66129ee827a.md) · *ft*
-- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](4162b743-b940-4304-92fc-c057e8404809.md) · *ft*
-- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](434c1944-89d8-4b6e-86b3-33ca7a8ba88b.md) · *ft*
-- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](49f90571-ce55-4619-b706-ecd20eac5421.md) · *ft*
-- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](4c6aa448-cf28-48d3-bae4-070c4b335fc1.md) · *ft*
-- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](58ac7010-a89b-4c2d-8873-2dc38c1a4da6.md) · *ft*
-- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](6496d28a-343c-42af-adbe-93ea87eab621.md) · *ft*
-- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](6a7b2443-ca02-4a66-9552-3b9b2f380584.md) · *ft*
-- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](6b788b42-a50e-4df2-b568-4a48ddfb76b2.md) · *ft*
-- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](6e83d053-14f6-4beb-b297-b492ea2e9d72.md) · *ft*
-- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](74f8a34f-446b-4fac-9234-b7408d03199b.md) · *ft*
-- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](77301a7d-8dbe-4f6a-b71e-8847f63b98db.md) · *ft*
-- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](7b753165-c5f1-4da3-ad2d-8da60fc2c5d9.md) · *ft*
-- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](80e8b8f8-f164-47d9-936d-2054aa0dc155.md) · *ft*
-- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](82cc664a-a978-4f1d-8f6d-50090b101174.md) · *ft*
-- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](94d2d548-bbac-4ddb-a8d0-d66256d41225.md) · *ft*
-- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](a6a8ce7a-610a-4018-b67d-b429d2068161.md) · *ft*
-- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](aed2f6c8-58d6-4b91-a38c-683d9df5df2c.md) · *ft*
-- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](b3e418b5-7c41-4af2-ab00-0913393e7f4f.md) · *ft*
-- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](b7ea3aa4-e10a-478b-94af-ea435ad7e4c5.md) · *ft*
-- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](b9b465bf-675d-4e05-b4f0-5c250b78e240.md) · *ft*
-- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](bdb13a29-c1ac-453a-842b-6039e0063653.md) · *ft*
-- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](beb812f2-8513-4f04-9a5c-5430e7808321.md) · *ft*
 - [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](cb860140-ddbb-4bdb-9e63-42877e3c2ef6.md) · *ft*
-- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](cc820a5c-ffd7-49b0-9950-be73ffb62734.md) · *ft*
-- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](cf674bea-4921-4349-86cc-ca0a7f9e9ab3.md) · *ft*
-- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](d2a3d086-b250-4e62-b877-5e1c2dfb3e82.md) · *ft*
-- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](d319907b-c7a4-48e1-a9a2-999aebc159c4.md) · *ft*
-- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](d76ad60d-4f5e-4dd9-b241-5903c9a5028a.md) · *ft*
-- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](dab17e8e-1e7e-4e8c-ac57-564cce2e525c.md) · *ft*
-- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](e2f8b3db-d0d3-4dca-a650-f0a7e117fd25.md) · *ft*
-- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](e312fda6-4e2f-498f-b791-42bb36e5212c.md) · *ft*
-- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](e93d5e19-9657-46c2-acff-4bea86e43bce.md) · *ft*
-- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](ee4d8398-5674-4490-9732-a5bdcbe78705.md) · *ft*
-- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](f53c09d2-2ad9-42ab-bb82-78baf4143e5e.md) · *ft*
-- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](fdfd09e0-a584-4103-9106-42a50c2bd227.md) · *ft*
-- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](fe7641f8-41c4-4640-944e-2b58908ff5b1.md) · *ft*
-- [News updates from October 3: Oil prices notch biggest daily jump in a year; UK gives Chagos islands to Mauritius](feddff24-a9c7-4bd0-8bcf-5873d03ae527.md) · *ft*
 - [US and G7 warn Israel against strikes on Iranian nuclear facilities](c0713773-1e46-4f77-88f9-cc22b85d436c.md) · *ft*
 - [FT Crossword: Number 17,858](cf17d518-b9e6-4075-b140-7b96c3498d49.md) · *ft*
 - [UK house sales rise at fastest pace in three years, data shows](ebdaa20f-9df2-4ece-b47c-1d7a116d3c18.md) · *ft*

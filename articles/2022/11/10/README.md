@@ -1,6 +1,6 @@
 # 2022-11-10
 
-158 articles · [November 2022](../README.md)
+123 articles · [November 2022](../README.md)
 
 - [FT Crossword: Number 17,248](605187c2-c887-47fc-b080-777dd1ec5be1.md) · *ft*
 - [Letter: When Pentland Mahaffy is mistaken for Keynes](d6c3bfa4-581b-4b70-b758-ac6d4fd3e167.md) · *ft*
@@ -124,39 +124,4 @@
 - [US warns Europe a conflict over Taiwan could cause global economic shock](c0b815f3-fd3e-4807-8de7-6b5f72ea8ae5.md) · *ft*
 - [Bank of England to start unwinding £19bn emergency bond-buying position](313508b9-9133-4936-9edb-4eec5a1cf0cf.md) · *markets*
 - [Bankman-Fried invested in venture capital backers of his FTX exchange](993942cb-1a7e-4689-9d9d-8434d4a74cc5.md) · *markets* (technology)
-- [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](04ef8216-738c-41a5-9b96-b1f529892923.md) · *ft*
-- [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](083db08c-656e-413c-b946-8b1c8250e212.md) · *ft*
-- [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](0a5d620c-fd24-436d-9f22-e1634c31d13e.md) · *ft*
-- [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](0ca833ce-bb8a-4c46-b035-b33e458bcba3.md) · *ft*
-- [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](128d086d-378c-43cf-8b54-98f9eedf2d26.md) · *ft*
-- [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](160d8bef-36f8-44bd-a41e-6d24a6cc1818.md) · *ft*
-- [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](1617fc26-7e3d-4721-a5e1-edb84511d125.md) · *ft*
-- [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](19c2baa6-7575-4fd0-ba2c-ac0a87381b3e.md) · *ft*
-- [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](1e026a63-fa79-41c7-a2a2-101c1d3342d2.md) · *ft*
-- [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](264ba048-b6dc-40d8-bb3a-aeaa38b4fab1.md) · *ft*
-- [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](285ba03f-6290-415a-9f52-929d0d734490.md) · *ft*
-- [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](2def43a6-b2b2-4834-ba47-effdbedecd52.md) · *ft*
-- [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](355d281a-e84f-4176-b986-d4b55ee6830c.md) · *ft*
-- [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](395fc0c3-5e54-4063-af96-2f29f2dc1061.md) · *ft*
-- [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](3cd4dc86-bd79-4c66-b6ed-76ebfa769970.md) · *ft*
-- [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](4697bb79-555f-4333-b9ea-fabc9aaa582a.md) · *ft*
-- [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](46ec05dd-08a8-4f1d-938e-f4fb791364ff.md) · *ft*
-- [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](4c2c01f4-4993-42e8-9020-26e664917f9c.md) · *ft*
-- [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](4d040a80-de20-4ff1-9eda-24acf59ae771.md) · *ft*
-- [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](538a7286-9bc5-4dac-b310-82a8331cabd8.md) · *ft*
-- [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](557c60ca-e90f-4457-82c2-c49f999103ce.md) · *ft*
-- [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](6e5d252a-8b06-4e2c-90b5-9f1245ab4dac.md) · *ft*
-- [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](7dc80aa0-07d5-4dee-9e6a-81029e68ce0d.md) · *ft*
-- [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](811abf72-256c-4dbb-8820-0e3a46b16618.md) · *ft*
 - [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](931550d3-db2c-4c56-8277-b581afe409da.md) · *ft*
-- [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](a523c49c-de89-40df-b978-4f8d10f76751.md) · *ft*
-- [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](a92415a9-2554-4b70-b35e-da1642b564d9.md) · *ft*
-- [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](aefdfbd2-50de-4ed2-a7ca-8bb853fc0955.md) · *ft*
-- [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](b55d21a7-969d-42b4-9e59-ddaa2f6ca6a8.md) · *ft*
-- [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](bfe4ce11-2008-4282-932c-e9a471beb58f.md) · *ft*
-- [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](c9bf73e3-b245-49df-b51e-bf1d894937f4.md) · *ft*
-- [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](cd5dad26-d94e-49ce-8fe8-6fc231289845.md) · *ft*
-- [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](d10fbebb-bf0b-43a7-b92a-5347e8ea55ac.md) · *ft*
-- [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](d61f4a65-6eb9-44f3-9b06-e5fc73e15263.md) · *ft*
-- [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](e2ab6280-88a5-43b6-9325-5be3883a2417.md) · *ft*
-- [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](fb7a99c6-bc4c-4b2b-acad-071c8817f8e9.md) · *ft*

@@ -1,6 +1,6 @@
 # 2025-03-07
 
-193 articles · [March 2025](../README.md)
+152 articles · [March 2025](../README.md)
 
 - [FT Crossword: Number 17,993](49d34410-ee94-4d4d-b364-c24623aeb80f.md) · *ft*
 - [Correction: extreme poverty](239e6a34-2c70-48a4-8c07-f79dfee9a191.md) · *ft*
@@ -101,48 +101,7 @@
 - [Maxed-out Junior Isas up nearly 50% in a year](71fbafa2-2576-4b7e-bcf4-6facf1a80fbe.md) · *markets*
 - [Where are the best Isa deals on the market?](bf0d2198-22e9-4709-8010-07d3c91b9a05.md) · *markets*
 - [Mellon vs Churchill — when world leaders chose co-operation over confrontation](c74180ae-bd3a-44a9-a37d-12323cd2f885.md) · *ft*
-- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](04b75fd8-18e4-4e0e-9d57-26482c5900ec.md) · *ft*
-- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](0d6060a9-d6f7-47a3-aec3-3d43230e5f68.md) · *ft*
-- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](10d0a47c-131a-470f-87cb-aa8db448307e.md) · *ft*
-- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](10d3b9a5-48f6-4ea1-86da-a59363c51c42.md) · *ft*
-- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](18c09b20-fa7e-4016-8a06-84ec6fc9920d.md) · *ft*
-- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](1daa90b5-4b6d-4f2f-b293-9cdb94bb1a5c.md) · *ft*
-- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](244f4bfd-b4cb-4f3b-b831-1ea93f3ba45a.md) · *ft*
-- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](24c21eb7-6ab5-4683-be1d-a81e214b27a7.md) · *ft*
-- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](25b7712a-40b8-44aa-b47d-f535461c4f3e.md) · *ft*
-- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](2fbaa9ba-188c-43fa-bcbc-bf12656de5c2.md) · *ft*
-- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](3993678b-d533-435c-8267-7f3a5ea33529.md) · *ft*
-- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](3ce54cf6-5c1c-4021-a1b2-423e5a369283.md) · *ft*
-- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](4a76886e-ce72-4c27-bb12-e61e6ff2d64a.md) · *ft*
-- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](57a094a6-10df-451a-adef-d58bb9093544.md) · *ft*
-- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](59dba7e8-75cb-4af5-a6ae-534e87e48ec3.md) · *ft*
-- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](62cdcd5f-7c63-4881-b2e3-e23fd53a074e.md) · *ft*
-- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](688e0b54-2ce8-4dd0-9bcd-fbd4982f4737.md) · *ft*
-- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](691c1b29-163f-4a7b-adb7-a2f8ed41f5fe.md) · *ft*
-- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](6d7b63f8-f059-4666-a555-343415af75d7.md) · *ft*
-- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](72386e31-2a7d-47c2-ad55-ab7bdf6e3883.md) · *ft*
-- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](7630cdeb-e2e2-439d-97c8-f78515126dd2.md) · *ft*
-- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](7a384ee2-679b-44b7-90c0-ee58c01aaf79.md) · *ft*
-- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](80b4f86c-30b8-401e-80fe-d398020bf373.md) · *ft*
-- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](894af44c-d1cc-431e-8757-39386c25903f.md) · *ft*
-- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](910e24d8-793a-404d-a110-3a9ac25e862b.md) · *ft*
-- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](9c767516-46a8-4059-be4e-c2807896b6ee.md) · *ft*
-- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](a68819e3-49a6-4606-b753-85cb6dbc9f7b.md) · *ft*
-- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](bba7b23f-abb4-4fbb-8165-fc354f3ed7e5.md) · *ft*
-- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](c70e45dc-ac3b-443d-8027-8b00aeddc4e1.md) · *ft*
-- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](cb5af0c4-fb8a-47e4-85cb-69f204529798.md) · *ft*
-- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](ce74bb9a-84f2-4023-ac21-51aa9be68fbe.md) · *ft*
-- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](d01d9164-52ab-480f-bf40-4b57debe58a7.md) · *ft*
-- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](d6b26481-a916-4f6b-8958-f7857bbf2663.md) · *ft*
-- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](dd894bb1-fa7a-4594-877a-e391282e984d.md) · *ft*
 - [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](e322b095-d42d-4e42-818e-f8f1f415e307.md) · *ft*
-- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](e92a4299-26d1-4d11-b79d-59c88c67f595.md) · *ft*
-- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](edce5992-d054-4f28-90f7-72b99faf5fc8.md) · *ft*
-- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](ef49debe-f541-4069-8bda-e15f75965175.md) · *ft*
-- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](f46a91cf-b67b-4bdf-b825-05fd52f916a4.md) · *ft*
-- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](f4720024-3e15-4655-8293-ea91e74c238c.md) · *ft*
-- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](f659e4a8-8973-4b3b-a30f-d14df2c15f33.md) · *ft*
-- [US economy as it happened: Powell says Fed not in ‘hurry’ to cut rates after weaker-than-forecast jobs figures](f99565f7-0579-4bf7-bc49-eefbbf1b17b0.md) · *ft*
 - [French shipping magnate Rodolphe Saadé pledges $20bn US expansion in nod to Donald Trump](0a9aa553-6f15-495a-82c3-4bec0d1fee59.md) · *ft*
 - [UK foreign secretary backs multilateral defence funding for Europe](99a1c8e9-ab3b-4773-94fd-98f81c5adf2b.md) · *ft*
 - [Robust US employment keeps the Fed on hold](f304ca27-1f94-4cc4-b6a6-c96f7967b71a.md) · *ft*

@@ -1,6 +1,6 @@
 # 2021-12-02
 
-166 articles · [December 2021](../README.md)
+129 articles · [December 2021](../README.md)
 
 - [Letter: Waive drug firm IP rules before the next pandemic](f3c4b24f-db0e-4290-8cbc-e158d4bb0f93.md) · *ft*
 - [Letter: Banking on productivity can end NHS cash squeeze](b4864435-8a03-42cb-954c-80a98eef60bf.md) · *martin-wolf*
@@ -129,42 +129,5 @@
 - [US regulator sues to stop Nvidia’s acquisition of Arm](ba37d061-cd26-47c0-9ff9-1fe8257ee8e2.md) · *technology*
 - [Shell pulls out of Cambo oil project in UK’s North Sea](8dd5e6d2-602a-4fcc-8cc2-2db6845b500d.md) · *markets*
 - [FirstFT: China’s Didi Chuxing pulls its New York listing](f74f594b-102d-4814-bd83-4220e7e1c45e.md) · *gillian-tett*
-- [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](0e8cea1f-38b7-4ef7-88bc-89c017536bed.md) · *ft*
-- [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](1d012d7f-b1b6-4ee6-ae8f-82399cc2975e.md) · *ft*
-- [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](1e28e3ac-1d34-48f6-9ae7-13a72225a471.md) · *ft*
-- [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](1faea860-dcec-4bdb-9a3d-155fd406ab47.md) · *ft*
-- [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](2495792c-73f9-4903-abd5-a5f442f19176.md) · *ft*
-- [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](2e0b38fa-145f-432d-b42d-00fd438f7f1f.md) · *ft*
-- [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](2e6dcd9a-c175-448a-99d5-058013fe15ae.md) · *ft*
-- [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](3d9b9baf-8822-49ea-a25b-1d390d4972cc.md) · *ft*
-- [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](447c9fe5-6e94-4309-8be4-ff60169caaad.md) · *ft*
-- [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](4990100d-15c5-442a-b929-624f3c7f9a08.md) · *ft*
-- [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](4e096e51-3f20-44bd-805f-a30646873c31.md) · *ft*
-- [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](5274fc3f-3e7f-495f-ae51-4e09c2df16ad.md) · *ft*
-- [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](6267d2e2-8001-467b-a212-e4126962b06a.md) · *ft*
-- [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](6cc1faf9-c396-40da-a709-ab9334d9e9c2.md) · *ft*
-- [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](8dc5e1fe-ca0e-41dd-9836-8ae434496452.md) · *ft*
-- [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](90e3ba36-b65e-4e66-bb66-36454417803b.md) · *ft*
-- [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](97207d23-d003-435b-b800-9ad428abad4f.md) · *ft*
-- [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](9a99f091-ebde-434c-afc0-410f3dd6e43b.md) · *ft*
-- [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](9d91efc7-c4c0-4a53-b1de-91c1fadfd09f.md) · *ft*
-- [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](a4dfdd1f-909d-4cbf-9cf3-5c341563f39d.md) · *ft*
 - [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](a7650d29-e911-4e6d-b1d0-0dd0b447a433.md) · *ft*
-- [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](a7b57c9f-98dd-45ab-aaac-733bcf0fb55e.md) · *ft*
-- [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](b39a4a86-e6eb-4ebb-b426-c3fbe99cceeb.md) · *ft*
-- [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](b65dd0ff-47c5-4406-92c9-7d87d76e90c7.md) · *ft*
-- [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](bd2fbd3b-12a4-4968-a48d-9b3cb2a2b228.md) · *ft*
-- [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](bd982030-1739-4c2a-991c-715cc2853872.md) · *ft*
-- [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](da946ead-19da-4469-9440-746010588dd9.md) · *ft*
-- [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](de072528-025f-4b7b-8848-ba0bbfde3024.md) · *ft*
-- [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](df110d19-ed58-44f2-b7dc-8f490008fffa.md) · *ft*
-- [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](e12f1845-7af9-46aa-bc11-07655be7aa73.md) · *ft*
-- [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](e8c6112b-cc73-4d83-973b-badcc102325c.md) · *ft*
-- [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](ea0cdcd8-9b01-4040-9b8e-541b0c8a2c90.md) · *ft*
-- [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](eff3d442-f4ba-4976-92be-46106f968e40.md) · *ft*
-- [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](f5be38eb-ee57-41a5-a533-8bb8ad05f3ea.md) · *ft*
-- [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](f6142e3e-5d7a-4cfb-8df9-0e645c46ead7.md) · *ft*
-- [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](f82ff0a4-ac58-45e6-9566-06baa706aae2.md) · *ft*
-- [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](fa6ac7f0-7dd5-4d97-85ca-f857c0b0237c.md) · *ft*
-- [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](fcceeb40-fba0-4106-8e5a-51ac965d3ba1.md) · *ft*
 - [UK’s ‘mix and match’ booster jab strategy backed by new study](e5be88c5-f32a-4bde-8ad9-19040b085f75.md) · *ft*

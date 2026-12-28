@@ -1,6 +1,6 @@
 # 2022-06-28
 
-145 articles · [June 2022](../README.md)
+107 articles · [June 2022](../README.md)
 
 - [Lab-grown meat maker Eat Just unable to capitalise on Malaysia chicken ban](f986f084-9bb7-4f3a-a91b-1a5c783fc257.md) · *ft*
 - [‘Digital handcuffs’: China’s Covid health apps govern life but are ripe for abuse](dee6bcc6-3fc5-4edc-814d-46dc73e67c7e.md) · *ft*
@@ -99,45 +99,7 @@
 - [Imposter syndrome: Turning self-doubt into a positive](450fed00-3f5e-4d7d-903a-031302237c82.md) · *ft*
 - [UK defence secretary urges boost to military spending](9c3948d4-f540-4156-b4e2-638f737a2a8f.md) · *ft*
 - [Disney board renews chief executive Bob Chapek’s contract for three years](6eb1016e-78cb-4a65-b871-c3095f07bc51.md) · *technology*
-- [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](00d414fc-fdb6-4a74-9685-0e634de8f813.md) · *ft*
-- [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](03582247-a84b-4816-8f38-a438daae8b02.md) · *ft*
-- [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](04c5830c-490a-4d0e-abe2-357c809b78ae.md) · *ft*
-- [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](053becb6-0e87-4920-9336-2afe7665f9a9.md) · *ft*
-- [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](07560166-84e7-40f9-97da-516275ec7a54.md) · *ft*
-- [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](167a0298-c112-4472-b623-9db1e8031993.md) · *ft*
-- [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](32fad280-5660-4a87-9ac2-ad85d463292f.md) · *ft*
-- [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](37dd6754-011f-46bf-8bc2-8ee1fdb64468.md) · *ft*
-- [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](49013d6d-d89d-4084-9ca8-6ef67060d757.md) · *ft*
-- [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](5c34f3a9-fc0e-4f83-a3d8-19f257e82419.md) · *ft*
-- [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](69d22dad-6ce6-4bc0-90d0-0c35543d8aa6.md) · *ft*
-- [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](6a4057c1-e233-4ab6-b52c-ea7bdeef5bbe.md) · *ft*
-- [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](6b03a8bc-1fae-4d30-b0a3-eea2c992bc28.md) · *ft*
-- [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](72468013-6c3a-4248-afa1-4e275f5ce2af.md) · *ft*
-- [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](74e2313b-366a-4d4a-b25d-a0a2ac906849.md) · *ft*
-- [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](763d099a-2496-4f54-a62e-70ac70298937.md) · *ft*
 - [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](7c049cbc-efbe-4b1c-9568-bdf41a6deb9c.md) · *ft*
-- [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](7fa90a2f-423a-4646-ba14-7014c3f2a431.md) · *ft*
-- [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](85c24089-6643-4ab8-9a7a-dea2a1d034ed.md) · *ft*
-- [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](90659428-4d39-405f-857c-e301aefc0ee4.md) · *ft*
-- [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](96452f58-634d-45a4-a6c0-3da364777099.md) · *ft*
-- [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](98af6bc8-3fd4-49af-8cea-fe7119d21a5e.md) · *ft*
-- [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](a765810f-905b-42b6-8edc-64d065e5c5b0.md) · *ft*
-- [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](a895b4d2-60d8-40a7-bbad-de5b96228f50.md) · *ft*
-- [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](a96316d3-24d8-4323-968f-34e461adafa6.md) · *ft*
-- [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](ab882518-f5d2-4195-896a-17214f5862e3.md) · *ft*
-- [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](abcddf9c-bd1b-4a0b-99f7-a1aa99f91cf8.md) · *ft*
-- [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](af5071a0-fea8-412d-825e-04318f66a228.md) · *ft*
-- [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](b017989d-d536-4976-9aea-4783d1db1caf.md) · *ft*
-- [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](b3fca537-7fc5-437a-aea6-e7d8eaca846c.md) · *ft*
-- [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](bdc5cfdb-887d-4fc2-9175-6c54d91904ed.md) · *ft*
-- [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](bf11acef-a0f4-41c4-882e-2006d9ea7483.md) · *ft*
-- [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](c01efc41-39b9-4741-a9a3-ee7d49172e45.md) · *ft*
-- [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](dea679bf-8526-451a-8470-fbf509a31fc7.md) · *ft*
-- [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](e2932067-4429-4acc-8e75-1e5c56c496a1.md) · *ft*
-- [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](e8728fe5-1a06-4959-979d-c11dc28fb0d1.md) · *ft*
-- [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](e8e23ec3-0980-42cd-875e-d8358c20c3a7.md) · *ft*
-- [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](f69bf1a7-fe32-4caf-a186-51ec5c81836a.md) · *ft*
-- [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](ff17769c-637f-43f7-a507-e6dd907b3275.md) · *ft*
 - [Letter: Johnson’s morality is based on convenience](fe0b4436-5cf8-42d3-a378-ea59b91300e2.md) · *ft*
 - [Letter: Politicians must be held to account on rule of law](159b6426-7d8e-4621-9244-b518614ac68e.md) · *ft*
 - [Letter: Hope in sight despite rising insolvencies](cb231b35-9cea-4681-8144-f196ee5e0115.md) · *ft*

@@ -1,6 +1,6 @@
 # 2022-05-19
 
-157 articles · [May 2022](../README.md)
+124 articles · [May 2022](../README.md)
 
 - [Inflation at 40-year high as cost of living crisis cuts deep](a7b6f3bd-3a18-42fc-9a2b-338ada340c01.md) · *ft*
 - [China’s chaotic regulatory crackdown reflects splits among policymakers](3a21d88c-1d63-497e-ad10-aa7a5b14052f.md) · *ft*
@@ -111,40 +111,7 @@
 - [Cannes Film Festival kicks off with Zelensky, Tom Cruise and African heroism](7056b0c7-70d6-422f-9dc5-4976ddef51e3.md) · *ft*
 - [Canada to ban Chinese telecoms Huawei and ZTE from 5G networks](2534ca85-b08e-4f78-88f3-c04770b41a02.md) · *technology*
 - [FirstFT: Biden dilutes Asian trade deal](32426068-3461-414b-87c4-b70dae7f5c33.md) · *ft*
-- [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](08f71877-1c60-4369-86c8-6e8c5387928e.md) · *ft*
-- [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](0fc8f1a4-052d-4b53-8335-ba78052c78d1.md) · *ft*
-- [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](12acd517-ea79-4c20-8910-46132c03eebb.md) · *ft*
-- [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](1a0b1f0f-b1a2-4b3c-b084-26735b570282.md) · *ft*
-- [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](23e3305a-e3ba-42c7-bc50-7d062e459da2.md) · *ft*
-- [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](335fd974-8e10-4f26-b9cf-bd6069b4a0bd.md) · *ft*
-- [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](40617028-36c5-4ee3-81e6-4d002a86b30a.md) · *ft*
-- [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](583fd302-de95-4529-a1b3-44c7434d985a.md) · *ft*
-- [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](6072a261-e575-4740-9c09-00b81e017dae.md) · *ft*
-- [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](68d9f87e-45e4-4916-b8c6-a21d1f8961ef.md) · *ft*
-- [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](75699ad4-b695-4913-871d-003f296cca7d.md) · *ft*
-- [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](7c4d3562-6109-47a4-bd05-e64ec02ef802.md) · *ft*
-- [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](8456fc23-fc89-464a-a724-bd97a6444a88.md) · *ft*
-- [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](869d8d21-b86c-4098-b673-2035e56c388c.md) · *ft*
-- [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](88df8af1-5373-4a05-98fb-dcd2c50e595b.md) · *ft*
-- [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](8fa54702-99ca-4bf0-a0fa-18f4821a7cde.md) · *ft*
-- [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](a1e7cecd-c2b3-4172-932d-4ff6032d60c7.md) · *ft*
-- [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](a503975e-fae8-43df-b4d6-bd14e41b8f51.md) · *ft*
-- [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](ab6cfc5e-c07d-479a-a2e7-dd3183eae376.md) · *ft*
-- [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](ac91d671-34da-487c-b721-855105e87b1c.md) · *ft*
-- [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](b349fe44-a17a-4e91-befc-460f50f386d4.md) · *ft*
-- [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](b6a72d5a-a755-4ec0-9153-7eaebd939791.md) · *ft*
-- [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](b97799b6-ccdd-4289-867b-20bb85403f30.md) · *ft*
-- [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](bb19b01e-82a3-41e9-bb32-76801adbb770.md) · *ft*
-- [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](bd689130-711a-4775-a305-dd89dc8e1d20.md) · *ft*
-- [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](c42dfdbc-989d-4318-a2c6-633a9241fbd2.md) · *ft*
-- [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](c6308d5d-d28b-4ecc-9098-5a061814a06d.md) · *ft*
-- [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](c932674a-f5d5-4512-9a50-1bd2eaf46176.md) · *ft*
-- [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](d040705f-340b-4409-b89b-a22f9e85a84d.md) · *ft*
-- [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](d2f1531b-4619-414e-8434-1b0843bdcbf5.md) · *ft*
-- [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](e7800243-baef-4c8d-9fa7-08f6383353e8.md) · *ft*
-- [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](ebc4d328-b39b-4379-8b87-11e2d22f9a43.md) · *ft*
 - [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](f066fd8a-b71d-45a1-9a01-ebca9d66f87b.md) · *ft*
-- [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](f931fa6b-f938-43d4-acfa-fc80b518761d.md) · *ft*
 - [Hinkley Point C costs set to soar by another £3bn, warns EDF](7cebc600-3bad-48f7-9b33-11fc7cedac32.md) · *markets*
 - [The hope for China’s tech ‘uninvestables’](b05278c1-6e3c-4385-b0d6-b474d1f31f30.md) · *technology*
 - [FT Crossword: Number 17,099](25e02cfa-c115-4836-8b49-f857467ca15a.md) · *ft*

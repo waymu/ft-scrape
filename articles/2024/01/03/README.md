@@ -1,6 +1,6 @@
 # 2024-01-03
 
-150 articles · [January 2024](../README.md)
+103 articles · [January 2024](../README.md)
 
 - [Letter: Community policing of social media won’t work](43847a18-c82f-4fb1-84cc-ff03d8393ab0.md) · *ft*
 - [Letter: For millennials, sustainable investing is the sweet spot](6a293912-8dbd-41e6-8b39-5fe553db90e4.md) · *ft*
@@ -104,51 +104,4 @@
 - [Correction: Global IPO pro­ceeds](c0ccc667-5af0-4117-b20d-f671f572cfae.md) · *ft*
 - [Correction: UK float­ing wind auc­tion](b444ed7b-6c01-4fb0-a83d-c0613b4b5a8e.md) · *ft*
 - [Starmer issues call to arms to Labour ahead of UK general election](e6c8de7e-6d71-4488-9d14-ee90448e0bf0.md) · *ft*
-- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](0c4a00f2-c3c8-4f40-90e1-cfa68f8a1e57.md) · *ft*
-- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](0fa2f4e0-1be1-4100-aa65-4922169737ac.md) · *ft*
-- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](0feca597-0ec2-4878-8c2c-6f7fe2588c1f.md) · *ft*
-- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](1f9f5070-1730-4514-94b9-649553b93060.md) · *ft*
-- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](24b6f046-1a27-492d-9a8e-b10b0ec7971b.md) · *ft*
-- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](24e9ac73-5d01-491e-b562-b1a7ee53e270.md) · *ft*
-- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](2aa5fb10-ca32-46e9-87aa-b10f02862261.md) · *ft*
-- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](2cb2de7c-31ca-4a8b-bc0a-984f81f394bb.md) · *ft*
-- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](3129d97b-0f22-4a99-9e31-8ad3ada69596.md) · *ft*
-- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](338e1a72-ef6d-48fe-8b4a-62e67cca8a61.md) · *ft*
-- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](35829397-b808-4aff-bd2a-f61fde4b5323.md) · *ft*
-- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](3af8b94b-4948-4c5d-be43-8efbfa8a693f.md) · *ft*
-- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](3e553396-3720-4d7c-9aa9-61b6c669eedd.md) · *ft*
-- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](3f384501-ac92-437c-a511-dffbab4a6e8c.md) · *ft*
-- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](3f7947db-8342-4c61-867c-22fee9bda4a9.md) · *ft*
-- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](40bd0df4-4009-4015-b9fa-31f7cd0b7bd8.md) · *ft*
-- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](4bd8c067-2f79-4a45-a872-6576eff13c5f.md) · *ft*
-- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](4c45ad93-924a-4a93-b769-ea8208a95400.md) · *ft*
-- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](4ce02540-23d0-409c-9955-315c793e8003.md) · *ft*
-- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](4e1b2520-6d97-47db-9992-aeb587b8bebc.md) · *ft*
-- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](5056f0c2-0ade-4380-810e-d5bd473cf2df.md) · *ft*
-- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](5103635c-cc24-423a-89e0-436e27d0ad02.md) · *ft*
-- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](53f2d156-ea78-43da-b3fb-6cacfd8a061e.md) · *ft*
-- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](5631d35b-2592-4473-b92d-270ff3ca9985.md) · *ft*
-- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](5c34d8ef-9b5f-4756-b827-a7278b85726a.md) · *ft*
-- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](604d8d0e-48de-416f-88d5-b5e87fbd1253.md) · *ft*
-- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](6cf75309-550c-4ddd-9c16-f57914f7b8df.md) · *ft*
-- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](6d5e3bf1-a4ef-4828-a35e-b179c815077f.md) · *ft*
-- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](78313edf-e8b3-4160-b804-4abab0271812.md) · *ft*
-- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](7ae8e8a5-1b8f-4aab-bc3d-db79ed825ddc.md) · *ft*
 - [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](9374e4e9-61ab-4203-98be-7b9d69fafb1f.md) · *ft*
-- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](97a7d9ed-c3fb-4a60-846a-d23100ca7b40.md) · *ft*
-- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](99cc18c5-0854-48af-98fd-fcfb7a03faa5.md) · *ft*
-- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](9f5f5015-3ec4-402e-b253-0d64217bf429.md) · *ft*
-- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](a6caffa9-b26d-40d7-bfcf-526e739d84f0.md) · *ft*
-- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](a7e0264d-74fe-48fa-beb9-79dd28f96770.md) · *ft*
-- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](ac9bbcba-c2f6-4218-925a-3c03e5ad61da.md) · *ft*
-- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](bc901dbb-8fa0-4522-a8a6-0ce70941c48e.md) · *ft*
-- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](bce752c3-d5c3-4ca3-b53a-f016672ebabc.md) · *ft*
-- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](c27d825a-2ac8-43d7-8370-66271eaedeca.md) · *ft*
-- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](c3acfac9-2587-4300-bb51-402aac4a2bbe.md) · *ft*
-- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](c82bebdc-0028-4fe3-b5dd-7cbbf21501ab.md) · *ft*
-- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](d0fada13-0972-4b18-b946-154ac5eace35.md) · *ft*
-- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](dd0b457a-5e49-44bf-baac-16cb14c0cab1.md) · *ft*
-- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](ebc22b3a-dbe7-4164-a86a-c6a1a6f5dd98.md) · *ft*
-- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](f2035d86-c90d-40b0-8176-4b067b45c634.md) · *ft*
-- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](f5d574c5-3135-443a-9ae5-8436e5c3f75b.md) · *ft*
-- [News updates from January 4: US air strike kills Iran-backed militia commander, German inflation rises to 3.8%](fd0d6e02-6d0e-422f-8dfa-0f05b347a10a.md) · *ft*

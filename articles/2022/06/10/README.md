@@ -1,6 +1,6 @@
 # 2022-06-10
 
-170 articles · [June 2022](../README.md)
+145 articles · [June 2022](../README.md)
 
 - [Letter: Tech groups offer investors sanctuary in IPO tempest](55f840a6-eaad-4d1a-ba5c-6c4fc7802e8e.md) · *ft*
 - [Letter: Kitten committee for head of state, now that’s an idea](10c5b390-659c-41bc-8692-612ba785b47c.md) · *ft*
@@ -10,32 +10,7 @@
 - [Disney prepares for title defence in $5bn Indian cricket media rights battle](32196d83-db92-4e1e-a636-08ea1e8be8d3.md) · *ft*
 - [The UK’s credit gap will gape in this cost of living crisis](27483443-81d9-40df-ad48-e40204f12379.md) · *markets*
 - [‘Super deductor’ tax break fails to boost UK business investment](74eafecd-5f73-4e9e-a546-26b5c1032780.md) · *ft*
-- [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](077f5e7c-8e38-4f9b-bfb3-24273018d564.md) · *ft*
-- [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](094dd37f-6ebd-4d5e-9e47-565cc1171d98.md) · *ft*
-- [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](1da467e4-9f11-4df4-812e-042282656f1e.md) · *ft*
-- [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](21014eaa-8ed0-4adf-ad78-040b611d83a1.md) · *ft*
-- [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](2b13c177-c7c0-4a46-8fae-becff6e07e72.md) · *ft*
-- [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](2c2e15bb-75f8-4662-b6fc-1e41e465a397.md) · *ft*
-- [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](4751c9be-a177-46e3-b11d-4a140e8be3fd.md) · *ft*
-- [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](48ce52a8-3a22-45b0-8f93-3c4be58b5196.md) · *ft*
-- [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](636c905d-693a-49ae-97c0-971b2bd7f3dd.md) · *ft*
 - [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](67d880b5-d9ae-4509-8734-9480a9f329cb.md) · *ft*
-- [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](6c8b1e55-7249-415d-bc18-fa5b57dec0ea.md) · *ft*
-- [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](7383e9be-2f86-4c4b-88a1-703a85448b03.md) · *ft*
-- [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](87be79b8-0fe2-4a80-859b-d756254ba4be.md) · *ft*
-- [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](8cc2bf74-1c05-46a8-94d0-e28fcdd39aca.md) · *ft*
-- [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](9a565c01-d07e-4ce0-8f4c-91c0a229ccae.md) · *ft*
-- [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](a8a3540b-963a-49e5-a18a-f688d3e31e1d.md) · *ft*
-- [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](ae0e230e-09f5-4119-ba09-f2ed8f5cae95.md) · *ft*
-- [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](ae47e4b0-3f0d-42e0-a511-a56e5fb2d9ae.md) · *ft*
-- [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](b25f78b7-e6de-48cc-b6b4-0ed3bb4291b6.md) · *ft*
-- [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](bcc93608-6ae8-421b-be22-9c471db92886.md) · *ft*
-- [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](d021ebc6-9e93-4efe-b0cb-d0ca80ac6779.md) · *ft*
-- [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](d221d7a5-7012-4879-801e-598b204cd3b7.md) · *ft*
-- [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](d2780528-4e11-41be-9971-da69547eda50.md) · *ft*
-- [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](db6d812f-2e84-4bfb-8bc8-cc57b061f447.md) · *ft*
-- [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](ed07de97-a9e5-446f-9334-9ddc4bec9d2e.md) · *ft*
-- [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](fa414fb3-27e4-45d0-9ed7-482a8bfdd28c.md) · *ft*
 - [Japan to tap vast pension fund in drive to create more start-ups](c8d88d08-ff3c-43f2-af43-e7ea6642d865.md) · *technology*
 - [How to help girls stay in education](3e0c9628-a034-412b-8bfb-7d98f06dc195.md) · *ft*
 - [Martha Freud: ‘The best advice I ever received? ‘Go to bed!’](3ca0803c-cf9c-4bac-991e-f5d7925e6554.md) · *ft*

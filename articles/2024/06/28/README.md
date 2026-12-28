@@ -1,6 +1,6 @@
 # 2024-06-28
 
-146 articles · [June 2024](../README.md)
+135 articles · [June 2024](../README.md)
 
 - [Sunak and Starmer go head to head for last time in TV clash](76563bf2-1ac5-46f4-8677-3630304c6736.md) · *ft*
 - [Letter: UK parties stick to Alice in Wonderland banalities](868c93fe-4cb9-4799-a74b-86fbcb4cac5c.md) · *martin-wolf*
@@ -54,18 +54,7 @@
 - [FTAV’s further reading](26363aab-dbbb-4268-910e-82870f3b9c42.md) · *alphaville*
 - [Construction may be the weakest link](5674143d-3528-4598-b0f2-34d3c26a5fa8.md) · *unhedged*
 - [The big moments from the Biden-Trump debate](2cf929fa-b008-4a32-afd9-15240ae87360.md) · *ft*
-- [UK election updates: Labour extends lead to 21 points over Tories as support for both main parties continues to slide](01db97d9-206e-4f62-86b6-ce300dcff504.md) · *ft*
-- [UK election updates: Labour extends lead to 21 points over Tories as support for both main parties continues to slide](0bfd1910-4325-4d2d-9b99-be77674ef0d4.md) · *ft*
-- [UK election updates: Labour extends lead to 21 points over Tories as support for both main parties continues to slide](2d20b251-8a74-493b-a542-4ab9ce13afb6.md) · *ft*
-- [UK election updates: Labour extends lead to 21 points over Tories as support for both main parties continues to slide](45d7b3e7-2c43-4d2f-a16f-19c578c9b428.md) · *ft*
-- [UK election updates: Labour extends lead to 21 points over Tories as support for both main parties continues to slide](585f382f-c5e1-4554-8fb5-e514dae3a8ff.md) · *ft*
-- [UK election updates: Labour extends lead to 21 points over Tories as support for both main parties continues to slide](6324574b-d3fa-499a-8f6f-34684b5ede92.md) · *ft*
-- [UK election updates: Labour extends lead to 21 points over Tories as support for both main parties continues to slide](800f3d13-670e-47a0-9205-88bc1c2b2322.md) · *ft*
 - [UK election updates: Labour extends lead to 21 points over Tories as support for both main parties continues to slide](96f59294-d121-4fa6-9f40-739bc8417b5d.md) · *ft*
-- [UK election updates: Labour extends lead to 21 points over Tories as support for both main parties continues to slide](9c5ac1ba-c7e7-45ab-842e-6d9c4bdde7b2.md) · *ft*
-- [UK election updates: Labour extends lead to 21 points over Tories as support for both main parties continues to slide](a8f77007-1da9-4d8f-8207-d25616cb66e1.md) · *ft*
-- [UK election updates: Labour extends lead to 21 points over Tories as support for both main parties continues to slide](e504eee5-e686-4ef2-9e48-e027c1921209.md) · *ft*
-- [UK election updates: Labour extends lead to 21 points over Tories as support for both main parties continues to slide](f59b6de4-7191-4f8b-a2fe-d0d9b549b51f.md) · *ft*
 - [Douglas is Cancelled, ITV review — Hugh Bonneville faces trial by Twitter in sledgehammer satire](cf10fa2f-7a5d-4893-aaa3-c616de966474.md) · *ft*
 - [UK economy grew faster than initially estimated in first quarter of 2024](aa543177-c46f-4717-84ab-08b1612af2ee.md) · *ft*
 - [The world’s greatest angling adventures](aa0a98de-4c3a-493b-af72-e1ad183c1863.md) · *ft*

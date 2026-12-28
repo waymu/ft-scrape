@@ -1,6 +1,6 @@
 # 2024-05-30
 
-159 articles · [May 2024](../README.md)
+133 articles · [May 2024](../README.md)
 
 - [Let go of your passion if you want to get ahead financially](f7de6e42-ac93-41c4-9c1d-58738c1f6f0b.md) · *ft*
 - [Labour to snub Sadiq Khan’s suburban London rail proposal](1ef9421f-bb9b-4af3-9edb-0ec47df8d467.md) · *ft*
@@ -48,33 +48,7 @@
 - [Exodus of US law firms from Shanghai accelerates](8a94e7a8-7a6a-4318-876d-9dab0076576c.md) · *ft*
 - [BHP investors support decision to walk away from Anglo American deal](ab8db2f6-e30e-480d-8f2a-40c812c3df91.md) · *ft*
 - [European bitcoin ETPs suffer mounting outflows](ff885cb7-bebe-47a6-84b6-0875ea661424.md) · *markets*
-- [UK election latest: Day 8 of the UK electoral campaign: as it happened](0695124d-f8b9-4af9-9313-b475a9bff593.md) · *ft*
-- [UK election latest: Day 8 of the UK electoral campaign: as it happened](0f8d22d4-2262-45fd-91e7-fa8f21d0854d.md) · *ft*
-- [UK election latest: Day 8 of the UK electoral campaign: as it happened](2040be2f-3c69-424f-a6ba-9a5342a14bcd.md) · *ft*
-- [UK election latest: Day 8 of the UK electoral campaign: as it happened](25f62a54-6132-4770-9989-601706c79ff2.md) · *ft*
-- [UK election latest: Day 8 of the UK electoral campaign: as it happened](362626eb-af41-43db-b6bd-15083ef080cc.md) · *ft*
-- [UK election latest: Day 8 of the UK electoral campaign: as it happened](3792bd84-72ae-4fca-b465-f572e09c6fdd.md) · *ft*
-- [UK election latest: Day 8 of the UK electoral campaign: as it happened](39d07c69-a595-4465-aa8f-bca6084b63c9.md) · *ft*
-- [UK election latest: Day 8 of the UK electoral campaign: as it happened](3b0d99a5-4553-465c-9fb0-ce394c48918c.md) · *ft*
-- [UK election latest: Day 8 of the UK electoral campaign: as it happened](3d27c5ea-42b4-4a72-b31a-56997681e940.md) · *ft*
-- [UK election latest: Day 8 of the UK electoral campaign: as it happened](3e9502fd-1e51-4b4a-b21a-18d545171d42.md) · *ft*
-- [UK election latest: Day 8 of the UK electoral campaign: as it happened](53bafa7d-7d95-4f5b-89aa-7de849fbbb26.md) · *ft*
-- [UK election latest: Day 8 of the UK electoral campaign: as it happened](6c94c6ef-6376-446f-bbf9-01f5344a661d.md) · *ft*
-- [UK election latest: Day 8 of the UK electoral campaign: as it happened](733d50b0-640c-4cf4-b14a-3ac487b79faa.md) · *ft*
-- [UK election latest: Day 8 of the UK electoral campaign: as it happened](7e88405b-f2a0-4f60-bcbf-bbe3efc65d91.md) · *ft*
-- [UK election latest: Day 8 of the UK electoral campaign: as it happened](9884f5dc-94cf-43a4-859a-eeef3a933f5e.md) · *ft*
-- [UK election latest: Day 8 of the UK electoral campaign: as it happened](9e55ef34-06dc-4009-b5db-03715ba88713.md) · *ft*
-- [UK election latest: Day 8 of the UK electoral campaign: as it happened](9e9b5f8b-f827-41c6-b126-e2ec2df34ac8.md) · *ft*
-- [UK election latest: Day 8 of the UK electoral campaign: as it happened](abfc36f9-06e5-4c5c-a3fb-0b2962770bc8.md) · *ft*
-- [UK election latest: Day 8 of the UK electoral campaign: as it happened](b14dd0c0-efa4-4d02-8ed1-92dae3084981.md) · *ft*
-- [UK election latest: Day 8 of the UK electoral campaign: as it happened](b91d7354-6fe1-4916-ba1b-f6797d2a5cd8.md) · *ft*
-- [UK election latest: Day 8 of the UK electoral campaign: as it happened](b9f3a77e-7849-4f4b-87ea-89ef7d49d219.md) · *ft*
-- [UK election latest: Day 8 of the UK electoral campaign: as it happened](c2733836-6fe3-4990-84cd-9bc687f72d41.md) · *ft*
 - [UK election latest: Day 8 of the UK electoral campaign: as it happened](ca6e821f-c549-4641-8354-6efa83dcec80.md) · *ft*
-- [UK election latest: Day 8 of the UK electoral campaign: as it happened](ca995c8f-d0d2-4251-a7c4-ce436a640017.md) · *ft*
-- [UK election latest: Day 8 of the UK electoral campaign: as it happened](cddcefff-9241-4560-8bd2-34e9227fe5f4.md) · *ft*
-- [UK election latest: Day 8 of the UK electoral campaign: as it happened](e60458be-c5f7-4b01-a832-9220f23c084a.md) · *ft*
-- [UK election latest: Day 8 of the UK electoral campaign: as it happened](fc643f99-03b3-4b75-aaa5-641c509be113.md) · *ft*
 - [Pressure mounts on Beijing to allow renminbi to weaken](38581427-efe3-4261-b51a-32c521ee6355.md) · *markets*
 - [The ‘Confucian’ edge in chipmaking and North Korea’s shadow animators](36e90eb9-42f8-451b-ba55-4834806bd744.md) · *technology*
 - [Vietnam seeks power savings in heatwave as manufacturers pivot from China](261bd603-e112-44dc-b2e1-f97a7db54353.md) · *ft*

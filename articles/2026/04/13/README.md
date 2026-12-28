@@ -1,6 +1,6 @@
 # 2026-04-13
 
-148 articles · [April 2026](../README.md)
+104 articles · [April 2026](../README.md)
 
 - [Correction: Stefano Pessina and Ornella Barra](c3545c19-279f-453e-bb08-7eafe0472dc9.md) · *ft*
 - [Letter: Jaw-dropping cuts in physics departments](2cee80f5-ea8c-434d-adaf-bbf78306bed9.md) · *ft*
@@ -11,51 +11,7 @@
 - [Letter: The singularity hypothesis](26c1af5c-6ed9-48ed-94c1-3b58aea258c2.md) · *ft*
 - [Letter: Maslow’s pyramid and the liberating power of AI](2ba5563c-fcdc-4a35-b2e8-9d8c869aefd8.md) · *ft*
 - [Letter: Why UK defence investment recalls that IBM adage](ea610786-c183-4282-b002-56d69ee7381c.md) · *ft*
-- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](105a8bff-4539-46b8-8d58-9b200ea67d7b.md) · *ft*
-- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](169093d6-3d45-415f-8cb2-1cdf9df2e285.md) · *ft*
-- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](1765664d-77ca-49fc-8ddf-5db625906e33.md) · *ft*
-- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](1fd3fccb-2e2f-4df2-9585-1a505c1f72bd.md) · *ft*
 - [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](232417a6-b351-493f-81f3-e7b3b94ebc08.md) · *ft*
-- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](31e1ede2-4eb0-435e-9941-4552ac388a51.md) · *ft*
-- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](33cd153b-a88c-4e03-ae4c-3a5af16fc238.md) · *ft*
-- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](33d11e15-9328-4228-8ea4-4a61381de907.md) · *ft*
-- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](3b0e6954-c385-4dcf-ab7b-6df4322d50a9.md) · *ft*
-- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](3db01531-1afa-47b1-b958-dd0ad89e593f.md) · *ft*
-- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](46839c6e-91cb-40be-a553-9358a29d4e2a.md) · *ft*
-- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](487569e9-864b-4d7b-a99a-44ce0faf6328.md) · *ft*
-- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](4fefa60a-5bda-422e-baba-3d84a0867d5d.md) · *ft*
-- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](5bdb3f5b-1892-4e3d-9128-e0b08b7db8eb.md) · *ft*
-- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](5d8199c0-279c-4884-b8d0-66ca04c57432.md) · *ft*
-- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](6268d776-1df5-4675-9313-dcc10cc76ded.md) · *ft*
-- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](6d41e245-2179-4248-9b92-86ab71161be8.md) · *ft*
-- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](6e25317d-7d1a-4c5a-ab4b-6fb1b2fdf6a7.md) · *ft*
-- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](7195ae67-3d45-4e31-b3ae-c68555b6d4b9.md) · *ft*
-- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](79edf873-454c-4acd-981a-6e1a18f0240d.md) · *ft*
-- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](7e10f937-808d-43fa-8025-67ab1e1d9987.md) · *ft*
-- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](7eb35954-3569-4a27-b7c9-d9ab6c18ecb0.md) · *ft*
-- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](7f42e120-a697-4c3d-b099-0293cfc1d32d.md) · *ft*
-- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](7f833c6f-f3af-489b-be31-f10fdc273721.md) · *ft*
-- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](80c06935-f459-4e3c-a708-54d58f242838.md) · *ft*
-- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](83f92a0b-7ede-4ea4-9914-152b70dea665.md) · *ft*
-- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](8e89c33d-f137-4ce8-9592-d630b35900e4.md) · *ft*
-- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](8fafcb99-33f4-46ed-ba7e-b3e5fda8215b.md) · *ft*
-- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](9490476f-50e5-4a86-8d69-d8ba9b9d2a79.md) · *ft*
-- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](964cf677-9529-44cc-bfb6-9054bb40f54a.md) · *ft*
-- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](998f33d0-b89f-4b2e-a06a-60720c202872.md) · *ft*
-- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](a2d84831-436a-46ae-8bcd-de905c0de6ae.md) · *ft*
-- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](a8843e99-7655-4ba8-9b44-a21290aff7bf.md) · *ft*
-- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](a987d379-1157-4d91-9ad7-d22d8725c6bf.md) · *ft*
-- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](af7bc467-cd19-4b99-b62e-7dc5585013ae.md) · *ft*
-- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](b60442b8-fe88-4760-b74f-0f9913dfba95.md) · *ft*
-- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](bcd28f07-4f33-4501-8087-1411d60f101e.md) · *ft*
-- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](bed52790-6f16-4c78-a59a-df00a6aca57c.md) · *ft*
-- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](c1464dbe-5ce8-4711-aac4-6ee5d6949301.md) · *ft*
-- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](c1fbe30a-4f54-4e43-b8be-8678a69e3307.md) · *ft*
-- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](d669bd22-23a8-427d-8178-0614e05d1061.md) · *ft*
-- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](df8d7524-4e8e-4ea2-9496-e637d624e50f.md) · *ft*
-- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](eaac8b3c-f296-433f-94f7-f25563aca958.md) · *ft*
-- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](f2026fe8-929a-47db-952d-5e3a2d65405b.md) · *ft*
-- [Middle East war day 45 as it happened: Iran president open to talks with US; Trump says Tehran keen to strike deal](f6ea9ec0-c435-469e-a6cf-45138fbe1ea6.md) · *ft*
 - [Breaking cover: the future of the business book](4651ae29-51b2-416c-89bd-3427617b131a.md) · *technology*
 - [The less technically literate might be a touch concerned that your AI escaped](75efd2ab-9576-42e7-a3f8-2fea6ba5958b.md) · *technology*
 - [Pope Leo says he has ‘no fear’ of Trump administration](5cfc03ff-6966-46fd-a62f-01b2452402dc.md) · *ft*

@@ -1,6 +1,6 @@
 # 2022-09-29
 
-159 articles · [September 2022](../README.md)
+128 articles · [September 2022](../README.md)
 
 - [Pound plummets despite Bank of England moves](51a6aa92-3c69-4242-87c0-66a6ded4d44e.md) · *ft*
 - [Paraguay calls for Taiwan to invest $1bn to remain allies](9d752c51-2c3d-4f93-85c1-49b4d663f075.md) · *ft*
@@ -118,37 +118,6 @@
 - [Google to shut Stadia cloud games streaming service](4f613b90-4646-49dd-83a3-ff796d12f3a9.md) · *technology*
 - [Meta announces hiring freeze amid advertising slump](c2b625ce-ce6a-4fbf-ade5-697e9f5a7062.md) · *technology*
 - [FirstFT: Meta to freeze hiring as advertising slumps](a92dfa83-1f7e-4a08-ac38-fe9a2ea5c3b1.md) · *ft*
-- [Live news updates from September 30: S&P downgrades UK outlook, UK pension funds sell off assets](0da19418-65fc-4e88-a860-89583d928957.md) · *ft*
-- [Live news updates from September 30: S&P downgrades UK outlook, UK pension funds sell off assets](1725832b-0440-49ee-b08e-3b91eeace8cf.md) · *ft*
-- [Live news updates from September 30: S&P downgrades UK outlook, UK pension funds sell off assets](1bb9c4ae-22ce-42a8-97f9-3395afe71adb.md) · *ft*
-- [Live news updates from September 30: S&P downgrades UK outlook, UK pension funds sell off assets](1c4dccb5-05a7-4629-bf94-fe9bd8a8c48b.md) · *ft*
-- [Live news updates from September 30: S&P downgrades UK outlook, UK pension funds sell off assets](1d17e077-9daf-4f47-bd06-fd1199886679.md) · *ft*
-- [Live news updates from September 30: S&P downgrades UK outlook, UK pension funds sell off assets](1e1924a9-4deb-4b43-bb2a-1cf3d21c3bf5.md) · *ft*
-- [Live news updates from September 30: S&P downgrades UK outlook, UK pension funds sell off assets](204ff8f6-8f7e-4d08-b17c-f85859d1e086.md) · *ft*
-- [Live news updates from September 30: S&P downgrades UK outlook, UK pension funds sell off assets](27a96e8c-a426-48a4-9479-e8773791647a.md) · *ft*
-- [Live news updates from September 30: S&P downgrades UK outlook, UK pension funds sell off assets](37414be7-1e96-436c-bbbf-6bafb27c24e8.md) · *ft*
-- [Live news updates from September 30: S&P downgrades UK outlook, UK pension funds sell off assets](416d3e2a-5298-43bf-9974-0dc5321b840c.md) · *ft*
-- [Live news updates from September 30: S&P downgrades UK outlook, UK pension funds sell off assets](49734aba-b6b0-45ea-ade9-dac240e035f9.md) · *ft*
-- [Live news updates from September 30: S&P downgrades UK outlook, UK pension funds sell off assets](499b465f-45c1-4948-b0b8-b5764ab31b6b.md) · *ft*
-- [Live news updates from September 30: S&P downgrades UK outlook, UK pension funds sell off assets](52398ec9-ae8f-4b40-b8f6-ddcbab0bd979.md) · *ft*
-- [Live news updates from September 30: S&P downgrades UK outlook, UK pension funds sell off assets](52ebf8d9-e887-4076-8f56-fc878fbc071d.md) · *ft*
-- [Live news updates from September 30: S&P downgrades UK outlook, UK pension funds sell off assets](5e61df39-4f47-4ee7-afe5-c31d7d69de78.md) · *ft*
-- [Live news updates from September 30: S&P downgrades UK outlook, UK pension funds sell off assets](62738bde-c4d3-4ff5-9fe3-00d8397b7c6f.md) · *ft*
-- [Live news updates from September 30: S&P downgrades UK outlook, UK pension funds sell off assets](7019b84d-9230-4d3c-8e79-3d3b36a9e511.md) · *ft*
-- [Live news updates from September 30: S&P downgrades UK outlook, UK pension funds sell off assets](70557edf-9e92-4bb0-a253-f6dec290510a.md) · *ft*
-- [Live news updates from September 30: S&P downgrades UK outlook, UK pension funds sell off assets](7d901142-04bb-4370-a89f-ea31719a7051.md) · *ft*
-- [Live news updates from September 30: S&P downgrades UK outlook, UK pension funds sell off assets](8af6d826-ef3f-43f1-b833-5ce01ff178e0.md) · *ft*
-- [Live news updates from September 30: S&P downgrades UK outlook, UK pension funds sell off assets](9068ae00-1dc6-410c-8880-2eb56b30b6e7.md) · *ft*
-- [Live news updates from September 30: S&P downgrades UK outlook, UK pension funds sell off assets](9a605cae-7ee2-4182-81a9-35410315095f.md) · *ft*
-- [Live news updates from September 30: S&P downgrades UK outlook, UK pension funds sell off assets](9c1278b6-26a9-4121-8409-2c8d83a267d0.md) · *ft*
-- [Live news updates from September 30: S&P downgrades UK outlook, UK pension funds sell off assets](a2ae4e22-ab22-47c3-a9be-6bc58d7095c8.md) · *ft*
-- [Live news updates from September 30: S&P downgrades UK outlook, UK pension funds sell off assets](ae5d4d23-fb5f-4778-a6bf-eb76890ab5d8.md) · *ft*
-- [Live news updates from September 30: S&P downgrades UK outlook, UK pension funds sell off assets](b27bfd96-6e0a-4872-a923-a43bb487c992.md) · *ft*
-- [Live news updates from September 30: S&P downgrades UK outlook, UK pension funds sell off assets](b840a25c-e566-4c82-9420-80c76cae2ad8.md) · *ft*
-- [Live news updates from September 30: S&P downgrades UK outlook, UK pension funds sell off assets](b8ce9365-3844-4e31-a2a7-79faeb82fb43.md) · *ft*
-- [Live news updates from September 30: S&P downgrades UK outlook, UK pension funds sell off assets](c581350c-1cce-445d-b8d6-699486f64663.md) · *ft*
-- [Live news updates from September 30: S&P downgrades UK outlook, UK pension funds sell off assets](dc2ba944-99fd-48da-b169-9353e187e713.md) · *ft*
-- [Live news updates from September 30: S&P downgrades UK outlook, UK pension funds sell off assets](ddcd607e-97f7-47b5-a9e7-74a75bc5195d.md) · *ft*
 - [Live news updates from September 30: S&P downgrades UK outlook, UK pension funds sell off assets](f443cfab-1d17-4d18-b274-01042270abb8.md) · *ft*
 - [Letter: It may work for private equity, not for a country](a20a1a35-3e30-480b-ba3f-c9f50750477c.md) · *ft*
 - [FT Crossword: Number 17,213](394f27b6-423c-4c3c-9748-01c387f14ce0.md) · *ft*

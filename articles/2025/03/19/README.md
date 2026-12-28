@@ -1,6 +1,6 @@
 # 2025-03-19
 
-163 articles · [March 2025](../README.md)
+125 articles · [March 2025](../README.md)
 
 - [Carbon dioxide levels in atmosphere reach 800,000-year high](36916c9f-377b-4a3a-91d2-62d111faacc8.md) · *ft*
 - [FT Crossword: Number 18,003](049ddb2b-d5c7-4110-ac6e-e08ca62bfdbb.md) · *ft*
@@ -107,45 +107,7 @@
 - [After the fires — a drive through the LA Palisades](3b10b0d4-6ffb-4e74-a5cd-d06a95638935.md) · *ft*
 - [This City is Ours BBC1 review — Liverpool is home to a very modern gangster story](96c8e6ce-70e7-4ee1-9f0e-1da91b4a166a.md) · *ft*
 - [Dear England theatre review — updated state-of-the-nation drama feels more vital than ever](7b46e2a1-73ef-473f-86dd-fc1a392825e1.md) · *ft*
-- [Federal Reserve as it happened: US central bank cuts growth as Trump’s policies weigh on outlook](07edd1f4-c2a7-4032-a574-b4236cfcfc66.md) · *ft*
 - [Federal Reserve as it happened: US central bank cuts growth as Trump’s policies weigh on outlook](08130708-e8fb-4f48-a79d-9f499127beb5.md) · *ft*
-- [Federal Reserve as it happened: US central bank cuts growth as Trump’s policies weigh on outlook](0d18d2c0-1ced-4028-83c4-1aab2cfdb956.md) · *ft*
-- [Federal Reserve as it happened: US central bank cuts growth as Trump’s policies weigh on outlook](136f1781-c0e9-4138-aff1-542175ebdd31.md) · *ft*
-- [Federal Reserve as it happened: US central bank cuts growth as Trump’s policies weigh on outlook](1c5a9b18-82a3-40bf-841c-7fa529cf9762.md) · *ft*
-- [Federal Reserve as it happened: US central bank cuts growth as Trump’s policies weigh on outlook](1f43a804-448b-4a14-ae4b-d3aace529762.md) · *ft*
-- [Federal Reserve as it happened: US central bank cuts growth as Trump’s policies weigh on outlook](25f5dac3-1906-46e9-807c-d63009d29efb.md) · *ft*
-- [Federal Reserve as it happened: US central bank cuts growth as Trump’s policies weigh on outlook](296d8bc3-6c75-4ca9-a9c2-08489fce76e9.md) · *ft*
-- [Federal Reserve as it happened: US central bank cuts growth as Trump’s policies weigh on outlook](340ed4e5-3f2d-463f-b928-6f59ff5c577b.md) · *ft*
-- [Federal Reserve as it happened: US central bank cuts growth as Trump’s policies weigh on outlook](3443c314-a1b1-4e5e-805f-9743dbfba556.md) · *ft*
-- [Federal Reserve as it happened: US central bank cuts growth as Trump’s policies weigh on outlook](3552ec3d-f990-407d-80c1-70367e4be3b2.md) · *ft*
-- [Federal Reserve as it happened: US central bank cuts growth as Trump’s policies weigh on outlook](38a0bf7c-6639-48df-820b-c73ab73ef297.md) · *ft*
-- [Federal Reserve as it happened: US central bank cuts growth as Trump’s policies weigh on outlook](48a1d1c2-83c9-46ec-aaa9-746c695632e1.md) · *ft*
-- [Federal Reserve as it happened: US central bank cuts growth as Trump’s policies weigh on outlook](49142323-eb8b-4d7e-b787-8b7ac07878e6.md) · *ft*
-- [Federal Reserve as it happened: US central bank cuts growth as Trump’s policies weigh on outlook](580e14ec-5f0c-4cde-a207-67ccf1e4dedc.md) · *ft*
-- [Federal Reserve as it happened: US central bank cuts growth as Trump’s policies weigh on outlook](6bc4a10b-5da4-47aa-8fec-e0f30a7eb475.md) · *ft*
-- [Federal Reserve as it happened: US central bank cuts growth as Trump’s policies weigh on outlook](84ab3573-a31b-4c9f-b6ea-6feb893c8722.md) · *ft*
-- [Federal Reserve as it happened: US central bank cuts growth as Trump’s policies weigh on outlook](8520c20b-003b-4230-8300-7ab4b1753e8e.md) · *ft*
-- [Federal Reserve as it happened: US central bank cuts growth as Trump’s policies weigh on outlook](8a092aaf-594d-4581-b691-39321f6557d5.md) · *ft*
-- [Federal Reserve as it happened: US central bank cuts growth as Trump’s policies weigh on outlook](8f5a7212-3269-4cba-a363-7c4d65680aaa.md) · *ft*
-- [Federal Reserve as it happened: US central bank cuts growth as Trump’s policies weigh on outlook](99c7d767-4cfe-4522-a613-4008c2fea9cb.md) · *ft*
-- [Federal Reserve as it happened: US central bank cuts growth as Trump’s policies weigh on outlook](9ab4779a-3f81-40ba-9802-4e18660ae4eb.md) · *ft*
-- [Federal Reserve as it happened: US central bank cuts growth as Trump’s policies weigh on outlook](a671fc0e-d1a3-435a-99a8-fce70f399d8f.md) · *ft*
-- [Federal Reserve as it happened: US central bank cuts growth as Trump’s policies weigh on outlook](aa7f5399-e8f3-460f-bf3f-20b188ec13b8.md) · *ft*
-- [Federal Reserve as it happened: US central bank cuts growth as Trump’s policies weigh on outlook](aa9bd2b8-1fcd-47e5-b9c5-9b6afd892f19.md) · *ft*
-- [Federal Reserve as it happened: US central bank cuts growth as Trump’s policies weigh on outlook](bc5d5610-1a8b-442c-8784-74cea63e489b.md) · *ft*
-- [Federal Reserve as it happened: US central bank cuts growth as Trump’s policies weigh on outlook](c2f30753-9e97-4f1e-8fda-df7ddc4ae45f.md) · *ft*
-- [Federal Reserve as it happened: US central bank cuts growth as Trump’s policies weigh on outlook](c830f102-92dd-4244-81b5-9fdc6984e56a.md) · *ft*
-- [Federal Reserve as it happened: US central bank cuts growth as Trump’s policies weigh on outlook](ca54c968-88d0-4a18-aea4-f32499f4906b.md) · *ft*
-- [Federal Reserve as it happened: US central bank cuts growth as Trump’s policies weigh on outlook](d100d237-1dfd-4db3-9a7c-71a7cd040b76.md) · *ft*
-- [Federal Reserve as it happened: US central bank cuts growth as Trump’s policies weigh on outlook](db065481-fa7c-49aa-83a8-8f41dd93418c.md) · *ft*
-- [Federal Reserve as it happened: US central bank cuts growth as Trump’s policies weigh on outlook](df046882-1f75-42b5-bad1-654b05b0ef5e.md) · *ft*
-- [Federal Reserve as it happened: US central bank cuts growth as Trump’s policies weigh on outlook](df21fed1-c8d7-4c1d-885c-2d71a08c34ad.md) · *ft*
-- [Federal Reserve as it happened: US central bank cuts growth as Trump’s policies weigh on outlook](eb8de9ab-bddd-42e9-a1eb-0ad9af21084b.md) · *ft*
-- [Federal Reserve as it happened: US central bank cuts growth as Trump’s policies weigh on outlook](ecdd206b-abd4-4cc9-858a-4a4da2e9bd15.md) · *ft*
-- [Federal Reserve as it happened: US central bank cuts growth as Trump’s policies weigh on outlook](f32c3f50-6e3f-4cb0-a2f5-faa86f6b89ea.md) · *ft*
-- [Federal Reserve as it happened: US central bank cuts growth as Trump’s policies weigh on outlook](f6cecef5-df2e-4e28-9977-28f211b8dd7a.md) · *ft*
-- [Federal Reserve as it happened: US central bank cuts growth as Trump’s policies weigh on outlook](fa574f33-2fe6-429c-a7d8-b6cd7076f9a8.md) · *ft*
-- [Federal Reserve as it happened: US central bank cuts growth as Trump’s policies weigh on outlook](fca65290-c91e-4a05-94f2-da014632229a.md) · *ft*
 - [Ari Emanuel’s Endeavor pays Sportradar $225mn to offload data business](3d3bfa30-6e41-43ff-bccb-c4c5f7f34847.md) · *ft*
 - [Video makes the CEO a star](a466ba8f-eb5b-40f5-b0e9-e2d7a383298f.md) · *ft*
 - [Trump funding cuts will ‘kneecap’ US innovation, universities warn](e5ae9e28-3823-4429-a144-af70c38f4bcb.md) · *ft*

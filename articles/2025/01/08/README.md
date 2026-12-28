@@ -1,6 +1,6 @@
 # 2025-01-08
 
-148 articles · [January 2025](../README.md)
+104 articles · [January 2025](../README.md)
 
 - [Letter: Why do you see so few American cars in Europe?](daf001d5-1414-42f8-83f8-1c22a76793b2.md) · *ft*
 - [FT Crossword: Number 17,943](9a3a5d86-b2a9-49ca-bbf0-03c94e083e59.md) · *ft*
@@ -105,48 +105,4 @@
 - [Whitehall estimates child sexual abuse compensation could hit £10bn](cef1aaa6-31b4-4fe4-87e8-8765590c1693.md) · *ft*
 - [Wait, how many banks were run in 2023?](a92f7c86-a309-40bc-802d-053f610e1c57.md) · *alphaville*
 - [FirstFT: Elon Musk moves against Keir Starmer](9ce6c180-9ce0-4d84-94d0-48e01af89cdd.md) · *ft*
-- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](0bd1edf2-9470-4079-96e0-b7c4199ad5f2.md) · *ft*
-- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](116609c5-0fd8-4582-ba0a-15eab26430f9.md) · *ft*
-- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](143ffb64-f1c7-4a9c-9492-138bc59136f6.md) · *ft*
-- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](14c44528-b541-45d6-b45a-c484cef5c952.md) · *ft*
-- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](157ed7c6-6f6f-49ec-85fd-9f2841347ea6.md) · *ft*
-- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](1bd0c32f-0ae6-4ef4-bcb3-1adbe397aab5.md) · *ft*
-- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](1f2d4ae5-543e-4183-a810-a737cbfe511e.md) · *ft*
-- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](206ca2c4-8053-4af9-9a72-3547b013c900.md) · *ft*
-- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](23daa2d7-de8c-4d5d-82d5-e5689ff7af5a.md) · *ft*
-- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](27b28ac4-e5db-4195-ad0b-1f482efbd15b.md) · *ft*
-- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](36c4ae6b-71da-4599-967e-4c4ac1d8f752.md) · *ft*
-- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](38c9089e-3275-4a9e-b279-79aea0760c05.md) · *ft*
-- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](3a967741-8fbc-48db-b5e1-023d65b39c37.md) · *ft*
-- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](484f76ae-bf75-4232-ac50-37518e222141.md) · *ft*
-- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](500b0ebc-c627-4027-860d-b23f72a0f096.md) · *ft*
-- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](50623357-ec10-4746-8a0c-d003b1f3ece7.md) · *ft*
-- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](5b7b5ac7-b0f2-4726-a551-b228a7baa304.md) · *ft*
-- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](69f18c70-9779-469f-be2c-1c48ab96140c.md) · *ft*
-- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](6b8e891b-078b-471e-bdb9-dc4b755d9d46.md) · *ft*
-- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](6d43ee79-5202-4036-a1b1-4e0fd7fbe80f.md) · *ft*
-- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](7727be3e-5643-45ba-bb5c-294a7807d33d.md) · *ft*
-- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](7b4d7d6d-0f1f-4a8f-97de-1e9fe64a50c5.md) · *ft*
-- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](7ed7d057-88b7-4a99-8085-8ca56a0024f4.md) · *ft*
-- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](82a9d60b-b80e-4ba5-ae88-91801ab0e649.md) · *ft*
-- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](86e4d59b-8136-48dc-b87b-01ee77083fc3.md) · *ft*
-- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](89c5d0f6-0ade-48f2-b625-cfd4fd5ddd46.md) · *ft*
-- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](89d957e6-45ad-49f3-a355-d4f9712eb2a3.md) · *ft*
-- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](937ce93c-7bfc-48f5-a189-62f812c382de.md) · *ft*
-- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](9cd240f4-a837-41fb-add3-3f0db067dec3.md) · *ft*
-- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](a1d4a04b-93f3-4696-8dc7-a5653eadd0be.md) · *ft*
 - [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](b21b806b-ca22-49b2-840c-ed8e3be03fce.md) · *ft*
-- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](b997353d-213e-4c05-a00f-eb7670ad88c5.md) · *ft*
-- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](bd52619e-b191-49a7-bb48-eb42a344099c.md) · *ft*
-- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](c44d8b28-e787-48f6-9b9d-7b1415c17db8.md) · *ft*
-- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](c4adb2c5-c02e-4373-9aa2-4c71aa922aa5.md) · *ft*
-- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](c9e8141e-e877-45c6-a3da-10c3a09942ed.md) · *ft*
-- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](cc6210bd-e96b-464c-a387-8f957b920679.md) · *ft*
-- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](cea8271d-a76a-40d3-b9c6-6bc13f87cda6.md) · *ft*
-- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](d33341c7-cb41-4faa-ae36-75ad96d64859.md) · *ft*
-- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](dd21eeb9-7ffc-4d27-b161-620eacae6238.md) · *ft*
-- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](e394fb71-1409-454b-8eff-50719d03a730.md) · *ft*
-- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](e78efc1a-7eae-40f7-8909-9d2c24181856.md) · *ft*
-- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](e9041f5d-8708-48d6-94bf-ed2e53ce834a.md) · *ft*
-- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](ee78a689-8226-4f12-9e6c-f18ebf4098af.md) · *ft*
-- [News updates from January 9: Elon Musk calls on California and Delaware to force auction of OpenAI stake; BlackRock quits climate group](f8f88af8-f568-4e19-9257-98d1a064b2b6.md) · *ft*

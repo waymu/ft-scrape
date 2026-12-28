@@ -1,6 +1,6 @@
 # 2026-06-29
 
-142 articles · [June 2026](../README.md)
+100 articles · [June 2026](../README.md)
 
 - [Letter: How UK defence can feed industrial investment](512fe557-ea5a-43c7-b804-a6b64aee8029.md) · *ft*
 - [Letter: Iran agreement should be judged in years, not days](0e913101-425d-45e5-aa44-149d5bd45ace.md) · *ft*
@@ -55,49 +55,7 @@
 - [Britain’s case for meaningful devolution is overwhelming](4a5a4764-8a17-4151-b819-72e3e3d807de.md) · *ft*
 - [Wimbledon tennis stars cancel protest over prize money](dd0d61f2-46e5-4857-ab37-0a5c8e99ca75.md) · *ft*
 - [China grounds light aircraft after Beijing tower crash](343d5926-cfc3-43af-8cbe-3d3b3d194cf1.md) · *technology*
-- [Burnham keynote speech as it happened: plan unveiled for devolution of power](01f3cc97-4eda-4b13-8554-7f60c6d568e2.md) · *ft*
-- [Burnham keynote speech as it happened: plan unveiled for devolution of power](02b4e94d-2d62-493a-beff-917e8c74ef42.md) · *ft*
-- [Burnham keynote speech as it happened: plan unveiled for devolution of power](07a13903-ea40-44cc-8868-e94775891424.md) · *ft*
-- [Burnham keynote speech as it happened: plan unveiled for devolution of power](09bd3657-f1bb-4fa4-a063-43e89149cd1d.md) · *ft*
-- [Burnham keynote speech as it happened: plan unveiled for devolution of power](0c202377-10b7-41da-840e-2c84df76941d.md) · *ft*
-- [Burnham keynote speech as it happened: plan unveiled for devolution of power](0e0ce466-973e-41d5-81f6-379aedc566fb.md) · *ft*
-- [Burnham keynote speech as it happened: plan unveiled for devolution of power](19068c89-e183-44c2-b6e6-d66ed34e8f4b.md) · *ft*
-- [Burnham keynote speech as it happened: plan unveiled for devolution of power](2b9283b3-a49a-4fa7-96b9-16e2a6eb9648.md) · *ft*
-- [Burnham keynote speech as it happened: plan unveiled for devolution of power](2e49d551-0a70-4015-9774-c944cbde7f16.md) · *ft*
-- [Burnham keynote speech as it happened: plan unveiled for devolution of power](356e58ca-c15d-4eae-8dc6-bdecf17e6062.md) · *ft*
-- [Burnham keynote speech as it happened: plan unveiled for devolution of power](3bbc16e5-c6c2-4b06-886d-817d4d888335.md) · *ft*
-- [Burnham keynote speech as it happened: plan unveiled for devolution of power](3fdc8f30-38c6-4625-877d-bded8018e318.md) · *ft*
-- [Burnham keynote speech as it happened: plan unveiled for devolution of power](41aabc97-65b6-4c2b-85bd-36498a7f0594.md) · *ft*
-- [Burnham keynote speech as it happened: plan unveiled for devolution of power](4309f477-b6ba-4f54-906a-ea182e319ad9.md) · *ft*
 - [Burnham keynote speech as it happened: plan unveiled for devolution of power](467b5332-2840-42eb-8d0b-0aae9c5c1107.md) · *ft*
-- [Burnham keynote speech as it happened: plan unveiled for devolution of power](5b538c67-e96b-40ea-a8d5-a8ba22047ae8.md) · *ft*
-- [Burnham keynote speech as it happened: plan unveiled for devolution of power](5ff37bde-f2e0-45ec-b23b-c34d0f03587b.md) · *ft*
-- [Burnham keynote speech as it happened: plan unveiled for devolution of power](71b24ff0-75f8-4c40-acf5-ad906e18e22f.md) · *ft*
-- [Burnham keynote speech as it happened: plan unveiled for devolution of power](745c4d1a-b25f-47f3-972f-f025e77e85d6.md) · *ft*
-- [Burnham keynote speech as it happened: plan unveiled for devolution of power](76409253-71c9-4ff3-83a5-340e330a5520.md) · *ft*
-- [Burnham keynote speech as it happened: plan unveiled for devolution of power](822552cc-76a4-4463-9d6a-2f9bf431c5cc.md) · *ft*
-- [Burnham keynote speech as it happened: plan unveiled for devolution of power](88955319-d51a-4e26-94b5-cf9ef4e68449.md) · *ft*
-- [Burnham keynote speech as it happened: plan unveiled for devolution of power](8c98b2cc-4025-4fdc-a286-0873d85610aa.md) · *ft*
-- [Burnham keynote speech as it happened: plan unveiled for devolution of power](8d338dc6-8503-4d04-96d4-a08602788690.md) · *ft*
-- [Burnham keynote speech as it happened: plan unveiled for devolution of power](8d4888f4-fdb0-48f0-bb9a-0d8187150b1b.md) · *ft*
-- [Burnham keynote speech as it happened: plan unveiled for devolution of power](92f5223d-f0a1-4a6c-8102-e86cbf547e18.md) · *ft*
-- [Burnham keynote speech as it happened: plan unveiled for devolution of power](9eac98d2-6034-45cd-8ae8-8f98f2f07eb7.md) · *ft*
-- [Burnham keynote speech as it happened: plan unveiled for devolution of power](a27e4185-3d53-4797-b86e-f242b5bfa649.md) · *ft*
-- [Burnham keynote speech as it happened: plan unveiled for devolution of power](aefbfccb-4ff9-46b8-9dba-b9f202ae627e.md) · *ft*
-- [Burnham keynote speech as it happened: plan unveiled for devolution of power](b135d510-9cab-4fcb-a887-a3e17d8dc6c2.md) · *ft*
-- [Burnham keynote speech as it happened: plan unveiled for devolution of power](c3abe540-d5ac-4db3-aa5e-fd7c47b774af.md) · *ft*
-- [Burnham keynote speech as it happened: plan unveiled for devolution of power](c3f919fc-1c04-407e-ac6e-ed26ee577e71.md) · *ft*
-- [Burnham keynote speech as it happened: plan unveiled for devolution of power](c4a25792-6137-45b0-85cc-ce2692330ac5.md) · *ft*
-- [Burnham keynote speech as it happened: plan unveiled for devolution of power](c8662252-8033-4d92-82ef-9a785f54741d.md) · *ft*
-- [Burnham keynote speech as it happened: plan unveiled for devolution of power](d934d201-06c1-4e5a-aa46-b595e97b8885.md) · *ft*
-- [Burnham keynote speech as it happened: plan unveiled for devolution of power](ddb0f422-c39c-4d4d-940f-e13d47fdba3f.md) · *ft*
-- [Burnham keynote speech as it happened: plan unveiled for devolution of power](e3bb3f09-689b-4a70-bbd8-ca760acd009b.md) · *ft*
-- [Burnham keynote speech as it happened: plan unveiled for devolution of power](e59bbcfd-f2f7-48df-a110-47dba874df79.md) · *ft*
-- [Burnham keynote speech as it happened: plan unveiled for devolution of power](e86dd900-bf5a-44f1-bbf9-d1b6650bd36e.md) · *ft*
-- [Burnham keynote speech as it happened: plan unveiled for devolution of power](e95595e7-9cc3-4636-835c-2f3aca022c81.md) · *ft*
-- [Burnham keynote speech as it happened: plan unveiled for devolution of power](f1845b1b-b120-4565-83d5-f97a0c220d59.md) · *ft*
-- [Burnham keynote speech as it happened: plan unveiled for devolution of power](f884a21f-c09a-4fcf-99b5-3e65533076f7.md) · *ft*
-- [Burnham keynote speech as it happened: plan unveiled for devolution of power](f8e2c5c5-d8e8-46bb-9b51-61abdeec7b66.md) · *ft*
 - [Comcast to spin off NBCUniversal and Sky](a0a56613-b9ac-478d-9e38-f28dbd5097e6.md) · *ft*
 - [And the FTAV charts quiz winner is . . .](46b7e298-0567-4886-818b-2485fd0c7514.md) · *alphaville*
 - [Donald Trump and how strongman leaders fall](a1f9bae6-35a6-4875-ad5a-e5fa3c1de87d.md) · *ft*

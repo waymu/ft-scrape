@@ -1,6 +1,6 @@
 # 2024-11-26
 
-159 articles · [November 2024](../README.md)
+113 articles · [November 2024](../README.md)
 
 - [Letter: An unsmooth transition?](7bcd711c-e8b0-4869-9a41-57d5ab4faf5a.md) · *ft*
 - [Letter: A simplified approach to taxation is long overdue](3f6fd460-4488-47d9-a13e-dd3544d46651.md) · *ft*
@@ -113,51 +113,5 @@
 - [An Israel-Hizbollah ceasefire may not be the end](2e622281-b3e7-475b-b77a-f248bf14f8a8.md) · *ft*
 - [FirstFT: US-brokered Lebanon ceasefire begins](1c81bbb1-40df-45a0-8632-b16d0f487180.md) · *martin-wolf*
 - [Luck makes careers. Here’s how to get more of it.](353f2325-1a0e-425b-a6af-08ebeccc9083.md) · *ft*
-- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](076ea820-b27b-4952-87c7-caa46522441d.md) · *ft*
-- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](0a7d0454-f8e5-485a-9af9-d80b6c241b28.md) · *ft*
-- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](0fa19d4a-ad6f-42d9-a467-bd5106f2ae77.md) · *ft*
-- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](17df1132-8a6a-4e86-bb45-2a033870ff42.md) · *ft*
-- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](27568276-08de-4297-9000-a329c79e2898.md) · *ft*
-- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](2ff47688-0088-4b56-8d41-724eeb24e1fc.md) · *ft*
-- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](36d333c1-880b-4c4a-a5e2-8f279b9be888.md) · *ft*
-- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](420c05e7-5b51-435e-8c53-5a2d62a4b2dd.md) · *ft*
-- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](46740ef1-2c82-4a91-88af-ad9b34714d72.md) · *ft*
-- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](4ad279c6-d442-4378-a6f9-15cf2fbc32fa.md) · *ft*
-- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](4f12e41b-3660-4ba1-a4da-8922265b892d.md) · *ft*
-- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](51613e97-f02a-4926-8d71-42ae99352750.md) · *ft*
-- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](521b0811-1204-4ab3-b956-9445ed815934.md) · *ft*
-- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](57989693-0609-4862-af82-54356cd90b40.md) · *ft*
-- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](6576678b-265c-48bb-8496-e8b994eca669.md) · *ft*
-- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](67e16696-468b-4b18-adcb-2c71ee0002db.md) · *ft*
-- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](71d5462c-6d8d-4b18-a89b-da7443cff458.md) · *ft*
-- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](724cc2a0-6c24-4cc6-b7d1-e013a7114395.md) · *ft*
-- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](737cd64f-1b3a-455e-96ea-96db7a91e025.md) · *ft*
-- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](7695f892-fe11-439b-b05b-3a89487741cd.md) · *ft*
-- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](7836d561-d940-41fb-b24c-49da40581b9e.md) · *ft*
-- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](7f24c3ed-df81-4bca-8d05-5b1f47f6ac7a.md) · *ft*
-- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](7feb6652-7be2-432b-a595-de0a21774348.md) · *ft*
-- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](93f4c67d-af0a-4cdc-8640-5c07716a49a5.md) · *ft*
-- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](978a8ff3-ac04-4f95-a4e4-fcc3bbbfdd4e.md) · *ft*
-- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](99dc1b2c-d4ca-4c2e-bbef-23d8a5bfd8a0.md) · *ft*
-- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](ac9b98f0-fa87-4b5a-8a1c-a9a9a0a0826b.md) · *ft*
-- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](b44f25dd-9c0f-4d72-862f-db6ee372a25b.md) · *ft*
-- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](ba744518-1e7d-4a13-a607-b68d07a3e9d9.md) · *ft*
-- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](be16ab30-0cb5-4824-b11f-a54c572e94e7.md) · *ft*
 - [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](be841061-81c9-493d-bf13-94a3b3267afe.md) · *ft*
-- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](c25b539e-ee51-4cb7-b988-711ce0eabac7.md) · *ft*
-- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](c55a1d76-2b76-417f-9a16-6f53c3a436cd.md) · *ft*
-- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](c6f7278c-c626-4864-8140-aa1ac998ebea.md) · *ft*
-- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](d6e28fe1-95db-4d19-b8a8-a4398dacfb77.md) · *ft*
-- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](d9a00948-ffb5-479c-bc7d-59f58c52ac02.md) · *ft*
-- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](e40dfeea-0c04-4ced-9a81-45ba65a6fca6.md) · *ft*
-- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](e5ac97ca-fdf7-4e9b-9f29-66df8e14381b.md) · *ft*
-- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](e97f764d-3288-42cf-9ad6-c6e514bcc719.md) · *ft*
-- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](eb0f68a8-4b4b-42bc-9669-161f3a4ebac0.md) · *ft*
-- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](ec20989a-6e80-4fe4-a17a-32108c3b389f.md) · *ft*
-- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](f062dfc1-3884-4f4f-b67e-4aa24c54a37b.md) · *ft*
-- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](f15e9cec-3dc1-4a71-ba44-996fd823a6c8.md) · *ft*
-- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](f4a4fd64-bd70-4b6b-a756-41dff6141618.md) · *ft*
-- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](f4fb3c75-8b56-45b7-bd49-728706bee61f.md) · *ft*
-- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](f622430c-2cb8-4c09-8e02-c5ab64b59692.md) · *ft*
-- [News updates from November 27: French markets hit by threat of government collapse; Republican US states sue BlackRock for green agenda](fb592ea1-a167-4fa3-aebb-64e000d483f2.md) · *ft*
 - [Major flooding in wake of storm Bert](5a0e2bcc-0a6c-4f60-8948-e8b11d6a46e9.md) · *ft*

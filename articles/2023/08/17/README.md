@@ -1,6 +1,6 @@
 # 2023-08-17
 
-122 articles · [August 2023](../README.md)
+93 articles · [August 2023](../README.md)
 
 - [Bibby Stockholm barge evacuated due to health risks](777173f1-2b64-462e-ba14-83c947e01dad.md) · *ft*
 - [Global investors dump Chinese securities as state support hopes fade](5b4e0042-49c0-463c-b679-e97de96de12d.md) · *markets* (equities)
@@ -89,36 +89,7 @@
 - [Give public and business cash services within 3 miles or be fined, UK banks told](0d561374-7ac7-487d-b1eb-9d4284acd68b.md) · *ft*
 - [Cornwall council to allow pubs to open early for World Cup final](9d4a894c-882e-4aed-aea4-14af8b8d5de3.md) · *ft*
 - [FirstFT: China steps up defence of renminbi](e37b1813-d2c1-420f-9eb0-ab2a2550be91.md) · *ft*
-- [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](05f9b749-947a-4e5d-83eb-78182716f72b.md) · *ft*
-- [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](0772f44e-0962-4b28-a8c8-091c5cd94b3a.md) · *ft*
 - [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](0efc4936-9fe8-4e22-89c0-500c3516c0de.md) · *ft*
-- [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](1921eec3-0cc6-455f-b5bc-a50b7157a364.md) · *ft*
-- [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](20c29eb8-1e72-4ddf-a6a4-51f7457251da.md) · *ft*
-- [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](2c55e70b-957b-47be-953d-d5c311de871d.md) · *ft*
-- [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](38790e7f-41df-4c8e-9311-67584f26cd25.md) · *ft*
-- [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](50196c6b-2cb0-4e99-a6b2-cf7960b47380.md) · *ft*
-- [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](7360e791-6f4c-448f-8b05-ccd4a88f299e.md) · *ft*
-- [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](7431e164-33fa-49e4-a551-920a160d5ebd.md) · *ft*
-- [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](78b1fdc2-4ac0-44cd-bae5-b9198c419c51.md) · *ft*
-- [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](7be42e44-b1c3-4d95-be82-d8fc3f31a226.md) · *ft*
-- [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](885e8975-3088-477f-97a6-b11e7acafcda.md) · *ft*
-- [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](88edfd44-3c05-40a6-9f1c-4e91cdfa4ea8.md) · *ft*
-- [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](89b5ec48-054f-42bd-a1df-9f83c21902b5.md) · *ft*
-- [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](8cabaea4-a0fd-479f-9a2e-44310b48fa3c.md) · *ft*
-- [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](9a1b749a-64bf-4113-9028-c04f97f4ca00.md) · *ft*
-- [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](9ce7b9be-0a52-4c37-968c-ecfedf921774.md) · *ft*
-- [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](a6196453-7d6d-4107-9ff7-fe2ff9d6026c.md) · *ft*
-- [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](b8ed09a5-758e-4394-837b-1d7f9c859975.md) · *ft*
-- [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](ba1ead84-151c-4d18-b7dd-914975bdeb7f.md) · *ft*
-- [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](c2beb2a1-093c-4c33-83df-8ff67be01733.md) · *ft*
-- [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](c91c1cf5-7ca7-4a04-ba39-1d3a50b91875.md) · *ft*
-- [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](d2468584-f12a-470b-9ad7-f0f4f54b2eec.md) · *ft*
-- [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](d26e3070-5702-49af-97e7-322ec259836e.md) · *ft*
-- [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](d5774629-02a7-4d15-9c26-495c08ed9b79.md) · *ft*
-- [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](d6d9dbb6-19c7-4f8f-a1f5-51bc3b05cc7f.md) · *ft*
-- [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](e2a5b2d4-7131-43b2-81a4-458cdceb38a2.md) · *ft*
-- [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](f0f9916c-380b-473b-8e6c-80bef1408232.md) · *ft*
-- [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](ff696fbb-44a7-4f51-b479-2eb24460ad50.md) · *ft*
 - [FT Crossword: Number 17,498](bdc89f07-7b52-4d81-bff8-47a5b0eff6e2.md) · *ft*
 - [Letter: Here’s a real brain teaser for Treasury applicants](be339c54-98c0-431d-9de1-4d118138148e.md) · *ft*
 - [Letter: Let’s make Big Pharma share knowhow next time](c5badf4f-c709-4a36-b962-935cf45c3f1f.md) · *ft*

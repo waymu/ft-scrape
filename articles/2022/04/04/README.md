@@ -1,6 +1,6 @@
 # 2022-04-04
 
-164 articles · [April 2022](../README.md)
+118 articles · [April 2022](../README.md)
 
 - [Hong Kong’s reputation as a financial centre hit as UK judges quit top court](0111f44f-92e9-4759-8d9f-6261aeca09f5.md) · *ft*
 - [Letter: Between a bumbling fool and a strategic madman](38492010-664b-4e6a-b34a-bf86771fd287.md) · *ft*
@@ -118,51 +118,5 @@
 - [FT Crossword: Number 17,061](54e54318-84f4-4042-9fdf-14b6b04d7274.md) · *ft*
 - [Just Stop Oil campaigners fight to stop government ‘burning our future’](cebbec35-0197-40ee-96fe-c8c044f52a77.md) · *ft*
 - [UK start-up achieves ‘projectile fusion’ breakthrough](cc39da72-7c9c-4a4a-9d51-1049a9badcac.md) · *ft*
-- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](07773253-f925-4622-8600-b99ff38bb41a.md) · *ft*
-- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](128b3b91-f12f-49ea-94fc-0456edc0cd94.md) · *ft*
-- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](12ec931f-0bc7-49d7-8fa8-4fbee794eafb.md) · *ft*
-- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](14e4d46e-e9e0-4840-9831-58161a2d2d81.md) · *ft*
-- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](1d402850-dc02-4dbf-9bfb-c7bdff0a80ce.md) · *ft*
-- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](1e52ba22-2935-4932-a8a8-363a54836331.md) · *ft*
-- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](2272be75-e027-4665-b1bd-dce40a7568d1.md) · *ft*
-- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](2c17e76a-cec0-4b30-86bf-a4a1b05560c7.md) · *ft*
-- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](318bb245-9049-45b0-af47-1a9e769be0dc.md) · *ft*
-- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](31d1bda2-6020-4c5d-a5ac-b05105948c94.md) · *ft*
-- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](31f9b21b-f1b6-4a21-b03c-5ec0815f4d39.md) · *ft*
-- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](3234a03b-434e-444f-8f4b-cbbd08056bc9.md) · *ft*
-- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](36c9876c-5cc8-4522-af20-3f9e5562498a.md) · *ft*
-- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](3c618eaf-edc5-4290-95e3-082aa9c81787.md) · *ft*
-- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](3ff63887-1961-482e-b87c-61f4bce03cd0.md) · *ft*
-- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](51769781-8932-4cc1-9071-3d68e93244a4.md) · *ft*
-- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](5b1a596c-5ad7-4d6e-9590-b8c12baa846a.md) · *ft*
-- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](6175503e-ec2f-4664-8e2c-cce1e292f95b.md) · *ft*
 - [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](664f0990-313f-4ed3-b85e-0a479399e613.md) · *ft*
-- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](66f5197b-fb94-4bb5-8fdf-180c0fca8d77.md) · *ft*
-- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](6daef89a-8ddd-4828-af48-e452dfd9a3d6.md) · *ft*
-- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](71de9eb7-727f-4c6b-bdc3-b6dcc87d4b0e.md) · *ft*
-- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](733070ac-a890-472c-ad34-b7d418045d32.md) · *ft*
-- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](7481e80f-aa9f-4e75-a694-58f7b4905dc0.md) · *ft*
-- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](7809016b-9f2c-4924-be7b-ccc719d55715.md) · *ft*
-- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](7d713894-e8ba-454d-8d2f-636ef7ac00bd.md) · *ft*
-- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](83919203-bf8a-4687-9ccf-e430e9e92650.md) · *ft*
-- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](83c1a29f-c3eb-4733-b890-a2caaa79e004.md) · *ft*
-- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](8fa01795-73f2-4e6b-b425-c760f83d845b.md) · *ft*
-- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](97cf078c-ac7d-413b-bf6d-252b21d9fc35.md) · *ft*
-- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](9d2c2eaa-eb93-4aaa-8b20-6b37c58799d6.md) · *ft*
-- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](9f6b0056-9e82-48d9-9652-16c7c51f49db.md) · *ft*
-- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](aee9b3ee-1a99-452f-b3ce-982c69d1b075.md) · *ft*
-- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](b07add80-aa0b-43c5-b05d-bb984b8beb1d.md) · *ft*
-- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](b3a2dc92-d148-40d5-8baa-e83e3a64731c.md) · *ft*
-- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](beedbc12-37e4-4f65-8a6b-c72c4f24e50d.md) · *ft*
-- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](c0619172-9de1-49b8-a7c1-a8d5f9464397.md) · *ft*
-- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](cc96699a-e7d7-4168-9e6b-61047667f73b.md) · *ft*
-- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](d66712ad-6717-45ff-ae0d-9e78e3519306.md) · *ft*
-- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](d6af28e5-02d1-483c-aae1-be9bfd85b0a7.md) · *ft*
-- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](e0ffb91b-2e55-4c9a-aee0-1c74f1f510f5.md) · *ft*
-- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](e3e79247-bdd4-48b4-841c-8dc44594b690.md) · *ft*
-- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](e69428f6-f50f-4445-8dfa-b16aedd0dec3.md) · *ft*
-- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](e706cf6d-cbb1-40b7-aa7a-e751afb52d3a.md) · *ft*
-- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](f33994b4-c6e9-4629-b75b-1c0dd3188993.md) · *ft*
-- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](f49069fd-85aa-4145-a586-7b49f451421f.md) · *ft*
-- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](f537329e-8263-4311-8668-6b6c2c430451.md) · *ft*
 - [‘Devil vessels’: China’s fishing fleet faces claims of pillage and abuse](066f2d60-b4c8-44ab-8986-6e550259d089.md) · *ft*

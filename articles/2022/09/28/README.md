@@ -1,6 +1,6 @@
 # 2022-09-28
 
-154 articles · [September 2022](../README.md)
+113 articles · [September 2022](../README.md)
 
 - [Letter: Galbraith’s trickle-down economics is not so polite](6bf7552f-849a-4837-9a67-e63293418e82.md) · *ft*
 - [Letter: The rejoin rejoinder](d585231f-7c5f-4b0c-8dc8-86b95e9a1dae.md) · *ft*
@@ -105,48 +105,7 @@
 - [‘Just a question of when’: Citadel’s Ken Griffin predicts US recession](276c1364-c312-4ad8-8b76-31f4d25dfa5f.md) · *ft*
 - [FirstFT: Citadel’s Ken Griffin predicts US recession](9e9bdc0e-a7fc-4ce4-96a6-240ee52ed6ae.md) · *ft*
 - [Apple: production deconstruction is less worrying than strong dollar](a37b46cd-d369-4318-9c49-0406dbf8da74.md) · *lex* (technology)
-- [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](09b4c403-719c-45b8-8436-a62dc721ce4e.md) · *ft*
-- [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](16999b2f-4fd2-4a05-8662-2a3fc54633bc.md) · *ft*
-- [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](182e0b0e-1eff-456f-9bf9-a907e0bf0a09.md) · *ft*
-- [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](1c7c51c2-4157-4323-a9c0-7e7e56ecd69d.md) · *ft*
-- [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](223470c0-ab68-448f-9370-a56d3c91045c.md) · *ft*
-- [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](332fd369-7ad0-4767-abb3-6a0ced4f7e0b.md) · *ft*
-- [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](33459ff5-8222-4eb6-aa3a-655460556b55.md) · *ft*
-- [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](3a7b55a3-ddef-42e0-a30d-b123e30141dd.md) · *ft*
-- [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](50b67b86-4e9a-44e9-a2bb-1606403b3015.md) · *ft*
-- [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](539cbbbc-3d6f-4190-9d2f-0a9c0425d966.md) · *ft*
-- [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](60c34f31-aff5-41c8-a5e2-32fe773cb084.md) · *ft*
-- [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](6258ccd4-5fdf-42e4-ab2d-f94d9f616740.md) · *ft*
-- [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](63801a53-d019-49a4-8b6e-1127307d24c1.md) · *ft*
-- [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](6d13dd96-2c76-459c-b972-b7afb12129d1.md) · *ft*
-- [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](6e80d4f7-995f-4e66-9523-d6a1f69206ef.md) · *ft*
-- [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](7001d0a8-453b-403e-9548-af00d1c0476f.md) · *ft*
-- [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](734d1099-c25e-493b-8460-a192a84720e1.md) · *ft*
-- [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](7381658b-d8ff-4faa-9503-16963c1e7660.md) · *ft*
-- [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](7699ef38-6e36-4afd-b63a-c490f81636c8.md) · *ft*
-- [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](77131434-29f7-40b8-b982-39c89322182c.md) · *ft*
-- [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](800f772f-1032-490e-9c46-a4e2d6774db5.md) · *ft*
-- [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](829ed76b-1631-4a59-b8fe-2af0b58aad79.md) · *ft*
-- [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](833057b4-7e38-4fd8-b5a2-d998cc302dbd.md) · *ft*
-- [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](87c67095-68ef-4bb2-9c70-8158c0e05f37.md) · *ft*
 - [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](87d16cce-aa0e-470d-9370-f952b36e5bc6.md) · *ft*
-- [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](8a696fc1-61c7-4ead-81e4-0cabd9d26b80.md) · *ft*
-- [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](8b680a27-a5d5-4899-8ee8-54d1d0fc005f.md) · *ft*
-- [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](8c42d747-97b2-4406-b073-1b925cc5c9cf.md) · *ft*
-- [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](909f6b90-06be-43d0-aa1a-cc0e1e613f07.md) · *ft*
-- [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](a06aef7e-dd92-4eac-9155-029362b8b06b.md) · *ft*
-- [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](a4e6f73e-bc66-4222-97e3-ce26d9cdb359.md) · *ft*
-- [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](b2180486-3bc0-4590-91db-5e704aa98f59.md) · *ft*
-- [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](b42a6ea0-1737-456f-be60-e7d5df4f412b.md) · *ft*
-- [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](c5cefd9b-ddd0-41da-8be5-b573d4087fa1.md) · *ft*
-- [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](c5f150bb-16ca-4045-b8e8-97d44e06d5ab.md) · *ft*
-- [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](c6735a00-1198-4fa4-9cdd-c182434f6b9e.md) · *ft*
-- [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](c7707705-e71d-4223-a856-dd95471fdf0c.md) · *ft*
-- [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](dd7efb3d-0d89-451c-921f-5ccb3bfbd4cd.md) · *ft*
-- [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](df970a77-4a42-4546-9a08-22ccee9cd68e.md) · *ft*
-- [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](e2dae622-4176-457f-bced-1a99b83143e2.md) · *ft*
-- [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](e72dea53-025e-4719-9b4d-87414379e5e4.md) · *ft*
-- [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](ff6b31a8-d364-4b01-b3d5-1283aafa230e.md) · *ft*
 - [Letter: If Japan wants a stronger yen, it must change course](ae05144d-40a0-4878-b798-402a5ee4e022.md) · *ft*
 - [Letter: Stick with ‘strongman’ tag even for female politicians](e2da2807-8aa3-410d-a3c6-549f5a662a45.md) · *ft*
 - [Letter: This is an FT column Truss may have missed](27ac800c-8d3c-45ba-8da4-fcb903906c59.md) · *ft*

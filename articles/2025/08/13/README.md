@@ -1,6 +1,6 @@
 # 2025-08-13
 
-116 articles · [August 2025](../README.md)
+88 articles · [August 2025](../README.md)
 
 - [Trump deploys National Guard in US capital](11994673-b71c-4af8-b703-a2fe9e741356.md) · *ft*
 - [US softens criticism of abuses in annual human rights report](018f93c1-06d8-4adf-a96c-4560d4925b35.md) · *ft*
@@ -56,35 +56,7 @@
 - [The lessons of Europe’s upside-down power market](01d90c80-a819-4c10-99d1-34a7b64bd0c5.md) · *markets*
 - [George Osborne arranged Cotswolds holiday for JD Vance](64df6fe3-c783-4d30-8622-6614d8e33fa7.md) · *ft*
 - [Ikea appoints former store manager as first non-Swedish boss](308a170e-694e-465d-af98-c0659047a2de.md) · *ft*
-- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](0dd0fc67-e1ff-41a3-ac2d-61fccb9c511c.md) · *ft*
-- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](0ee6196b-0aea-482e-9e52-40ee817d6951.md) · *ft*
-- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](124f14b7-1b89-4a86-a145-77a0ce1aec08.md) · *ft*
-- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](2cc61dc8-a55a-43bd-907f-538b23dc4d1c.md) · *ft*
-- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](2f84b470-b4d8-4700-90ad-c2263f62a80d.md) · *ft*
-- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](359b1796-db43-4ff9-a79d-64c741a04b5d.md) · *ft*
-- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](3b0763e9-c890-4ec4-92ac-2d2cea85ca8c.md) · *ft*
-- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](3ed0ffd0-f9c9-4f8f-bfdb-181f9a08246f.md) · *ft*
-- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](4fa74d58-24b2-43bc-ab75-fd1b0eed8059.md) · *ft*
-- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](5c95d426-795a-4097-bb84-d86c84d727f9.md) · *ft*
-- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](5f55d4c3-29db-437f-8d1a-d580d01c6237.md) · *ft*
-- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](6e50e712-1990-4a25-bd92-cc21acf5577b.md) · *ft*
-- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](70c99960-b11b-46a4-b41e-646ee5d44667.md) · *ft*
-- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](70ed5aed-47fa-48b9-b955-2ca389608a24.md) · *ft*
-- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](72f15b8a-17ab-4725-b1b1-fab37dda5838.md) · *ft*
 - [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](82453d76-ff81-4875-b7f3-000f400887d2.md) · *ft*
-- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](8cb5f6c9-a7e3-4338-af16-6a49694e69f8.md) · *ft*
-- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](a1d2dd11-c4d3-4e41-90d7-cc35a6dbd454.md) · *ft*
-- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](a9d6e38c-08b9-46ba-bb3a-7398dcfd0d3e.md) · *ft*
-- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](aa95027a-dc45-4bc0-b14d-b4e12c068727.md) · *ft*
-- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](ac723f6a-7706-406b-a725-678a7b4578e0.md) · *ft*
-- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](b57f62bd-c753-4e48-afdc-18b2c3bc57b9.md) · *ft*
-- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](bc37e098-f54c-4a5a-be82-76deb5147ca6.md) · *ft*
-- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](c04f5ac9-e0a9-48fd-a128-d35600d02c68.md) · *ft*
-- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](c13ee08b-d749-409a-98e0-2f3d33d3b92b.md) · *ft*
-- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](c30a9873-6d3e-4bbe-be52-3cb063a84b3a.md) · *ft*
-- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](c4576a06-bddc-492a-89d2-9e618456a6a4.md) · *ft*
-- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](d058e37b-11a6-4b7a-a0c4-37d73d3c3b09.md) · *ft*
-- [Ukraine meeting as it happened: Trump warns of ‘severe consequences’ if Russia does not end war with Ukraine; Europeans says Trump pursuing ceasefire and not land swap](f6f95a42-9011-4fec-9436-c029408384d9.md) · *ft*
 - [One Night TV review — Australian melodrama packs a considerable punch](55fbc343-55bc-4bd1-9db0-e63f5cfb1fe3.md) · *ft*
 - [Tui overcomes heatwaves and Middle East conflict as profits rise](796746bd-b603-47d0-a3ae-e7569d4bce65.md) · *ft*
 - [Materialists film review — Dakota Johnson in a Manhattan dating satire that could do better](f83f9059-36b1-4572-a801-c5ed43561706.md) · *ft*

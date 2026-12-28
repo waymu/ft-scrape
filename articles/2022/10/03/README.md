@@ -1,6 +1,6 @@
 # 2022-10-03
 
-161 articles · [October 2022](../README.md)
+120 articles · [October 2022](../README.md)
 
 - [Letter: Winners and losers from the BoE intervention](ce496732-ed9f-411a-b6da-057cef8cf093.md) · *ft*
 - [Letter: Kwarteng, as a historian, will surely know this quote](b66f0efa-48ca-4513-ade2-120b4cab6ef1.md) · *ft*
@@ -113,48 +113,7 @@
 - [Joe Biden’s administration urges Congress to speed up crypto rules](9fbed8c2-086f-4fee-923c-990953a2a184.md) · *markets*
 - [Liz Truss quashes Jacob Rees-Mogg’s ‘half-baked’ labour market reforms](799ed62c-86bc-469d-a442-d1553c6e47ec.md) · *ft*
 - [FirstFT: White House urges Congress to speed up crypto rules](34c5556d-ea68-4a4f-9f80-c78d10719b8a.md) · *ft*
-- [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](014317d0-2e22-45a5-9de7-9b4e050192aa.md) · *ft*
-- [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](0162573c-7a8d-49fc-8250-c65d44e31bd5.md) · *ft*
-- [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](1195ce90-3676-4390-9dee-6c4b446bcf6c.md) · *ft*
-- [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](19f27fc5-b035-427a-a2ac-13772655d1d7.md) · *ft*
-- [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](2c134481-a1a7-4942-8dde-43ffd38cb3fd.md) · *ft*
-- [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](2d0cf1d5-4084-4fc3-b6bf-a92ed1f36240.md) · *ft*
-- [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](4a0c55cd-3c79-411a-878b-4421874addcf.md) · *ft*
-- [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](4a7c2c87-8dab-4e2f-b221-1f04898d01c4.md) · *ft*
-- [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](4b7b9824-5840-4e9b-963e-89ee41667456.md) · *ft*
-- [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](51db0afd-6e22-44df-9a8b-49dc9caed069.md) · *ft*
-- [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](52f476f0-94e9-4127-a18d-bdbb598198a9.md) · *ft*
-- [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](66f085c5-a588-4f5b-a110-2e502539c44c.md) · *ft*
-- [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](6dc52f65-c35d-4bb2-9171-76bdd3a9b9d8.md) · *ft*
-- [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](71f7e8b8-0022-47d8-baad-a15a93507bfd.md) · *ft*
-- [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](75379d40-992c-4db6-8739-8062be679646.md) · *ft*
-- [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](7c00e315-570b-4b64-b741-20a7d1a6116f.md) · *ft*
-- [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](7c5f9616-9ba0-4def-9942-95fc8f2ae974.md) · *ft*
-- [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](828d49e8-e92c-4841-87dc-27a9ddbf9baf.md) · *ft*
-- [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](8595c01f-4b3d-4429-814f-c9a2b869c578.md) · *ft*
-- [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](8c91cacf-7c70-41f5-b839-98b550043e53.md) · *ft*
-- [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](8fbe2bf4-f0ab-479b-ae3e-4862dbcb31f5.md) · *ft*
-- [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](9155d7b1-51c7-4808-a976-f895d46c5b6b.md) · *ft*
-- [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](945e6a1e-35cc-4afe-b08f-0c295d592534.md) · *ft*
 - [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](9db1010e-591f-4f2d-ba84-0daaf0bbb0f2.md) · *ft*
-- [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](a02cc351-47e7-43a6-a745-293011a666d4.md) · *ft*
-- [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](a0692237-67bc-4cf0-89a0-e12df55eb68b.md) · *ft*
-- [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](a36809fb-7a77-445c-8abb-704bc2101a5d.md) · *ft*
-- [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](bcf58e3e-7cca-48d0-b49a-fc7dc34a97f9.md) · *ft*
-- [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](bfc0d243-8ab6-459f-a14c-e5fd71b24047.md) · *ft*
-- [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](c1992035-b48b-4e71-8fb7-57bda575dcf9.md) · *ft*
-- [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](c27d4ebc-6e17-45e5-9a31-03e1a125892f.md) · *ft*
-- [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](c2c77cf1-8abc-446b-a163-e9c518783e01.md) · *ft*
-- [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](c68cbd4a-1da4-4f6c-9e71-6f81c8dc3b11.md) · *ft*
-- [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](cf71e7ec-4883-4b0b-a86a-55a6fbf1a44e.md) · *ft*
-- [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](d04f3a14-d94d-4538-98d5-bd569b55f836.md) · *ft*
-- [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](d0fb10fb-2224-4bbc-9118-ca2db519cf5e.md) · *ft*
-- [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](d3b71021-a894-4008-9f61-91759b302f42.md) · *ft*
-- [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](d3d50a15-037d-4ee6-8375-78798d3dd0b7.md) · *ft*
-- [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](e05504d5-6799-4c2c-a834-0ce9ec633945.md) · *ft*
-- [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](e3aebd4c-7582-421c-961f-0147d4fc5ec9.md) · *ft*
-- [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](f82e06f1-0b19-46c1-a5d9-5f15ded9f0ee.md) · *ft*
-- [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](f921bcfd-3080-40f5-9a2d-88308f672a26.md) · *ft*
 - [Letter: Less ‘mini’, more ‘quasi’](667accb9-f4ff-4bb6-9bb2-adcb2c5d7be0.md) · *ft*
 - [FT Crossword: Number 17,216](5618523f-119b-4517-9554-4d53f7afe1fc.md) · *ft*
 - [Correction: Indonesia football match](56c00011-2797-4593-8368-d6bf0dc4a0b4.md) · *ft*

@@ -1,6 +1,6 @@
 # 2023-04-04
 
-144 articles · [April 2023](../README.md)
+105 articles · [April 2023](../README.md)
 
 - [Letter: A mistake to wait for Big Tech to self-regulate AI](afe08ed3-f08d-4bb0-af14-ed2a04f4a433.md) · *ft*
 - [Trump to be indicted in relation to porn star pay-offs](f1906aa4-8ccb-4ede-b540-afa8af2c6143.md) · *ft*
@@ -97,46 +97,7 @@
 - [How to plan for the next crisis](5f9c1d07-4d43-408b-9198-d12624486a72.md) · *markets*
 - [Johnson & Johnson proposes $8.9bn talc settlement](600ba176-050c-45bd-9af5-f1d4fb92cb84.md) · *ft*
 - [Wall Street suffers $1.5bn loss on Citrix buyout loans](0d860479-1028-4d4e-ab87-8dd7cdbf172e.md) · *markets*
-- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](0711a94d-1380-42d2-a168-803dafb87456.md) · *ft*
-- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](075ea29d-bbc0-4add-8511-ab4aba93e2d9.md) · *ft*
-- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](0ae1c15e-202e-4ae7-859e-9243e0222ec5.md) · *ft*
-- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](0cda61cd-da1d-48ad-8cfb-2210b593cadc.md) · *ft*
-- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](0fefe6f5-78f6-4540-b8f3-c98bed4174ec.md) · *ft*
-- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](161c0a7d-8a87-44e6-a4fb-fdfe2dcc0e73.md) · *ft*
-- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](174f0dfd-eb35-4cbc-9667-b6fbf5ce2197.md) · *ft*
-- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](37530a56-db58-491c-a61b-63d6dce14805.md) · *ft*
-- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](3a6103bc-0516-402d-adf4-8c7baf4adb01.md) · *ft*
-- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](3aa2390b-41d5-4c66-b25a-6237b9d60f8a.md) · *ft*
-- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](4356bf1e-b123-441c-96ce-d18e81b8d5d4.md) · *ft*
-- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](465191eb-635f-4e3c-9961-808cf57019b5.md) · *ft*
-- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](53d66463-955f-4744-bd90-6980e9ecff6c.md) · *ft*
-- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](5487fdb7-32cd-4ef0-8629-55d11690e108.md) · *ft*
-- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](552caa08-0270-4330-a679-31b8ab23f9bf.md) · *ft*
-- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](564321fa-f127-481b-a163-cb5d1157519d.md) · *ft*
-- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](58f23460-0b17-4cb9-9dca-99020e746604.md) · *ft*
-- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](59e422a7-d18d-414a-b821-fa959501ccce.md) · *ft*
-- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](5d02ce50-7b5c-4b2d-b2f8-e313668cc545.md) · *ft*
-- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](622d748e-b975-443b-8386-0be419ce77bb.md) · *ft*
-- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](65aa771c-38ac-433c-bdf2-14ad4aed2844.md) · *ft*
-- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](69b7e044-7e8b-4f2b-985c-f847249abc12.md) · *ft*
-- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](92721ecb-b1a9-4356-a306-7654a559cb8c.md) · *ft*
-- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](97510eaf-85b2-4943-807b-025e35205162.md) · *ft*
 - [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](98034ced-6071-491f-90bc-70167c7dece5.md) · *ft*
-- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](99566f0c-eddc-45f6-8f60-c4481f264584.md) · *ft*
-- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](9d78de8c-efd1-4699-a49f-cc4dae72a814.md) · *ft*
-- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](9f207b96-594d-4d63-8d77-40ddd2fc55b1.md) · *ft*
-- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](bd354e58-3e6f-43c7-8a45-cd758111ec7c.md) · *ft*
-- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](ccb5ad5e-81cf-42aa-a5ef-2c4b65acc495.md) · *ft*
-- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](d5e0608a-c01c-4dad-8aa3-604c0523b600.md) · *ft*
-- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](d8e14b3f-e38c-49c9-943f-555506723bff.md) · *ft*
-- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](da95c6f6-6538-4a18-897f-a00d5bd8a452.md) · *ft*
-- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](dd92ba44-075f-4469-b713-4c539a9c95fd.md) · *ft*
-- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](e08a4d17-0ab4-403a-8517-e3fb30b91c8f.md) · *ft*
-- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](e46a675f-2f09-4bbb-86c7-a22d7dcbf813.md) · *ft*
-- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](eabe1760-6757-4918-969f-f7ed46589d00.md) · *ft*
-- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](eb421f0f-c379-44e6-b7b2-630e67debf0f.md) · *ft*
-- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](f79d5eb9-979b-4022-8eb7-15d22f879326.md) · *ft*
-- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](f9133f29-6e30-4215-b3bc-68fe28f5bec8.md) · *ft*
 - [Letter: Those advocating land for peace misread Kremlin](8ff8e406-de38-4467-87d8-741d135a7dbe.md) · *ft*
 - [Letter: Diverging trends in voter turnout in India and UK](c30788f0-de75-4be3-a32c-f64fd6281ba1.md) · *ft*
 - [FT Crossword: Number 17,378](068dbc78-99c6-49ca-8191-f10333abd073.md) · *ft*

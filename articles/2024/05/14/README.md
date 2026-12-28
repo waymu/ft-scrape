@@ -1,6 +1,6 @@
 # 2024-05-14
 
-150 articles · [May 2024](../README.md)
+108 articles · [May 2024](../README.md)
 
 - [Letter: A Canuck’s breakfast blues](efaad52f-6b7f-4046-af7d-51f20d8f0b87.md) · *ft*
 - [Letter: Not quite the end of the road for dirtiest fossil fuel](1dc1d106-bb61-4ff4-b935-9da1c7cae89c.md) · *ft*
@@ -104,49 +104,7 @@
 - [Transcript: GameStop again?](8ff4042f-7ee2-46b7-b4d3-f6b7eb52ebe2.md) · *ft*
 - [FirstFT: US urges Arab states to join peacekeeping force in postwar Gaza](63b9a544-4de1-4550-9e0f-184ff28b75c8.md) · *ft*
 - [How to slow down but achieve more, with Cal Newport](3ddbfcbb-7fa5-492c-b7b7-67675be7bd8a.md) · *ft*
-- [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](062a1f74-31d5-44c8-8322-600d375d1aae.md) · *ft*
-- [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](0962120a-7e37-4164-95d0-d567dff9798a.md) · *ft*
-- [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](0cd981ed-2a1e-430d-88a1-95dfcda62e64.md) · *ft*
-- [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](13df5690-2281-4af2-b4b9-27167214897d.md) · *ft*
-- [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](13f9c0e4-41ce-4020-b607-f64bab6b5cb3.md) · *ft*
-- [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](1407306f-6e45-4d12-b962-c6777b68b419.md) · *ft*
-- [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](1b5e70c6-a807-4c19-bf05-c6c9a7bbfe46.md) · *ft*
-- [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](230c8555-f8e9-4b5f-abd8-2023d6cfc7ae.md) · *ft*
-- [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](47d7e4c4-2033-4c17-b316-80c4d3db286b.md) · *ft*
-- [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](59ddf367-4341-40c4-aca5-b2478e80bc5c.md) · *ft*
-- [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](5e9fbe65-7ebe-4565-8361-e6af782209e6.md) · *ft*
-- [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](6db700bd-cb0c-4499-86b9-18c113905c90.md) · *ft*
-- [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](6e6a4aeb-eb2a-4c70-b192-8e079bea89ec.md) · *ft*
-- [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](6f9bff06-76da-469a-ae0e-24d033ff8f13.md) · *ft*
-- [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](6fd2d7f2-8332-436f-991d-f212e376adc3.md) · *ft*
-- [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](725a1494-5b0b-49b8-a7ac-69c95b9b21f7.md) · *ft*
 - [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](76d18058-a0ed-4b65-9ab7-9837c02d3d67.md) · *ft*
-- [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](76db391d-6dda-47bf-9b00-a6d3665af970.md) · *ft*
-- [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](84c0a0e7-7032-4848-bd7c-9a29eda8cd67.md) · *ft*
-- [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](85790c28-2e7b-47b6-937a-9391fd408662.md) · *ft*
-- [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](85ae20dc-76f1-455d-a15d-abfdea35c187.md) · *ft*
-- [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](86b0b5d9-218c-4cca-a992-dfaab80e9227.md) · *ft*
-- [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](a0d1b5f6-6a0c-400d-8579-098d1abaea85.md) · *ft*
-- [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](a2b9c1a6-23b0-48d8-80d0-2de8d51cc38e.md) · *ft*
-- [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](a79a8f27-801e-43da-b988-f2a47410ec37.md) · *ft*
-- [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](a9303410-2c91-42be-b0bd-0be8bc430268.md) · *ft*
-- [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](b10c3a31-a65e-4307-b421-984a86be9264.md) · *ft*
-- [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](b29ce189-95b4-4c28-950a-661efe8ed969.md) · *ft*
-- [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](b832e08e-ccd1-44c3-93ad-75b71f4c42a7.md) · *ft*
-- [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](c0a5043b-f5a3-44fd-9004-8a1a39b17900.md) · *ft*
-- [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](c5cc97b0-53f0-4b52-af36-6b3dd53cddd3.md) · *ft*
-- [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](c9075c81-b101-45b4-9f94-533389e8d044.md) · *ft*
-- [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](ca2ce83a-644a-4eb1-b606-1ac8ecffffbd.md) · *ft*
-- [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](cd8bc4d1-8a51-4b05-a866-85609a2569ea.md) · *ft*
-- [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](d1069560-3c40-49b0-9447-49c56cbe8a65.md) · *ft*
-- [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](d2629754-5ebb-4a51-a10b-e390d47a25bb.md) · *ft*
-- [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](e06cfadc-a9a5-447d-b066-8e309c00b0be.md) · *ft*
-- [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](e2c6e301-6594-47e9-961f-df899c637d05.md) · *ft*
-- [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](eaf13d34-d574-4151-a370-fa63c6e0e393.md) · *ft*
-- [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](ed9c5da0-7ee2-4b88-aa64-99484f05e8de.md) · *ft*
-- [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](f13ea481-129c-454a-ab4f-ab07cbac3fd3.md) · *ft*
-- [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](f1cdfa7a-dd68-463b-8259-f69444b3a03e.md) · *ft*
-- [News updates from May 15: US stocks close at record highs on cooler inflation; Slovak PM Fico shot](f8aa0772-701d-4e95-bb8a-a41585c72de6.md) · *ft*
 - [FT Crossword: Number 17,735](93332dae-f29a-48cd-86c3-f4d558c6398a.md) · *ft*
 - [UK lacks skills and capacity for big infrastructure projects, MPs warn](85486b00-7344-4ff5-8f74-f10405667627.md) · *ft*
 - [Taxpayers spent ‘800 years’ on hold to HMRC, says UK spending watchdog](1f9f7b78-8e15-4a07-be00-99275905db71.md) · *ft*

@@ -1,6 +1,6 @@
 # 2023-03-20
 
-149 articles · [March 2023](../README.md)
+107 articles · [March 2023](../README.md)
 
 - [Gallerist Henrietta Tsui-Leung’s insider guide to Hong Kong](a0f39b9f-19d2-4d50-8d74-fd7b91783bed.md) · *ft*
 - [FT Crossword: Number 17,362](5add23d2-2c36-4717-af87-22df8d3c9e0a.md) · *ft*
@@ -108,46 +108,4 @@
 - [How the Swiss ‘trinity’ forced UBS to save Credit Suisse](3080d368-d5aa-4125-a210-714e37087017.md) · *ft*
 - [FirstFT: Rush to rescue First Republic](b46912e9-55f8-4072-898c-ba4acdb09566.md) · *martin-wolf*
 - [Labour calls for review of impact of financial sector uncertainty on UK](6a48d3d2-20a8-4059-98fd-1965196051fd.md) · *markets*
-- [Live news updates from March 21: Putin praises China’s peace plan, Credit Suisse bonuses held back](053fd990-669e-4795-9983-9f14d6705960.md) · *ft*
-- [Live news updates from March 21: Putin praises China’s peace plan, Credit Suisse bonuses held back](1b1aa045-9728-410c-8eb8-6a8c26f550ee.md) · *ft*
-- [Live news updates from March 21: Putin praises China’s peace plan, Credit Suisse bonuses held back](226dfc95-80a3-42d0-891f-841c36e181db.md) · *ft*
-- [Live news updates from March 21: Putin praises China’s peace plan, Credit Suisse bonuses held back](241dc57d-8ffd-47fd-a01c-4ff0b5634fc3.md) · *ft*
-- [Live news updates from March 21: Putin praises China’s peace plan, Credit Suisse bonuses held back](266a5539-3170-4b4c-b335-7e5a60461ecc.md) · *ft*
-- [Live news updates from March 21: Putin praises China’s peace plan, Credit Suisse bonuses held back](2ddb5976-88f0-475c-a7a7-9df53850e816.md) · *ft*
-- [Live news updates from March 21: Putin praises China’s peace plan, Credit Suisse bonuses held back](3d4f789e-ed68-43ba-b93a-25b66c872f03.md) · *ft*
-- [Live news updates from March 21: Putin praises China’s peace plan, Credit Suisse bonuses held back](45007ce1-3320-4495-94dd-3f101d7cea6f.md) · *ft*
-- [Live news updates from March 21: Putin praises China’s peace plan, Credit Suisse bonuses held back](52530d45-a989-41ee-8b44-8329df0693b2.md) · *ft*
-- [Live news updates from March 21: Putin praises China’s peace plan, Credit Suisse bonuses held back](552a2dc5-1726-4486-bdde-a3a6b293ddf1.md) · *ft*
-- [Live news updates from March 21: Putin praises China’s peace plan, Credit Suisse bonuses held back](55447964-9998-41f5-83fb-46ee4c15c541.md) · *ft*
-- [Live news updates from March 21: Putin praises China’s peace plan, Credit Suisse bonuses held back](58312002-97af-476f-8b3c-b2ec052a478e.md) · *ft*
-- [Live news updates from March 21: Putin praises China’s peace plan, Credit Suisse bonuses held back](624af5e7-1cf2-4c47-b0b5-1f159c31aa27.md) · *ft*
-- [Live news updates from March 21: Putin praises China’s peace plan, Credit Suisse bonuses held back](69314f2d-5eae-4804-83d0-78d3e52e04be.md) · *ft*
-- [Live news updates from March 21: Putin praises China’s peace plan, Credit Suisse bonuses held back](6c78fe5b-06d7-4b49-9020-da3529f9a038.md) · *ft*
 - [Live news updates from March 21: Putin praises China’s peace plan, Credit Suisse bonuses held back](6e4f4f02-3d83-4299-a9e0-0725116bfb35.md) · *ft*
-- [Live news updates from March 21: Putin praises China’s peace plan, Credit Suisse bonuses held back](7b73c4bd-3e7d-4b75-9419-fc894008e628.md) · *ft*
-- [Live news updates from March 21: Putin praises China’s peace plan, Credit Suisse bonuses held back](872d8e4d-e379-4232-bcc1-41bf26fdf7c2.md) · *ft*
-- [Live news updates from March 21: Putin praises China’s peace plan, Credit Suisse bonuses held back](8a69bfab-5df1-4626-b955-c11c2ddbc0af.md) · *ft*
-- [Live news updates from March 21: Putin praises China’s peace plan, Credit Suisse bonuses held back](8be666bb-5ecf-4862-a8f2-1892bbb19c36.md) · *ft*
-- [Live news updates from March 21: Putin praises China’s peace plan, Credit Suisse bonuses held back](8cb90a24-b4f6-4b17-a981-65959f38b604.md) · *ft*
-- [Live news updates from March 21: Putin praises China’s peace plan, Credit Suisse bonuses held back](8f31f5fa-5437-4a6e-adc0-c71e349befa2.md) · *ft*
-- [Live news updates from March 21: Putin praises China’s peace plan, Credit Suisse bonuses held back](8fc98832-2a0e-47ce-a946-06196fcd93d8.md) · *ft*
-- [Live news updates from March 21: Putin praises China’s peace plan, Credit Suisse bonuses held back](964e59d1-b837-460f-acab-c119ada8b6fd.md) · *ft*
-- [Live news updates from March 21: Putin praises China’s peace plan, Credit Suisse bonuses held back](9701835e-b6e2-4a76-aaab-5244765a14bd.md) · *ft*
-- [Live news updates from March 21: Putin praises China’s peace plan, Credit Suisse bonuses held back](984d54d2-ac35-42f7-b246-f919b5d5ec0e.md) · *ft*
-- [Live news updates from March 21: Putin praises China’s peace plan, Credit Suisse bonuses held back](9cd800cd-71a5-43f7-9026-da2fb2d072aa.md) · *ft*
-- [Live news updates from March 21: Putin praises China’s peace plan, Credit Suisse bonuses held back](a690ca37-b13c-45aa-983f-ea21df552137.md) · *ft*
-- [Live news updates from March 21: Putin praises China’s peace plan, Credit Suisse bonuses held back](a8034e68-af7f-4571-96a0-19cd64c8c51f.md) · *ft*
-- [Live news updates from March 21: Putin praises China’s peace plan, Credit Suisse bonuses held back](ad698fd6-66e1-41e0-ac73-58be694fb27c.md) · *ft*
-- [Live news updates from March 21: Putin praises China’s peace plan, Credit Suisse bonuses held back](af3b7fea-f366-481e-aa3d-03134b4f5092.md) · *ft*
-- [Live news updates from March 21: Putin praises China’s peace plan, Credit Suisse bonuses held back](b9beab16-1304-4455-9ed4-e415f76908fc.md) · *ft*
-- [Live news updates from March 21: Putin praises China’s peace plan, Credit Suisse bonuses held back](bf3881fe-7d06-4432-bc34-f5445ea45a42.md) · *ft*
-- [Live news updates from March 21: Putin praises China’s peace plan, Credit Suisse bonuses held back](c18db9f9-83e5-4538-aced-6cfbff4e2495.md) · *ft*
-- [Live news updates from March 21: Putin praises China’s peace plan, Credit Suisse bonuses held back](c42f4556-441b-4c6f-8926-90deb8aea6db.md) · *ft*
-- [Live news updates from March 21: Putin praises China’s peace plan, Credit Suisse bonuses held back](caec7832-aa28-4c1c-a65a-0d5a51fe23fe.md) · *ft*
-- [Live news updates from March 21: Putin praises China’s peace plan, Credit Suisse bonuses held back](dbef9988-a858-4934-bdcc-251440cdde50.md) · *ft*
-- [Live news updates from March 21: Putin praises China’s peace plan, Credit Suisse bonuses held back](de368a60-e17d-4c23-a124-27d2f8cab4c2.md) · *ft*
-- [Live news updates from March 21: Putin praises China’s peace plan, Credit Suisse bonuses held back](e171131b-ff02-4a8f-bd23-8c18ecffa59f.md) · *ft*
-- [Live news updates from March 21: Putin praises China’s peace plan, Credit Suisse bonuses held back](ec016250-97c2-4e4b-a779-e4423d6c2961.md) · *ft*
-- [Live news updates from March 21: Putin praises China’s peace plan, Credit Suisse bonuses held back](fb671bd8-0b36-43d9-aff9-de1e4c9b0aaa.md) · *ft*
-- [Live news updates from March 21: Putin praises China’s peace plan, Credit Suisse bonuses held back](fba6b435-0196-4d9e-9576-086532d8a6f5.md) · *ft*
-- [Live news updates from March 21: Putin praises China’s peace plan, Credit Suisse bonuses held back](fd2f3048-adb2-4a2e-8a3f-fac9432c5695.md) · *ft*

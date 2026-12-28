@@ -1,6 +1,6 @@
 # 2026-09-24
 
-133 articles · [September 2026](../README.md)
+101 articles · [September 2026](../README.md)
 
 - [Trump bans major news outlets from White House](c47521b4-830d-4999-94b4-60660426d590.md) · *ft*
 - [Letter: EU has a head start in tokenised securities trading](661351e6-ddbf-4f2a-b76a-6e1983f7cd4f.md) · *ft*
@@ -67,39 +67,7 @@
 - [The AI Shift: What can Victorian bootmakers tell us about AI disruption?](bf0a5ab4-6f85-4ff8-9707-9e9c9fddc6ab.md) · *technology*
 - [The King Under the Mountain: In Search of JRR Tolkien by DJ Taylor — the reluctant wizard](57472d24-22a2-49a9-8873-a9197a9aeed8.md) · *ft*
 - [The risks of calling an early election for Andy Burnham](5b6772c8-907a-4230-9e01-54394550e0e5.md) · *ft*
-- [Foreign relations as it happened: Xi Jinping says US and China must ‘coexist in peace’ in historic White House visit, Benjamin Netanyahu tells UN Israel and US launched Iran war to ‘save civilisation’](03086da1-c485-4fe1-8c96-95a6800be861.md) · *ft*
-- [Foreign relations as it happened: Xi Jinping says US and China must ‘coexist in peace’ in historic White House visit, Benjamin Netanyahu tells UN Israel and US launched Iran war to ‘save civilisation’](09783cd1-b56b-4fd4-9935-732fe379ee0c.md) · *ft*
-- [Foreign relations as it happened: Xi Jinping says US and China must ‘coexist in peace’ in historic White House visit, Benjamin Netanyahu tells UN Israel and US launched Iran war to ‘save civilisation’](0ad0adb0-555b-41aa-a46c-78def5203928.md) · *ft*
-- [Foreign relations as it happened: Xi Jinping says US and China must ‘coexist in peace’ in historic White House visit, Benjamin Netanyahu tells UN Israel and US launched Iran war to ‘save civilisation’](0b79aff7-1f43-456c-a313-ac54e9b685b4.md) · *ft*
-- [Foreign relations as it happened: Xi Jinping says US and China must ‘coexist in peace’ in historic White House visit, Benjamin Netanyahu tells UN Israel and US launched Iran war to ‘save civilisation’](0dc64dd4-9c91-4252-9012-40cbfbf137d2.md) · *ft*
-- [Foreign relations as it happened: Xi Jinping says US and China must ‘coexist in peace’ in historic White House visit, Benjamin Netanyahu tells UN Israel and US launched Iran war to ‘save civilisation’](18c54253-0279-4b0b-90f2-f57bc1b33cb0.md) · *ft*
-- [Foreign relations as it happened: Xi Jinping says US and China must ‘coexist in peace’ in historic White House visit, Benjamin Netanyahu tells UN Israel and US launched Iran war to ‘save civilisation’](1902f862-388e-43c7-b353-05e5d9145263.md) · *ft*
-- [Foreign relations as it happened: Xi Jinping says US and China must ‘coexist in peace’ in historic White House visit, Benjamin Netanyahu tells UN Israel and US launched Iran war to ‘save civilisation’](2db2dedc-e542-4bbf-9c93-f8eff9507193.md) · *ft*
-- [Foreign relations as it happened: Xi Jinping says US and China must ‘coexist in peace’ in historic White House visit, Benjamin Netanyahu tells UN Israel and US launched Iran war to ‘save civilisation’](302e0a73-63d9-4a03-b1fc-15ddde5b57cd.md) · *ft*
-- [Foreign relations as it happened: Xi Jinping says US and China must ‘coexist in peace’ in historic White House visit, Benjamin Netanyahu tells UN Israel and US launched Iran war to ‘save civilisation’](437cbba7-f3c1-42cf-8082-5475958804b3.md) · *ft*
-- [Foreign relations as it happened: Xi Jinping says US and China must ‘coexist in peace’ in historic White House visit, Benjamin Netanyahu tells UN Israel and US launched Iran war to ‘save civilisation’](45fbb994-8f6e-4215-8af7-0d2a41752bc5.md) · *ft*
-- [Foreign relations as it happened: Xi Jinping says US and China must ‘coexist in peace’ in historic White House visit, Benjamin Netanyahu tells UN Israel and US launched Iran war to ‘save civilisation’](4b631f62-31d1-464e-a1f2-e96a911921f8.md) · *ft*
-- [Foreign relations as it happened: Xi Jinping says US and China must ‘coexist in peace’ in historic White House visit, Benjamin Netanyahu tells UN Israel and US launched Iran war to ‘save civilisation’](4d5513d3-f097-4296-bfab-10b5f2e13f82.md) · *ft*
-- [Foreign relations as it happened: Xi Jinping says US and China must ‘coexist in peace’ in historic White House visit, Benjamin Netanyahu tells UN Israel and US launched Iran war to ‘save civilisation’](4f85abcf-92ef-414d-be9d-12d2203a0dd1.md) · *ft*
-- [Foreign relations as it happened: Xi Jinping says US and China must ‘coexist in peace’ in historic White House visit, Benjamin Netanyahu tells UN Israel and US launched Iran war to ‘save civilisation’](5dde74a6-59cc-428c-a3cc-f05aeef6d0e8.md) · *ft*
-- [Foreign relations as it happened: Xi Jinping says US and China must ‘coexist in peace’ in historic White House visit, Benjamin Netanyahu tells UN Israel and US launched Iran war to ‘save civilisation’](6ac28c05-d4e9-4a20-87c7-4d2ca883b6ff.md) · *ft*
-- [Foreign relations as it happened: Xi Jinping says US and China must ‘coexist in peace’ in historic White House visit, Benjamin Netanyahu tells UN Israel and US launched Iran war to ‘save civilisation’](6b63836e-5365-465d-9224-39b95002c2bc.md) · *ft*
-- [Foreign relations as it happened: Xi Jinping says US and China must ‘coexist in peace’ in historic White House visit, Benjamin Netanyahu tells UN Israel and US launched Iran war to ‘save civilisation’](77ceda64-5713-4c0c-a1a4-548ce9fa475a.md) · *ft*
-- [Foreign relations as it happened: Xi Jinping says US and China must ‘coexist in peace’ in historic White House visit, Benjamin Netanyahu tells UN Israel and US launched Iran war to ‘save civilisation’](83441b93-0134-4d75-b53e-50d967168108.md) · *ft*
-- [Foreign relations as it happened: Xi Jinping says US and China must ‘coexist in peace’ in historic White House visit, Benjamin Netanyahu tells UN Israel and US launched Iran war to ‘save civilisation’](840a3b3e-7ccc-414a-a348-0780794dd39f.md) · *ft*
-- [Foreign relations as it happened: Xi Jinping says US and China must ‘coexist in peace’ in historic White House visit, Benjamin Netanyahu tells UN Israel and US launched Iran war to ‘save civilisation’](879d7ac5-47cc-47a7-8322-d2eb3d6a66d2.md) · *ft*
-- [Foreign relations as it happened: Xi Jinping says US and China must ‘coexist in peace’ in historic White House visit, Benjamin Netanyahu tells UN Israel and US launched Iran war to ‘save civilisation’](971350d8-f862-40e4-8414-feb13f48ba6b.md) · *ft*
 - [Foreign relations as it happened: Xi Jinping says US and China must ‘coexist in peace’ in historic White House visit, Benjamin Netanyahu tells UN Israel and US launched Iran war to ‘save civilisation’](979ae3ac-4623-4fe9-a771-43ce451a9e73.md) · *technology*
-- [Foreign relations as it happened: Xi Jinping says US and China must ‘coexist in peace’ in historic White House visit, Benjamin Netanyahu tells UN Israel and US launched Iran war to ‘save civilisation’](9f4c6954-6d5a-491b-8132-34f84176c84b.md) · *ft*
-- [Foreign relations as it happened: Xi Jinping says US and China must ‘coexist in peace’ in historic White House visit, Benjamin Netanyahu tells UN Israel and US launched Iran war to ‘save civilisation’](a2ac94e5-5027-4a27-8c68-948d13726e98.md) · *ft*
-- [Foreign relations as it happened: Xi Jinping says US and China must ‘coexist in peace’ in historic White House visit, Benjamin Netanyahu tells UN Israel and US launched Iran war to ‘save civilisation’](beba3e27-b6d6-45fa-9a5d-073190543d0b.md) · *ft*
-- [Foreign relations as it happened: Xi Jinping says US and China must ‘coexist in peace’ in historic White House visit, Benjamin Netanyahu tells UN Israel and US launched Iran war to ‘save civilisation’](cf07ff62-b0c3-4b0e-91dd-2c5019e7b503.md) · *ft*
-- [Foreign relations as it happened: Xi Jinping says US and China must ‘coexist in peace’ in historic White House visit, Benjamin Netanyahu tells UN Israel and US launched Iran war to ‘save civilisation’](d10c95b2-6d6b-4d8b-bd4f-c60d6322fbcc.md) · *ft*
-- [Foreign relations as it happened: Xi Jinping says US and China must ‘coexist in peace’ in historic White House visit, Benjamin Netanyahu tells UN Israel and US launched Iran war to ‘save civilisation’](d52f4207-4470-4b70-b556-030349eaaba4.md) · *ft*
-- [Foreign relations as it happened: Xi Jinping says US and China must ‘coexist in peace’ in historic White House visit, Benjamin Netanyahu tells UN Israel and US launched Iran war to ‘save civilisation’](ed0aa923-ebd9-411f-aa3a-509b8e071c38.md) · *ft*
-- [Foreign relations as it happened: Xi Jinping says US and China must ‘coexist in peace’ in historic White House visit, Benjamin Netanyahu tells UN Israel and US launched Iran war to ‘save civilisation’](ee63906a-d9a5-40f4-b40e-3d64905fcc28.md) · *ft*
-- [Foreign relations as it happened: Xi Jinping says US and China must ‘coexist in peace’ in historic White House visit, Benjamin Netanyahu tells UN Israel and US launched Iran war to ‘save civilisation’](efc37eea-9bd1-4488-8fb8-297b4543bef2.md) · *ft*
-- [Foreign relations as it happened: Xi Jinping says US and China must ‘coexist in peace’ in historic White House visit, Benjamin Netanyahu tells UN Israel and US launched Iran war to ‘save civilisation’](f5f288e9-e1d0-4b44-b3b7-e49e5a8a5579.md) · *ft*
 - [Sense and Sensibility film review — Jane Austen remake reaches for the rizz](fde096df-6df3-45e5-9f57-3ac8ba0ce6ed.md) · *ft*
 - [Europe’s biggest stainless steelmaker finds new way to extract critical metal](ffb35fa4-b003-4d04-adeb-5aa67af294c5.md) · *markets*
 - [Donald Trump and Xi Jinping extend trade truce to January](1f52f41a-f7db-49cc-b40e-c9d29aa01b9f.md) · *martin-wolf*

@@ -1,6 +1,6 @@
 # 2025-10-09
 
-157 articles · [October 2025](../README.md)
+124 articles · [October 2025](../README.md)
 
 - [Texan National Guard set to be posted in Chicago](37142d31-67a5-4722-a120-81b39b4e0e7a.md) · *ft*
 - [Letter: NHS reform is the key to unlock UK life sciences](19311c4b-4de2-4638-bd28-17fb3f99ab90.md) · *ft*
@@ -52,40 +52,7 @@
 - [Lloyds and Close Brothers flag additional provisions linked to car finance mis-selling](c9989780-e0d8-4224-b5bf-96f07cb4a2f2.md) · *markets*
 - [Transcript: The economics of birth control. With Martha Bailey](2e5de776-95d2-4aaf-8f50-a29c2e4defa2.md) · *ft*
 - [FTAV’s further reading](67f1beca-fbfb-439b-aa53-f4cefa2bad95.md) · *alphaville*
-- [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](0096abc7-c5a6-4b3f-9b1e-e14e7190ec55.md) · *ft*
-- [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](06b197cb-ff81-4750-bd04-24da1d3ca1e5.md) · *ft*
-- [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](06fba900-3187-435c-a65b-c43cb1c8f5ba.md) · *ft*
-- [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](0ab898aa-82bd-4188-b4a2-ce8693373d24.md) · *ft*
-- [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](0ef03c36-cfd5-4e49-a5aa-40c3be8b9270.md) · *ft*
-- [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](12dc5035-584f-4c4d-8a98-2575ea55ef66.md) · *ft*
-- [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](14efb32e-d675-46dd-871c-3441137437ce.md) · *ft*
-- [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](2f9edb78-7136-44e0-a774-f0a6fa54c004.md) · *ft*
-- [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](3c0b75ae-c6bd-4f1b-8ae6-7bac05ae1199.md) · *ft*
-- [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](45a540e0-b33f-4fc8-9772-076dfaac4585.md) · *ft*
-- [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](515a74af-e43e-4abc-8c0b-17130555c7e8.md) · *ft*
-- [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](51c5fe90-9733-4630-aa5d-98038c9324b2.md) · *ft*
-- [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](53929a43-8115-4b49-94e7-c3074867c239.md) · *ft*
-- [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](53fa531b-2ba7-434b-9762-c28fb553c12b.md) · *ft*
-- [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](542f87ef-3de5-4927-9b68-8bbc0dbbe6b1.md) · *ft*
-- [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](6973f044-c74f-41b6-853c-63408c37a822.md) · *ft*
-- [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](6b76b347-de14-4ed6-bdae-89cb751e5e91.md) · *ft*
-- [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](6dd37203-7776-40f3-871e-05e47b2ab371.md) · *ft*
-- [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](71824e82-d494-499d-be9c-4b7c4e5eab37.md) · *ft*
-- [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](7aa9345a-a7de-4ba1-b5d8-f19daefe3428.md) · *ft*
-- [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](7b312727-8997-4b9c-95bc-99803f895d99.md) · *ft*
-- [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](805bf87f-5934-4d2f-b446-56273ab75291.md) · *ft*
-- [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](8939c8b3-107a-4807-88a3-bb66b94678c6.md) · *ft*
-- [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](8a58e509-03c4-41f1-844a-12430818111d.md) · *ft*
-- [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](ab6b1c28-c532-419f-9b8c-f4a1c79e39c2.md) · *ft*
-- [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](ac000cab-bebb-4cc7-8711-90139ac741a9.md) · *ft*
-- [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](c9eed2dc-130b-4c1f-b1b2-4340d41ecb52.md) · *ft*
-- [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](cdad9a0f-d518-4e25-898b-bfec0df60862.md) · *ft*
-- [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](e58509ac-8041-4312-b096-420436f3c8cc.md) · *ft*
 - [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](e8e7d14c-9330-4f90-ba58-fe174304ff1d.md) · *ft*
-- [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](ec2c9991-8825-4e62-93b3-f9c0b59e103f.md) · *ft*
-- [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](ee682a81-0b62-4dfb-8477-cb3ea2aff2d4.md) · *ft*
-- [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](f0af8b57-79a6-4c74-9202-4e1963ae895a.md) · *ft*
-- [Gaza deal as it happened: Trump plan moves ahead after Israel cabinet vote](f63b18da-b726-46d2-8587-f0201786a57f.md) · *ft*
 - [Ferrari halves EV targets as profit guidance disappoints](1e377c3d-162a-4e12-8a3f-534815ad915a.md) · *ft*
 - [Tories need a leader who can say sorry](6fbbb0a5-202e-4e44-b95f-37871ae0f0a7.md) · *ft*
 - [Ørsted to cut quarter of workforce after US setbacks](fec7a1c3-e427-4576-8bed-02f65f5e5145.md) · *ft*

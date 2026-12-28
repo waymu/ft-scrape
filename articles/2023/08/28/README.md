@@ -1,6 +1,6 @@
 # 2023-08-28
 
-127 articles · [August 2023](../README.md)
+94 articles · [August 2023](../README.md)
 
 - [Letter: Ah, the halcyon days when a coffee cost just 28 kopeck](0519c6ee-e7b0-4d46-9ba1-032da77f050a.md) · *ft*
 - [Letter: Let’s give government a taste of its own medicine](283788ab-2521-435c-9f39-3daba4e57b59.md) · *ft*
@@ -85,40 +85,7 @@
 - [UK to scrap rules protecting waterways to boost housebuilding](4569fa08-670a-4807-b5e2-9a5aeb007cb0.md) · *ft*
 - [Brazil’s Natura considers Body Shop sale](3594b1f5-dcae-4f32-9d40-b8f38044f17d.md) · *ft*
 - [FirstFT: Vanguard adds to ESG backlash](4d51bb1b-1f0a-44ad-ac51-3e8e7d85771e.md) · *markets*
-- [News updates from August 29: 3M settles earplug lawsuit, Bitcoin soars on Grayscale ETF court ruling](1ab4fd6a-5527-4c5e-8fe5-2ded4dfbfad1.md) · *ft*
-- [News updates from August 29: 3M settles earplug lawsuit, Bitcoin soars on Grayscale ETF court ruling](1ee206a4-39e1-440a-84e9-e22d1a6445f5.md) · *ft*
-- [News updates from August 29: 3M settles earplug lawsuit, Bitcoin soars on Grayscale ETF court ruling](216f986c-46b3-44f9-a21b-7167d2d4e2d9.md) · *ft*
 - [News updates from August 29: 3M settles earplug lawsuit, Bitcoin soars on Grayscale ETF court ruling](23845107-882a-4e4f-8484-02eb215c374a.md) · *ft*
-- [News updates from August 29: 3M settles earplug lawsuit, Bitcoin soars on Grayscale ETF court ruling](246d7e51-ae5b-4b8b-8122-5202d922d343.md) · *ft*
-- [News updates from August 29: 3M settles earplug lawsuit, Bitcoin soars on Grayscale ETF court ruling](24bcabd9-fa83-4252-9e4d-50bf7640ccdc.md) · *ft*
-- [News updates from August 29: 3M settles earplug lawsuit, Bitcoin soars on Grayscale ETF court ruling](2efe1a72-4d2e-4fc0-8cd8-17ed86806f4d.md) · *ft*
-- [News updates from August 29: 3M settles earplug lawsuit, Bitcoin soars on Grayscale ETF court ruling](37a743f4-09c1-420d-87e5-e136581a65c1.md) · *ft*
-- [News updates from August 29: 3M settles earplug lawsuit, Bitcoin soars on Grayscale ETF court ruling](46db1dd6-ff4a-46d7-a405-826cd38a9f2d.md) · *ft*
-- [News updates from August 29: 3M settles earplug lawsuit, Bitcoin soars on Grayscale ETF court ruling](51264122-1f83-4ce4-8a1b-954d6279133f.md) · *ft*
-- [News updates from August 29: 3M settles earplug lawsuit, Bitcoin soars on Grayscale ETF court ruling](59f02b10-ef83-4d7f-9a03-5fa69231974c.md) · *ft*
-- [News updates from August 29: 3M settles earplug lawsuit, Bitcoin soars on Grayscale ETF court ruling](6b89c16d-a6bb-409e-a4e8-60c0cb9d1bfb.md) · *ft*
-- [News updates from August 29: 3M settles earplug lawsuit, Bitcoin soars on Grayscale ETF court ruling](6e3257e3-abe3-4d84-89ba-10415844db29.md) · *ft*
-- [News updates from August 29: 3M settles earplug lawsuit, Bitcoin soars on Grayscale ETF court ruling](6f5b90a5-efe0-420f-b7c9-6c1bf2c8a1dd.md) · *ft*
-- [News updates from August 29: 3M settles earplug lawsuit, Bitcoin soars on Grayscale ETF court ruling](805d2df7-e7aa-4fd4-a24a-e719f4292484.md) · *ft*
-- [News updates from August 29: 3M settles earplug lawsuit, Bitcoin soars on Grayscale ETF court ruling](837c68d6-f6d7-48fa-94b3-fa3f252abd58.md) · *ft*
-- [News updates from August 29: 3M settles earplug lawsuit, Bitcoin soars on Grayscale ETF court ruling](88f9125b-de45-4f5f-ac5d-cf4ff968f2a6.md) · *ft*
-- [News updates from August 29: 3M settles earplug lawsuit, Bitcoin soars on Grayscale ETF court ruling](8a5f0fb8-4f02-47c3-ad32-d947ce7d247b.md) · *ft*
-- [News updates from August 29: 3M settles earplug lawsuit, Bitcoin soars on Grayscale ETF court ruling](8d20ea34-ea53-49b3-ab15-d45efffdd901.md) · *ft*
-- [News updates from August 29: 3M settles earplug lawsuit, Bitcoin soars on Grayscale ETF court ruling](93f28efb-9567-464b-9e64-a7858e3c9785.md) · *ft*
-- [News updates from August 29: 3M settles earplug lawsuit, Bitcoin soars on Grayscale ETF court ruling](974c407c-aab4-4f38-a421-4b4ff4117095.md) · *ft*
-- [News updates from August 29: 3M settles earplug lawsuit, Bitcoin soars on Grayscale ETF court ruling](9d84f448-2b15-49c1-b973-a3a7d86cb940.md) · *ft*
-- [News updates from August 29: 3M settles earplug lawsuit, Bitcoin soars on Grayscale ETF court ruling](a62cda43-69fd-4116-b4ae-cdae305b4eab.md) · *ft*
-- [News updates from August 29: 3M settles earplug lawsuit, Bitcoin soars on Grayscale ETF court ruling](ad456ec0-eb3e-4568-8059-02b2e0374726.md) · *ft*
-- [News updates from August 29: 3M settles earplug lawsuit, Bitcoin soars on Grayscale ETF court ruling](b1a2f6e7-d527-4aaf-9e37-ea59210012ef.md) · *ft*
-- [News updates from August 29: 3M settles earplug lawsuit, Bitcoin soars on Grayscale ETF court ruling](b8375fc4-1c0b-451d-825d-d590d9a7f39b.md) · *ft*
-- [News updates from August 29: 3M settles earplug lawsuit, Bitcoin soars on Grayscale ETF court ruling](bd1969eb-c155-422c-9754-d44bd91e66d1.md) · *ft*
-- [News updates from August 29: 3M settles earplug lawsuit, Bitcoin soars on Grayscale ETF court ruling](c403f356-4cb2-4e78-93bc-e66f2afbd477.md) · *ft*
-- [News updates from August 29: 3M settles earplug lawsuit, Bitcoin soars on Grayscale ETF court ruling](c5fd37c1-d73f-44bd-987b-3c1719be7792.md) · *ft*
-- [News updates from August 29: 3M settles earplug lawsuit, Bitcoin soars on Grayscale ETF court ruling](cece7d1f-1795-49a7-bd0a-36b1905df30a.md) · *ft*
-- [News updates from August 29: 3M settles earplug lawsuit, Bitcoin soars on Grayscale ETF court ruling](d5e63dc3-486d-4a51-9d43-768ef00ed609.md) · *ft*
-- [News updates from August 29: 3M settles earplug lawsuit, Bitcoin soars on Grayscale ETF court ruling](df01dd41-3a20-4a2e-b6dc-5949d40e33dd.md) · *ft*
-- [News updates from August 29: 3M settles earplug lawsuit, Bitcoin soars on Grayscale ETF court ruling](e2050731-f3f5-4833-8ef7-76440d33c581.md) · *ft*
-- [News updates from August 29: 3M settles earplug lawsuit, Bitcoin soars on Grayscale ETF court ruling](ecc57a01-c243-48c6-a518-2b4b7a448b59.md) · *ft*
 - [Letter: Lift the retail rain clouds and beat the porch pirates](8da5dab6-2f22-464f-a6f0-8e20504ec4aa.md) · *ft*
 - [FT Crossword: Number 17,508](5941e532-e6c3-4e83-985f-0274d1ec7539.md) · *ft*
 - [Letter: Hard to arrange holiday tip](6b565414-b319-4d76-bc6a-6258bbe33124.md) · *ft*

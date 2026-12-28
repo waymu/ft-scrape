@@ -1,6 +1,6 @@
 # 2023-08-09
 
-143 articles · [August 2023](../README.md)
+102 articles · [August 2023](../README.md)
 
 - [Tories blame ‘lefty lawyers’ for immigration policy failure](942d1d5d-bc6a-4065-8266-29f326d1c39b.md) · *ft*
 - [TED talks cross free speech ‘red line’ in Xi Jinping’s China](054e6f1e-1399-4a9b-a3a7-8bb36f614b97.md) · *ft*
@@ -96,48 +96,7 @@
 - [Small UK companies ill-prepared for net zero, business leaders warn](fef9bfc9-2efe-4a9d-95ff-2cd9ec1e5d9e.md) · *ft*
 - [FirstFT: Biden plans ban on US investment in Chinese tech](b109448e-25d8-4901-8bdc-53502b07989d.md) · *ft*
 - [TikTok takes on Shopee and Tokopedia in Asean ecommerce race](b82556e5-d521-4b37-8f11-65d399925f9c.md) · *technology*
-- [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](001d1608-3713-46e1-acf1-d22e5e362a8a.md) · *ft*
-- [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](0c9e7e97-11a5-4a25-b10f-6fc215a689e1.md) · *ft*
-- [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](11b95ba2-0f01-4b35-bf15-657438affc9b.md) · *ft*
-- [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](121ed1d7-1ae8-4a93-8781-2542167268aa.md) · *ft*
-- [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](12a074d8-2663-4c20-a37e-05108b003e60.md) · *ft*
-- [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](134daa78-f278-427e-bf69-551bb6a013de.md) · *ft*
-- [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](189d4909-d40a-4408-8593-41f2c2e21ae4.md) · *ft*
-- [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](1bc093e1-323d-4866-92a2-7b859f113714.md) · *ft*
-- [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](2de44170-622e-4a22-a5c3-5cd55a367b7f.md) · *ft*
-- [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](332b4ad8-f7b9-4d22-bce3-980c80736512.md) · *ft*
-- [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](399b2aed-6d08-4107-8a0d-91eacb8322ff.md) · *ft*
-- [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](3c4e7a35-e39e-4abe-a552-be46480abfd5.md) · *ft*
-- [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](3e43a976-13de-47af-8e06-e219fd656c0c.md) · *ft*
-- [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](3e903a6e-69e6-4593-9d74-4e711d6874c1.md) · *ft*
-- [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](52df6260-14da-4764-9c58-ab4cec74ede9.md) · *ft*
-- [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](5ba60f1b-2e96-44dd-8b0d-f754f709f6ec.md) · *ft*
-- [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](7ffb4be7-9efa-4482-b3eb-a716d983d54f.md) · *ft*
-- [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](855aa9c3-e1ba-4a3d-8866-4329f7c8470a.md) · *ft*
-- [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](931ea24f-6427-4d9e-9abc-bce79e5c61b4.md) · *ft*
-- [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](9487986d-dfa6-49b5-a4d1-b0d9903385b0.md) · *ft*
-- [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](94aa116d-7177-45db-8c05-d202db9834dc.md) · *ft*
-- [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](989fe06b-3db4-4bd4-8adf-e4123fee163b.md) · *ft*
-- [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](9ce9c96b-db59-4853-ac17-f1c38af4ce12.md) · *ft*
 - [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](9feb0800-eeca-499f-a15c-913c6858ca08.md) · *ft*
-- [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](a057675b-dafd-41e8-bcdf-b8f31b4ef0fc.md) · *ft*
-- [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](a2585297-5a67-48b4-b02d-3f8e23a3a679.md) · *ft*
-- [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](b2f3e8ed-2b81-458a-9586-f9eb510057a6.md) · *ft*
-- [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](b634f16b-bb7d-4989-84db-fb62af13f537.md) · *ft*
-- [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](bf3f5c12-d426-4771-8538-94e534af4a59.md) · *ft*
-- [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](cc44469b-8bf5-4658-ae66-cc7216c1efbe.md) · *ft*
-- [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](d1cd77e4-6a5a-42ca-84ea-8e67556a9b9a.md) · *ft*
-- [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](d2991927-77dc-4346-b22d-1cbcd3441f37.md) · *ft*
-- [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](d86bde29-847f-4ea8-affd-b8c51a2c0283.md) · *ft*
-- [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](e729884a-8ecb-4a48-9234-ba0e107532b0.md) · *ft*
-- [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](e7812489-e8c5-4169-aa89-03de1cb443e1.md) · *ft*
-- [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](ede68b1b-c242-4054-b65d-770c7a8a3e9b.md) · *ft*
-- [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](eec612b6-dfbc-4eb8-a27c-5fedb3facd6c.md) · *ft*
-- [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](ef7df7ea-3198-48b3-85be-c02834ccbaae.md) · *ft*
-- [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](eff38a38-e2f8-4314-84b4-7dd767ad6714.md) · *ft*
-- [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](f85e8844-eb03-419e-bbea-4e714ae6c25d.md) · *ft*
-- [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](f9863180-8320-4ac6-81d3-c79eb80a4d93.md) · *ft*
-- [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](fade251b-9e5a-4131-9c05-9d4012726023.md) · *ft*
 - [Letter: A tax Conservatives and social democrats can back](dd4643af-4b23-4918-a1b5-02d19980d14e.md) · *ft*
 - [FT Crossword: Number 17,491](0ee432fe-a108-4990-a1b2-b03826e9fc9e.md) · *ft*
 - [UK property survey shows falling sales and frenetic rental market](7d932136-e1eb-48ac-b879-a9810d92609d.md) · *ft*

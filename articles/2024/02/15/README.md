@@ -1,6 +1,6 @@
 # 2024-02-15
 
-151 articles · [February 2024](../README.md)
+107 articles · [February 2024](../README.md)
 
 - [FT Crossword: Number 17,656](4743a299-ee54-4088-bbcb-2c1f1265ce3a.md) · *ft*
 - [Letter: Brus­sels and Wash­ing­ton ad idem fight­ing Big Tech](b13dbf81-e728-4c47-b3ee-eac55f5a2a0f.md) · *ft*
@@ -108,48 +108,4 @@
 - [Transcript: The dilemma of the supercompany](5013fc3d-1df4-4cc3-a2f3-49bd98ac47b6.md) · *ft*
 - [FirstFT: Europe must consolidate its defence industry, says Ursula von der Leyen](dd2ceaec-5f87-4584-8302-7905dc150437.md) · *ft*
 - [Succession’s Sarah Snook gives a virtuoso performance in The Picture of Dorian Gray — review](9cfac1df-4313-465f-8ffb-8100a4fe6e0d.md) · *ft*
-- [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](004dc936-0b22-46ec-96b4-f62ee4b8264b.md) · *ft*
-- [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](0cf60058-dbde-4fe1-a538-c234b05bb981.md) · *ft*
-- [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](11125b1c-0bcf-4f1f-a730-f44975e1c293.md) · *ft*
-- [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](12518ffd-de92-486c-a45f-0b24a681d41a.md) · *ft*
 - [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](135762a0-0314-43fe-8c4c-bde0b2278715.md) · *ft*
-- [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](184976f5-9402-4c92-ad3e-5a43039151e4.md) · *ft*
-- [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](19575b9d-37f7-4b9c-b0db-8b4d27b2dc55.md) · *ft*
-- [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](1a16d722-6381-47d6-8c61-f8a0ff2aba5f.md) · *ft*
-- [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](1c90be08-c831-4bc5-9ddd-a5214b583774.md) · *ft*
-- [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](1f51f1cd-921b-464a-8a33-45780d88113f.md) · *ft*
-- [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](23021fc5-f863-4aa0-a4d9-f6412d6eb7dc.md) · *ft*
-- [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](2c9def82-b0a3-4a04-b497-c0c0842b978f.md) · *ft*
-- [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](2e9dd9d1-c0e3-4dab-9356-943b9a096313.md) · *ft*
-- [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](2f7214bf-26e2-4386-a3fa-783ade6fde9b.md) · *ft*
-- [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](34b374fd-4663-44f9-a03f-f31929a7e08b.md) · *ft*
-- [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](39422156-9e61-4744-ad28-ec6ed4ecd2d5.md) · *ft*
-- [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](39823689-816f-4556-bda8-d4e2610628c3.md) · *ft*
-- [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](53062326-5b3e-460a-bfa8-ccfff3ad733f.md) · *ft*
-- [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](63a231e9-8ad0-4349-a692-638c310aa103.md) · *ft*
-- [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](6bb33ceb-15cf-4f2f-8c13-72128fbf4791.md) · *ft*
-- [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](75ac3215-30c2-4630-9d50-5279a27a31d6.md) · *ft*
-- [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](79f40e17-112e-42f4-aff3-2629231d10de.md) · *ft*
-- [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](7c97d94a-78bd-43ed-8e69-bc1feec449b6.md) · *ft*
-- [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](861b9f97-772f-43f2-a53b-e176fda5b0b6.md) · *ft*
-- [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](8d4711c8-680a-4304-9bae-770ac0d6bcaa.md) · *ft*
-- [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](933897e2-d135-47ff-a50a-77305daad0f1.md) · *ft*
-- [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](9414155a-bda6-423b-b72f-534f886e8cd3.md) · *ft*
-- [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](94fd66f8-b2cd-414f-879c-9ef8322d67ca.md) · *ft*
-- [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](995236d3-3880-4dc1-8dec-617507c2965d.md) · *ft*
-- [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](9a7bed54-291e-4bda-b219-bf91c9bb508a.md) · *ft*
-- [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](9f4e88ce-7e59-4f5d-8bdd-30410d9b9801.md) · *ft*
-- [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](a429c0bf-d20a-4a1f-a43d-80d8fef4e296.md) · *ft*
-- [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](a8e9f816-2443-49d2-b062-9b6d7030f1f3.md) · *ft*
-- [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](a9d0d3e0-1a5a-4268-ba45-993a0257d8a7.md) · *ft*
-- [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](ae207447-2cf2-4d53-89c1-270e0a1b7583.md) · *ft*
-- [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](ae3956e9-c26a-4475-b801-86c5eac3f7bd.md) · *ft*
-- [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](afa8e596-b6ab-47f3-9ba8-d0b5737ea4f5.md) · *ft*
-- [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](b11a656c-8558-4d84-af09-1bedf1cc4b97.md) · *ft*
-- [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](b740e4e6-56ca-4ca9-8c64-532c9b677d2e.md) · *ft*
-- [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](bd81f28a-2b27-4c71-9aa5-4989322d6e8d.md) · *ft*
-- [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](cfc66e7f-eeca-40c8-b2f1-5538073c234b.md) · *ft*
-- [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](d04b4c47-803c-470c-b632-efd2061bcbb2.md) · *ft*
-- [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](eb6cfbee-9c8d-4096-96f6-8b5eef9457a0.md) · *ft*
-- [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](ebe11e2a-1223-4db5-8417-0c70147f2190.md) · *ft*
-- [News updates from February 16: Russian opposition leader Alexei Navalny dies, Trump ordered to pay more than $350mn in New York fraud case](f68c3a64-007c-4325-be48-91a63851b22b.md) · *ft*

@@ -1,6 +1,6 @@
 # 2024-10-23
 
-158 articles · [October 2024](../README.md)
+119 articles · [October 2024](../README.md)
 
 - [Letter: Story of Martin Amis’s police escort experience](af427eca-3578-44a8-b9c7-a1a6298b6e2f.md) · *ft*
 - [Letter: Old banking axiom to make Karl Marx smile](fa2c2364-4806-4816-a780-85d19cbdb96a.md) · *ft*
@@ -114,46 +114,7 @@
 - [FirstFT: Trump edges ahead of Harris in FT-Michigan Ross poll on economy](b8e08bf8-a099-4b80-83e7-5dd4c2ae4388.md) · *ft*
 - [Intesa Sanpaolo unveils plans to cut 9,000 jobs](75b3ac76-3014-4194-8d98-a2ace128306a.md) · *ft*
 - [UK amends football regulator bill over concerns of state interference](f31ba345-fea5-47d1-bcbc-467d589514bf.md) · *ft*
-- [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](1139c58f-7cda-4176-8a39-a924caf0465d.md) · *ft*
-- [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](2e859437-13ee-4698-9738-c0d93877518c.md) · *ft*
-- [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](34b8f0be-c8c0-4cec-9b90-b9954f95a573.md) · *ft*
-- [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](35ca698a-5759-4b7a-916c-85076dcac1dd.md) · *ft*
-- [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](36a10554-5e00-4a0d-8edd-3f2fc11a8a53.md) · *ft*
-- [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](3aa8f423-b94e-402c-91f4-eb29e4b8ee48.md) · *ft*
-- [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](3e516c27-3418-4a61-ac09-dbdab2f0de86.md) · *ft*
-- [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](44ec8bdd-7a97-460f-8622-7ed28a0a9388.md) · *ft*
-- [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](5283f7fc-1986-4357-8f49-bd9a83833968.md) · *ft*
-- [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](571f1a0a-46bb-411e-b8eb-21993c882dea.md) · *ft*
-- [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](5a08ba03-d303-47b2-a9e7-20d75573f694.md) · *ft*
-- [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](5c849eae-175b-4372-8ae8-a224aecff817.md) · *ft*
-- [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](5dce1450-98a8-4bc5-bf21-543e9d9ae73e.md) · *ft*
-- [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](5fe2928f-dc0d-478f-bcbc-9cf34c677133.md) · *ft*
-- [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](606a3c8e-dd5c-41f0-8e1d-33727c4ad02b.md) · *ft*
-- [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](7093681d-3a21-4ac1-aa8c-b43d903937f1.md) · *ft*
-- [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](78966df4-93d1-431d-aa3d-46cbd0619638.md) · *ft*
-- [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](7d0a4363-0c47-453a-8654-b99a31fc611f.md) · *ft*
-- [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](7ee3a269-2447-4e61-8b4c-42d20ed02f87.md) · *ft*
-- [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](8a105515-f2b5-4e74-8527-47b660eb4230.md) · *ft*
-- [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](914ac83e-79da-484e-8526-c3add5148397.md) · *ft*
-- [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](93e439cd-3d01-44fa-a117-ea9306f7dc0d.md) · *ft*
-- [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](9c8cd709-b2c2-4ac2-80e4-cbda54bd6391.md) · *ft*
-- [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](a1acde31-bff0-47e4-bdb0-d0ffa0f9b44b.md) · *ft*
-- [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](a4d35b2c-1201-4c91-8612-85817abb6f4e.md) · *ft*
-- [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](aab1e20a-075c-4486-add2-e99be2707629.md) · *ft*
-- [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](bec88742-dba6-4fd1-b0a4-323823f50f62.md) · *ft*
-- [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](c50ed71d-1c86-4c09-b829-d98f387c963c.md) · *ft*
-- [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](d625363c-4255-4fd3-badd-b0ccb6b4394d.md) · *ft*
-- [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](da80ae5e-1ace-4126-87c0-b2a96d8bf5a8.md) · *ft*
-- [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](dae667e6-ac6a-4527-8420-4855fe1cdf4f.md) · *ft*
-- [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](dafd0f1b-e2d1-4bfa-a033-fd5ebd3dd6d7.md) · *ft*
 - [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](e130be8c-2369-4e38-b8f2-5415c7badb74.md) · *ft*
-- [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](e8ae8631-78b1-40c4-b587-ae8616e962f4.md) · *ft*
-- [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](f3ccb470-62b2-448f-a70d-74408d5c407a.md) · *ft*
-- [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](f5fb36c9-b85d-404e-acc8-d37c44d76fab.md) · *ft*
-- [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](f61efbfd-0e83-4bd5-a494-9e7b91456134.md) · *ft*
-- [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](fa5b3ccd-32d3-45ca-bce8-cf1a42e8c197.md) · *ft*
-- [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](fc450b1c-d832-4d56-8b06-8fee363d99ed.md) · *ft*
-- [News updates from October 24: Rachel Reeves confirms change to UK fiscal rules to help fund £20bn investment; US stocks close higher lifted by Tesla rally](fee933e4-6f82-44c2-b274-6f29f254cc8c.md) · *ft*
 - [UK competition regulator to probe investment barriers](64aa5116-53f2-4d28-8304-e47b0671f316.md) · *ft*
 - [FT Crossword: Number 17,876](de974735-b9a1-44bd-aa71-848452ba0b7b.md) · *ft*
 - [‘Misguided fears’ of nanny state to blame for obesity crisis, peers warn](e2168d2b-2282-4eac-84c2-6f9187456b21.md) · *ft*

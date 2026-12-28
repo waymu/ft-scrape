@@ -1,6 +1,6 @@
 # 2026-05-14
 
-163 articles · [May 2026](../README.md)
+126 articles · [May 2026](../README.md)
 
 - [Nigel Farage faces parliamentary investigation over undeclared £5m gift](4a6382c1-186f-4657-9b5f-49ad67d32b3f.md) · *ft*
 - [Private equity cools on India amid lofty prices and economic jitters](e587528e-bc99-4c53-bd72-022e5fa4ec0a.md) · *markets*
@@ -44,44 +44,7 @@
 - [FTAV’s further reading](4abf0547-bba9-409e-b52e-3fac4cd0c6de.md) · *alphaville*
 - [Mortgage refixing, longer lags and eggs](2e7cadaf-fe79-437e-a2bd-0db65f634f47.md) · *unhedged*
 - [Honda slumps to first annual loss since going public in 1950s](c7886f9a-2df0-40ab-9c67-068a5c132c57.md) · *ft*
-- [Starmer crisis day 4 as it happened: premier appoints new health secretary](002c5552-abfa-4a3e-8547-29a443791d7f.md) · *ft*
-- [Starmer crisis day 4 as it happened: premier appoints new health secretary](089284db-3dea-402c-9d75-7e9ddfb7015f.md) · *ft*
-- [Starmer crisis day 4 as it happened: premier appoints new health secretary](0a3d37a9-26d3-4e77-bb88-67039f35faa1.md) · *ft*
-- [Starmer crisis day 4 as it happened: premier appoints new health secretary](0dd43396-148f-4c48-a898-436aa7b15513.md) · *ft*
-- [Starmer crisis day 4 as it happened: premier appoints new health secretary](176dab91-522e-4d06-a4b6-a0f8e0f35fc0.md) · *ft*
-- [Starmer crisis day 4 as it happened: premier appoints new health secretary](2dca5cac-21a6-4a8e-9678-6c457553b16f.md) · *ft*
-- [Starmer crisis day 4 as it happened: premier appoints new health secretary](42807260-cb74-4bb1-810b-ca5faf12eb24.md) · *ft*
-- [Starmer crisis day 4 as it happened: premier appoints new health secretary](558bacd1-dd7d-48c9-8e1b-c8a376e88185.md) · *ft*
-- [Starmer crisis day 4 as it happened: premier appoints new health secretary](5c1458f1-52f0-4e66-9ee1-003103a3648f.md) · *ft*
-- [Starmer crisis day 4 as it happened: premier appoints new health secretary](5c5f7b59-a039-4a3c-8501-ada4b484a4bb.md) · *ft*
-- [Starmer crisis day 4 as it happened: premier appoints new health secretary](5da56e96-49dc-4367-b4ff-3164e6953e29.md) · *ft*
-- [Starmer crisis day 4 as it happened: premier appoints new health secretary](658ed2ac-f845-4b1c-a0c1-66f0af8cc8e5.md) · *ft*
-- [Starmer crisis day 4 as it happened: premier appoints new health secretary](6cb4042a-5eb3-4d0a-bfbd-87a49d100de9.md) · *ft*
-- [Starmer crisis day 4 as it happened: premier appoints new health secretary](7a9b3150-69ff-41bf-a16b-4753ebd09657.md) · *ft*
-- [Starmer crisis day 4 as it happened: premier appoints new health secretary](802bcaa5-bdbd-40ef-8cf1-264d6a069714.md) · *ft*
-- [Starmer crisis day 4 as it happened: premier appoints new health secretary](8303580f-27f3-4b85-addf-9b9cce014b96.md) · *ft*
-- [Starmer crisis day 4 as it happened: premier appoints new health secretary](876e5002-7459-46e8-ba3f-86ab5f87e068.md) · *ft*
-- [Starmer crisis day 4 as it happened: premier appoints new health secretary](89b34c2e-9d8e-4aa1-8ea8-cada1f836139.md) · *ft*
-- [Starmer crisis day 4 as it happened: premier appoints new health secretary](8b789428-e5ad-471d-92d2-fcdadc5b40b1.md) · *ft*
-- [Starmer crisis day 4 as it happened: premier appoints new health secretary](91faeeb8-b179-4e01-ba55-a0cef138beaa.md) · *ft*
-- [Starmer crisis day 4 as it happened: premier appoints new health secretary](96b424bc-2ee7-4575-a047-882f1c6cdb82.md) · *ft*
-- [Starmer crisis day 4 as it happened: premier appoints new health secretary](9c399857-9089-431e-b22d-7ff49b369618.md) · *ft*
-- [Starmer crisis day 4 as it happened: premier appoints new health secretary](a281bf24-b41c-4ccb-9b3b-94c157b632be.md) · *ft*
-- [Starmer crisis day 4 as it happened: premier appoints new health secretary](a86ba4bd-9967-4ba2-a6ab-71e4c20edb6e.md) · *ft*
-- [Starmer crisis day 4 as it happened: premier appoints new health secretary](ad55243c-91b3-46d4-90bd-b9ad1e174c8d.md) · *ft*
-- [Starmer crisis day 4 as it happened: premier appoints new health secretary](b5bc2d08-d126-4d96-9bb1-ae19c24a2e75.md) · *ft*
-- [Starmer crisis day 4 as it happened: premier appoints new health secretary](b9b578c9-2c65-46ce-b6b6-c6c1193a4616.md) · *ft*
-- [Starmer crisis day 4 as it happened: premier appoints new health secretary](c2a2dd80-d599-4b56-b5ab-76608eeb00bf.md) · *ft*
-- [Starmer crisis day 4 as it happened: premier appoints new health secretary](c5e84395-6fe3-4e4a-a199-00738dac0031.md) · *ft*
-- [Starmer crisis day 4 as it happened: premier appoints new health secretary](c7629cfd-493e-44b8-a7e9-d8435b8aea53.md) · *ft*
-- [Starmer crisis day 4 as it happened: premier appoints new health secretary](e15b1384-61f5-4f8f-8c09-d090e9b30e1d.md) · *ft*
-- [Starmer crisis day 4 as it happened: premier appoints new health secretary](e4c46035-5de9-4d45-9e6b-e3217a899f2b.md) · *ft*
-- [Starmer crisis day 4 as it happened: premier appoints new health secretary](e816d956-aaed-4684-aa7f-e4de76bdcd97.md) · *ft*
 - [Starmer crisis day 4 as it happened: premier appoints new health secretary](e8383d83-abb0-4879-b421-92ed7c4a70e7.md) · *ft*
-- [Starmer crisis day 4 as it happened: premier appoints new health secretary](f61db208-7351-4aa5-ab5b-72b30fa79047.md) · *ft*
-- [Starmer crisis day 4 as it happened: premier appoints new health secretary](f63fac2a-9c60-40b5-8675-7791a8ddc642.md) · *ft*
-- [Starmer crisis day 4 as it happened: premier appoints new health secretary](f87c315f-0053-40b0-bfdb-0bac45474679.md) · *ft*
-- [Starmer crisis day 4 as it happened: premier appoints new health secretary](fe790236-589f-4ca5-b2a9-655f5160c5c3.md) · *ft*
 - [UK economy grew 0.6% in first quarter despite Middle East energy crisis](c27cc9ec-efe5-4227-9f34-edadea11003b.md) · *ft*
 - [Xi Jinping tells Nvidia, Tesla and Apple CEOs that China will ‘open wider’](013a9dd3-8835-4a0e-839e-ca8ed539233d.md) · *ft*
 - [Russia pummels Ukraine with missiles and drones as ceasefire collapses](813e84b3-65af-4182-a015-8c93ab806045.md) · *ft*

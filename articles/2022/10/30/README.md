@@ -1,6 +1,6 @@
 # 2022-10-30
 
-78 articles · [October 2022](../README.md)
+43 articles · [October 2022](../README.md)
 
 - [US-China decoupling ‘expensive’, warns Japan chipmaker executive](423a9a81-193f-4b3b-9a0a-bfea3da641d7.md) · *technology*
 - [More than 150 dead in crush at Seoul Halloween celebration](a9a7cfc0-fa9a-444a-a1f9-0d096943b066.md) · *ft*
@@ -44,39 +44,4 @@
 - [Lula wins Brazil presidential election in historic comeback](979d9f22-eb96-46a8-a8c8-31e1cb452091.md) · *ft*
 - [Lula’s comeback is latest triumph in a life spent fighting adversity](83e6448e-751f-438f-b635-f5854b97cce0.md) · *ft*
 - [Elon Musk moves quickly to shake up Twitter with plans for job cuts](e80b0213-d9d4-427d-94d5-4d9aedf17bc8.md) · *technology*
-- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](0dcad745-00fe-44ba-aebf-bd4058fcc92b.md) · *ft*
-- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](0f9a2453-468f-458a-ad6a-1fb5ac93d95e.md) · *ft*
-- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](1587837d-23d1-4a99-a6bc-4543d7385de2.md) · *ft*
-- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](24634618-9b20-4b21-85ff-8cfb6079b424.md) · *ft*
-- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](3421dd80-5c05-4ee0-8e3f-74f64cb284d2.md) · *ft*
-- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](3507b5f8-5f85-41b4-ba2d-4c3a859f037b.md) · *ft*
-- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](3973d634-c565-481f-924a-bdeca200158d.md) · *ft*
-- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](49eb0990-f9f3-4bf6-8305-4213d6db0e2d.md) · *ft*
-- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](60481139-727c-47e1-84d9-40d8acd2a1ab.md) · *ft*
-- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](614e4d7c-11c1-4b59-a01a-20f38a4b8112.md) · *ft*
-- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](6a73bac2-6db5-4e09-85f4-1afc689e53f2.md) · *ft*
-- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](831af7f1-85f6-40fa-85d3-e38fa6c3341d.md) · *ft*
-- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](89ba06bc-42e0-44bd-a732-3ae00f48c36f.md) · *ft*
-- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](8bd064f7-571d-4668-a639-8c65b45ee5d1.md) · *ft*
-- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](8d64c7cc-edc9-469b-ac3f-f64237005ef7.md) · *ft*
-- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](92d536b6-1c79-4c24-9e5e-ea8163e04c56.md) · *ft*
-- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](94796ae0-8136-4adf-852e-fb63d775c133.md) · *ft*
-- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](968553c4-e2ec-4c17-9348-864ca747b7ba.md) · *ft*
-- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](9b0de978-be84-4e77-afa7-1edadc81969e.md) · *ft*
-- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](9fa9b56c-b7fb-4ccf-91e4-1f135d5b3673.md) · *ft*
-- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](a7c70101-38d4-448d-84de-50cd0dff5e3a.md) · *ft*
-- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](a8f9f4fa-58e7-4d0e-8218-9fc17665edaa.md) · *ft*
-- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](c6b5c778-a70a-48a2-8b47-93f98e54d75b.md) · *ft*
-- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](c790821e-43eb-4855-aeea-022a43dc080e.md) · *ft*
-- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](c9e50ab2-3c70-4756-84cb-2d1818ef6b32.md) · *ft*
-- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](cf412791-145c-4043-b2aa-2ab2e5a60ede.md) · *ft*
-- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](d2cb97c4-133e-4b2b-9e6a-54ddfead4977.md) · *ft*
-- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](d308dde2-df20-45a1-82b9-8097f06d1978.md) · *ft*
 - [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](d45b05f2-2132-48da-99cb-dca37078d21b.md) · *ft*
-- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](d7a7811e-ed6f-4025-8c78-8c2d97ea9f18.md) · *ft*
-- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](d9c63516-e609-43f0-8197-dfd8c132b518.md) · *ft*
-- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](dd127b07-1553-4321-9ce9-24a1cd99c3b7.md) · *ft*
-- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](eb46a157-42fa-41d1-902e-748d8083f0a5.md) · *ft*
-- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](f8bcf4d2-9e0d-4ba7-940e-d091b8d5e6d2.md) · *ft*
-- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](faa783de-32a9-41c1-8b73-2e2b6238cc07.md) · *ft*
-- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](fb01deaa-9652-428d-8d7d-e15f50f84599.md) · *ft*

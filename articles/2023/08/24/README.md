@@ -1,6 +1,6 @@
 # 2023-08-24
 
-141 articles · [August 2023](../README.md)
+113 articles · [August 2023](../README.md)
 
 - [India's Chandrayaan-3 probe lands near lunar South Pole](81aa5992-677a-497f-bab3-151c58b43d10.md) · *ft*
 - [The local government debt that threatens China’s economy](e8cb37b6-df30-4729-8509-8fc4d482d287.md) · *ft*
@@ -113,33 +113,5 @@
 - [UK consumer confidence starts to recover as cost of living crisis eases](f9de146e-97ae-4926-a835-f5b78d814bbb.md) · *ft*
 - [Letter: Canadians should heed Santayana’s history lesson](03714a8e-bf38-48ce-aa37-f2ebc092744f.md) · *ft*
 - [Letter: A plan for Crimea perhaps, but not for the Donbas](411b6833-b9ec-40eb-9b70-7af7a968bf25.md) · *ft*
-- [News updates from August 25: Powell addresses Jackson Hole, Instacart files for IPO](0ccec216-dfe4-4b19-9443-eba07a778df0.md) · *ft*
-- [News updates from August 25: Powell addresses Jackson Hole, Instacart files for IPO](0d15510a-5ab1-47a2-9b6b-ea4e703fcc76.md) · *ft*
-- [News updates from August 25: Powell addresses Jackson Hole, Instacart files for IPO](11c2432e-5c6e-4a41-91d8-1e806d213ce2.md) · *ft*
-- [News updates from August 25: Powell addresses Jackson Hole, Instacart files for IPO](17ec1cf4-1b64-4d40-8f14-60bd9cdf95d2.md) · *ft*
-- [News updates from August 25: Powell addresses Jackson Hole, Instacart files for IPO](19f16a1a-c013-4215-ac98-c4b1b3d6efe2.md) · *ft*
-- [News updates from August 25: Powell addresses Jackson Hole, Instacart files for IPO](1efe031f-0cdc-47b0-9687-330dc6cfb89e.md) · *ft*
-- [News updates from August 25: Powell addresses Jackson Hole, Instacart files for IPO](2cca27ea-ce2e-4552-8a5b-61a06eb8b40d.md) · *ft*
-- [News updates from August 25: Powell addresses Jackson Hole, Instacart files for IPO](31d8fafd-bea1-4ffa-af64-754e90718dd5.md) · *ft*
-- [News updates from August 25: Powell addresses Jackson Hole, Instacart files for IPO](374a1208-8a9d-46e8-a915-78b1524e1359.md) · *ft*
-- [News updates from August 25: Powell addresses Jackson Hole, Instacart files for IPO](3a0963bf-f43e-4c66-ab20-00e0edaf5830.md) · *ft*
-- [News updates from August 25: Powell addresses Jackson Hole, Instacart files for IPO](3f90714f-5c90-4235-9382-cb0dc4a0c6a8.md) · *ft*
-- [News updates from August 25: Powell addresses Jackson Hole, Instacart files for IPO](4f8cefa0-46a8-4545-b0e7-5bd901770815.md) · *ft*
-- [News updates from August 25: Powell addresses Jackson Hole, Instacart files for IPO](5a88c388-193a-4934-9a0a-05579556727e.md) · *ft*
-- [News updates from August 25: Powell addresses Jackson Hole, Instacart files for IPO](5d0cbad9-c4ee-4d15-8b35-ca511503c08f.md) · *ft*
-- [News updates from August 25: Powell addresses Jackson Hole, Instacart files for IPO](6dfd9676-9f1f-4c81-8817-4a914af14eef.md) · *ft*
-- [News updates from August 25: Powell addresses Jackson Hole, Instacart files for IPO](80bbdefa-fec4-44af-b3e9-7ee67376d4b2.md) · *ft*
-- [News updates from August 25: Powell addresses Jackson Hole, Instacart files for IPO](8199956d-5013-4ed7-bc02-6aecf722e0b0.md) · *ft*
-- [News updates from August 25: Powell addresses Jackson Hole, Instacart files for IPO](81cafac4-d4c9-4284-aced-9880e58a0224.md) · *ft*
-- [News updates from August 25: Powell addresses Jackson Hole, Instacart files for IPO](8756a1d9-4fbd-4304-8c0c-220b7aed0a20.md) · *ft*
-- [News updates from August 25: Powell addresses Jackson Hole, Instacart files for IPO](94886a57-51b0-4353-b2cb-5c45e3b57f9a.md) · *ft*
-- [News updates from August 25: Powell addresses Jackson Hole, Instacart files for IPO](94b11f41-6ced-4f38-8ddc-26df48403445.md) · *ft*
 - [News updates from August 25: Powell addresses Jackson Hole, Instacart files for IPO](96d41c79-aef1-489b-af80-a96dcb90ee37.md) · *ft*
-- [News updates from August 25: Powell addresses Jackson Hole, Instacart files for IPO](aa4fc4a5-7d50-4ed5-9a90-5e1f3c8084a9.md) · *ft*
-- [News updates from August 25: Powell addresses Jackson Hole, Instacart files for IPO](bf688d2e-8de1-4013-844a-d26c9571f761.md) · *ft*
-- [News updates from August 25: Powell addresses Jackson Hole, Instacart files for IPO](d124d828-99d8-4a71-be98-6484b0c33ce4.md) · *ft*
-- [News updates from August 25: Powell addresses Jackson Hole, Instacart files for IPO](dc82c204-6541-41b0-ab67-ad08329d1a74.md) · *ft*
-- [News updates from August 25: Powell addresses Jackson Hole, Instacart files for IPO](e7963c70-dec1-4171-83fc-40d949b407e1.md) · *ft*
-- [News updates from August 25: Powell addresses Jackson Hole, Instacart files for IPO](f7c12989-b624-40f0-b061-cef2c81a54b2.md) · *ft*
-- [News updates from August 25: Powell addresses Jackson Hole, Instacart files for IPO](feea9250-ab19-47d8-abc3-e287ae642442.md) · *ft*
 - [Letter: Buy American rules are the wrong target for trade reform](f95e54cf-3c61-4d81-a52f-8a3489f22ce8.md) · *ft*

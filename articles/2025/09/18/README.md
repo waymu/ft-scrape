@@ -1,6 +1,6 @@
 # 2025-09-18
 
-150 articles · [September 2025](../README.md)
+125 articles · [September 2025](../README.md)
 
 - [Correction: European Commission funding](a44ee237-8135-484f-a2a3-3a40cf6a92dd.md) · *ft*
 - [Letter: Self-assessment tax returns: a nightmare for expat Brits](0de6b948-e163-47dd-8b9c-445e46f18549.md) · *ft*
@@ -55,32 +55,7 @@
 - [Apple eyes foldable phones and VinFast pivots to Asia](0b000b79-fe7e-4097-bc4d-20959c2e1255.md) · *technology*
 - [Switzerland’s Roche strikes $3.5bn deal to buy US drugmaker 89bio](bdcd53d5-047b-48a8-94c6-2c2311a1453a.md) · *ft*
 - [Retailer Next warns UK economy faces years of ‘anaemic’ growth](23e54934-dbf3-44f8-91bf-631bd48bbb0a.md) · *ft*
-- [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](04c6d35e-33be-47e4-b744-0bc9fd7ad742.md) · *ft*
-- [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](069d60e2-d46f-4613-8048-5237a805a7a6.md) · *ft*
-- [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](20614858-c98a-46f1-b862-c59babb94178.md) · *ft*
-- [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](31a5a4ce-5542-41f7-b059-ec4468b4887e.md) · *ft*
-- [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](376adf4b-ec98-4fa3-bffb-6d7c69b9ee6f.md) · *ft*
-- [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](37fa8e6d-1e72-4ab8-80d4-a6768d06eac0.md) · *ft*
-- [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](3e6e9e5f-0710-493a-bc30-8539e8491f40.md) · *ft*
-- [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](42385ba0-362b-4c97-91e0-118d3b48ad51.md) · *ft*
-- [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](490d9eda-32ba-4a6a-b0ba-c6a238e71422.md) · *ft*
 - [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](4a6f861e-105f-4bf3-91cb-b6fb85204ccf.md) · *ft*
-- [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](4b5cc23b-4b15-4684-95d9-47f95f6e7382.md) · *ft*
-- [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](5edf0a54-4523-4741-9ee9-ef0582c6c053.md) · *ft*
-- [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](69a560bf-63a6-401d-904b-a4acf48951a2.md) · *ft*
-- [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](77376054-9c65-42d9-afb9-ea13f7adffa6.md) · *ft*
-- [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](7fa31160-e53b-4d37-afd3-cfa68db46bdf.md) · *ft*
-- [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](915b4c13-694d-4eaa-a826-abd403ecf482.md) · *ft*
-- [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](95af165c-6658-47ae-84f5-b49f376b7e85.md) · *ft*
-- [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](9d070c6c-c87f-496f-ad60-2d988d4ee322.md) · *ft*
-- [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](a493dca7-97e4-49d9-a750-53b8db169d98.md) · *ft*
-- [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](aed437da-ae2e-4ec7-aab3-9fc7c4ac073a.md) · *ft*
-- [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](afcfbd5a-a922-4b58-9cf8-b5c7852764e5.md) · *ft*
-- [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](befbc41f-4fcc-452a-9097-9b08a90ed9b8.md) · *ft*
-- [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](c37236b3-8154-46de-9d4f-70e68ded9204.md) · *ft*
-- [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](c7b44a9a-abfb-4da8-970d-029e690417da.md) · *ft*
-- [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](ec07a1c0-d626-4b6f-a6c7-6a90510f635b.md) · *ft*
-- [Trump and Starmer at Chequers as it happened: leaders present united front after lavish state visit](fd47783d-a5f1-4d24-a307-947d6c332a6a.md) · *ft*
 - [Double standards and the trouble with bending to Trump](da567440-8a80-4c6d-9180-3721e52256bb.md) · *ft*
 - [BCG to train staff on ‘humanitarian principles’ after Gaza outcry](a02f2606-6f72-4dca-b083-1ce7162e277d.md) · *ft*
 - [Syria nears security deal with Israel, says president](cc9de1be-7cd6-4d70-b8a7-c42d5ef87edc.md) · *ft*

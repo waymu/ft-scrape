@@ -1,6 +1,6 @@
 # 2024-04-02
 
-136 articles · [April 2024](../README.md)
+96 articles · [April 2024](../README.md)
 
 - [Letter: Housing debate needs to go beyond the numbers](9e8e9f3c-0e9a-4bc1-858e-9edd4479fe2a.md) · *ft*
 - [Letter: Whistleblower ripples from across the pond](1ec30803-5116-4228-808a-32d340817501.md) · *ft*
@@ -96,45 +96,5 @@
 - [A surprising winner in the US-China chip wars](881a62cd-b218-463b-92c6-8ef1a77546d3.md) · *technology*
 - [The subprime-loan billionaire behind Donald Trump’s $175mn bond](beaae328-ad84-48f8-8d2c-216a0a291498.md) · *ft*
 - [FT Crossword: Number 17,698](c6354bd1-3d04-41b7-992f-c0a7fb8494b1.md) · *ft*
-- [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](040ae6e9-29b6-4c4a-9fe2-1a7781f53008.md) · *ft*
-- [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](05e46421-70fb-4759-9f36-e0695b915c6e.md) · *ft*
-- [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](115d07bf-d0d8-40a8-b0fa-f53867b75599.md) · *ft*
-- [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](177ccbfc-6885-4745-9688-a1baf9e0f445.md) · *ft*
-- [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](1a10fb40-243e-4164-ae24-8277c9b9d047.md) · *ft*
-- [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](2a9cdb6d-70bf-454d-b662-105f9732a163.md) · *ft*
-- [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](2bbd64f2-333b-4ab4-abcc-4e39fc39b7c7.md) · *ft*
-- [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](2d7de111-1436-404f-82d9-d872139892e2.md) · *ft*
-- [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](2f555b90-7c36-4cf6-8e68-782101d4b5c5.md) · *ft*
-- [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](35a8cebd-4c44-4aa5-a224-f490e945f6bf.md) · *ft*
-- [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](3e83f474-07f8-4476-a3ce-6ff831032f64.md) · *ft*
-- [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](46804bf5-86b8-41b9-9ca0-cb28158352ef.md) · *ft*
-- [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](46fa1dac-8cd0-453b-a930-c8b1362e13be.md) · *ft*
-- [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](48740a7f-5adc-463b-913e-2d796b9a24d1.md) · *ft*
-- [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](55f4d6e2-ecf3-4a6b-a355-ac10c95c2953.md) · *ft*
-- [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](64fe66ed-b1a0-4013-a8eb-dbb725b00903.md) · *ft*
-- [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](703c6400-011c-48a5-91c8-d7d27bbfecbc.md) · *ft*
-- [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](721d7712-9268-434f-b54e-86825d10fadd.md) · *ft*
-- [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](72c86ace-e1b2-425c-aaac-0e49cf890f68.md) · *ft*
-- [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](768a472e-f15c-4fd4-bef5-94221c507a70.md) · *ft*
-- [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](7916d8e1-fcc9-418b-bb24-1a101bd3d7e4.md) · *ft*
 - [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](821f5fa6-5c9d-40ce-8a1a-d682510270b6.md) · *ft*
-- [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](83f753df-fe54-49ab-a62e-3011a7446dd8.md) · *ft*
-- [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](88a72d0c-60bd-46c8-b63d-e858558c7a65.md) · *ft*
-- [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](944c9d63-d6ad-482c-953e-4637ec90cb93.md) · *ft*
-- [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](9f56a1a5-a5c6-4a1c-89e4-6397783c6454.md) · *ft*
-- [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](a1f9a87d-c0b0-47cd-96f8-7218060cf633.md) · *ft*
-- [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](a855c9a7-83d0-4828-b9d7-8b89a43308b8.md) · *ft*
-- [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](a95ae984-8684-4be8-b7b6-b438d377cfea.md) · *ft*
-- [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](abd9d248-6056-46f0-a7c5-834285ecdd24.md) · *ft*
-- [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](acac6e07-de65-49c2-b1b8-a7fb86dfbb0b.md) · *ft*
-- [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](ae751afb-e9c4-494f-a9ea-12f5055be6ce.md) · *ft*
-- [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](b040dbb7-2401-42b4-8a15-9ffc8da34946.md) · *ft*
-- [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](c7610d80-3dd3-4bd8-a994-ec56f7d55be2.md) · *ft*
-- [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](ccb051ec-e6bc-4d5b-aafc-3cb72c21a3a2.md) · *ft*
-- [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](cd089568-852b-4e91-9348-e754d57509d3.md) · *ft*
-- [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](e01ca858-c0d1-4325-98ee-bb8cf38f6a63.md) · *ft*
-- [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](e040a63d-13ec-483e-890e-1878026cc43d.md) · *ft*
-- [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](e1bfed89-5c40-44e6-9fef-8497e31cb4a3.md) · *ft*
-- [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](f14a1488-a200-469a-8c7e-d8c58c690957.md) · *ft*
-- [News updates from April 3: Iger defeats Peltz in Disney proxy war; Eurozone inflation falls to 2.4%](f340e585-cda3-42c7-8753-7ef7f4c33f0d.md) · *ft*
 - [Elon Musk is still intrinsic to Tesla’s future](042b556c-6406-43ee-a820-c8a33e6db332.md) · *lex* (technology)

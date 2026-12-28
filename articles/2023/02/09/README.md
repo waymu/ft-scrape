@@ -1,6 +1,6 @@
 # 2023-02-09
 
-151 articles · [February 2023](../README.md)
+118 articles · [February 2023](../README.md)
 
 - [Letter: Changing insurance trends are evolutionary, not rapid](e4187077-0823-4433-bdc4-277801299f00.md) · *ft*
 - [FT Crossword: Number 17,328](c0306d70-7cd6-4633-9dac-c1dad752a2f2.md) · *ft*
@@ -118,38 +118,5 @@
 - [South Africa declares ‘national state of disaster’ over blackouts](74c75caa-d39f-4df7-b455-3b88d8363fb4.md) · *ft*
 - [FirstFT: Lula and Biden aim to reset Brazil-US relations](48d1dae2-74e2-4733-8363-b00d0538ad51.md) · *markets* (gillian-tett)
 - [FirstFT quiz: the week in news](9b8a1d61-2192-49dd-b975-0f2a6f41c031.md) · *ft*
-- [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](06cec62e-17ac-4a04-9132-3fd89e6b1a9e.md) · *ft*
-- [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](11d1ab16-d774-4450-95c8-3c2abbc4c60d.md) · *ft*
-- [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](147d4f8e-cbbc-4f4a-9232-51cea8fac99d.md) · *ft*
-- [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](157b65db-b682-49b4-958f-a993696f6a48.md) · *ft*
 - [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](17b18ec1-e320-4844-87f4-bbe6dedc1ce9.md) · *ft*
-- [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](2b24a021-f2ec-4725-a239-d26515ee139f.md) · *ft*
-- [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](454e61eb-9263-4917-b1e3-2768b6429526.md) · *ft*
-- [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](49af31c5-d761-4286-ba86-8f1783fb1f14.md) · *ft*
-- [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](4a326d49-d5b4-45c3-80c1-d2c511853ce3.md) · *ft*
-- [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](4b2aa348-e4c8-4832-a262-76f83aa1d0c3.md) · *ft*
-- [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](5bdd49c4-cdf3-423b-8c85-e61a93eb9955.md) · *ft*
-- [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](715898d4-87eb-4edb-91bf-90a8dd158217.md) · *ft*
-- [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](76f70871-9820-410c-aa67-3f81876c0742.md) · *ft*
-- [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](778a66c9-15b1-40bd-877f-22f84c4f03c9.md) · *ft*
-- [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](7a6825d2-8536-4146-8bcb-c500280b3f71.md) · *ft*
-- [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](803eaaea-3167-492d-8b8c-4d6182943285.md) · *ft*
-- [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](86b7aade-6c06-4534-9328-9a26031ddb89.md) · *ft*
-- [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](8fbeb88e-09ed-4e5f-875c-a982287cf3e2.md) · *ft*
-- [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](939dad70-0664-4a97-a18c-5bb6848a780b.md) · *ft*
-- [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](94cb96c7-e15a-4259-8c08-be672a4f2773.md) · *ft*
-- [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](94f7f8f6-2228-401e-ab01-2aa1ddac4c94.md) · *ft*
-- [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](9642f633-b6a5-4737-9f4d-dd435d66123c.md) · *ft*
-- [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](9aa05b92-5aa8-4d32-896e-ec8e8ed1046d.md) · *ft*
-- [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](9d9631ea-49ca-42dd-ba1a-edcfe936d261.md) · *ft*
-- [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](a610c92d-ea2b-4626-b5c8-9242915848cf.md) · *ft*
-- [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](ac8403a3-1f8b-4128-bbff-3dc9fdb8802d.md) · *ft*
-- [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](b5322bad-87ce-457e-967c-1746775c6ece.md) · *ft*
-- [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](b7ba29b9-fd24-4089-b8a8-17add6643967.md) · *ft*
-- [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](c3c762ec-f752-4c0a-9ae3-994fd24d71e5.md) · *ft*
-- [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](c4b3f29f-3799-4638-a1f8-dc5c9f5031e4.md) · *ft*
-- [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](d9d90919-41c1-4682-a49b-2f1cc8bbaa00.md) · *ft*
-- [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](f77844dc-bdc5-4435-8fc9-44c63ab69691.md) · *ft*
-- [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](fb273642-cc1f-4f84-8e80-c28c77e8bd49.md) · *ft*
-- [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](fc6b91f6-794f-4114-a2cc-ed9b6a3c5686.md) · *ft*
 - [Tiger Global defends its valuation of privately held tech companies](237a5096-8bbc-41b6-bf7e-43a133e1edcf.md) · *technology*

@@ -1,6 +1,6 @@
 # 2023-01-31
 
-160 articles · [January 2023](../README.md)
+114 articles · [January 2023](../README.md)
 
 - [FT Crossword: Number 17,320](3b6a17c5-ca24-4bb4-b99c-981cd319fbd8.md) · *ft*
 - [Letter: Social insurance is better way to fund the NHS](53cb8fde-19c9-41ff-8c80-595272f6a352.md) · *martin-wolf*
@@ -115,50 +115,4 @@
 - [Best of: Managing introverts — quiet voices in a loud world](763f52a1-726a-4404-8985-d6aeb91fece6.md) · *ft*
 - [Best of: Managing introverts: quiet voices in a loud world](6402b760-0af1-49ea-9369-b0cee3a3be64.md) · *ft*
 - [Correction: Sam Blyth](a6d6af55-649e-4e8f-8ad2-5787058785c9.md) · *ft*
-- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](0b2aa923-c105-43ac-b16a-8310ddeafdad.md) · *ft*
-- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](10de07cd-56ca-4d91-9100-5b526fd1167e.md) · *ft*
-- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](165c6f64-1c49-4fc1-8a76-f6a95cad3e52.md) · *ft*
-- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](1a422778-f0c7-4442-96f6-fd2ee0fdefb0.md) · *ft*
-- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](200e5efd-6f38-4cc4-b1bd-371471e18f20.md) · *ft*
-- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](2802b248-38dd-4a61-a79e-bff8d1560890.md) · *ft*
-- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](29a29e2a-7e0c-4e6e-80cc-4855484fda7b.md) · *ft*
-- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](2f509ee7-146e-405b-bc99-953fd8ae9316.md) · *ft*
-- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](30d88390-02f5-45a1-b560-473d6ebc2517.md) · *ft*
-- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](43133a6a-414f-410f-aeb0-e24d75f9a272.md) · *ft*
-- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](4412c478-6699-4e0d-b3d8-fc594e1d138e.md) · *ft*
-- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](453153d1-5772-45d4-9d18-3007314ceaa8.md) · *ft*
-- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](4d809f18-8c4a-4297-bf97-6347c0aef62c.md) · *ft*
-- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](4e126d9b-90d5-442a-a9a3-9a66e27a166c.md) · *ft*
-- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](52c69266-33dc-4ec3-bf3c-2fe6f1f9a8de.md) · *ft*
-- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](577ac735-941d-4aff-ba81-5c4bffd0948a.md) · *ft*
-- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](5926664a-f8b2-477c-ae87-62d60e433303.md) · *ft*
-- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](64fc966c-3635-45ec-b0dd-1b19c2420656.md) · *ft*
-- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](65183fc9-e90c-45b0-a747-7cfce58960bc.md) · *ft*
 - [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](695ee7df-8eee-4122-8cfd-ca572712b4df.md) · *ft*
-- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](7147bee5-5361-46ee-8aa8-021c6ddfd294.md) · *ft*
-- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](727a84c6-51b2-4cc8-abc0-8ff861340c9d.md) · *ft*
-- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](795da041-f6f6-4d21-b3a6-e4204ca60e65.md) · *ft*
-- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](7d497ad1-c486-4394-91f7-e9a70e785600.md) · *ft*
-- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](80a796a6-bea1-457c-b0f6-84dbc1bbe546.md) · *ft*
-- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](8bd7beb0-170e-4be9-8c5f-1e10b6158aba.md) · *ft*
-- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](9ec1d7f2-6842-4a4b-94c2-d2d88ef14389.md) · *ft*
-- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](a0a985e4-d95d-4cf6-bdc1-9a585c108607.md) · *ft*
-- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](a47a27f0-a3bf-4e98-bef2-b6d381c6572a.md) · *ft*
-- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](a8e282fd-08a4-4b85-8317-95bcfd92f904.md) · *ft*
-- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](abb04852-b6fc-42e1-ae42-00df18b3eb85.md) · *ft*
-- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](ae016133-cc0d-4fe7-9694-311385d4a3a0.md) · *ft*
-- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](aee2bac1-2395-4c97-be79-158b9bd3db98.md) · *ft*
-- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](af3fca2c-bab3-456a-81fb-31de319535a9.md) · *ft*
-- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](b4a7fc84-befd-4c83-b3c0-931a87d38aff.md) · *ft*
-- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](b7e3ee8a-ee54-4be7-b3e7-5d3b785359fc.md) · *ft*
-- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](c0bc5cca-4eac-4a28-9370-3b5e5d61a430.md) · *ft*
-- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](c21b5614-5784-43ab-adc0-bd8b03a265cf.md) · *ft*
-- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](d8df99ad-31be-48b9-b288-88190fca2b28.md) · *ft*
-- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](dae5279f-559b-4c1d-9eaf-c0551dcb6a22.md) · *ft*
-- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](dbfa8644-23c0-4e5a-970b-52ac79ddaff0.md) · *ft*
-- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](e33fc3c4-bbe7-45ee-8fc4-3ea29fa36851.md) · *ft*
-- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](ec4660a6-43b7-4447-9425-6d00485e55d5.md) · *ft*
-- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](ef377e6d-5b2f-4dcf-a987-8015c50e5e8f.md) · *ft*
-- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](effa8c9f-bca0-4b1f-b1c3-81ff393d9662.md) · *ft*
-- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](f0526637-5a67-4968-b5e1-d859e70df379.md) · *ft*
-- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](f7d37aef-0840-4203-a0e2-00bab17cceab.md) · *ft*

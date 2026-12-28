@@ -1,6 +1,6 @@
 # 2022-12-21
 
-135 articles · [December 2022](../README.md)
+104 articles · [December 2022](../README.md)
 
 - [Letter: Independent pay review boards are anything but](e5a11ff0-b130-4b1b-93bb-1da9a1177c72.md) · *ft*
 - [FT Crossword: Number 17,283](fa8f394f-1b63-4032-8767-fc8c5a559cc0.md) · *ft*
@@ -105,35 +105,4 @@
 - [FirstFT: Zelenskyy’s plea to Congress](399dd0f1-10d6-4a25-8d50-cc8a06d6c2fe.md) · *ft*
 - [UK businesses struggle to trade with EU two years after Brexit deal](9d170855-ed29-49a5-8457-12e093c1dce2.md) · *ft*
 - [Correction: UN COP15 biodiversity summit](f7e2e1ba-8dcd-4522-82db-832671a03d22.md) · *ft*
-- [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](007404f8-91a5-4cbf-8daa-cdba31417b09.md) · *ft*
-- [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](12c8ef0e-a7c0-49e0-9045-dfd1cd7b6b2e.md) · *ft*
-- [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](1ee8ed7e-f72c-470e-af81-72c207af3dfb.md) · *ft*
-- [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](295123f2-f46c-4c44-91a2-c3387a644a2e.md) · *ft*
-- [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](3de4d2c5-047e-4379-b56a-38ea73cbd955.md) · *ft*
 - [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](4063b3e3-a50a-460a-9833-1b9a2800c1e7.md) · *ft*
-- [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](532f0f80-554b-4eb8-b59a-3ce47227d517.md) · *ft*
-- [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](5805dff3-4466-48cf-9f80-b33ed5991a32.md) · *ft*
-- [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](5e263aa3-db43-432d-aa76-7472dea09521.md) · *ft*
-- [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](66cd21aa-0feb-4f5b-8755-fcd7e5e2d7c2.md) · *ft*
-- [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](67715de6-d4a5-4ff1-9d55-61cc64f07de2.md) · *ft*
-- [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](6c401562-890b-45fe-980f-a9053ae96ee9.md) · *ft*
-- [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](76d948ba-633e-498e-ba81-c943fdcf43d0.md) · *ft*
-- [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](7f1d3154-d1af-4903-9b16-03c12619b7e7.md) · *ft*
-- [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](848d2a00-454c-4e19-a081-fc8fd8e2f666.md) · *ft*
-- [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](84d83415-0944-4606-a714-c6487ea649cd.md) · *ft*
-- [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](8c5e62b2-dc54-43c3-842e-7d6954a33c9a.md) · *ft*
-- [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](8f3a9d10-09a4-48ac-abcb-622b4cb16850.md) · *ft*
-- [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](95685512-0514-4749-bfb7-21cc96c4e8e5.md) · *ft*
-- [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](968e7018-0dc0-497f-9da5-971d149216a1.md) · *ft*
-- [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](9b099cb7-80ed-482c-9012-784857bfb216.md) · *ft*
-- [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](9fa42886-b2a8-4f54-80e5-f350c906b6eb.md) · *ft*
-- [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](aed4e83a-dfc5-4688-a95d-48ac0231712b.md) · *ft*
-- [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](bee24337-feb4-47ce-9dfe-fd378b8b7b43.md) · *ft*
-- [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](c02e7949-5309-415e-9989-3ec12c6fbc6b.md) · *ft*
-- [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](cf43f6d6-ebdb-4cfd-afea-9de38e1efdbe.md) · *ft*
-- [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](cf8ad975-7771-4d3c-a0be-3ca163f6abd2.md) · *ft*
-- [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](db1f2206-4332-4ff9-abbe-694e64a0e978.md) · *ft*
-- [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](e37eb3a0-b867-4648-9aab-f89e34556be2.md) · *ft*
-- [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](e66d34ec-e96a-4af5-abf3-61b3337064fc.md) · *ft*
-- [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](ee4ddb46-c00f-486a-9fda-015094d237a5.md) · *ft*
-- [Live news updates from December 22: Bankman-Fried released on $250mn bond, UK economy contracts by more than expected](f0aa4e6e-946b-49db-8c74-21cbc10205a4.md) · *ft*

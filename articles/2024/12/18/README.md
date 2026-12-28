@@ -1,6 +1,6 @@
 # 2024-12-18
 
-141 articles · [December 2024](../README.md)
+97 articles · [December 2024](../README.md)
 
 - [Brexit hit to UK trade less than predicted, says study](2a5e02bf-0f06-4fd8-abd7-742257c0acde.md) · *ft*
 - [Letter: Why should public sector enjoy unfunded pensions?](3ba90b54-3c13-4236-b1b5-199bf9f2d188.md) · *ft*
@@ -96,50 +96,6 @@
 - [Federal Reserve delivers cut but foresees restrictive stance for longer](3cb02fcf-8f20-4f78-9ceb-b7ad08e5d34e.md) · *ft*
 - [Senior Tory urges Elon Musk not to back Reform UK](e0b871f8-b3ca-4bf3-944b-ec3f4367b89c.md) · *ft*
 - [FirstFT: Trump 2.0 looms large over Federal Reserve’s 2025 outlook](b5f478f6-4e2c-4bca-b06a-dbd4f282b568.md) · *ft*
-- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](08acbe12-4d11-473e-b7f4-023549b750a4.md) · *ft*
-- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](142cba2a-d062-426c-b7f5-8ba517ddc870.md) · *ft*
-- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](196e2f63-ee6d-4628-9dd4-367653bc8d9c.md) · *ft*
-- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](1f37744c-990b-4e9c-9f21-70da5be837ab.md) · *ft*
-- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](24fda665-3997-431f-9cac-8e384c4d5b48.md) · *ft*
-- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](258095e1-9c66-48ab-bfbe-d15edad6107e.md) · *ft*
-- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](28722ba0-b8dd-4dde-80f3-35a3085e2870.md) · *ft*
-- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](28c906a4-21a4-45d0-9a53-cb1c6e23f43e.md) · *ft*
-- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](29711e04-82fe-4e5b-baad-65eb3780dc6e.md) · *ft*
-- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](2d30a1a4-c9d9-4e37-9090-8e53ffee5696.md) · *ft*
-- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](2d72489b-b358-4593-8eb9-7c46bc2731f0.md) · *ft*
-- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](2f654c09-dbdc-457f-9c8f-722567d67602.md) · *ft*
-- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](36983445-7ac3-42af-a47f-5008488f1bca.md) · *ft*
-- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](3b44985f-0df2-444a-b136-03dcd545dd4d.md) · *ft*
 - [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](4472b1c2-20bc-4b89-8775-782e4a41eb31.md) · *ft*
-- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](4972a9b8-2e74-45e1-b5d4-5274a4828452.md) · *ft*
-- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](51272270-d632-47d1-a1f1-a238ad3c0b91.md) · *ft*
-- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](52479dad-4e9c-40bf-8467-f51c59635105.md) · *ft*
-- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](5caab595-c6e8-4821-9aeb-7efafde23f59.md) · *ft*
-- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](5eacc4b8-2424-4c7e-9be4-fac04d083129.md) · *ft*
-- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](6d139434-ad32-4718-92c1-d13c77b8f866.md) · *ft*
-- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](6f3bd4d5-ae99-49dd-a96a-7bbbf3054dd3.md) · *ft*
-- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](76eee65b-02a0-4088-bc54-acde609dfb4a.md) · *ft*
-- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](79c2917c-caf8-438b-98d6-9f4f88d31c96.md) · *ft*
-- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](7a18423a-d4c2-4fa8-96ad-bb069e886ec5.md) · *ft*
-- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](86b6b8cc-5bec-44d5-95d9-1e15a6c9ae58.md) · *ft*
-- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](8d03fa1b-268e-4009-9e0e-ad2b55a1adf0.md) · *ft*
-- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](90942fab-f639-4976-a6e0-975cf41c23ae.md) · *ft*
-- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](912e4aaa-ab1f-4b4b-bba2-294d18da539a.md) · *ft*
-- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](9357ceaa-633d-402c-ab1a-a7439209dd52.md) · *ft*
-- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](94a2e8cd-c69b-4ff1-b803-6be964e6c4f2.md) · *ft*
-- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](94e2d645-d3dc-47d2-aeaa-bc5af682c888.md) · *ft*
-- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](9f828328-ce9d-4dde-a579-3b797ae4d04f.md) · *ft*
-- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](a004e997-0cd5-4ede-9b2d-91684de13d68.md) · *ft*
-- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](a8226a84-4cf6-4dcb-947e-150d5bda760c.md) · *ft*
-- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](b731d591-44f5-46c0-876d-067fd76fdc48.md) · *ft*
-- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](bc16929b-289a-4486-afec-191185474398.md) · *ft*
-- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](d357e524-bb97-4d2c-bd11-c6409079ea4d.md) · *ft*
-- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](d42b8a2a-1704-4105-94cd-cab344fef18a.md) · *ft*
-- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](d84c615f-4846-4c9e-9743-6e9a888b1673.md) · *ft*
-- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](e21898ae-43f2-4ea1-9c50-b154cfa93abb.md) · *ft*
-- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](e299436c-3eaf-42f9-9dbf-12bd8ec3ecb9.md) · *ft*
-- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](ea7d95d6-52da-4842-bd32-748bbd86bbb3.md) · *ft*
-- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](f9d06364-ecbb-4fce-b3c1-c774e08b60e6.md) · *ft*
-- [News updates from December 19: Luigi Mangione faces federal murder charge in UnitedHealthcare killing; US long-term bond yields rise to highest level in six months](fb77ed5c-714b-4d47-aa73-fafbb942248d.md) · *ft*
 - [Perplexity’s value triples to $9bn in latest funding round for AI search engine](d4fb70f9-b971-433b-884c-2f01d1d08968.md) · *technology*
 - [US government nears shutdown after Donald Trump attacks bipartisan funding bill](8fd25371-384c-469e-ba0b-7a2b861e7ff8.md) · *ft*

@@ -1,6 +1,6 @@
 # 2023-01-29
 
-85 articles · [January 2023](../README.md)
+49 articles · [January 2023](../README.md)
 
 - [FT Crossword: Number 17,318 (News Puzzle)](175df2d8-2e31-48ac-8151-497149972288.md) · *ft*
 - [The problem with Kishida’s ‘new capitalism’ philosophy](44846936-4cf0-4cb5-902c-dfe534feb5d8.md) · *ft*
@@ -50,40 +50,4 @@
 - [Geography class: Geography is (almost) everything](54062e8a-c0a1-4642-bf67-a1e68566c4f9.md) · *ft*
 - [Economics class: China’s record $2.6tn rise in savings fuels ‘revenge spending’ hopes](18903775-d289-4d97-a60f-5d6d19060bef.md) · *ft*
 - [Politics class: Hunt examines new fiscal powers for mayors in England](4d6f12cd-c073-432a-abe5-8a4a91967e4d.md) · *ft*
-- [Live news updates from January 30: Unilever appoints new CEO,](216fc420-ed7d-450a-99c6-d2f7bade644e.md) · *ft*
 - [Live news updates from January 30: Unilever appoints new CEO,](237864f5-f0ba-4e59-a2fa-83a312e4522e.md) · *ft*
-- [Live news updates from January 30: Unilever appoints new CEO,](248be0a9-a814-4ae5-bf7e-2a6095253fa1.md) · *ft*
-- [Live news updates from January 30: Unilever appoints new CEO,](2c0c95e8-7b2c-40f0-96e0-3e26cea24e7c.md) · *ft*
-- [Live news updates from January 30: Unilever appoints new CEO,](2ceccaad-5626-4250-bb76-9dd78bebcc7d.md) · *ft*
-- [Live news updates from January 30: Unilever appoints new CEO,](2eeb708c-5fc8-44fc-bf2d-18a54372e720.md) · *ft*
-- [Live news updates from January 30: Unilever appoints new CEO,](31c76d2b-e9dd-49bd-8f0e-7eb51f03ae81.md) · *ft*
-- [Live news updates from January 30: Unilever appoints new CEO,](32629b29-c4a2-4d80-b5a7-e4716b18abe0.md) · *ft*
-- [Live news updates from January 30: Unilever appoints new CEO,](365f25a2-24e9-4954-845d-c7cb82d51fd7.md) · *ft*
-- [Live news updates from January 30: Unilever appoints new CEO,](39ff22f9-5c23-4097-8d07-648d01dcfbe8.md) · *ft*
-- [Live news updates from January 30: Unilever appoints new CEO,](3be2ec04-c470-47d2-a1b1-de5f30ddd286.md) · *ft*
-- [Live news updates from January 30: Unilever appoints new CEO,](457fe1a7-7276-4494-825f-4e31ac6d7da1.md) · *ft*
-- [Live news updates from January 30: Unilever appoints new CEO,](4ad27df0-28a6-4a17-9065-555256a88d6f.md) · *ft*
-- [Live news updates from January 30: Unilever appoints new CEO,](55c74b2c-097d-4f0a-819d-98cdca77be7f.md) · *ft*
-- [Live news updates from January 30: Unilever appoints new CEO,](5b6ec2cf-194a-4ff7-9d64-459e73036fe2.md) · *ft*
-- [Live news updates from January 30: Unilever appoints new CEO,](6060a273-cbc9-47b9-9952-74417098fe79.md) · *ft*
-- [Live news updates from January 30: Unilever appoints new CEO,](6b1b5fb5-7f44-444a-96c5-d1ff1fc95b5d.md) · *ft*
-- [Live news updates from January 30: Unilever appoints new CEO,](6e0aa420-618f-4fbb-9e98-5a26a2aec99e.md) · *ft*
-- [Live news updates from January 30: Unilever appoints new CEO,](76cae7df-c3d0-47ef-8f80-a16548b231ee.md) · *ft*
-- [Live news updates from January 30: Unilever appoints new CEO,](821d63f4-f1d9-4785-8ccb-7c512a1cbe02.md) · *ft*
-- [Live news updates from January 30: Unilever appoints new CEO,](8aa0a6cd-a7fe-4374-81ed-787e13560116.md) · *ft*
-- [Live news updates from January 30: Unilever appoints new CEO,](8aece8f1-653d-4e12-b93e-68efe24772a2.md) · *ft*
-- [Live news updates from January 30: Unilever appoints new CEO,](8edfa61d-eccc-49de-b5c3-ac015f310d95.md) · *ft*
-- [Live news updates from January 30: Unilever appoints new CEO,](a1816bb8-dede-4f5e-987f-3a6446fc1462.md) · *ft*
-- [Live news updates from January 30: Unilever appoints new CEO,](a7c92295-34dd-4995-b446-2de6c076ad2d.md) · *ft*
-- [Live news updates from January 30: Unilever appoints new CEO,](ac94cf97-1674-4305-bb9e-6b35cd068c0c.md) · *ft*
-- [Live news updates from January 30: Unilever appoints new CEO,](acd7150d-5362-4604-9f9f-1adbb793fd52.md) · *ft*
-- [Live news updates from January 30: Unilever appoints new CEO,](ae1105f4-2d15-471c-a4c8-fba110104782.md) · *ft*
-- [Live news updates from January 30: Unilever appoints new CEO,](b10c3842-ce2f-4df4-af25-5ba5df025a83.md) · *ft*
-- [Live news updates from January 30: Unilever appoints new CEO,](bda2bb90-41fc-4b90-82ea-76c983d2f529.md) · *ft*
-- [Live news updates from January 30: Unilever appoints new CEO,](bebc961c-916b-4c42-a591-b6f6e06c2dd5.md) · *ft*
-- [Live news updates from January 30: Unilever appoints new CEO,](d8118c65-209c-426c-9b58-faff00c49691.md) · *ft*
-- [Live news updates from January 30: Unilever appoints new CEO,](e5dd2e83-8c91-4c0d-8284-9ec577a58257.md) · *ft*
-- [Live news updates from January 30: Unilever appoints new CEO,](e82606fb-1549-433d-bb64-f7eb7da744c9.md) · *ft*
-- [Live news updates from January 30: Unilever appoints new CEO,](e8edee5e-6e48-4bf8-aa26-9d5dec2d7f40.md) · *ft*
-- [Live news updates from January 30: Unilever appoints new CEO,](ee3e5af5-7d48-4b06-a388-c50bb78116ff.md) · *ft*
-- [Live news updates from January 30: Unilever appoints new CEO,](f831cfb7-ef5c-4168-858e-2ba1609d1714.md) · *ft*

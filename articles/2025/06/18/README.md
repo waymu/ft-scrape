@@ -1,6 +1,6 @@
 # 2025-06-18
 
-171 articles · [June 2025](../README.md)
+126 articles · [June 2025](../README.md)
 
 - [Letter: How Buffett’s 1966 letter to stockholders feels relevant](d6ba3865-bde8-4fc1-9f04-3cb5e458d5bb.md) · *ft*
 - [Letter: Addenda to the Stanley Fischer obituary](8483db3f-b7c0-4737-a37b-b8c64c7bf24f.md) · *martin-wolf*
@@ -125,51 +125,6 @@
 - [King’s floating wind farm project fails to attract enough providers](17b60198-c8d1-48e9-b03e-dddb3a2d83e4.md) · *ft*
 - [Rachel Reeves hires Alex Depledge as UK entrepreneurship adviser](41e671b3-d4d3-408b-b77f-1958971f006b.md) · *ft*
 - [Non-doms’ retreat hits London’s prime housing market](73970605-f277-4022-92f1-8166be4406a8.md) · *ft*
-- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](0ffe4d71-7848-42df-ab5e-7e16d6e2f9d7.md) · *ft*
-- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](12f64dee-3955-48d2-b333-1ea32e2ff517.md) · *ft*
-- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](1f020162-2c92-4b58-be4e-69db1ef33c47.md) · *ft*
-- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](312f729e-959b-4ab6-a832-9da54ee06b7b.md) · *ft*
-- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](332bbd0a-24c1-4604-94d3-bd4d9af8d533.md) · *ft*
-- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](3532024e-8b97-4906-b64a-e6a12bd0f0a5.md) · *ft*
-- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](36104497-dfdf-4beb-8808-b0e8b6556a5c.md) · *ft*
-- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](4d86437f-2825-4551-a8ea-407907adc587.md) · *ft*
-- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](632d5927-8fcd-480e-92e0-ab7b097e4591.md) · *ft*
-- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](67a91404-e4ab-407b-b28a-f3a65584a6c5.md) · *ft*
-- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](69f89b07-e583-4fd1-b871-792696b2219c.md) · *ft*
-- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](6a805932-cc16-4f52-8e05-b5b84230d086.md) · *ft*
-- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](6bbf1730-78b3-414b-bc56-fd1b7dc267f4.md) · *ft*
-- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](7a0351f3-020c-47ee-a1d3-44d338c19b36.md) · *ft*
-- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](854758f4-e99f-4abf-b5ab-c5bcc5c6c9ca.md) · *ft*
-- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](89664ab3-5e0b-4735-b1ed-be2f60aa27d4.md) · *ft*
-- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](8d2a8116-28ce-4df4-a8ca-61788ff06fba.md) · *ft*
-- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](94bcca3e-1c07-4833-9b56-8a93f69c8217.md) · *ft*
-- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](95e769da-a140-4785-b39a-1a9a8e27bfeb.md) · *ft*
-- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](96c5b395-aee5-410e-a041-bab88d258a58.md) · *ft*
-- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](9a120db5-f4ff-4dea-972a-e1e34ebed7bb.md) · *ft*
-- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](a0b08f53-280a-4e0d-81a9-71e497c26d5a.md) · *ft*
-- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](a1dfdedb-de3a-44b0-aaba-f00858cee7ac.md) · *ft*
-- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](ae146f67-b2ce-4ec8-ba54-16f8595b0010.md) · *ft*
-- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](af39c3e4-91b6-4961-86ae-153153a02035.md) · *ft*
-- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](b52f6b33-4fb6-4d19-9ed1-5124a11df2e6.md) · *ft*
-- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](be2e61b1-f9e3-4382-ba9b-236d1300ddc7.md) · *ft*
-- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](cc1913c0-7969-4fe0-8052-6e7c77b809f8.md) · *ft*
-- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](cec6683a-296e-4f1d-9506-264f6102bee3.md) · *ft*
-- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](cf0d51d9-7332-4735-899c-0da0d21b690e.md) · *ft*
-- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](d1896664-d00a-42b9-832c-68b4b1849b94.md) · *ft*
-- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](d4abab55-6347-488c-ba8d-fcafa05695cf.md) · *ft*
-- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](d4b65f31-3b1b-4e0b-bb49-3cdbcf2d5dd6.md) · *ft*
-- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](d678f489-2871-407e-9750-31ac5f3dcf15.md) · *ft*
-- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](d9f683b4-76a7-400c-8c89-d39a23cc5264.md) · *ft*
-- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](daa0009c-ae3a-453f-a930-d0c8a4d1dc7e.md) · *ft*
-- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](dbfe3b2f-ec29-4cd2-8ec7-b7a5f214a63f.md) · *ft*
-- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](ddce22d4-4674-498f-b2b0-31b50e090727.md) · *ft*
-- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](df90bed9-f493-4b60-9387-a3a980fc03e5.md) · *ft*
-- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](e2d8a553-2af0-498d-a08f-d1cf9317fd7e.md) · *ft*
-- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](ecfc0b0f-3a05-4b03-b63f-21184ed95de1.md) · *ft*
 - [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](f25e90af-f621-4583-b826-2aff1f53dc0f.md) · *ft*
-- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](f6b719d7-aaab-4ecb-ae10-c82b905eaf07.md) · *ft*
-- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](f7ea6005-d828-464a-bd82-8c160a20f538.md) · *ft*
-- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](f820aaef-8ff5-40a6-aa4a-7250f3074d2c.md) · *ft*
-- [Israel-Iran day 7 as it happened: Trump to decide ‘within two weeks’ on whether to join conflict; Tehran warns other countries not to enter war](faf70e8b-cdc5-422a-90ae-41d67c0f0624.md) · *ft*
 - [Trump flees G7 then keeps world guessing about US involvement in Iran](f94159ec-6e99-46cb-baab-6e4c0c804fb8.md) · *ft*
 - [Los Angeles Lakers owner nearing sale to Guggenheim Partners boss](682cdbd6-e428-4ae1-9f82-0ae4c84ce309.md) · *markets*

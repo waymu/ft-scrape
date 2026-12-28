@@ -1,6 +1,6 @@
 # 2022-06-12
 
-101 articles · [June 2022](../README.md)
+64 articles · [June 2022](../README.md)
 
 - [Five small hotels with outsize style](0435c90a-a9f6-4957-9997-f24c70131e1c.md) · *ft*
 - [How Xi Jinping is reshaping China’s capital markets](d5b81ea0-5955-414c-b2eb-886dfed4dffe.md) · *markets* (equities)
@@ -55,44 +55,7 @@
 - [Correction: Potash consumption](08b1d727-f165-4cd6-83eb-dd60ea2961da.md) · *ft*
 - [Politics class: How will Boris Johnson govern after his leadership challenge?](ba18ec4c-a025-4fb3-bb15-ff83fa857c5b.md) · *ft*
 - [IB TOK class: Balenciaga’s trashed trainers tap into fashion controversy](b14717e3-a9f8-4cd1-9ce7-d09767eb6526.md) · *ft*
-- [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](03d304c1-d3f2-4fb8-8dcb-44de3ff0e31a.md) · *ft*
-- [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](0ad77e41-8e1d-4fe7-91fa-a588c1710e2a.md) · *ft*
-- [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](0c93ce45-add3-4b1f-a54f-ee5a32a5ff49.md) · *ft*
-- [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](1981c9e4-39e9-49ec-9509-f72dc1182397.md) · *ft*
-- [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](30879136-7688-494f-81ad-0472dfd13a8c.md) · *ft*
-- [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](31dc1f42-d305-4569-93d7-1e2b5d0e0eb9.md) · *ft*
-- [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](32726c97-d4cc-4141-8dc8-441751d469db.md) · *ft*
-- [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](3e252145-9d91-4b81-8777-2e1548d4d0a9.md) · *ft*
-- [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](3fcad2f4-5dc5-4185-993c-adab668c464f.md) · *ft*
-- [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](421b1a97-62f4-400b-8530-8f56a3796231.md) · *ft*
-- [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](4769dcb8-df0a-4e3c-bb24-1724b1d676c9.md) · *ft*
-- [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](707474f6-2836-49c6-ac73-594f2c455945.md) · *ft*
-- [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](74b6ec9a-1859-4e99-b763-dacbb3426725.md) · *ft*
-- [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](758b76ac-c7b7-44f9-b557-7b2a180660c9.md) · *ft*
-- [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](75ec8fc0-dce3-4f4a-a9ee-1de870d54cfd.md) · *ft*
-- [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](76d038c1-5bb6-475a-a9d2-cef6a6cbc860.md) · *ft*
-- [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](7be96001-4c49-4813-bbe1-57b94f8d65d1.md) · *ft*
-- [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](7ed2b7be-2094-4609-aaeb-1c3a5c93a411.md) · *ft*
-- [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](7f8bdde1-e962-4e79-b82f-571b644f1c01.md) · *ft*
 - [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](850875f0-f8e2-46f3-8a85-74a64997c228.md) · *ft*
-- [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](8a08f605-08ad-4094-b016-2109681d3a40.md) · *ft*
-- [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](8d2637f1-6603-496b-b6c9-4f3f088691c1.md) · *ft*
-- [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](8dfcfd41-37c6-4297-be77-0900597ef571.md) · *ft*
-- [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](928c36cf-9b82-4770-9170-f9e5a5668207.md) · *ft*
-- [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](996731e0-f1a4-49b7-8d1b-e87c42f05d86.md) · *ft*
-- [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](a26fe787-5843-492a-b294-3029e544dc60.md) · *ft*
-- [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](a87529a8-135a-418e-8aa4-78e99b24616a.md) · *ft*
-- [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](ab282154-dafb-4bf6-a387-06e1b1e30203.md) · *ft*
-- [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](c16fa92e-dda0-4623-8f08-1561c9493813.md) · *ft*
-- [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](c4089fd4-4899-47ab-bcb3-de495a303a4f.md) · *ft*
-- [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](d61ae2d5-9292-4403-9738-5221c7e29131.md) · *ft*
-- [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](db5cd4c3-a279-4d8e-b307-a83bf50c0498.md) · *ft*
-- [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](e2a7dc09-aa19-4588-b587-ad8d1d38e022.md) · *ft*
-- [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](ea640d27-2f57-429a-95c1-bc7ecd65e90b.md) · *ft*
-- [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](ecb740b5-8006-488d-a157-4c9839d505df.md) · *ft*
-- [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](f131bfd4-97bb-4069-9560-071c6ba2b733.md) · *ft*
-- [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](f805d11b-090c-4cf6-b6a1-279a0012728f.md) · *ft*
-- [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](ffd35e75-36c5-4abd-820d-91bb25ace7a4.md) · *ft*
 - [Google places engineer on leave after he claims group’s chatbot is ‘sentient’](bedd75a8-3068-49f0-b5bc-e691b28a1d1b.md) · *technology*
 - [Letter: Perhaps Macron can offer Putin Alsace or Lorraine](7aaf1a9b-b8bd-478f-b081-273192058563.md) · *ft*
 - [FT Crossword: Number 17,119](0ac47a6d-b02c-4945-987f-960f54cf2859.md) · *ft*

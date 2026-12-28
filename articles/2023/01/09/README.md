@@ -1,6 +1,6 @@
 # 2023-01-09
 
-142 articles · [January 2023](../README.md)
+101 articles · [January 2023](../README.md)
 
 - [Letter: The office ‘meeting bloat’ has a simple solution](c317ba4a-dd6c-4153-b16b-ff9de7eaf296.md) · *ft*
 - [Letter: Taiwan ‘has never been a part of communist China’](ecc8162c-7cbf-451d-b5be-e9667ad9b6c2.md) · *ft*
@@ -101,46 +101,5 @@
 - [Energy support scheme for UK business set for big cut](36157986-6483-42b3-9f39-b2c82651a9d9.md) · *ft*
 - [Hedge fund firm Rokos posts loss after bond market turmoil](566df435-e5d0-4ed0-8568-4aeaba86f2eb.md) · *markets*
 - [FirstFT: Calls grow for Bolsonaro to be expelled](63b27809-bc87-43a2-9f90-400313fdcc12.md) · *martin-wolf*
-- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](01c2bd5b-cb27-4d93-9faf-3604e5bd56df.md) · *ft*
-- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](1051c33a-befa-4f0c-8925-c5864b075073.md) · *ft*
-- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](124937ec-71ca-401f-b6a0-ce85ae0ee57b.md) · *ft*
-- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](147cfc67-ac80-4b11-ad4c-54dfd8c22a5f.md) · *ft*
-- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](1560748e-1c19-47ca-b16e-2004e35ba8d2.md) · *ft*
 - [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](184a3180-b4bd-4a2d-b3c2-4297d0b5c5fb.md) · *ft*
-- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](2fd0d771-9954-4d47-809e-b76382078b7b.md) · *ft*
-- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](303cb2e4-ff33-49cb-9eb3-cc9623e74958.md) · *ft*
-- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](342975b3-ed96-43fe-a4b1-4fe4beb70665.md) · *ft*
-- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](3db9119e-2aca-41a7-a6de-78d38e3198cd.md) · *ft*
-- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](4a27ff7b-b40e-471f-a57c-ed39724db5ce.md) · *ft*
-- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](53966ebe-6647-4640-b63a-1f930533574b.md) · *ft*
-- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](5c08e083-56b4-4116-97b6-aaf4897f4f14.md) · *ft*
-- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](6a0c74bc-9fd4-474a-923a-9ad6ca92bbab.md) · *ft*
-- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](76f45336-8c95-404b-ac71-48a61941af0a.md) · *ft*
-- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](7f79f3d6-01c7-40a3-adf0-a4de4a246894.md) · *ft*
-- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](84ab18cc-effd-42e9-813b-ce68fa275801.md) · *ft*
-- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](86ecd7c4-45d5-450e-92cf-703cf61581c0.md) · *ft*
-- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](8eafb85d-a4ce-45cd-9c47-6cb1d6eb04e5.md) · *ft*
-- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](8fdbb362-4a05-4716-a31c-a6e74f78f6c6.md) · *ft*
-- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](990fc931-5fc6-4579-9617-e1b88cabc5b5.md) · *ft*
-- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](a1485853-f24f-49f5-adfc-3a76ed3dce04.md) · *ft*
-- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](aa72aafa-d612-4b17-b98d-59b75435fd7b.md) · *ft*
-- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](ac8eebc4-4c7b-4286-8382-3bbb5a3e49de.md) · *ft*
-- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](ad48f599-73f9-4049-8364-b2f017cf2f26.md) · *ft*
-- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](c098ac89-5e76-479d-9633-a832caf5742e.md) · *ft*
-- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](c479fe85-6dc0-4a68-920b-aabda8a76f22.md) · *ft*
-- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](c9dd96ac-5f08-47b9-93d9-8eacd25be771.md) · *ft*
-- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](d08ef8d4-bf12-4b50-9a59-3bf8932d22c4.md) · *ft*
-- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](d6579c8d-c0ad-4e70-a6c0-26af86263376.md) · *ft*
-- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](d71fa528-68bf-453b-be16-d7669402b1d7.md) · *ft*
-- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](d98abbf1-25b7-405f-ab5c-1eb1665d40c6.md) · *ft*
-- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](e09c899c-1ea4-44df-8987-3ddf391a9095.md) · *ft*
-- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](e30ed69a-c43d-4abc-83bf-e37a4cf5ef4c.md) · *ft*
-- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](e4238609-49e6-4bb8-ab5c-48a670edb2b0.md) · *ft*
-- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](e47dbf94-89e5-40ed-8851-81fced5a1697.md) · *ft*
-- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](f0dcbc87-a51f-4134-b546-04746d2b8b7d.md) · *ft*
-- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](f1b503cf-054c-4221-aa68-1dd9e218ac17.md) · *ft*
-- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](f4d817bf-2df9-46af-a06d-91bf88e5d23d.md) · *ft*
-- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](f703a8c4-36e5-4d7d-834d-73ae5864cdb3.md) · *ft*
-- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](fbe3fb07-cbd1-4cca-a7ff-f49214da220c.md) · *ft*
-- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](fd562a8f-90bc-41d0-9468-3b886758abcb.md) · *ft*
 - [Teneo buys UK financial PR firm Tulchan for more than £65mn](41454711-fe68-453b-9dce-0e8507e45018.md) · *ft*

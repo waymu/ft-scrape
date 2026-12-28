@@ -1,6 +1,6 @@
 # 2023-11-03
 
-183 articles · [November 2023](../README.md)
+142 articles · [November 2023](../README.md)
 
 - [Letter: A case of not seeing the forest for the trees?](4bddea66-ac65-453c-bb4e-692348f56492.md) · *ft*
 - [Letter: Biden on AI — optimistic but cognisant of the risks](805f9715-41ec-4fd4-af88-4d31a16ca3b7.md) · *ft*
@@ -9,48 +9,7 @@
 - [FT Crossword: Number 17,565](33a809c0-98d2-4b27-aaab-69c9fdba7e0b.md) · *ft*
 - [Letter: Exemplary China story: facts, history and humour](31dfd220-19ef-4fed-87df-11eb7fc71d26.md) · *ft*
 - [Letter: Oil majors have ‘destroyed value’ for shareholders](80f95dcd-5b6e-4be1-a12c-52bab85e8d3b.md) · *ft*
-- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](002e7158-a168-4a17-ba4c-3530e15ed6fa.md) · *ft*
-- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](0429bd51-4232-4dd5-ae7a-785ea9568932.md) · *ft*
-- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](13591abd-d655-42d7-bfe6-e3dbfadb82d0.md) · *ft*
-- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](18af61dc-ead5-497c-9ab0-c6756e9f58d8.md) · *ft*
-- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](1af06743-e1eb-4dc0-94fc-06747eb9d3bd.md) · *ft*
-- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](1f6e0f17-6f7d-4c52-8210-875d530d6dcb.md) · *ft*
-- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](2105b2dc-d334-4081-84ba-8e5c36f31944.md) · *ft*
-- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](2286c790-4dd8-440f-87e9-6b7ba8d9e54e.md) · *ft*
-- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](2aef727a-22dd-4436-afa1-28308404845f.md) · *ft*
-- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](3115d287-fed7-4ce9-90c1-79dc7302faa8.md) · *ft*
-- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](32b62ce6-d7a8-4c2f-bcc3-42813207ad47.md) · *ft*
-- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](36fccd95-e606-4641-bf5e-7cf036d1e8b8.md) · *ft*
-- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](3b033e47-64b7-48a9-a69e-02e8cf210f03.md) · *ft*
-- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](3c206f56-be95-4945-9a05-bd0bfc698aaa.md) · *ft*
-- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](3edc2515-dcbc-42c4-999d-3f02c91992c1.md) · *ft*
-- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](40e5cd0a-bfd1-4f73-9420-d2ade2403605.md) · *ft*
-- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](455df3f6-522f-43f7-a263-877123a757c3.md) · *ft*
-- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](4ff75519-a9a2-43bc-807b-1eacf3d6d122.md) · *ft*
-- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](5360f4ad-780e-4e8b-9f76-a3d722eca086.md) · *ft*
-- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](63e5c78b-f62b-4bf9-a751-dfcc1705773b.md) · *ft*
-- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](7552e642-d21b-4210-ab0d-7e721d08e9bf.md) · *ft*
-- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](795e2599-568e-4dfc-8640-480698bb4cbe.md) · *ft*
-- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](821bedda-c06c-4937-9721-263e105daf7f.md) · *ft*
-- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](896855b1-99b4-461e-9b66-1e72b5c721d7.md) · *ft*
 - [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](8b053937-053f-4b21-b77a-8d82368e3590.md) · *ft*
-- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](8ed4a1c9-fc6f-471a-b2ed-4ba07d73aafd.md) · *ft*
-- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](9added73-2bb6-4854-8651-2e1107efd3d6.md) · *ft*
-- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](a0bc88a1-c13e-47ba-a657-9b86f6035142.md) · *ft*
-- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](a12bea04-3f9b-4438-a5f7-a3e4162c4da7.md) · *ft*
-- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](a95c6513-1199-4a13-abf8-0a2d6ee862c6.md) · *ft*
-- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](ae08498b-4bc2-4236-9813-41289119a3a2.md) · *ft*
-- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](c48635ad-55e3-4c5b-8fc3-3d8dfd6f1efe.md) · *ft*
-- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](c5a14b49-9768-43ae-9d3c-f2e50de652be.md) · *ft*
-- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](cfac5f94-f072-4e93-8541-de9e010ba1c8.md) · *ft*
-- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](d0c5ddcd-e61b-4eb3-a1cb-42475fe68fa4.md) · *ft*
-- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](dd0c87d8-e2e2-4204-af33-14c9e178914f.md) · *ft*
-- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](dd39c99a-125a-474f-8625-19e10c338a29.md) · *ft*
-- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](dea437cc-3956-4afd-8885-90e3eedcdbb1.md) · *ft*
-- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](e3b28323-3597-461f-bb93-799ddf1ae90a.md) · *ft*
-- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](e51413f4-4a29-4038-90fa-5055476b4a86.md) · *ft*
-- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](f80945e2-ca89-4755-8e91-2d43260afdc2.md) · *ft*
-- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](fd0d941e-a9a9-4f23-bac1-16c1178dac18.md) · *ft*
 - [Letter: America is a friend, it’s not trying to ‘upstage’ the UK](5d0561d8-e42b-4c63-a0b6-e926b3b9c877.md) · *ft*
 - [Letter: Book fine forgiveness can pay dividends for libraries](a7c4cd45-8241-4a93-87ae-0c4088f3733a.md) · *ft*
 - [Letter: Action is needed to let Ukraine use Russia’s frozen assets](5f5e87b6-bd32-40ab-86f2-09924db13215.md) · *ft*

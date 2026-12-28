@@ -1,6 +1,6 @@
 # 2022-06-19
 
-87 articles · [June 2022](../README.md)
+56 articles · [June 2022](../README.md)
 
 - [Japan’s largest ¥100 discount store Daiso besieged by sinking yen](acae6e37-3b4f-4c6a-ab96-7dd91516c60b.md) · *markets*
 - [Chinese state-owned company accused of endangering rare orang-utans](b15d75ea-cced-4204-8540-912f9e693a5e.md) · *markets*
@@ -48,38 +48,7 @@
 - [Emmanuel Macron crashes to earth after losing his hold on parliament](594a1d27-53f9-4409-b97f-e6de9e4c6fe1.md) · *ft*
 - [FirstFT: Colombia ushers in the most leftwing government in its history](5a7ddce2-e177-44a9-8e11-1d4741e50087.md) · *martin-wolf*
 - [Leftist Gustavo Petro wins Colombian presidency](33d30a93-0f48-41ee-9847-4503c79ca7d9.md) · *ft*
-- [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](001d07c3-2c59-4fd0-ac55-ed3277c8491a.md) · *ft*
-- [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](0f2f4e5d-cf86-4ace-8df2-c2de377846db.md) · *ft*
-- [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](13118914-3428-4b36-a637-75462fe6fd14.md) · *ft*
-- [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](195a9df6-87b5-4583-9576-9366ed06acfd.md) · *ft*
-- [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](234920f3-83aa-4a7b-b10f-fe1f989330fd.md) · *ft*
-- [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](25ffab14-7276-474b-8ef2-422b75d4eb4d.md) · *ft*
-- [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](2f0622fd-8a27-4575-bf85-60c1c353e560.md) · *ft*
-- [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](40618baa-99a5-4cdd-8779-ff1adca30912.md) · *ft*
-- [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](4b7da2cb-ba5c-45e1-ad2d-be6e5a4eaa0d.md) · *ft*
-- [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](4bdfd7d3-356e-420d-a678-0e2dcfe4647c.md) · *ft*
-- [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](5dcc12b6-1480-426e-9243-f4f7fa6118e6.md) · *ft*
-- [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](5e0634cf-34a6-4094-bdbc-5f47ed2afaa4.md) · *ft*
-- [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](60836a20-2de4-4dd4-9d44-0469c1d3b232.md) · *ft*
-- [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](61b16655-5bca-46e0-9b0e-0080c2a91166.md) · *ft*
-- [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](61f88b48-9e01-4018-a02d-9b9ac2e00bbd.md) · *ft*
-- [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](63d09be7-ea05-4a0f-9c8c-7a50bb96b61c.md) · *ft*
-- [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](66a79c32-a633-40c1-87f9-5694dff11db9.md) · *ft*
 - [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](66ac82f4-a6a2-401d-bfe5-e054b28a1756.md) · *ft*
-- [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](67c5bde6-5997-4ab1-a513-7f3e7c3bd50b.md) · *ft*
-- [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](6f96dfe0-71c9-46f1-80c8-a6547de6e081.md) · *ft*
-- [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](9512862c-5b05-4d1e-a838-0a4f746a9396.md) · *ft*
-- [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](a5f84b41-5ffe-4240-abe1-4be830cd77af.md) · *ft*
-- [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](b7d0dd2e-585b-4768-a928-372bced8d648.md) · *ft*
-- [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](bb89ce01-2e77-4544-b526-2445c31ee742.md) · *ft*
-- [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](cb396535-9ec8-43e5-a49f-79521517f109.md) · *ft*
-- [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](d7d70243-ad1f-477a-8f9e-d3abc82497b9.md) · *ft*
-- [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](e027ac90-1030-46f0-bfdc-4413e6c57760.md) · *ft*
-- [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](e32bf670-a379-4d80-b808-3e1ccba47235.md) · *ft*
-- [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](f0b11472-bc13-4b5e-ab51-1e0e685dde75.md) · *ft*
-- [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](f8dc40e3-0b38-41d4-91ff-dcdcd1a3d12a.md) · *ft*
-- [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](f9de2e24-dc83-4701-a05a-703b3c2fb13c.md) · *ft*
-- [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](fd7a9a3c-c276-4ccb-a745-2de9e35805bb.md) · *ft*
 - [FT Crossword: Number 17,125](3904d328-3562-469d-adb7-27117ef86187.md) · *ft*
 - [Letter: More merits of monarchy](74a785d4-ddf8-4cd0-b485-3f1576c9ac6e.md) · *ft*
 - [Letter: Update on the Universities Superannuation Scheme](5501661d-c128-4a8d-a982-4afd32926ec1.md) · *ft*

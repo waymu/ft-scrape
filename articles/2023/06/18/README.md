@@ -1,6 +1,6 @@
 # 2023-06-18
 
-92 articles · [June 2023](../README.md)
+62 articles · [June 2023](../README.md)
 
 - [Investors sour on Beijing’s bid to boost state-owned enterprises](8e585e43-5451-49c8-ba06-d9177d2971e5.md) · *markets* (equities)
 - [Post-Brexit grants mired in red tape and uncertainty, warn local leaders](92c36e45-15fc-4f19-b05d-3e1816fc601c.md) · *ft*
@@ -57,37 +57,7 @@
 - [Politics class: No, British democracy isn’t safer than America’s](f7feb826-6cc1-4ceb-8d03-ba1de49607b2.md) · *ft*
 - [FCA restricts movement of assets by Odey’s hedge fund](c2ab57b4-ecb1-46c3-81bd-2fab7e314dc5.md) · *markets*
 - [FirstFT: AstraZeneca drafts plan to spin off China unit through Hong Kong listing](08bb13ee-5aee-49b5-86b4-2b62b0d0a16c.md) · *ft*
-- [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](0d1409d4-50fc-4cc2-81fd-6943cec93f57.md) · *ft*
-- [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](103911c1-95a4-44cb-a978-6c78d4493576.md) · *ft*
-- [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](1e4fe3cb-b94d-48ba-84b0-ccd7b6fa0aa0.md) · *ft*
-- [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](1e716d0d-d141-4ac6-95f3-d52807c5bbc5.md) · *ft*
-- [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](21735636-d6c7-41d0-b46c-7387011e6a93.md) · *ft*
-- [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](2897fbb2-4bd4-4f6d-af8c-56506ace21ba.md) · *ft*
-- [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](3b4eb75d-6ded-47f6-b093-3579928662a9.md) · *ft*
-- [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](3ef37b7b-de57-45ff-8e74-581193608c67.md) · *ft*
-- [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](3f53eb7b-a187-4fc4-901f-645d4d83204d.md) · *ft*
-- [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](47ac4cd5-a958-4f63-ace3-bedc308a7931.md) · *ft*
-- [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](47d6f520-b973-406d-ae95-405dcc3fba52.md) · *ft*
-- [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](5ff9a3a5-5d80-43fe-8229-53363fa46aca.md) · *ft*
-- [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](77b7cbe8-f355-4653-9d62-7facd28a5725.md) · *ft*
-- [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](8438fa0a-b389-4a8e-8090-b61b74930a89.md) · *ft*
-- [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](8e58c41e-0a77-4814-8210-6530f33ebc1e.md) · *ft*
-- [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](90458214-1fd1-4f77-90f0-271cc0a3febf.md) · *ft*
-- [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](94602055-6f0d-40e9-886f-3867d8d9c5a4.md) · *ft*
-- [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](963867a6-8d5f-4f87-8eba-461ec54f67dc.md) · *ft*
-- [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](ad29f304-2d91-4211-b99a-6ca011c85932.md) · *ft*
-- [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](adfcdb3d-404f-415e-aca1-bf00889240f8.md) · *ft*
-- [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](b7f82858-1f07-441c-8340-b73b0ba10554.md) · *ft*
 - [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](b980c6b2-8326-4406-9e05-c781ad5a6c17.md) · *ft*
-- [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](ca68093f-e2e8-40e5-8af6-52eea40e2fda.md) · *ft*
-- [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](cf33f2ec-6290-49ca-83af-0c4d5c2b2b42.md) · *ft*
-- [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](cf5578af-03f2-4474-bce2-f7a3cb7accd6.md) · *ft*
-- [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](e328e4f8-3f2b-4498-9804-4617d1f8d9eb.md) · *ft*
-- [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](e71d8c71-0fcf-4279-b932-155a980c3d7e.md) · *ft*
-- [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](ec87531f-f616-4cfe-86ee-f29e5f496d6d.md) · *ft*
-- [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](f35a618d-4cc1-4209-9554-971ac22614b1.md) · *ft*
-- [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](f6e72355-e790-4223-bbed-fe994c974e80.md) · *ft*
-- [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](ff238a9d-d4d4-4600-9c6a-1dbfdadb2136.md) · *ft*
 - [Thailand’s moment of truth: Pita’s struggle for new regime continues](fff53142-f594-4fe2-bc75-cd518fc295d0.md) · *ft*
 - [Martin Wolf on saving democratic capitalism: Hillary Clinton](2ab551d4-5dc5-41e5-ada6-6ead3bbe3535.md) · *martin-wolf*
 - [FT Crossword: Number 17,446](a66dfd8d-eb7a-4b11-b680-cadbee3a0847.md) · *ft*

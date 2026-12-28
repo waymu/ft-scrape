@@ -1,6 +1,6 @@
 # 2023-06-15
 
-168 articles · [June 2023](../README.md)
+136 articles · [June 2023](../README.md)
 
 - [Australia recalibrates safeguard mechanism to hit carbon targets](e2e0feab-f6f6-417f-b208-eee5340ccb4e.md) · *ft*
 - [India’s infrastructure boom poses steel and cement emissions challenge](9e0c0b34-f1c8-4c07-8940-d33833c29ff7.md) · *ft*
@@ -126,39 +126,7 @@
 - [FirstFT: Wall Street job cuts set to surpass 11,000 this year](896149a2-e64d-4d00-a5da-e93fa29b82a0.md) · *ft*
 - [US bank regulator begins $460mn sale of SVB’s German assets](ed947272-71ea-4ed3-996d-b107aad605d6.md) · *ft*
 - [Is crypto a security, bro?](a80005e6-07a7-4dae-ac34-5c1d98f6d4a4.md) · *ft*
-- [Live news updates from June 16: Michael Jordan agrees Charlotte Hornets sale, Russia transfers nuclear weapons to Belarus](05276428-fa85-41fb-87c0-0edc6c32ab85.md) · *ft*
-- [Live news updates from June 16: Michael Jordan agrees Charlotte Hornets sale, Russia transfers nuclear weapons to Belarus](0ae2a56f-9152-48cc-a961-490ce7b0cc19.md) · *ft*
-- [Live news updates from June 16: Michael Jordan agrees Charlotte Hornets sale, Russia transfers nuclear weapons to Belarus](19b2e52c-a5c4-485d-9dae-d3485df0ac15.md) · *ft*
-- [Live news updates from June 16: Michael Jordan agrees Charlotte Hornets sale, Russia transfers nuclear weapons to Belarus](33d9c353-a851-4cc1-8fda-7d4f33516f9f.md) · *ft*
-- [Live news updates from June 16: Michael Jordan agrees Charlotte Hornets sale, Russia transfers nuclear weapons to Belarus](3caf95c9-439e-4c50-91aa-3cd1f0c84b33.md) · *ft*
-- [Live news updates from June 16: Michael Jordan agrees Charlotte Hornets sale, Russia transfers nuclear weapons to Belarus](419647ea-7f87-4f95-bf1f-eaed78cfcfd2.md) · *ft*
-- [Live news updates from June 16: Michael Jordan agrees Charlotte Hornets sale, Russia transfers nuclear weapons to Belarus](4a9a5df4-d01a-4334-bf74-d6fcf110817f.md) · *ft*
-- [Live news updates from June 16: Michael Jordan agrees Charlotte Hornets sale, Russia transfers nuclear weapons to Belarus](500a6dab-f49e-4494-87cc-2b0a072efdd0.md) · *ft*
-- [Live news updates from June 16: Michael Jordan agrees Charlotte Hornets sale, Russia transfers nuclear weapons to Belarus](5af20ba4-03fe-4b69-8281-94cd2b5363d0.md) · *ft*
-- [Live news updates from June 16: Michael Jordan agrees Charlotte Hornets sale, Russia transfers nuclear weapons to Belarus](63021b8d-7823-4c8f-9979-c0056539957f.md) · *ft*
-- [Live news updates from June 16: Michael Jordan agrees Charlotte Hornets sale, Russia transfers nuclear weapons to Belarus](7012de36-4ce3-4f95-9c32-20d78d84e654.md) · *ft*
-- [Live news updates from June 16: Michael Jordan agrees Charlotte Hornets sale, Russia transfers nuclear weapons to Belarus](785546f0-4ed3-41a1-b11a-1dbaf58d96c3.md) · *ft*
-- [Live news updates from June 16: Michael Jordan agrees Charlotte Hornets sale, Russia transfers nuclear weapons to Belarus](844087f5-48c5-4afa-882f-dc8401f51d59.md) · *ft*
-- [Live news updates from June 16: Michael Jordan agrees Charlotte Hornets sale, Russia transfers nuclear weapons to Belarus](8bcf060d-c734-452c-bf0a-7f652da3069d.md) · *ft*
-- [Live news updates from June 16: Michael Jordan agrees Charlotte Hornets sale, Russia transfers nuclear weapons to Belarus](913c3b2d-c4c9-471d-9448-565b7ec00a09.md) · *ft*
-- [Live news updates from June 16: Michael Jordan agrees Charlotte Hornets sale, Russia transfers nuclear weapons to Belarus](95351ec1-e0ed-40e4-a9c3-bda9fdda7dcd.md) · *ft*
-- [Live news updates from June 16: Michael Jordan agrees Charlotte Hornets sale, Russia transfers nuclear weapons to Belarus](9948fa2e-f482-46be-bf19-9fc0807ee48b.md) · *ft*
-- [Live news updates from June 16: Michael Jordan agrees Charlotte Hornets sale, Russia transfers nuclear weapons to Belarus](9d433509-1433-41df-94d3-d4fa398bb599.md) · *ft*
-- [Live news updates from June 16: Michael Jordan agrees Charlotte Hornets sale, Russia transfers nuclear weapons to Belarus](a6fc5e88-68a2-408c-8063-fe044ba8721a.md) · *ft*
-- [Live news updates from June 16: Michael Jordan agrees Charlotte Hornets sale, Russia transfers nuclear weapons to Belarus](ad1a8757-bbc9-4f23-8617-7a383d2539ed.md) · *ft*
-- [Live news updates from June 16: Michael Jordan agrees Charlotte Hornets sale, Russia transfers nuclear weapons to Belarus](cbe1b429-7479-4a81-b1c8-e0ab596af84c.md) · *ft*
 - [Live news updates from June 16: Michael Jordan agrees Charlotte Hornets sale, Russia transfers nuclear weapons to Belarus](cdecd71d-fb49-45ed-bccb-3ccee02f5233.md) · *ft*
-- [Live news updates from June 16: Michael Jordan agrees Charlotte Hornets sale, Russia transfers nuclear weapons to Belarus](ce703bfe-d6c2-41d9-a12d-2869850f0795.md) · *ft*
-- [Live news updates from June 16: Michael Jordan agrees Charlotte Hornets sale, Russia transfers nuclear weapons to Belarus](cf4b8b8b-96fe-48dc-b21a-f763e32506e3.md) · *ft*
-- [Live news updates from June 16: Michael Jordan agrees Charlotte Hornets sale, Russia transfers nuclear weapons to Belarus](d2275cb4-22f4-4c55-989a-f19cf7267987.md) · *ft*
-- [Live news updates from June 16: Michael Jordan agrees Charlotte Hornets sale, Russia transfers nuclear weapons to Belarus](deccd267-e00f-4c65-87d2-c3971b045cf1.md) · *ft*
-- [Live news updates from June 16: Michael Jordan agrees Charlotte Hornets sale, Russia transfers nuclear weapons to Belarus](e6d1f751-16fe-45d4-b132-b84aa001d82a.md) · *ft*
-- [Live news updates from June 16: Michael Jordan agrees Charlotte Hornets sale, Russia transfers nuclear weapons to Belarus](e90f3f18-9c5d-402f-b8df-b472b35b0658.md) · *ft*
-- [Live news updates from June 16: Michael Jordan agrees Charlotte Hornets sale, Russia transfers nuclear weapons to Belarus](edd09352-7d0f-4b6b-a969-fd08c1efb6d1.md) · *ft*
-- [Live news updates from June 16: Michael Jordan agrees Charlotte Hornets sale, Russia transfers nuclear weapons to Belarus](f1ac0dad-7362-4bef-a692-75a9f9a8f729.md) · *ft*
-- [Live news updates from June 16: Michael Jordan agrees Charlotte Hornets sale, Russia transfers nuclear weapons to Belarus](f680e717-23e2-4f4d-acbf-991ef4178f71.md) · *ft*
-- [Live news updates from June 16: Michael Jordan agrees Charlotte Hornets sale, Russia transfers nuclear weapons to Belarus](fc6fb7db-be5a-4ebd-9ed7-445643871f83.md) · *ft*
-- [Live news updates from June 16: Michael Jordan agrees Charlotte Hornets sale, Russia transfers nuclear weapons to Belarus](ffa9c321-a84b-4af7-8dc7-0544f63821ae.md) · *ft*
 - [BlackRock delves deeper into crypto with push for bitcoin ETF](49963916-572b-4591-8bb6-7efd06ec0961.md) · *markets*
 - [JPMorgan claims Frank founder told staff to overstate user numbers](3191f614-8fd6-478b-b9ab-00db3f838b7c.md) · *technology*
 - [Letter: Toxicity of Odey means break-up is the right choice](2954f4f3-16a9-4035-b39d-d1a8c3bd85ea.md) · *ft*

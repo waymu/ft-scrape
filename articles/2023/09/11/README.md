@@ -1,6 +1,6 @@
 # 2023-09-11
 
-146 articles · [September 2023](../README.md)
+113 articles · [September 2023](../README.md)
 
 - [Correction: Inceptive](f7be6578-6b70-4964-8267-d8f3416e0491.md) · *ft*
 - [Letter: Personalised mental health treatment is the way to go](1de9c7f2-ce25-4e7c-b447-7415c9fb1e8a.md) · *ft*
@@ -104,40 +104,7 @@
 - [FirstFT: ‘The beginning of the end’ of fossil fuels](c4a7f3bd-2d0c-4233-b895-60a10600d4fa.md) · *markets*
 - [Jamie Dimon warns investors over bank stocks if US capital rules enacted](ccd0f68c-2543-4e02-bbbc-0101d04609e1.md) · *markets*
 - [Libya flooding leaves hundreds feared dead](a05f7b93-7a67-4c76-adac-288f7874c4a1.md) · *ft*
-- [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](06652813-a7e7-4152-8759-62f9fb465648.md) · *ft*
-- [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](1f2aa5d3-c3b4-4e89-833c-1f87fea6adfd.md) · *ft*
-- [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](27838938-8c90-4322-9468-506de0f600e1.md) · *ft*
-- [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](28111a86-9a30-4167-a934-e8e1659e2de0.md) · *ft*
-- [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](3ddd6570-7e45-424a-b501-ee4367653a50.md) · *ft*
-- [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](3e05b92c-3c5f-4685-8444-5994f38a2d6d.md) · *ft*
-- [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](4e6e9b0b-c508-45ce-a03b-406f2acdc532.md) · *ft*
-- [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](50dc9d41-fce8-4a51-9d35-a3aaca2b5293.md) · *ft*
-- [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](50e6cadb-7709-493d-9103-58092ff120bf.md) · *ft*
-- [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](55d8fd03-3321-4b95-9df2-656bce1f75f8.md) · *ft*
-- [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](6222df0a-c9de-4542-9f69-19e965bef32d.md) · *ft*
-- [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](68950933-26fc-4afc-8b26-75e0f6177ac3.md) · *ft*
-- [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](6dfd24e8-9a19-4eef-b826-b3b35c1256d0.md) · *ft*
-- [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](79c24e61-2b01-4acf-962f-47e5fae18a47.md) · *ft*
-- [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](a1e40ab1-4d98-40ea-b363-1bedb109a096.md) · *ft*
-- [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](a54bbae2-909c-4b1b-8d69-30cede42aa12.md) · *ft*
-- [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](a5f68d96-9b6c-4b03-9757-5b80f62a86f4.md) · *ft*
-- [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](a6a9c743-9b0d-462d-8ac4-4579de27be00.md) · *ft*
-- [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](aa8e52ec-780d-41cf-b543-844ffa5a5d84.md) · *ft*
-- [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](ae0096ff-7d40-4d53-bfc2-e5644ea0b99e.md) · *ft*
-- [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](b5d1e1e0-5ee8-4355-a31c-de41bc77a697.md) · *ft*
-- [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](b8b30d79-7944-493b-9bc7-7fe53eaa19e0.md) · *ft*
-- [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](bc5e4b23-66d1-4f11-8741-1b800f1b1c89.md) · *ft*
-- [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](c0039cba-7d44-45e8-a08c-58eb4094a8d1.md) · *ft*
-- [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](cad64ff3-3f4b-4497-9abc-d746dc4d0d05.md) · *ft*
-- [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](cc7f10e4-ca30-4fbd-a6d6-dffec305e258.md) · *ft*
-- [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](d70dd4ec-f9bf-4f94-a3c7-e17e8b7bc494.md) · *ft*
-- [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](d8cd2af1-2c9e-40f4-a7e2-fe28b56e008e.md) · *ft*
-- [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](dcf21e55-8a93-4957-b5d5-8fcadf29d428.md) · *ft*
-- [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](e013bb87-c9e3-4583-851a-2c3a773c534e.md) · *ft*
 - [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](e7504053-2108-40d8-a898-3cda891140ac.md) · *ft*
-- [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](f1a3cf1f-cc29-483f-828e-882ad173b9be.md) · *ft*
-- [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](f1bd7f7d-5e4c-4bbc-8bdc-b41998788db1.md) · *ft*
-- [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](f96a4f13-5205-4b7f-a350-954b00d9652c.md) · *ft*
 - [Letter: Public tends to be more sceptical than forecasters](ccbaef6c-e275-46f8-a224-11c0cafabd5f.md) · *ft*
 - [FT Crossword: Number 17,520](2053e663-5cdb-4fa5-b585-f91c00c368fa.md) · *ft*
 - [Letter: This water option merits Singapore-on-Thames tag](8a27c08f-5a84-46da-9b1c-d0410b072e17.md) · *ft*

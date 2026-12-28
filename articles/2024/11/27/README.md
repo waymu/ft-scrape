@@ -1,6 +1,6 @@
 # 2024-11-27
 
-145 articles · [November 2024](../README.md)
+115 articles · [November 2024](../README.md)
 
 - [Letter: Trade protection policies have worked well in Asia](fcfb1b22-5034-478d-96d9-2bea49d517e5.md) · *ft*
 - [Letter: Business schools should offer transition funding](794d7977-5a3d-4868-b152-d9a6d7674c78.md) · *ft*
@@ -113,37 +113,7 @@
 - [FirstFT: Europe should co-operate with Trump on tariffs, says Lagarde](c65e604f-98b7-403d-9bbc-d21d691b7402.md) · *ft*
 - [Met police opens investigation into Mohamed Al Fayed’s associates](2015241b-5343-416a-b77b-5de27473474b.md) · *ft*
 - [US regulators approve first round-the-clock stock exchange](fc41c6fe-2a34-48fd-ac94-68bd08c5bdff.md) · *equities*
-- [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](16708572-6509-45dd-8410-21ad344c5a35.md) · *ft*
-- [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](23350eb9-a5e2-479f-855e-fb787d5e5b9c.md) · *ft*
-- [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](2556ab7b-47fb-4806-bd92-a34a5ca5a215.md) · *ft*
-- [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](2974b1fa-9c07-48cc-bd53-748f89df74f8.md) · *ft*
-- [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](2bdc034b-4c13-4d8e-b859-975d98400de9.md) · *ft*
-- [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](33a1514a-ba04-4e39-8b7c-671f6b29bc20.md) · *ft*
-- [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](36e1ac7a-57fe-47ce-9407-081f1820efcc.md) · *ft*
-- [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](373d6a1b-523d-41fe-b14b-a2eaed2256c8.md) · *ft*
-- [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](3b84aac4-d3fb-4f6e-b55d-bd401659515f.md) · *ft*
-- [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](46d3661c-111b-4a62-80a8-4df1539734e2.md) · *ft*
-- [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](5751ce7a-7a5a-4671-acda-cee928c82ffd.md) · *ft*
-- [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](6c192fd3-ddee-4997-b116-9569178a1d08.md) · *ft*
-- [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](7d277af3-6f98-4988-8b7f-397468477234.md) · *ft*
-- [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](82dd77b4-2482-4f6e-a5b4-2860b46e1684.md) · *ft*
-- [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](88162fee-dd32-47bc-b1e3-a8877c5d7150.md) · *ft*
-- [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](88787e05-d915-4754-bfee-e5e8660ed292.md) · *ft*
-- [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](931e758b-5b45-43a9-ac0a-07aa0c3af4a4.md) · *ft*
-- [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](96a3d601-2ce0-4b24-bb2b-32f5d3970c98.md) · *ft*
-- [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](9b36d4f9-4192-48dd-bf0a-7fa6b4fab25a.md) · *ft*
-- [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](a83cdd48-3575-4c36-b162-7a8aabea4066.md) · *ft*
-- [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](ae678283-507d-49b3-ba32-f1f2020c1b63.md) · *ft*
-- [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](b0e36e66-8819-4850-882a-bc42fb7bbba1.md) · *ft*
-- [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](b6bcc7f6-62e6-44a8-8c0b-a9b2efb13883.md) · *ft*
-- [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](be6b0977-5165-49c6-ac6a-c5bf3ce7616d.md) · *ft*
-- [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](c0b06ea8-df3b-47c9-aae1-6cca984546a8.md) · *ft*
-- [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](ccf1e0a7-b749-40ff-8858-f0c6c26814c8.md) · *ft*
 - [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](d509fcf7-465b-4974-8de4-376dfb0db0e3.md) · *ft*
-- [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](d5c87c29-29a7-4cb8-b73d-44162cfd2cc6.md) · *ft*
-- [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](e13b58dc-7d74-419f-a6ed-4a90774ee20f.md) · *ft*
-- [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](e77ac54c-dc7e-420b-a148-b336741d3880.md) · *ft*
-- [Live news updates from November 28: UK to overhaul points-based immigration system; French bond yields pass Greece’s as budget concerns swirl](f8d1f170-32a3-49fe-9961-84c0097fe71e.md) · *ft*
 - [Donald Trump considers tough antitrust advocate for justice department unit](b7b94fc0-f6df-4b7b-85d9-c55d2bcdb2dd.md) · *markets*
 - [Trump promises trade tariffs from day one of his administration](e0556ad4-df56-4131-9600-8577c222f225.md) · *ft*
 - [BlackRock has deal to buy private credit manager HPS](971b12f5-b89f-4aaf-b95e-c8947e689c30.md) · *markets*

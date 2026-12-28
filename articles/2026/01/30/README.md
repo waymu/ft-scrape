@@ -1,6 +1,6 @@
 # 2026-01-30
 
-161 articles · [January 2026](../README.md)
+125 articles · [January 2026](../README.md)
 
 - [FT Crossword: Number 18,281](0c30e5b4-b948-4f84-b7a8-7c3395e7a5c9.md) · *ft*
 - [HSBC targets Hong Kong IPOs after missing out on listings boom](77686338-b041-4fd1-8612-7d1d097b8cb9.md) · *markets*
@@ -71,43 +71,7 @@
 - [Binary Puzzle Number 94](6a09ec25-9193-402c-a83c-93463590f1b5.md) · *ft*
 - [Mini Crossword Number 94](e6ef0954-1d4d-48e2-8c8a-59982a8638d3.md) · *ft*
 - [16 hot tools for the workout cool-down](527fdf0f-86e2-47a8-aaef-7d41108c8b7f.md) · *ft*
-- [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](0a8234b7-774d-495e-b6a7-28fe7b8b5c27.md) · *ft*
-- [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](0e8263df-d3d5-4cd1-9c23-1fe221f9bbe2.md) · *ft*
-- [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](1a27d93a-b015-4430-8615-922ef0ec7627.md) · *ft*
-- [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](1c8770ea-09db-439f-8552-50983f7018df.md) · *ft*
-- [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](1fb5c4e7-841d-4b97-841c-273757324c75.md) · *ft*
-- [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](35e8e6f8-e4cb-4822-9df1-039481c28b98.md) · *ft*
-- [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](37a554b2-b3a0-4014-9303-63933da94eae.md) · *ft*
-- [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](3b093417-4970-448a-ad0d-1684f62ce369.md) · *ft*
 - [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](4147a182-485b-439c-9080-94614fa03f0e.md) · *ft*
-- [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](44a83c3f-1725-46f3-8ff0-883d9ef89e37.md) · *ft*
-- [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](44c9a2a4-afdd-478b-a794-a901db307244.md) · *ft*
-- [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](465672a8-54cd-4946-8fbd-315a70743837.md) · *ft*
-- [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](4f125cf1-7439-4dbf-94e2-76d3a67416ee.md) · *ft*
-- [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](50bde837-5856-47af-ba40-579a520da852.md) · *ft*
-- [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](746106ca-95cf-41cf-a550-5bc1a696c68a.md) · *ft*
-- [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](8ed93e93-6929-4a68-9bd4-6ce496577228.md) · *ft*
-- [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](990cacac-fb83-4779-9412-e653b89f50d1.md) · *ft*
-- [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](9927224a-3607-4860-b8e6-832e5bb2141c.md) · *ft*
-- [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](9f031cb7-c46e-431e-97c2-f8ccd567009d.md) · *ft*
-- [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](a656591f-226b-4f42-888e-255a4d04d4b7.md) · *ft*
-- [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](a99973ff-903e-495b-8f7e-b79f2f12b1e3.md) · *ft*
-- [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](b32955e7-5a9f-4042-b7a6-5a913ebec6f3.md) · *ft*
-- [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](b4cbce10-be42-4cea-96c0-db5aae93ea83.md) · *ft*
-- [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](c641e44b-6bd9-4011-8706-71ddde4d99ff.md) · *ft*
-- [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](caf0e958-4058-47df-8cee-695792191f97.md) · *ft*
-- [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](cb3c93a5-a499-4f5c-986d-6d7fe6e35eb3.md) · *ft*
-- [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](cf7517c3-bf49-471f-9e19-d827d2cf731b.md) · *ft*
-- [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](cff940a3-a784-4f80-b741-c043243a0713.md) · *ft*
-- [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](d5cf6e27-3b0e-4aea-b5f2-6433b7ad939f.md) · *ft*
-- [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](d665bdf1-b42b-4626-a539-2e040f781cb5.md) · *ft*
-- [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](dc6faea3-48a8-477b-9d6d-6da4e0cd7ffc.md) · *ft*
-- [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](e893dcea-1854-41c2-9291-575899eac0f1.md) · *ft*
-- [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](e8aa519b-cb4f-476b-b9e2-5a6de66bf9ad.md) · *ft*
-- [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](ec48f3d6-f137-49f5-871b-b52d2f02df6c.md) · *ft*
-- [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](f959bbdd-89ce-4fa7-acca-0c91d473ad6d.md) · *ft*
-- [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](fcfc4026-d0e2-45c7-87a8-834f9fdbcbcf.md) · *ft*
-- [Federal Reserve live: Donald Trump nominates Kevin Warsh to be Fed chair, Dollar jumps by the most since May 2025](feb03a9d-348c-4f2a-8a03-19cd4776ce07.md) · *ft*
 - [Chevron pledges tight rein on Venezuela spending as US pushes oil majors to invest](bb96f8b9-8364-467b-ba1a-423d3030f541.md) · *markets*
 - [Marian Goodman, gallerist, 1928-2026](4e252de7-1091-4a60-9c29-8602cccf4756.md) · *ft*
 - [Donald Trump nominates Kevin Warsh as Federal Reserve chair](a08f1b78-4816-4ff1-819c-e67e59c8d767.md) · *ft*

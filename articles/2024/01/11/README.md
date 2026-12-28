@@ -1,6 +1,6 @@
 # 2024-01-11
 
-164 articles · [January 2024](../README.md)
+119 articles · [January 2024](../README.md)
 
 - [Letter: Meloni government swims against the tide of history](82d4558a-1cac-49b5-bed8-4715361c988d.md) · *ft*
 - [Letter: FT lunch article is just the cure for my writer’s block](ac6a3bb2-2292-4129-8734-2a1fb89f536b.md) · *ft*
@@ -120,49 +120,4 @@
 - [Lagarde says Trump represents ‘a threat’ to Europe](a092a2c7-bc36-407b-81a4-907532b6617d.md) · *ft*
 - [Correction: Richard Armit­age](51714348-ba13-40ea-85f2-45e1d77b0305.md) · *ft*
 - [Ex-Post Office boss Paula Vennells gives up CBE in wake of Horizon scandal](6066446f-cee8-4796-91f5-a3bfffb39545.md) · *ft*
-- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](01dc7fc8-f4bb-40c2-a314-07b1eb71c2a5.md) · *ft*
-- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](0a3e7d12-f019-42a1-a39a-d0700eac79c8.md) · *ft*
-- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](0ab1152b-9042-47e5-8773-29954e9bfc5f.md) · *ft*
-- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](138413c9-c356-40f8-8832-f73f51a6451e.md) · *ft*
-- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](3191baef-25cf-4cbb-8849-49b2ff45a982.md) · *ft*
-- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](3b0908ac-6b75-417e-9354-6089ba441e7b.md) · *ft*
-- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](4117ab07-d236-444f-99d7-25d26925b645.md) · *ft*
-- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](4eb4064e-5b11-4749-b6cb-6b8b8b13aef6.md) · *ft*
-- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](4ebba963-e937-4acf-83f6-14aabe1897b1.md) · *ft*
-- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](5a2deb9f-301c-4df1-a69f-9884b5831809.md) · *ft*
-- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](618c8e9e-6ee3-450a-a57d-598c445c3055.md) · *ft*
-- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](6a1f20fb-b651-43be-bff0-135a9716c529.md) · *ft*
-- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](6e5672f2-6e0b-4467-a2de-a2db27ddf56d.md) · *ft*
-- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](7b39032e-fc7f-4b89-9f4c-36f7ebae4b50.md) · *ft*
-- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](7e21c261-4bd3-4815-8b34-acde5c4d6185.md) · *ft*
-- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](8251f166-bf03-46db-93c9-e23e5e91dd9b.md) · *ft*
-- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](88075172-3a6f-463a-9259-dcc15d889f91.md) · *ft*
-- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](8a618f92-c7e9-466d-b054-260b0c03964f.md) · *ft*
-- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](91917da7-2d96-44e1-b5f2-4484325167a9.md) · *ft*
-- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](91a723ff-d43e-4f8e-9c70-9fa364dbd743.md) · *ft*
-- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](932a0585-c5c8-44c5-ad15-f052dc8f1732.md) · *ft*
-- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](9410b371-911e-42ba-9b6e-f7f6be51179b.md) · *ft*
-- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](9656f463-c19e-49a2-9f81-5421313fddc7.md) · *ft*
-- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](a5d10309-f669-4192-9cb8-1dcbd1c1d495.md) · *ft*
-- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](a836dfa3-2d00-4614-85fb-d9f37c093f4a.md) · *ft*
-- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](a863712d-7197-4b5a-a007-082939dddb2d.md) · *ft*
-- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](a93eda0b-5e8e-45e7-b2be-12e5033036d3.md) · *ft*
 - [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](ae641cf6-76c8-42ba-aba1-8ae9e601037d.md) · *ft*
-- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](b4a16170-32d3-452b-b4ca-e50c2ec5b85e.md) · *ft*
-- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](b93accf3-9f91-4c3a-80f1-95032ffe3aa9.md) · *ft*
-- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](b97717ab-d5a7-4cac-9f0c-2b61c49ac2e2.md) · *ft*
-- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](ba1df04d-9108-4c64-b2f7-d9ab666974e3.md) · *ft*
-- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](baef8f78-4d1c-46eb-892d-fed41e7cde85.md) · *ft*
-- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](c863c632-1baf-414f-b43a-5d9c10baf4df.md) · *ft*
-- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](c9d1944e-3171-457a-8bc4-4280f5c0b412.md) · *ft*
-- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](ce809b5b-d4cb-4270-815a-a097f7bf11f2.md) · *ft*
-- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](d0726b82-a96b-4c68-a275-336d303c3dd6.md) · *ft*
-- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](d3d4ba2d-61ac-4d9a-ab9c-84264c519137.md) · *ft*
-- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](dd48073c-bafa-405a-8e65-a8db7aea422b.md) · *ft*
-- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](dfa91ea9-4662-4f7f-b087-31d5746e942e.md) · *ft*
-- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](e34b2140-8287-486b-b568-107f853dfbd6.md) · *ft*
-- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](eb5a5ea9-5685-476a-9e56-479f500f1af2.md) · *ft*
-- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](ed14a1d1-e33b-4748-8f64-71016f474d6e.md) · *ft*
-- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](f79b67a9-52da-4afe-ba46-b3ba834e1cfe.md) · *ft*
-- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](f8219ece-1527-45be-8b07-8be99f36b0fe.md) · *ft*
-- [News updates from January 12: China pledges to ‘smash’ Taiwan independence, US wholesale inflation declines](f947ebb6-ca90-4b81-af52-19522828fb75.md) · *ft*

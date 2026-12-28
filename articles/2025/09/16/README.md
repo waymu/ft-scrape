@@ -1,6 +1,6 @@
 # 2025-09-16
 
-129 articles · [September 2025](../README.md)
+109 articles · [September 2025](../README.md)
 
 - [New US bill could damage Indian tech’s outsourcing model](5e9cdd4b-08dc-412a-bb61-f55dea372641.md) · *ft*
 - [Top sensor maker Hesai warns world not ready for fully driverless cars](1cea9526-17a8-4554-a660-1c1e6d69676b.md) · *technology*
@@ -68,27 +68,7 @@
 - [Billionaire Carlos Slim’s growing presence in Mexico’s energy sector](429d1a81-9ebe-4f58-9bef-2f73ce3dd094.md) · *markets*
 - [The Bank of England’s gilty secret](544ee743-fe9d-4944-b23e-f13b3e78e4f7.md) · *markets*
 - [Industrial strategy needs more than ‘superstars’](3a919be7-306c-4f0e-a54d-fb714b00009d.md) · *ft*
-- [As it happened: Donald Trump arrives in UK for second state visit](07fcbc11-55a8-411f-9ce9-89a5f0843d56.md) · *ft*
-- [As it happened: Donald Trump arrives in UK for second state visit](11b419d5-5c8f-4216-8b4b-7517eebf7e37.md) · *ft*
-- [As it happened: Donald Trump arrives in UK for second state visit](13ee6b6d-ec33-4262-8766-f805c320ae88.md) · *ft*
-- [As it happened: Donald Trump arrives in UK for second state visit](26972d32-8d85-47c6-b486-3129259ca06d.md) · *ft*
-- [As it happened: Donald Trump arrives in UK for second state visit](37482aa9-48d6-4c14-b2c2-2ab40e52cfa7.md) · *ft*
-- [As it happened: Donald Trump arrives in UK for second state visit](3d16e54e-97be-46c4-a548-932798042b68.md) · *ft*
-- [As it happened: Donald Trump arrives in UK for second state visit](4ace25ed-a973-4c85-813a-2093ae420a21.md) · *ft*
 - [As it happened: Donald Trump arrives in UK for second state visit](4ae6c7ab-db51-4a73-b37c-d660e61f610c.md) · *ft*
-- [As it happened: Donald Trump arrives in UK for second state visit](4cf15bfa-3ce5-4e6b-9b7c-d794aa5cda6f.md) · *ft*
-- [As it happened: Donald Trump arrives in UK for second state visit](527d8fba-e9ec-47f5-a319-c9dbaa46182c.md) · *ft*
-- [As it happened: Donald Trump arrives in UK for second state visit](57733d89-9ca9-44a2-931d-9db88a7104c1.md) · *ft*
-- [As it happened: Donald Trump arrives in UK for second state visit](5818ce84-73fb-4ad2-84aa-2ccd29a2a9af.md) · *ft*
-- [As it happened: Donald Trump arrives in UK for second state visit](5c25793d-3a23-4f11-98cc-fed3bdef59b8.md) · *ft*
-- [As it happened: Donald Trump arrives in UK for second state visit](7bef068e-5c0f-4244-9503-b56fc56b8d9d.md) · *ft*
-- [As it happened: Donald Trump arrives in UK for second state visit](7de8c364-43bf-46fe-852d-d5681cf0272b.md) · *ft*
-- [As it happened: Donald Trump arrives in UK for second state visit](835bd0d9-2df8-4808-8449-d5cadba7e588.md) · *ft*
-- [As it happened: Donald Trump arrives in UK for second state visit](89805441-5289-4393-8185-34f9bed8f3e3.md) · *ft*
-- [As it happened: Donald Trump arrives in UK for second state visit](8c6efff6-124c-4817-a83c-7096a0396e60.md) · *ft*
-- [As it happened: Donald Trump arrives in UK for second state visit](95f12ab4-637c-44a1-934c-0b245bd25df7.md) · *ft*
-- [As it happened: Donald Trump arrives in UK for second state visit](d21781d2-5fcf-4f8a-925e-7f7f2fdca651.md) · *ft*
-- [As it happened: Donald Trump arrives in UK for second state visit](fef36990-9986-42e4-8178-9c69c0f47505.md) · *ft*
 - [Under-fire Javier Milei appeals for weary Argentines’ patience](91796e46-75de-478c-acf7-4fb2c41fdcd2.md) · *ft*
 - [Patrick Drahi set to restart sale of stake in €10bn French broadband business](adfc363d-a787-4891-a07b-ff7ad549b75d.md) · *ft*
 - [Jaguar Land Rover’s output could take several months to normalise, fear suppliers](c67be2f2-4dcf-4656-888c-8711789cd9ae.md) · *ft*

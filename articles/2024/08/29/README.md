@@ -1,6 +1,6 @@
 # 2024-08-29
 
-146 articles · [August 2024](../README.md)
+115 articles · [August 2024](../README.md)
 
 - [Letter: Let’s make the winter fuel payment a taxable benefit](b2c8271d-7300-410f-aca6-5505cc2b0614.md) · *ft*
 - [Letter: EU can do more to blunt Putin’s energy squeeze](e914223e-65fb-4cc8-adee-9e85a68f7187.md) · *ft*
@@ -110,38 +110,7 @@
 - [FirstFT: JD Vance asks Peter Thiel to fund campaign and wants to break up Google](490ae437-ddb0-4390-ad86-91e7d07fc1f5.md) · *gillian-tett*
 - [Transcript: The ethics of investing for dictators](92302e15-002c-41b4-93cb-7ec07f7ac1ef.md) · *ft*
 - [Hungarian group withdraws Spanish trainmaker bid after Madrid veto](89d66dc4-f79b-49bf-9076-6b3841ed1ceb.md) · *ft*
-- [News updates from August 30: Fed’s preferred inflation gauge holds steady; Brazil’s top court suspends X](00dbff07-5ff4-4584-91b3-607b3975efdb.md) · *ft*
-- [News updates from August 30: Fed’s preferred inflation gauge holds steady; Brazil’s top court suspends X](039f9def-fb7b-415f-9f16-5a3d304fc01f.md) · *ft*
-- [News updates from August 30: Fed’s preferred inflation gauge holds steady; Brazil’s top court suspends X](167de8b8-3ea5-47bd-9ad1-f745955bfec2.md) · *ft*
-- [News updates from August 30: Fed’s preferred inflation gauge holds steady; Brazil’s top court suspends X](1a52143b-bfe2-449d-9f94-8e27c447b9f0.md) · *ft*
-- [News updates from August 30: Fed’s preferred inflation gauge holds steady; Brazil’s top court suspends X](1de90524-a204-4acb-afe6-8a325a4ccc34.md) · *ft*
-- [News updates from August 30: Fed’s preferred inflation gauge holds steady; Brazil’s top court suspends X](2285f7ac-d7be-4312-93df-c096ae5b8cd4.md) · *ft*
-- [News updates from August 30: Fed’s preferred inflation gauge holds steady; Brazil’s top court suspends X](2f74de5c-fcfa-403c-9cd2-26e416f0a4f6.md) · *ft*
-- [News updates from August 30: Fed’s preferred inflation gauge holds steady; Brazil’s top court suspends X](327282b0-efc8-4e3d-b822-3f5a855d7b88.md) · *ft*
-- [News updates from August 30: Fed’s preferred inflation gauge holds steady; Brazil’s top court suspends X](3272d85c-3ab9-4423-a216-626091a88de9.md) · *ft*
-- [News updates from August 30: Fed’s preferred inflation gauge holds steady; Brazil’s top court suspends X](45cdc71d-6e2f-4464-ab76-c1c589b483fe.md) · *ft*
-- [News updates from August 30: Fed’s preferred inflation gauge holds steady; Brazil’s top court suspends X](4865085c-3253-4a4e-933c-689b27f5bd0b.md) · *ft*
-- [News updates from August 30: Fed’s preferred inflation gauge holds steady; Brazil’s top court suspends X](4eee2981-00b4-485c-a561-681e05b903a1.md) · *ft*
-- [News updates from August 30: Fed’s preferred inflation gauge holds steady; Brazil’s top court suspends X](630b3d66-6fce-4901-9d49-7e115806339f.md) · *ft*
-- [News updates from August 30: Fed’s preferred inflation gauge holds steady; Brazil’s top court suspends X](633adcd3-5985-4af4-a1ae-daeedf1fd757.md) · *ft*
-- [News updates from August 30: Fed’s preferred inflation gauge holds steady; Brazil’s top court suspends X](78ebe3b2-2623-4513-ae55-8f0480fa07bb.md) · *ft*
-- [News updates from August 30: Fed’s preferred inflation gauge holds steady; Brazil’s top court suspends X](7d34e277-d6fa-42af-b1ee-5323dda4b61b.md) · *ft*
-- [News updates from August 30: Fed’s preferred inflation gauge holds steady; Brazil’s top court suspends X](9c113429-2da8-4ae2-a241-7571f9f5791c.md) · *ft*
 - [News updates from August 30: Fed’s preferred inflation gauge holds steady; Brazil’s top court suspends X](9f4bff61-450e-4142-bc9a-e181b6909691.md) · *ft*
-- [News updates from August 30: Fed’s preferred inflation gauge holds steady; Brazil’s top court suspends X](a656518f-b712-4d16-9ce7-a00baf199e9f.md) · *ft*
-- [News updates from August 30: Fed’s preferred inflation gauge holds steady; Brazil’s top court suspends X](b2395523-f9f1-44e3-b517-e89196f43c35.md) · *ft*
-- [News updates from August 30: Fed’s preferred inflation gauge holds steady; Brazil’s top court suspends X](b327fdae-1088-4ebc-aae2-d1d364a35b33.md) · *ft*
-- [News updates from August 30: Fed’s preferred inflation gauge holds steady; Brazil’s top court suspends X](b79aa837-2d59-495c-9d79-0282fe1ed973.md) · *ft*
-- [News updates from August 30: Fed’s preferred inflation gauge holds steady; Brazil’s top court suspends X](baac6a81-9381-4f9e-8d32-0ddf7393721d.md) · *ft*
-- [News updates from August 30: Fed’s preferred inflation gauge holds steady; Brazil’s top court suspends X](bca2473a-c360-41c3-9807-6d010f2b9b1a.md) · *ft*
-- [News updates from August 30: Fed’s preferred inflation gauge holds steady; Brazil’s top court suspends X](c5caee2d-491d-40ef-aeb8-7046eaf03678.md) · *ft*
-- [News updates from August 30: Fed’s preferred inflation gauge holds steady; Brazil’s top court suspends X](c695c232-d50e-4778-90c3-bced2c7a8ac6.md) · *ft*
-- [News updates from August 30: Fed’s preferred inflation gauge holds steady; Brazil’s top court suspends X](c7e1227e-99d7-468b-b4d0-9efe9219bf57.md) · *ft*
-- [News updates from August 30: Fed’s preferred inflation gauge holds steady; Brazil’s top court suspends X](ccadd15d-263d-4136-916c-d856d261fd0c.md) · *ft*
-- [News updates from August 30: Fed’s preferred inflation gauge holds steady; Brazil’s top court suspends X](d00ec0da-3e69-404e-896e-1d23a2c2bfcc.md) · *ft*
-- [News updates from August 30: Fed’s preferred inflation gauge holds steady; Brazil’s top court suspends X](d5d6d2c9-31e2-46b0-9308-0ebf35cc308b.md) · *ft*
-- [News updates from August 30: Fed’s preferred inflation gauge holds steady; Brazil’s top court suspends X](d76becf3-aab6-4514-aca9-ff3744fcd0a9.md) · *ft*
-- [News updates from August 30: Fed’s preferred inflation gauge holds steady; Brazil’s top court suspends X](e053b067-dfd9-4dab-b2f9-421f1d02f9fa.md) · *ft*
 - [Letter: The terminally ill will be particularly hit this winter](2ea6cea9-0ed6-42bc-a62d-9e0ffbb68ec8.md) · *ft*
 - [Correction: BYD’s quarterly sales](45d53f57-7ccf-4bdd-8e12-473d63f94fd7.md) · *ft*
 - [Letter: Arbitrage opportunity is bane of prediction markets](3c9f2d7d-4b02-449f-b4d1-292d356dc21e.md) · *ft*

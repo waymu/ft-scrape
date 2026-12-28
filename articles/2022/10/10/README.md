@@ -1,6 +1,6 @@
 # 2022-10-10
 
-156 articles · [October 2022](../README.md)
+119 articles · [October 2022](../README.md)
 
 - [Letter: Stop fretting over LDI, that horse has bolted](b291c3a5-ce3e-464e-aad5-11bc18c01f4a.md) · *ft*
 - [Letter: Some apprenticeships woo more pupils than Oxbridge](cbfa49c6-f8bf-404a-a2a6-7b073f4d7286.md) · *ft*
@@ -112,44 +112,7 @@
 - [Liz Truss shows a newfound belief in economic orthodoxy](7e3fd4b8-6df5-44a3-9d84-69284e17acba.md) · *ft*
 - [Russians running out of arms in Ukraine, says UK spy chief](9f09fc66-19a8-4cdc-ab05-1ed8cf2d9d5e.md) · *ft*
 - [FirstFT: JPMorgan chief warns US recession is ‘likely’](0a12a04a-69d9-494a-b715-4668a7bf769d.md) · *ft*
-- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](103b3ecd-cb4e-471f-9c69-0ad3bbf3f227.md) · *ft*
-- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](15ed24a1-fd09-4c84-9c01-7359b752e103.md) · *ft*
-- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](1aaf7e98-cc20-417a-9fd5-18f81989f754.md) · *ft*
-- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](20417fd0-0841-45b2-990f-3d53b8103e9d.md) · *ft*
-- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](2771c1ff-571c-4c01-9cb3-a2ebf7eab7fd.md) · *ft*
-- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](2b0adcdd-3da2-41e1-a993-8805b0f71061.md) · *ft*
-- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](3ee4a249-f755-4c50-bda1-4b854a2dac32.md) · *ft*
-- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](3f5249e8-62b3-49c6-a3cb-a21a39439111.md) · *ft*
-- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](4277c4f3-e301-467c-9872-7d7fb330fe17.md) · *ft*
-- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](44db2cab-2145-4110-a0c0-4eed5d30c7dc.md) · *ft*
-- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](4503b4e6-e5c3-43e9-bdb4-b5e90bdc4bf0.md) · *ft*
-- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](4b8729aa-bb2b-443d-b97f-1d635c73250f.md) · *ft*
-- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](53083aea-755e-40f7-a920-f66afc4b5b9b.md) · *ft*
-- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](57fdaea8-8f4f-496b-ada6-d93c8b9585e7.md) · *ft*
 - [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](5de6908c-c097-4a71-965a-66a56b234267.md) · *ft*
-- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](6ff4d558-3a42-4cb7-bf23-43aab5037659.md) · *ft*
-- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](70b994a2-2d91-407d-95d9-a5cfac7fecab.md) · *ft*
-- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](7678c7c5-ebfc-4465-b9bb-0cbbade62ff2.md) · *ft*
-- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](77d4ef66-85ae-49c6-ae59-a99357f32c22.md) · *ft*
-- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](78c5ea67-a8a5-4c46-9b63-4e859c15c781.md) · *ft*
-- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](7ea926eb-b805-427f-89ad-7b9e51b48520.md) · *ft*
-- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](80ba17aa-ae3f-4119-be16-d6353ce36288.md) · *ft*
-- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](89553342-4423-4cc6-8952-7cc8fbcfdaa7.md) · *ft*
-- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](8e630680-98e0-4621-83a9-2c361ae5e83b.md) · *ft*
-- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](95b2f702-45ea-4e02-977d-52552d7046d9.md) · *ft*
-- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](9d97dd7b-7344-4c6f-9fb4-d1e60814712d.md) · *ft*
-- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](9f924eec-3ec9-479a-a6f7-97460d871165.md) · *ft*
-- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](a0267929-6258-4962-a3db-cb11e2dfbb9c.md) · *ft*
-- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](a034a616-7919-43d1-ac9e-3f7e673dc5f6.md) · *ft*
-- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](a6142562-3290-4a3d-bb86-69b129b957ee.md) · *ft*
-- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](af52a0d8-8e73-4efb-8875-3bda658c396d.md) · *ft*
-- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](b623860a-5ee5-4ffa-a3bf-0330b6dd48b4.md) · *ft*
-- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](bdaeed52-9feb-4fba-967c-7a50b7a68604.md) · *ft*
-- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](d33bda58-1dab-45a9-9d4b-e81e4dd76efc.md) · *ft*
-- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](df218a93-68ae-4052-bfb2-3616b5c5ab04.md) · *ft*
-- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](e513e64d-b9fb-4b6a-a4df-6505b77987da.md) · *ft*
-- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](f4867383-2866-42ab-831f-64dc7ab99a27.md) · *ft*
-- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](f8efcf6c-004f-41d1-b16c-1e1ba75d40a5.md) · *ft*
 - [FT Crossword: Number 17,222](83912f5c-2b6f-40e1-8a17-6864852d7510.md) · *ft*
 - [Letter: Where QR codes put cards out of business](f3928b25-aa63-4e68-a730-de07266f5958.md) · *ft*
 - [Nasal version of Oxford/AstraZeneca Covid vaccine fails in trial](4ab29e80-12c0-44a0-8c48-908ab4ebaa55.md) · *ft*

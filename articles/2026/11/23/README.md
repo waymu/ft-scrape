@@ -1,6 +1,6 @@
 # 2026-11-23
 
-136 articles · [November 2026](../README.md)
+93 articles · [November 2026](../README.md)
 
 - [FT Crossword: Number 18,539](f2743d3f-a23d-495b-bd41-ffd812f57ef4.md) · *ft*
 - [Jim O’Neill calls for Burnham to overhaul property taxes](7151f7cb-58eb-43ce-844d-05cd62a985ba.md) · *ft*
@@ -73,50 +73,7 @@
 - [Hiring: Nvidia Chief Compliance Officer](81511d01-2a10-46f1-8eda-ee74aae4e7cb.md) · *alphaville*
 - [Russian oligarch says ex-wife’s divorce claim far exceeds her lifestyle during marriage](de3cba35-e80d-4517-b7fe-c7ebdb76716d.md) · *ft*
 - [UK government steps up its war against quangos](add25ebd-63ef-4ee0-ac76-204bde4cb2f3.md) · *ft*
-- [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](0d1fa6ec-e58e-429e-85a1-5466dfdfb14b.md) · *ft*
-- [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](11983199-106b-4995-8d42-247979a4cf27.md) · *ft*
-- [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](1a39b483-340b-4e6a-8771-470787216a15.md) · *ft*
-- [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](1e8edac1-69a1-4291-892e-3ab2af950cca.md) · *ft*
 - [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](20d2ebe3-e945-4659-a122-31bf85a4e4e5.md) · *technology*
-- [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](22ca77a8-ba50-47c5-b75a-00a8097ee07e.md) · *ft*
-- [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](26da2307-7ecd-40e2-83d2-41e2bad58a09.md) · *ft*
-- [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](2cf241ba-0162-428b-a73d-0bb0e504d9a4.md) · *ft*
-- [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](2ffb60d1-18a4-4158-8ad9-1d5f56f5be9b.md) · *ft*
-- [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](329f42b8-e40e-46d1-987b-7816062891d8.md) · *ft*
-- [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](388dc8ac-abdd-454d-a077-727dd70e8cc3.md) · *ft*
-- [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](3fc6aa74-b3f7-4f23-94f9-25d01b9cfd12.md) · *ft*
-- [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](4faa71d4-e99f-41d8-8a8e-99f663ab8c5b.md) · *ft*
-- [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](50bc3f7b-9c37-4433-93cf-1be2ecda70d8.md) · *ft*
-- [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](6fcaa65d-f311-4726-b131-d0cf9b50f904.md) · *ft*
-- [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](724aac5e-b819-4b75-9cc3-d672c6c4335f.md) · *ft*
-- [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](7b147f2f-2067-4242-9fb8-07a2d9934add.md) · *ft*
-- [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](7b2f7885-691b-4dd3-b17e-f9653d7c9417.md) · *ft*
-- [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](812e2f51-3217-4fb8-8ef2-1cdfcfbb3936.md) · *ft*
-- [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](85b732b9-f933-476e-aa90-2517d3abc961.md) · *ft*
-- [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](85de0dfb-f4bf-425c-8271-048ceef858af.md) · *ft*
-- [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](8abcb904-2ab3-43f4-a41a-48fac419d999.md) · *ft*
-- [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](8cf365a0-5c00-4694-96da-13a84c8ad49f.md) · *ft*
-- [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](93e42f10-ac7a-40ec-aa64-f92be0275385.md) · *ft*
-- [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](96c805b7-6076-4fef-966a-8da32a7f0a1d.md) · *ft*
-- [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](9be17fcf-521f-452a-b200-a3bce09822f0.md) · *ft*
-- [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](9d08a408-961a-4ed4-b500-3a45ca9db1e5.md) · *ft*
-- [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](9d20234c-4b71-4dcb-9e68-915594ea00be.md) · *ft*
-- [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](ac8cdd2a-cc98-4db8-9346-994fed999a6f.md) · *ft*
-- [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](b0fb0dc1-afe5-4b6d-90f7-8784d32bedd3.md) · *ft*
-- [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](c093e81e-000b-4781-bc72-d9dd0abccc8b.md) · *ft*
-- [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](c4515b38-69ff-4a93-b2d6-eb786ddbb2f6.md) · *ft*
-- [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](c4c9fdc1-6659-442d-be7a-36930dc9db8d.md) · *ft*
-- [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](cc14c122-fd70-4836-9cb8-e9e9eb30c112.md) · *ft*
-- [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](cd7cc850-e078-4984-8c43-92a1b6ecac29.md) · *ft*
-- [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](cf61f6a4-5897-43fa-b654-b7772f8edf88.md) · *ft*
-- [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](d2a38ee3-10e0-4c67-bc1a-44a993f9e8d2.md) · *ft*
-- [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](d52aa7aa-10c6-4b2c-abd9-b1f10bc9a5d0.md) · *ft*
-- [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](d5aec0d4-0d0e-446a-bb85-8fe7e0c1142f.md) · *ft*
-- [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](d72375a3-35ca-4e74-b298-802c7f0d2650.md) · *ft*
-- [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](da92d2a2-9576-45eb-b1db-73f423df677e.md) · *ft*
-- [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](f89cc043-32f3-47ed-b50f-caeeec186c18.md) · *ft*
-- [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](f9ed2c9a-8a9b-4ec7-b1b3-765196d24332.md) · *ft*
-- [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](fa2c85d6-4c2f-46c0-a8a2-43839469d196.md) · *ft*
 - [Hilco approached to sell off Poundland’s stock if retailer fails](0ee5c4f7-f6c8-4dcc-b947-3770c0253faf.md) · *ft*
 - [Chess: Sindarov odds on to win world crown in Geneva match](9e5774fa-95b0-427b-b6e6-c313fe385fc7.md) · *ft*
 - [Why India isn’t embracing Starlink](56e2a4a7-f604-4e32-afba-32016d5c8cd1.md) · *ft*

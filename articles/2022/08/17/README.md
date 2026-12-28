@@ -1,6 +1,6 @@
 # 2022-08-17
 
-137 articles · [August 2022](../README.md)
+106 articles · [August 2022](../README.md)
 
 - [Letter: Don’t write off South Africa’s prospects just yet](1affbdbd-671f-463f-835b-2bd60ef80461.md) · *ft*
 - [Letter: Military stand-off with Taipei has Covid parallels](9c5fbdba-6e4d-4ce1-b45a-aedb8017db43.md) · *ft*
@@ -107,35 +107,4 @@
 - [Premier League revenue set to hit £6bn on soaring value of international TV rights](c5c2e3fa-8dc4-4b2d-8f64-f92e8cef9b01.md) · *ft*
 - [Average pay for PwC’s UK partners tops £1mn for first time](4ebb8e66-d86d-4cc5-bf88-90e28170ea85.md) · *ft*
 - [Letter: Why falling birth rates are not a cause for economic concern](62181a71-1f0f-4379-a18d-3580cc560c1a.md) · *ft*
-- [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](100bb832-f0fd-4240-b02d-9d978acb1f44.md) · *ft*
-- [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](1b447252-8dcc-487e-a6a6-7e0659656a79.md) · *ft*
-- [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](209ae544-b334-4de4-b7cf-68cd12091c5e.md) · *ft*
-- [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](32eabbac-db7e-45e7-b8de-f24ade4384de.md) · *ft*
-- [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](34c8eee4-2c3c-4d42-838c-a704cfdce90b.md) · *ft*
-- [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](4a43139f-5dd7-4e83-b5fb-464338df2b08.md) · *ft*
-- [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](4dc59184-2faa-416b-88ae-0e29d1d98b6e.md) · *ft*
-- [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](5968fa5f-67a5-4311-a1e0-38232e5d4750.md) · *ft*
-- [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](610486b6-61b5-40bc-9a16-dc427a3775c7.md) · *ft*
-- [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](6197fb4d-b03c-425a-9d41-de5e3032f269.md) · *ft*
-- [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](6f7d036d-a6c6-4796-beb9-e4b8685814f5.md) · *ft*
-- [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](705d34a0-3786-4c16-8db6-8129483ae2fc.md) · *ft*
-- [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](70c5b1ea-bec7-44f9-9fed-299160036765.md) · *ft*
-- [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](7a802a36-65b8-4639-9a1b-1798aa17f5e4.md) · *ft*
-- [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](7db56f49-d531-438d-aa48-76772377ed1b.md) · *ft*
-- [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](80c917c8-b8bb-46d1-91be-35a99a022b7e.md) · *ft*
-- [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](8bd4ad64-2c9e-4fec-a641-c3e6b821d265.md) · *ft*
-- [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](ae7ccf3e-6aa2-442a-b9c1-a025e8036ef8.md) · *ft*
-- [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](bab50f1e-3c63-401b-a846-a6cad4e9e869.md) · *ft*
-- [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](bca44b7f-f6a3-4dc5-b4b1-8892e6045a6a.md) · *ft*
-- [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](c3432071-a93c-40d5-9477-d7bad6ccc6ac.md) · *ft*
-- [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](c7618f0a-a8b5-4a35-9e14-9f66a5a92ccc.md) · *ft*
-- [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](cc99017e-a4c3-4ad1-acfe-3e5534d41d84.md) · *ft*
-- [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](cea5451b-7610-46e2-b746-9c1812d81c73.md) · *ft*
 - [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](d3941a20-38af-483b-a1f7-9df844dcfb68.md) · *ft*
-- [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](d41b1db6-f661-4059-966f-f43b46bdcdc0.md) · *ft*
-- [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](e103b129-cb3f-4a11-be8b-235df305cfcd.md) · *ft*
-- [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](e9fa4007-0925-4505-bb71-41347ef3556f.md) · *ft*
-- [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](ea46db25-615c-4b70-8f04-7e862121fb03.md) · *ft*
-- [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](fa1892fb-3f39-4108-add9-c54eab005b26.md) · *ft*
-- [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](fdf1f4f1-b47a-4b60-8751-5e7cce277cb2.md) · *ft*
-- [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](ff08e566-16e7-4cc4-afd8-701c21673231.md) · *ft*

@@ -1,6 +1,6 @@
 # 2025-01-09
 
-158 articles · [January 2025](../README.md)
+124 articles · [January 2025](../README.md)
 
 - [Letter: State has a legitimate role in public sector pensions](78fd22f1-d3f9-462d-a748-ff163f675abd.md) · *ft*
 - [Letter: Pensioner special pleading on stamp duty? Sorry, no!](ec697234-03f0-40fb-924d-503e71a60724.md) · *ft*
@@ -125,38 +125,4 @@
 - [FirstFT: The hottest year on record](f3ea9cb5-5cb7-4cb0-8559-9f1ec29effc6.md) · *ft*
 - [BlackRock quits climate change group in latest green climbdown](f0fb9841-db1d-442e-a757-1a1327497fb1.md) · *markets*
 - [Xi Jinping to send top-level China envoy to Donald Trump’s inauguration](68ac33bd-2b5b-4c47-9b60-3c55cc96acda.md) · *ft*
-- [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](02f0725d-a8d9-4b78-80be-d63dd74fbb73.md) · *ft*
-- [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](09e34a42-eae2-4502-8892-460d5d4deaa9.md) · *ft*
-- [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](0ed49233-30eb-4b9a-97cd-ec9a7a51155e.md) · *ft*
-- [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](109b10d7-f8a5-4c80-8cd7-18fca9f1a8c3.md) · *ft*
-- [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](10e444bd-7e69-47bd-8899-7d8ad97b87ae.md) · *ft*
-- [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](119225d3-96e8-4e82-8634-482e00e06626.md) · *ft*
-- [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](171b1a6a-2469-421d-9e5b-dbc1812c06fe.md) · *ft*
-- [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](1720d376-126b-486e-98a9-e5b67e4dd689.md) · *ft*
-- [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](26c8c50e-879b-475b-8f0b-1ecfaa3fba05.md) · *ft*
-- [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](298b7971-ab03-4b07-ab54-063a0b6b1d4a.md) · *ft*
-- [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](2cceb0d6-5b4e-480b-b6a2-17f2545e2e4b.md) · *ft*
-- [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](34abda46-a372-428b-9801-12dc92c22cc8.md) · *ft*
-- [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](395d96cb-e5d5-4c15-b048-05ddc5abeb54.md) · *ft*
-- [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](4303b7ab-efa9-418a-9a5b-32b33c6f2292.md) · *ft*
-- [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](4bfb963b-b72a-4958-b7f1-3245ad659509.md) · *ft*
 - [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](4ed120d0-b627-43a6-90c2-75c48ee23425.md) · *ft*
-- [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](4f34ff8c-15ab-4216-9d18-7492f8e7d9f9.md) · *ft*
-- [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](5600a04a-3ba0-4ea9-8d77-f2a65c287ebb.md) · *ft*
-- [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](56b0ab21-bd17-43bb-9d82-7bce884ee102.md) · *ft*
-- [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](7625cbad-43d3-4cd0-9a36-477c8efea0c2.md) · *ft*
-- [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](78a5ed70-e9c2-4391-a16c-8c83f90c2512.md) · *ft*
-- [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](835456e7-ca3f-4e0e-b9f3-224662fecc23.md) · *ft*
-- [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](8854b848-0afa-41cd-b2d2-20885d865e9d.md) · *ft*
-- [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](8be6e68e-8071-453f-a0c7-ba3b54a15415.md) · *ft*
-- [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](911c25c2-709f-4ad9-8f76-741e687d68a5.md) · *ft*
-- [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](96365ea6-5d1f-4b37-9a5a-ab352de5821d.md) · *ft*
-- [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](97f6dd4f-5ebf-456e-9de4-3041d0631dd2.md) · *ft*
-- [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](b5039a7d-0ece-4ecd-8e04-edd312ed2f84.md) · *ft*
-- [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](c99c677a-5ea4-48dd-8281-0c41406b41bf.md) · *ft*
-- [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](d5e2f7e2-1c06-4610-a08f-21753805a30b.md) · *ft*
-- [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](e06dd578-fa4c-4c05-af4f-321fcaf7c270.md) · *ft*
-- [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](e1cdb3db-7a2b-4550-a72b-3c586971b8df.md) · *ft*
-- [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](ef932272-a4c2-4c92-94bd-46e649ed7555.md) · *ft*
-- [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](fa933b6f-b0b0-4137-ab16-f14d115874b2.md) · *ft*
-- [News updates from January 10: US economy adds 256,000 jobs in December; Trump receives no prison time in ‘hush money’ case](fdb6496f-360c-4f08-857b-369c39ce95e4.md) · *ft*

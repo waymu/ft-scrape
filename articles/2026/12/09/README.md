@@ -1,6 +1,6 @@
 # 2026-12-09
 
-143 articles · [December 2026](../README.md)
+108 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,553](ec440696-62dd-4265-b36e-23051ede1d28.md) · *ft*
 - [Trump threatens Ukraine aid in fighting his friend Vladimir Putin](ef794f58-7f86-4d1f-b6e4-0717279c2f30.md) · *ft*
@@ -95,42 +95,7 @@
 - [Hargreaves Lansdown client data obtained in cyber attack](f92149cb-ffe5-499d-8135-fec8233b65f0.md) · *markets*
 - [Edward Hopper: A Life — bringing America’s painter of darkness out of the shadows](a598295e-0778-4ed4-a84e-6d5dd4bc8244.md) · *ft*
 - [How Merz should counter the AfD](9ec406aa-e878-4deb-ac8e-3daea52b4266.md) · *ft*
-- [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](019cae5b-92dd-43b9-bd79-519648b8540f.md) · *ft*
-- [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](0ea2a8fa-001d-4f96-be4e-661e3b854a51.md) · *ft*
-- [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](1cfb65ba-20fa-49e3-a77e-575a912a8867.md) · *ft*
-- [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](1f35ae48-b0e9-4773-b87f-939153bd2099.md) · *ft*
-- [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](20f656c3-3342-47f2-a44a-dc15d016d365.md) · *ft*
-- [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](26bd021f-fbd9-4757-afb0-59d82f180f79.md) · *ft*
-- [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](3f5b5d6c-9eb6-4cbd-8d3d-f4dae2e03120.md) · *ft*
-- [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](420ec559-12b1-4c50-bcf2-cc8d7964b354.md) · *ft*
-- [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](46039e2d-9f1e-4557-a678-bdf35c84a1f0.md) · *ft*
-- [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](4a5d055c-64ef-4e3b-b27a-549de37f3f0e.md) · *ft*
-- [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](4d04eef6-2442-4bdd-8df4-86b6c93b7392.md) · *ft*
-- [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](6690aa34-6d07-44a2-a2a0-856e28657778.md) · *ft*
-- [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](6da6a795-4629-4e15-a635-20985908245a.md) · *ft*
-- [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](6f664a0e-382d-4948-abb4-2e33f7c32cbd.md) · *ft*
-- [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](773ba57d-fd10-4726-bb60-50241223f9f1.md) · *ft*
-- [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](7bb72f69-5a60-474f-9394-e49c16c7355a.md) · *ft*
-- [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](8431a9a7-ac84-4947-ab5f-301e9947119f.md) · *ft*
-- [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](8f8f4f90-f62f-451d-80b9-9f28dd656b56.md) · *ft*
-- [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](97d887dc-1cf4-4d2f-9c0b-9017ae8c8396.md) · *ft*
 - [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](9e89dbbc-e6db-44ba-81f9-fdd5bbde9e6a.md) · *ft*
-- [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](a137755b-eada-4201-bbf9-e1bcac9a08d4.md) · *ft*
-- [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](aa3d116c-ddb9-4b67-8466-b29223996bac.md) · *ft*
-- [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](bb123658-b46c-4e15-9d55-2a96a156b735.md) · *ft*
-- [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](bddfa979-3ccc-447b-b945-106d51c70cb5.md) · *ft*
-- [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](be0a2292-cab1-4673-8e6b-60a009b2faa4.md) · *ft*
-- [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](c2d7c531-7172-49af-bded-6ca567035adf.md) · *ft*
-- [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](d6c52be6-dffd-41a9-88e4-a1ad34a19afa.md) · *ft*
-- [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](d73fa30a-1a05-4249-8240-c7573d3a3553.md) · *ft*
-- [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](da3eaf16-4372-42c5-9138-4d65b97a7b98.md) · *ft*
-- [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](dbeff60a-b71d-4a9f-849b-bc12cb93b916.md) · *ft*
-- [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](e14260f2-1b94-482e-b079-4a16c6dcf195.md) · *ft*
-- [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](e79e6152-88dc-44c6-a779-3d7a95ca4086.md) · *ft*
-- [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](eb0a512f-1530-4669-b4e7-c68f02227365.md) · *ft*
-- [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](f3498a01-3630-4d5a-93ea-f050952165f7.md) · *ft*
-- [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](f794621a-11f2-4a42-b032-518a23e64077.md) · *ft*
-- [Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections](f98bda84-b809-4a7f-af9b-69056bbc91a2.md) · *ft*
 - [Reducing UK energy costs to EU levels may take 10 years, Healey says](9c7d918f-0baf-4896-b83e-b3d02567afce.md) · *ft*
 - [Weil’s London staff angered over pay deal U-turn](dac64018-3eb6-4517-9aa3-29b91fd46faa.md) · *ft*
 - [An alarming watershed in Germany](1990e45e-a255-4166-ad4c-6e8e1f53a167.md) · *ft-view*

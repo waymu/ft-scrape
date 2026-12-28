@@ -1,6 +1,6 @@
 # 2022-04-13
 
-153 articles · [April 2022](../README.md)
+116 articles · [April 2022](../README.md)
 
 - [Letter: Don’t misconstrue military aid as imperial ambition](c24494aa-3eab-409e-a856-3e2a2df58353.md) · *ft*
 - [Letter: Focus on apprenticeships, not on low-value degrees](840eb2ba-16df-4581-b1e4-b22c5dd7c23a.md) · *ft*
@@ -117,41 +117,4 @@
 - [Letter: Russia assets freeze shows need for a global enforcer](2a1b0f24-a8d6-4bb6-952a-04cff04fa5f2.md) · *ft*
 - [FT Crossword: Number 17,069](5bb49d87-6e76-4395-a58d-613caf2c2ee3.md) · *ft*
 - [The tortuous route of Toshiba’s path to auction](1b0522a8-149f-463e-94c9-0b778ee631ce.md) · *technology*
-- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](0124a366-5734-4d0e-8adf-cd9a96761815.md) · *ft*
-- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](083254b8-0cca-49b0-8ba6-b43893725b0e.md) · *ft*
-- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](0d986ae5-5b35-4685-affe-9f8736eb2187.md) · *ft*
-- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](0d9e779a-08ab-4f9f-8655-229eb1b5628d.md) · *ft*
-- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](0fc5bb68-4507-4d81-aa44-8c5d7f5b0d86.md) · *ft*
-- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](15d04cd8-9b7b-42c7-ac9d-c452e96cf59c.md) · *ft*
-- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](1c7cd260-ff44-42f1-bddb-1e2c31b591e5.md) · *ft*
-- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](290b5a33-2be5-4801-acf8-ea3d2ac0452e.md) · *ft*
-- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](2c5b261e-f7ea-4db5-97ff-58ec40d71e26.md) · *ft*
-- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](327d14a2-7e31-43f4-8ab1-72b19aa863a8.md) · *ft*
-- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](3b310428-6fc2-43f3-bc95-43ac6cfe1703.md) · *ft*
-- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](42b85a43-2b80-433a-b3b0-6d17bd76bcb6.md) · *ft*
-- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](51593570-0669-4e75-b0b9-08be20074cfd.md) · *ft*
-- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](59fee2d6-8111-449d-8c13-51f69f77393f.md) · *ft*
-- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](67de42fb-6de5-47a5-a521-7900aa417fba.md) · *ft*
-- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](73d0484f-3b01-494c-8f17-9995055fcacc.md) · *ft*
-- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](7c7c8093-bfda-44dd-8e79-6ed61ea415b6.md) · *ft*
 - [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](82810793-836d-415d-aa1f-915756b7da9b.md) · *ft*
-- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](849f7a63-a0af-49a4-acc1-8077384c21de.md) · *ft*
-- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](8ab358e6-515f-41ea-b806-023b04b265ce.md) · *ft*
-- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](8de59b5c-e9fa-4bf2-8ba9-31f907956367.md) · *ft*
-- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](95670496-1f3f-4701-8bfb-5832198bce54.md) · *ft*
-- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](965a91e1-90d8-4c0e-92a4-d1d3620244ed.md) · *ft*
-- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](9c4906b2-8505-4062-82d9-cb647590b8f0.md) · *ft*
-- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](9c65e640-9517-4f01-af92-b3dc63e1bd95.md) · *ft*
-- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](a31bbe24-d1fd-4e59-9948-31d45031d03f.md) · *ft*
-- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](aa74c6c8-00c7-49d0-b339-643caba5a576.md) · *ft*
-- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](ad3b6bf7-23b1-4ad1-98f6-1413421ace86.md) · *ft*
-- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](bedb88c8-5a6e-4e01-a3cb-188ae49bd775.md) · *ft*
-- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](c8f04044-98c8-4077-bc55-8262a44e732d.md) · *ft*
-- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](d24745f4-c31d-43aa-ac17-40f578b9815b.md) · *ft*
-- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](da6f0d2b-f324-4749-9d74-16a70b1948a0.md) · *ft*
-- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](e03ecd00-d1ae-458b-89bb-5ed5d6bafbd7.md) · *ft*
-- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](e0db1d6d-c03f-4bdd-ae08-d68e36080e6a.md) · *ft*
-- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](e3591f24-8127-461c-b064-355c8941b4de.md) · *ft*
-- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](e7a913f4-186d-4c6b-9c1d-abf702ea57af.md) · *ft*
-- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](ed6a04dd-ce76-4772-8900-ad3e60ca0b10.md) · *ft*
-- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](f2765433-9d35-4120-9daa-5823f18d2634.md) · *ft*

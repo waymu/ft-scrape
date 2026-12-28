@@ -1,6 +1,6 @@
 # 2026-05-08
 
-151 articles · [May 2026](../README.md)
+134 articles · [May 2026](../README.md)
 
 - [Tech boom brings emerging markets and their rich cousins closer together](4c4df3f4-3108-41f4-a6e0-d3aa6be20481.md) · *markets*
 - [Letter: Meta AI or FT headline writers? Take your pick](59b56dd5-c125-49ba-a7a4-af4ba2a16c32.md) · *ft*
@@ -10,24 +10,7 @@
 - [Letter: Why Russia’s presence at Venice Biennale is so vexed](86bd2cb0-6f38-4805-8a42-baa832edbeaf.md) · *ft*
 - [Letter: Pharaonic erasure had one consolation for Ramesses](cc15fa5b-9fe5-4beb-9512-700f1e430681.md) · *ft*
 - [Letter: The case for mandatory allocation of pension investments](4a73b190-0b80-4a17-a4d6-cd0b07370b43.md) · *ft*
-- [Middle East crisis day 70 as it happened: US strikes 2 Iranian-flagged oil tankers as ceasefire comes under new strains](18576620-2a6e-494c-94e8-1cfda1e205a7.md) · *ft*
-- [Middle East crisis day 70 as it happened: US strikes 2 Iranian-flagged oil tankers as ceasefire comes under new strains](3553f218-2e31-4f92-a6f2-d1db71676e56.md) · *ft*
-- [Middle East crisis day 70 as it happened: US strikes 2 Iranian-flagged oil tankers as ceasefire comes under new strains](3fb32c72-accd-4c63-8e2b-3525eaf106cf.md) · *ft*
-- [Middle East crisis day 70 as it happened: US strikes 2 Iranian-flagged oil tankers as ceasefire comes under new strains](47ee3042-49b4-4675-ba49-75383aec91fd.md) · *ft*
-- [Middle East crisis day 70 as it happened: US strikes 2 Iranian-flagged oil tankers as ceasefire comes under new strains](55e1b3bc-f9cb-4adc-b2cf-39aee9232523.md) · *ft*
-- [Middle East crisis day 70 as it happened: US strikes 2 Iranian-flagged oil tankers as ceasefire comes under new strains](5cdfc1ce-1899-4a5c-b5c3-31acc5c22c84.md) · *ft*
-- [Middle East crisis day 70 as it happened: US strikes 2 Iranian-flagged oil tankers as ceasefire comes under new strains](6216a1d0-db31-406d-9645-cad3f51cb131.md) · *ft*
-- [Middle East crisis day 70 as it happened: US strikes 2 Iranian-flagged oil tankers as ceasefire comes under new strains](73d0f54c-ac92-4719-a919-43d91b75923c.md) · *ft*
-- [Middle East crisis day 70 as it happened: US strikes 2 Iranian-flagged oil tankers as ceasefire comes under new strains](861bde32-9769-4071-849e-9e5a045a99ee.md) · *ft*
 - [Middle East crisis day 70 as it happened: US strikes 2 Iranian-flagged oil tankers as ceasefire comes under new strains](90225b9c-707c-4877-931d-5022d1ed583f.md) · *markets*
-- [Middle East crisis day 70 as it happened: US strikes 2 Iranian-flagged oil tankers as ceasefire comes under new strains](963f42ed-361e-42f3-b458-3a21117b9393.md) · *ft*
-- [Middle East crisis day 70 as it happened: US strikes 2 Iranian-flagged oil tankers as ceasefire comes under new strains](a349652b-19cc-4ac1-aa33-f26e8915e07d.md) · *ft*
-- [Middle East crisis day 70 as it happened: US strikes 2 Iranian-flagged oil tankers as ceasefire comes under new strains](a8a0627d-7ed2-4080-a00f-8caef1c1151c.md) · *ft*
-- [Middle East crisis day 70 as it happened: US strikes 2 Iranian-flagged oil tankers as ceasefire comes under new strains](b3b295c5-5988-433e-a6c5-6cdbff908079.md) · *ft*
-- [Middle East crisis day 70 as it happened: US strikes 2 Iranian-flagged oil tankers as ceasefire comes under new strains](b46c5b7e-adba-4429-9172-87c0eec9a759.md) · *ft*
-- [Middle East crisis day 70 as it happened: US strikes 2 Iranian-flagged oil tankers as ceasefire comes under new strains](bd32d282-3323-4bb0-b5b3-8b9351b97925.md) · *ft*
-- [Middle East crisis day 70 as it happened: US strikes 2 Iranian-flagged oil tankers as ceasefire comes under new strains](bf69c83a-77a2-4649-bfdf-e72fe01d6c21.md) · *ft*
-- [Middle East crisis day 70 as it happened: US strikes 2 Iranian-flagged oil tankers as ceasefire comes under new strains](cdf43248-0c16-46c2-98de-f4150d31afcf.md) · *ft*
 - [Transcript: The Buy America trade](00056af0-9290-4c01-b398-a75e821f04a0.md) · *ft*
 - [Multinational back offices choke India’s IT services](7edb491f-ff5b-4e49-9e48-3705df75ff6b.md) · *technology*
 - [Koreans flock to pay with their faces](f48b4605-1aa9-4549-9197-fc1c2a361b90.md) · *markets*

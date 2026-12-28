@@ -1,6 +1,6 @@
 # 2024-07-02
 
-162 articles · [July 2024](../README.md)
+115 articles · [July 2024](../README.md)
 
 - [Supreme Court rules ex-president Trump has partial immunity from prosecution](007a9826-782a-47aa-bc35-14ef9e6550c9.md) · *ft*
 - [The relationship between states and banks that shaped modern finance](d1280333-c487-4a7d-87ac-e3f036eb5054.md) · *ft*
@@ -41,21 +41,6 @@
 - [Revolut chair welcomes London listing overhaul as fintech reports record profits](d994db14-4ea3-4208-9a0c-97059d7d03a3.md) · *markets*
 - [City of London delays decision on new tallest building](533a4dd2-8143-4f39-b59d-af8e2e30394d.md) · *ft*
 - [FTAV’s further reading](61ae27c8-81cc-48f1-b145-b2b2eb7a3b11.md) · *alphaville*
-- [UK election updates from July 2: Starmer defends taking freebies](0c0d0cfb-f4bb-4358-9be9-4f2b323946b3.md) · *ft*
-- [UK election updates from July 2: Starmer defends taking freebies](0da10a67-55c4-4d37-948a-3235b3455902.md) · *ft*
-- [UK election updates from July 2: Starmer defends taking freebies](12926436-4cd0-47e0-afc6-59071bb8d6fb.md) · *ft*
-- [UK election updates from July 2: Starmer defends taking freebies](178f5990-f558-4d41-996a-68fe88c74098.md) · *ft*
-- [UK election updates from July 2: Starmer defends taking freebies](1d7b4907-25d6-4306-a16e-524cbc60102d.md) · *ft*
-- [UK election updates from July 2: Starmer defends taking freebies](3c2fc4c2-c357-4b3c-9153-88fd33556dbc.md) · *ft*
-- [UK election updates from July 2: Starmer defends taking freebies](48e3f3e7-b9cf-4bfe-a283-81f8d74edfaa.md) · *ft*
-- [UK election updates from July 2: Starmer defends taking freebies](5f848dd9-41f0-4a9b-8f56-0f9af77ce87e.md) · *ft*
-- [UK election updates from July 2: Starmer defends taking freebies](79a3b37b-f899-4e8a-afb7-ee4a0b0e02c8.md) · *ft*
-- [UK election updates from July 2: Starmer defends taking freebies](83024659-9249-492d-bc03-a2ea676cf1d4.md) · *ft*
-- [UK election updates from July 2: Starmer defends taking freebies](85844f99-bfae-4b14-9f12-9c15af52092f.md) · *ft*
-- [UK election updates from July 2: Starmer defends taking freebies](b6cabf71-d759-4547-902d-9a0ea1c8faf1.md) · *ft*
-- [UK election updates from July 2: Starmer defends taking freebies](c735d604-ac21-4831-894e-b928d45f31d2.md) · *ft*
-- [UK election updates from July 2: Starmer defends taking freebies](d3620c93-16dd-46f1-82f6-f2fd78acc8b2.md) · *ft*
-- [UK election updates from July 2: Starmer defends taking freebies](d9d8be35-8dbd-4c21-856c-8ead79e4187e.md) · *ft*
 - [UK election updates from July 2: Starmer defends taking freebies](f8e58318-bc54-4442-9e41-c5480820a5ab.md) · *ft*
 - [Richemont taps Vacheron Constantin head to lead Cartier brand](f5b9e720-87c5-45aa-ab9c-67c4c026b6ec.md) · *ft*
 - [Caption competition: PM visits Ocado](aee84399-3209-43b2-b075-b990a46d73b3.md) · *alphaville*
@@ -120,39 +105,7 @@
 - [How to know when it’s time to quit](245e72a2-c908-419f-94b8-628f761cff7a.md) · *ft*
 - [Beijing and Manila hold talks to defuse South China Sea tensions](d6be81dd-0ad1-4fd4-8d7c-dfda75a64db0.md) · *ft*
 - [Apple to join OpenAI’s board in observer role](3414cd0d-09e0-4246-a7db-4ef3032af8b8.md) · *technology*
-- [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](0d2ee707-6cda-4915-afbc-339b58dd3691.md) · *ft*
-- [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](1495f928-8cda-44ae-8ec0-ce25204c2217.md) · *ft*
-- [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](14e2b6f0-ba36-4360-9fef-b429567ef632.md) · *ft*
-- [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](1b7b7e5f-4a07-4f1c-bc45-f61ed5fdf133.md) · *ft*
-- [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](2059315a-a9d7-4189-b80d-0d85be35380c.md) · *ft*
-- [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](27a88fdc-ac20-4845-be52-e7502c119d56.md) · *ft*
-- [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](299e5aed-cecf-48f9-8d61-356e98832b72.md) · *ft*
-- [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](2ec53a3c-f6d3-46db-91c0-088d6f8e0335.md) · *ft*
-- [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](3ba72285-c11c-4942-9e21-2171435a8b9e.md) · *ft*
-- [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](3d282ce6-d702-44a6-a6de-a2edb611535d.md) · *ft*
-- [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](407f2b3d-6408-47df-83b3-623c31538a6c.md) · *ft*
-- [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](46a54b0e-22c3-4ae8-9fa5-3a2128afa1c6.md) · *ft*
-- [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](6475eb96-8a0a-488e-995a-2a47013a34ab.md) · *ft*
-- [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](6baf9d57-e109-4388-b106-b4ff9710e0a8.md) · *ft*
-- [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](734063d6-7fd8-4b66-84fe-ae337e1a407a.md) · *ft*
-- [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](73cb7a80-b1b1-4547-b513-335819fa4bd3.md) · *ft*
-- [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](7623a370-a2da-4e6e-ab87-0f88881676f0.md) · *ft*
-- [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](823faa24-4d5c-40dd-bda6-39f8c3d77833.md) · *ft*
-- [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](83e444bc-f5e1-47e1-b0d5-690dc8909ffb.md) · *ft*
-- [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](90fb509c-ddf0-47f7-8712-ba5c723f9fe1.md) · *ft*
-- [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](aab40d9f-00b6-40a9-bb0d-d464fe2676a0.md) · *ft*
-- [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](acb3bd7f-3966-47c8-b31e-f95ce582e3e2.md) · *ft*
-- [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](b229abbb-73b1-4130-82d2-1bc97b8a87af.md) · *ft*
-- [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](b54b7a72-6d98-4690-9384-c65f90c9a83a.md) · *ft*
-- [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](b873fc64-ba1f-46ee-8fa8-06f50982cf74.md) · *ft*
-- [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](ce129649-4569-464e-87b3-99e332dad841.md) · *ft*
-- [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](d1b44133-7b59-427e-a85d-14adec06f524.md) · *ft*
-- [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](dea9a9cc-9b22-4f1b-81fb-947864b80eac.md) · *ft*
-- [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](e6ede389-ec98-4a41-851d-dd59586796de.md) · *ft*
-- [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](ec7ba8f1-f738-4478-8675-f018f334ccb1.md) · *ft*
 - [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](f11ce475-2213-42fc-a3c1-d41714cf7a64.md) · *ft*
-- [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](f7d52968-dc81-4e81-a23b-bfc9a3c820c4.md) · *ft*
-- [News updates from July 3: Fed minutes show slowing inflation; US stocks close at record highs for second straight day](fd1e3a09-63e0-40c7-b625-7461fc509991.md) · *ft*
 - [Boris Johnson urges wavering Tory voters to stick with the party](1abc506e-4eb5-4903-b38a-eb0ac3ef041b.md) · *ft*
 - [FT Crossword: Number 17,778](25fa05da-0e5d-476f-b338-a5f13aa36507.md) · *ft*
 - [Letter: No debate, Biden has to go](efacdc0e-a10b-4b81-a24d-c469f629d716.md) · *ft*

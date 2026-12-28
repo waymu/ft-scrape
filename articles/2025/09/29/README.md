@@ -1,6 +1,6 @@
 # 2025-09-29
 
-158 articles · [September 2025](../README.md)
+123 articles · [September 2025](../README.md)
 
 - [School IB economics: Gatwick ‘very committed’ to second runway after £2.2bn plan is approved](a3cae49b-f35d-406a-85fc-12590b56c09c.md) · *ft*
 - [School IB geography class: Rethinking the energy transition](82983ebb-321a-48fc-bf44-4b2da06ae0d1.md) · *ft*
@@ -65,42 +65,7 @@
 - [LDP elections will not derail Bank of Japan normalisation](97a51a4e-f636-4410-9bb5-2f754a5cd0fe.md) · *ft*
 - [Return of the chocolate mega mousse](b0c227fd-d89a-49dd-b157-47fc1a67621e.md) · *ft*
 - [Grant Thornton US buys sister firms in France, Spain and Belgium](63fa6cf8-96b7-4270-8116-7189d4794880.md) · *markets*
-- [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](00948afb-4b48-4c09-b569-ac8ae1804c4c.md) · *ft*
-- [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](1429a500-72a9-4d76-a119-85c0e45fc8b7.md) · *ft*
-- [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](1b69a29a-59c9-41d6-8625-72b83dc34d4e.md) · *ft*
-- [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](23081528-74ca-4547-b79b-4c9b9021bb45.md) · *ft*
-- [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](25558c91-c08c-4f67-986a-47db3d1162fb.md) · *ft*
-- [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](2f299ff6-eb34-4283-8ae0-9d6f39c5fa53.md) · *ft*
-- [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](373b73ef-4cce-414f-b3c2-6ef7c486cb30.md) · *ft*
-- [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](3bb6f7ad-b5b2-415d-95da-8a4a1db63f9d.md) · *ft*
-- [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](45b20ae3-723d-4392-9855-0e861249ca17.md) · *ft*
-- [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](47437f9e-42ec-4e93-ae22-a3f242e136c1.md) · *ft*
-- [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](488a3f43-5a14-4961-b2b7-7edd853cb32a.md) · *ft*
-- [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](4b4cbea0-e08e-45a8-9b01-4fc188bff0a4.md) · *ft*
-- [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](4c994bad-de8f-4453-9c14-740e1a8560fc.md) · *ft*
-- [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](56874add-0ccd-432c-b46c-1d00263dc73a.md) · *ft*
-- [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](5e2c8825-c09d-46f3-a9e4-28e12e612a2d.md) · *ft*
-- [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](6b4d23a8-2c37-44fd-916b-2fb927539958.md) · *ft*
-- [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](6db14c5a-beb2-4745-9ff7-0157a9f06c64.md) · *ft*
-- [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](6f3c2927-013b-49b8-9e4e-6dff97e7fef1.md) · *ft*
-- [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](7d699c09-ae48-47a9-a9e0-e1a2196f8ec0.md) · *ft*
-- [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](888efe67-b8a4-4625-bc01-5043227f444a.md) · *ft*
 - [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](a21e1fde-2e2d-4efe-8093-91d86a6313a2.md) · *ft*
-- [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](aa43e243-7e49-4fed-9faf-a2fc40e2d223.md) · *ft*
-- [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](b330539b-4c61-4c30-b9eb-be3de30b6325.md) · *ft*
-- [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](be2af7bd-799a-4032-9476-f0a7931f6eea.md) · *ft*
-- [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](bfcbd701-4f9c-4a96-b629-6cfdc0fe5976.md) · *ft*
-- [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](c6c027e7-153e-47c0-9e6e-286c4c1b7f02.md) · *ft*
-- [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](caf826d6-5144-4812-bb31-984eb9a7362c.md) · *ft*
-- [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](d2e449ee-91c8-4174-931c-440a1f20933d.md) · *ft*
-- [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](d8b5af1a-f240-4878-a223-9b5a551b30ea.md) · *ft*
-- [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](dfa2799e-0362-46a7-a668-52257a298137.md) · *ft*
-- [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](e60a51f1-68be-4b18-81f8-9ec2ce92e442.md) · *ft*
-- [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](eecd5a76-5337-4751-812d-3be62c34fe5e.md) · *ft*
-- [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](f2af17a3-a65c-4b4f-bf79-1202441f4142.md) · *ft*
-- [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](f6c4ada4-a587-434a-abe2-187447cf3375.md) · *ft*
-- [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](f9011886-b179-48fb-9c17-3314907858f7.md) · *ft*
-- [Labour conference as it happened: Burnham pours cold water on leadership bid speculation](fd9c4d0e-0436-4732-8dbe-dce122916aa5.md) · *ft*
 - [Trump’s business expands in booming Gulf property market with $1bn Red Sea project](649a668e-a0c9-49f7-a382-670250e14a41.md) · *ft*
 - [Stellantis’s financial chief steps down as carmaker struggles with turnaround](0fda6f39-23aa-433a-88c6-86fbfe3c14e5.md) · *ft*
 - [‘Contribution is a condition’ of staying in the UK, says home secretary](63498e17-67dd-4449-9592-daf7fbede504.md) · *ft*

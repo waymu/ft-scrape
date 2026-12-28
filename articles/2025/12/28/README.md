@@ -1,6 +1,6 @@
 # 2025-12-28
 
-62 articles · [December 2025](../README.md)
+33 articles · [December 2025](../README.md)
 
 - [Sunday Number 125: News Puzzle](f3e961b4-0797-45ba-8c14-ee865628fce5.md) · *ft*
 - [Europe races to placate pharma as Donald Trump turns up the pressure](2f3ebc7c-c47e-4d61-87b6-8a899c9fc737.md) · *ft*
@@ -31,35 +31,6 @@
 - [Accounting groups expect fewer audit inspections as part of SEC overhaul](ad80d3bd-4165-4a9a-bd16-ed907d51a539.md) · *markets*
 - [Pope Leo’s pick to lead New York Catholics signals shift away from Maga](82fd1962-553f-4241-95e4-096a35c6293f.md) · *ft*
 - [US-Ukraine summit as it happened: Donald Trump says several issues remain after Zelenskyy meeting](0072d13c-e3e0-4332-a5ad-356e95970d47.md) · *ft*
-- [US-Ukraine summit as it happened: Donald Trump says several issues remain after Zelenskyy meeting](037128b0-7427-4eff-b616-6c6bc8c25cc9.md) · *ft*
-- [US-Ukraine summit as it happened: Donald Trump says several issues remain after Zelenskyy meeting](142cc687-8800-4e78-8e1d-2b41c3017ba7.md) · *ft*
-- [US-Ukraine summit as it happened: Donald Trump says several issues remain after Zelenskyy meeting](1b8f1cf2-d89d-4d41-8e91-46d2fb31ea03.md) · *ft*
-- [US-Ukraine summit as it happened: Donald Trump says several issues remain after Zelenskyy meeting](1b99d583-e795-4ea2-ac8e-40ba84a6f3d7.md) · *ft*
-- [US-Ukraine summit as it happened: Donald Trump says several issues remain after Zelenskyy meeting](20580f0e-00a9-4fb7-a978-43d07e0ace2d.md) · *ft*
-- [US-Ukraine summit as it happened: Donald Trump says several issues remain after Zelenskyy meeting](28912912-3b73-46cb-95b7-2f15904d46da.md) · *ft*
-- [US-Ukraine summit as it happened: Donald Trump says several issues remain after Zelenskyy meeting](296131c7-698e-4d1d-964c-e655d0df8370.md) · *ft*
-- [US-Ukraine summit as it happened: Donald Trump says several issues remain after Zelenskyy meeting](3926f51f-b7e0-4da4-86d1-96ac3d47bc6a.md) · *ft*
-- [US-Ukraine summit as it happened: Donald Trump says several issues remain after Zelenskyy meeting](42c3fc26-e2c7-4fa0-bf41-2bbadaf6081a.md) · *ft*
-- [US-Ukraine summit as it happened: Donald Trump says several issues remain after Zelenskyy meeting](4e1fa2ad-fa37-480e-a5b9-501be9fdb7c9.md) · *ft*
-- [US-Ukraine summit as it happened: Donald Trump says several issues remain after Zelenskyy meeting](50907dff-97be-460a-bf63-fde380b8f653.md) · *ft*
-- [US-Ukraine summit as it happened: Donald Trump says several issues remain after Zelenskyy meeting](530e96fc-1500-4a74-b6eb-244096cea214.md) · *ft*
-- [US-Ukraine summit as it happened: Donald Trump says several issues remain after Zelenskyy meeting](55b5673c-0048-4a28-adc9-bbefdbc4d054.md) · *ft*
-- [US-Ukraine summit as it happened: Donald Trump says several issues remain after Zelenskyy meeting](603ce9ab-b6a7-4ded-bb9a-690782bc64f7.md) · *ft*
-- [US-Ukraine summit as it happened: Donald Trump says several issues remain after Zelenskyy meeting](661e4b71-3330-4df6-a944-57879cac29bf.md) · *ft*
-- [US-Ukraine summit as it happened: Donald Trump says several issues remain after Zelenskyy meeting](7cb1732a-825a-4b8c-a430-508cb5d7a718.md) · *ft*
-- [US-Ukraine summit as it happened: Donald Trump says several issues remain after Zelenskyy meeting](808a7a18-5bc6-4743-b92b-5825ff7e2c27.md) · *ft*
-- [US-Ukraine summit as it happened: Donald Trump says several issues remain after Zelenskyy meeting](a6830bde-c119-41e2-891f-60ed8f9c4098.md) · *ft*
-- [US-Ukraine summit as it happened: Donald Trump says several issues remain after Zelenskyy meeting](a7afff9a-f6a7-4676-9cf3-4b33a6b3815e.md) · *ft*
-- [US-Ukraine summit as it happened: Donald Trump says several issues remain after Zelenskyy meeting](b615fbc3-0b9b-480a-ac37-a7b697b7d02b.md) · *ft*
-- [US-Ukraine summit as it happened: Donald Trump says several issues remain after Zelenskyy meeting](c11031b7-1148-4daa-9dd4-990f177d10ac.md) · *ft*
-- [US-Ukraine summit as it happened: Donald Trump says several issues remain after Zelenskyy meeting](d2b848e5-91e9-49ea-ae50-2acead396afc.md) · *ft*
-- [US-Ukraine summit as it happened: Donald Trump says several issues remain after Zelenskyy meeting](d3b1ec63-d1c1-4872-9e81-d5279f157727.md) · *ft*
-- [US-Ukraine summit as it happened: Donald Trump says several issues remain after Zelenskyy meeting](d5f0a722-1669-4ffd-aac6-9b2b67c2bd4c.md) · *ft*
-- [US-Ukraine summit as it happened: Donald Trump says several issues remain after Zelenskyy meeting](dae7001c-13e8-46b4-8d0d-201c5afed432.md) · *ft*
-- [US-Ukraine summit as it happened: Donald Trump says several issues remain after Zelenskyy meeting](db1dd278-daa8-46b3-a2b7-7e8c8926dddf.md) · *ft*
-- [US-Ukraine summit as it happened: Donald Trump says several issues remain after Zelenskyy meeting](ec625289-ef9a-4790-855f-5613f6c1141f.md) · *ft*
-- [US-Ukraine summit as it happened: Donald Trump says several issues remain after Zelenskyy meeting](ecc57bd5-e8a8-422c-8e77-08e85c299162.md) · *ft*
-- [US-Ukraine summit as it happened: Donald Trump says several issues remain after Zelenskyy meeting](fb81b2ba-380b-4447-86b7-d79ce4a8c44a.md) · *ft*
 - [FT quiz: the year in news](6c8bc07d-cf84-45ee-87d5-4aa33b296363.md) · *ft*
 - [The Year Ahead: key elections will help to shape 2026](20876f9c-1a08-4eea-b2b4-66d4cf3733ef.md) · *ft*
 - [AI start-ups amass record $150bn funding cushion as bubble fears mount](7f989b72-0722-4b0a-9a50-876417abc06f.md) · *technology*

@@ -1,6 +1,6 @@
 # 2021-12-07
 
-148 articles · [December 2021](../README.md)
+107 articles · [December 2021](../README.md)
 
 - [Letter: Dulwich Picture Gallery is a model of curation](a9f19ae0-cc3d-45ba-9592-3b17d5b4293f.md) · *ft*
 - [FT Crossword: Number 16,962](10e10a8e-5f81-41c9-b462-50daaf5efc6a.md) · *ft*
@@ -108,45 +108,4 @@
 - [Congressional leaders open way for deal to raise US debt ceiling](304484bf-63c5-4de4-bddf-cd166e26587b.md) · *ft*
 - [Getting personal on LinkedIn](1c67785f-15fb-4f63-9841-9f7fde6e1527.md) · *technology*
 - [China-Pakistan Belt and Road Initiative hits buffers](da199e37-e85a-4c76-a52e-9811f9b89713.md) · *ft*
-- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](04d52d73-4d33-4953-8fe6-92d78e1ac137.md) · *ft*
-- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](08cd3b3b-b3ec-4303-abcb-8938be948718.md) · *ft*
-- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](0b213730-c454-4daa-b355-58207e382ac5.md) · *ft*
-- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](10dc64ce-34da-472d-86ec-d0f9c58326f6.md) · *ft*
 - [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](14f57e05-78ef-4c6a-aeaa-da1bf99670e1.md) · *ft*
-- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](1a8e317a-eab6-4cc4-aaf9-750c6bd48ab5.md) · *ft*
-- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](1b97420d-d7a4-437a-8c1c-623b1d18aa3c.md) · *ft*
-- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](25310207-4549-4b7c-b84e-a6e2c901795a.md) · *ft*
-- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](261190fa-1104-4cfa-8e6f-e5b3227dd33f.md) · *ft*
-- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](40cce251-375e-45ae-98d9-7240710e8681.md) · *ft*
-- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](44a69a8c-af40-4e85-8eab-66df6af19556.md) · *ft*
-- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](4b9bbdd3-9415-4eeb-a3ee-b0457e91ffc0.md) · *ft*
-- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](4bc559e6-860c-4a16-a37b-3e46591e657f.md) · *ft*
-- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](4cb36603-dd5b-4965-b6b9-ddcee799419c.md) · *ft*
-- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](5331196a-08f9-48c1-833d-30e2df72e51c.md) · *ft*
-- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](53334ac1-6b2a-43e8-8534-b80e3a2b7cbf.md) · *ft*
-- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](543d0eb1-1390-4510-ac00-2cd6830f8ca8.md) · *ft*
-- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](66a24e1d-305f-4114-8ec4-1cba753d9077.md) · *ft*
-- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](6f8fa712-2c98-4013-80ef-9c482df779c8.md) · *ft*
-- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](924038a8-f712-479d-9908-ea4e0ae7fc6c.md) · *ft*
-- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](9dbf5bab-5c71-475d-85c7-154735ed21ff.md) · *ft*
-- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](a1532439-5b01-4fbc-a912-94ffc73603e0.md) · *ft*
-- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](a4c45d02-7688-4729-92d5-b5e21875d922.md) · *ft*
-- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](ad6adccf-d290-47b1-afa7-296018894b0f.md) · *ft*
-- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](ae11416b-4187-4c7c-b206-23e8d3bfa8ee.md) · *ft*
-- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](ae2f3966-55f4-4c38-96c9-3e74f187338a.md) · *ft*
-- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](b05a750e-aa43-4769-b7cf-ce3d5aeb1d25.md) · *ft*
-- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](b9b917ad-4255-4077-a21d-059690fc95ed.md) · *ft*
-- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](c368406d-a55a-44cb-8419-5168e088f102.md) · *ft*
-- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](cd69b970-f360-4fc7-b6f0-cc6af8d8472d.md) · *ft*
-- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](cdbb4e08-dc8a-4073-b0eb-838c25de4cfb.md) · *ft*
-- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](ce2cdb88-9302-47ac-a27d-0486a71e74c2.md) · *ft*
-- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](cf2f92f2-64b4-49df-96a3-01134df06519.md) · *ft*
-- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](d02b3046-f9e6-47a0-aced-eba3fe275056.md) · *ft*
-- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](d29c4e10-8e4d-4d8d-bef7-947c5ebb41fc.md) · *ft*
-- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](d4350fd3-f5bc-49c9-bff1-10fc4da1b15b.md) · *ft*
-- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](dad1c0b5-e4bc-41cf-8c1a-1e466e27c30d.md) · *ft*
-- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](ee9b87c1-a2f2-43b3-9668-5924489d96f7.md) · *ft*
-- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](f5ef65cf-d1af-42a2-832e-92aee5639f85.md) · *ft*
-- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](f949ea1e-3320-4aac-8e93-0f85f8f10118.md) · *ft*
-- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](fb500f31-b6d8-435f-8eef-bfe1fd478087.md) · *ft*
-- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](fd88351f-0523-4fbd-9d8f-d6c945f64cb4.md) · *ft*

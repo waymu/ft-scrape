@@ -1,6 +1,6 @@
 # 2023-10-03
 
-145 articles · [October 2023](../README.md)
+101 articles · [October 2023](../README.md)
 
 - [Matt Gaetz moves to oust Kevin McCarthy as House Speaker](889bd312-ee44-435d-b450-f26e2e91ae85.md) · *ft*
 - [Letter: Don’t pen­al­ise poorer states for cli­mate crisis they didn’t cause](108bedc8-ea15-4130-9e28-f36d8a468a8c.md) · *ft*
@@ -101,49 +101,5 @@
 - [Letter: Europe may recall the fate of US regional exchanges](853da6d7-dbe3-4956-a425-8572aa1ed94a.md) · *ft*
 - [FT Crossword: Number 17,539](6a7315cb-84ee-4d8e-93bd-a6102f3796e2.md) · *ft*
 - [Letter: Big infra­struc­ture projects don’t have to be dis­asters](64f5a6a5-595b-438a-b31e-941cee35a4f0.md) · *ft*
-- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](045c7447-c03e-43ba-a1ad-b59b35555a4a.md) · *ft*
-- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](04f6286e-0f02-4590-bdbd-c6813f7e802c.md) · *ft*
-- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](0a4adb22-9ced-4255-9b39-975db41a1cb6.md) · *ft*
-- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](0e1410c0-f1fa-422f-a7d8-49ee8413800b.md) · *ft*
-- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](10590392-1f9f-48aa-b484-513767f55711.md) · *ft*
-- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](1bd00bb9-b22d-4114-baa1-7e33040fa6c9.md) · *ft*
-- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](1fec814c-aaa0-4a1e-a7f4-4ac8274f6ed3.md) · *ft*
-- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](21d618eb-1888-4b01-996f-ecde86709af4.md) · *ft*
-- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](2c134b1c-0d4a-4843-9d0a-3e7373ad3d9a.md) · *ft*
-- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](3cd43a13-10a4-45bc-982f-69e9fb549d4d.md) · *ft*
-- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](3d5b5957-241e-49be-8344-84c95f56335f.md) · *ft*
-- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](45ed281d-b51f-49bf-8dff-6488440322b4.md) · *ft*
-- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](4806998e-cf05-4720-a102-807d222f884c.md) · *ft*
-- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](4ad5d981-7444-4976-941c-7a739d919e8b.md) · *ft*
-- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](4c343e92-fdeb-4584-b41c-c18163ceb381.md) · *ft*
-- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](54b907b3-b707-4f03-b0e5-75ccfa3825ab.md) · *ft*
-- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](554803e1-9e5a-4fcd-9193-8342d2ddf627.md) · *ft*
-- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](55532930-6326-483d-859e-f3571fcaf271.md) · *ft*
-- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](5fb39a79-0f26-4bdf-882a-2af8b79a6bd5.md) · *ft*
-- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](61372e73-1969-40c6-95b2-fe3e163c565b.md) · *ft*
-- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](674b80be-3a49-4775-90ec-6665fab332a1.md) · *ft*
-- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](69e12a53-53bd-472b-8aa0-3fb2a615aecf.md) · *ft*
-- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](745f0bca-3dde-4413-8fec-b05198000cc8.md) · *ft*
-- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](82f7abf9-626c-4a3c-86dc-36e0a91ad475.md) · *ft*
-- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](83bc5850-b097-4b5e-902e-6e941f9d1a50.md) · *ft*
-- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](8e73e417-95e0-4fca-946d-bdab26880a3c.md) · *ft*
-- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](9f05df84-f7cf-4beb-8d62-5255df0fb9fb.md) · *ft*
-- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](a0c1e4d3-356b-4019-aa77-1c3bd696d6ba.md) · *ft*
 - [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](a2b58071-23a2-4241-b3cc-f2c237124073.md) · *ft*
-- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](a37ca02c-9cc5-4850-b46e-ac4fcc6a8873.md) · *ft*
-- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](ac8f2248-4802-4ab9-9ab2-0f346570b075.md) · *ft*
-- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](ad1abbd1-1eb1-422c-8538-93a880ec874e.md) · *ft*
-- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](b1086452-05b9-4c49-bad2-851fa80cc2f7.md) · *ft*
-- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](b11a002b-8a3c-4134-84e6-3e143671e653.md) · *ft*
-- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](baddae55-fb93-4004-87b5-16a6bedb1251.md) · *ft*
-- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](bb61623f-42ad-47e8-a643-a99b7c64dfcd.md) · *ft*
-- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](c3dbe367-47c7-4844-85df-4a57bce5061e.md) · *ft*
-- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](cd03d790-dfa3-412e-8eac-cc6fd28a0b38.md) · *ft*
-- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](d221241f-54c2-46e2-b868-ff2cb7ec2e9a.md) · *ft*
-- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](d8883da0-c74b-4b47-925e-d1ea43d9524d.md) · *ft*
-- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](db2ecb6c-20a3-4b35-b133-cd5346666525.md) · *ft*
-- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](dd607459-f519-486a-b3d0-99bc4bbb0b82.md) · *ft*
-- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](de2f298e-beed-4502-8b56-3142abd3f460.md) · *ft*
-- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](f16e7636-bc96-414c-b11c-82528c1c36a1.md) · *ft*
-- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](f4d5e739-240a-42d8-b494-b13db7d283df.md) · *ft*
 - [China’s electric vehicles threaten to leave Europe in the dust](5f385b83-18d6-44da-891d-4c09c1360fff.md) · *ft*

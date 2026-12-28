@@ -1,6 +1,6 @@
 # 2024-08-28
 
-149 articles · [August 2024](../README.md)
+114 articles · [August 2024](../README.md)
 
 - [Letter: How no one considered FRS17’s real-world impact](c9962bb8-c7d5-4f93-b4a7-8deef067df96.md) · *ft*
 - [Letter: Early case of voter blues](b8632383-7ead-48f5-9a15-a4c505a3f117.md) · *ft*
@@ -106,42 +106,7 @@
 - [Goldman Sachs wins challenge to Federal Reserve over stress tests](f42b86f6-41a1-441f-90c0-f26552235fdc.md) · *markets*
 - [Patients on diabetes drugs less likely to develop dementia, research finds](604c8ed0-5031-487a-8e38-2835a8e7d83f.md) · *ft*
 - [Correction: Gwyn Jen­kins](e1b1772b-35ce-427a-9716-710e3268ed48.md) · *ft*
-- [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](01179514-aaf3-4641-920d-c60885e43a16.md) · *ft*
-- [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](04aa4da5-831d-47f3-b0b9-f61561de6418.md) · *ft*
-- [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](05df36b3-ffb7-4922-bb96-04ecbd35ae3b.md) · *ft*
-- [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](1b29154c-48c5-486f-8a00-4d7ff941d663.md) · *ft*
-- [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](2f1b2ec8-4625-42da-a602-be963d946e31.md) · *ft*
-- [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](2f7633f5-e31e-42af-af4d-cf387333931d.md) · *ft*
-- [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](37691c52-f83b-4d0d-8848-c5900389e42d.md) · *ft*
-- [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](42078207-6cb2-45ab-93fe-65a57018bdf2.md) · *ft*
-- [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](523efecb-c04a-44b8-8b9e-2b431041dacd.md) · *ft*
-- [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](5758d863-9f83-4dd1-b3e7-c3914f9d3926.md) · *ft*
-- [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](5d84a53a-ede9-4528-9740-b02d9e16926c.md) · *ft*
-- [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](6a7157e3-e451-4086-90a3-39c5e49ff778.md) · *ft*
-- [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](6aaef532-07bb-4f53-af7c-9b27aed3028b.md) · *ft*
-- [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](6b3fe8d9-c036-4461-9dc5-75c75f28eb2d.md) · *ft*
-- [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](916bf111-ee12-4f1d-b5a9-e01f4aaac991.md) · *ft*
-- [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](99e2b48e-8b60-4873-a399-8856f6e6d282.md) · *ft*
-- [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](9a469ae5-cca9-4770-9e68-5ce86195528f.md) · *ft*
-- [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](9ac997eb-fdcc-455c-bf86-f4db62a6d562.md) · *ft*
-- [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](a57c8cae-be3b-44d4-b560-904e6cf69dd5.md) · *ft*
-- [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](ac7c6a89-bba0-4c2a-bcd8-0224a208204b.md) · *ft*
-- [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](bc6d4142-8a24-464f-b01c-c60783133409.md) · *ft*
-- [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](c3562e98-a365-42f2-8ac1-1befc7ae941a.md) · *ft*
-- [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](ca50336e-0265-464b-82f7-53017658ddc2.md) · *ft*
-- [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](cba4c64c-be5d-4afa-bbe9-9f6c2e76f5d5.md) · *ft*
-- [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](d065fc4f-029f-453e-a07c-7bc4361bb052.md) · *ft*
-- [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](d52900e4-a730-4def-8357-694fdf0a449f.md) · *ft*
-- [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](d99687f0-394e-4c94-adf3-b4b28f85d4d7.md) · *ft*
-- [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](dbfdcb0e-2a47-4be7-b8de-ab04b07a78e7.md) · *ft*
-- [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](e16e8c3f-b3f7-46ea-938f-3d7d6631f4cd.md) · *ft*
-- [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](e2cbb6fc-03e9-4b6b-86c8-130faa403b1c.md) · *ft*
-- [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](e3f7eb73-92e4-42f7-9001-d6c2089558d7.md) · *ft*
-- [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](e53927ec-0c84-4805-8664-6532cec3905c.md) · *ft*
-- [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](f2062795-addd-4d55-a246-e90318268ee1.md) · *ft*
 - [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](f6105c64-4ba5-4006-892b-c2ee1c7f472b.md) · *ft*
-- [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](fc9c50de-0990-4a08-85d2-bb9a6416ea37.md) · *ft*
-- [News updates from August 29: Vance urges Peter Thiel to help bankroll Trump campaign; US-made F16 jet crashes in Ukraine](fdbe7d20-edad-4004-8d00-29acf98b7d25.md) · *ft*
 - [OpenAI in talks to raise fresh funds at a valuation of more than $100bn](0609abe8-48bb-48f3-8504-10d7af66fb57.md) · *technology*
 - [FT Crossword: Number 17,828](882443fb-7f5c-4cea-8d4d-171b74739dc3.md) · *ft*
 - [Korea’s Generation MZ art collectors come of age](b063f1db-2ae4-42e8-8ecf-da1803dc7b02.md) · *ft*

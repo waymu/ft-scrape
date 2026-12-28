@@ -1,6 +1,6 @@
 # 2022-08-16
 
-116 articles · [August 2022](../README.md)
+88 articles · [August 2022](../README.md)
 
 - [How a banker fighting a Hong Kong ban broke a Wall Street record](2d93bc48-cb1f-4f0d-8e3f-8b6632a9d3de.md) · *markets* (equities)
 - [Third Point/Disney: Loeb needs to have more faith in the Magic Kingdom](18dd5a28-aa78-4f9a-bc90-c448d56e2cf7.md) · *lex* (technology)
@@ -82,35 +82,7 @@
 - [Best of Working It: Is it time to be open about pay?](237d2f53-e104-466e-bdb0-66066f2584f1.md) · *ft*
 - [Liz Truss and Rishi Sunak rule out second Scottish independence vote](755e9b09-3696-468c-bf21-546ed47fa5bc.md) · *ft*
 - [Best of Working It: Is it time to be open about pay?](7052fa12-735c-4257-a487-335be47018a7.md) · *ft*
-- [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](02904bf1-6446-4c5d-8f1f-ee93e0f0d141.md) · *ft*
 - [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](08be8ddf-4841-4cfb-bcb5-a5b6e820dff4.md) · *ft*
-- [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](0fbdc8db-3462-4ca3-b613-b9a714c6e1f5.md) · *ft*
-- [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](12c056d0-9abf-44f4-b926-3baf757e128b.md) · *ft*
-- [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](232f0871-2ee6-4b8c-8e41-928a824749ed.md) · *ft*
-- [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](306bf805-8bbc-45d4-b672-d0889d4badac.md) · *ft*
-- [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](3755a31e-45b7-4b02-9322-79c33636d417.md) · *ft*
-- [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](3f3a0768-e5dc-486e-ab54-fe0ae7f53901.md) · *ft*
-- [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](40baeba3-10f5-41f6-8a4b-1fcc4f53eaea.md) · *ft*
-- [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](489dbc12-d073-45fb-91c6-9bd64a58dbd0.md) · *ft*
-- [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](4fccd716-7e9a-4193-aa71-34364eae068a.md) · *ft*
-- [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](53b316f7-0f9d-4f38-9a78-ad34c11223dc.md) · *ft*
-- [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](7a55c5ca-b87e-4566-bf2e-315eff007eb8.md) · *ft*
-- [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](83c68d63-9447-41d8-97b7-f987245ec1d3.md) · *ft*
-- [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](98eb94be-9f1d-4b37-8ede-e84c85f0f5cb.md) · *ft*
-- [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](9feaa863-e937-45c9-ae21-6506047de4c0.md) · *ft*
-- [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](bc44852c-232d-4a2e-97d0-185186b6d51c.md) · *ft*
-- [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](c026d627-1b8f-4907-9f92-258cc01acb2a.md) · *ft*
-- [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](c0c4e697-97d2-42b5-b5d3-37a2ef02091e.md) · *ft*
-- [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](c3890d2d-4c06-4359-91f0-367f86152007.md) · *ft*
-- [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](e0c41c57-4dbd-46b0-ac31-0a54d36df525.md) · *ft*
-- [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](e13e3221-0790-4c69-a823-4f38f4d1d9df.md) · *ft*
-- [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](e1c00717-5d52-465e-b752-141aa0253706.md) · *ft*
-- [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](e510da16-8ca3-4283-913a-66a888f8ac03.md) · *ft*
-- [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](e5aa43af-fef8-484d-864f-7f40c17275bb.md) · *ft*
-- [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](ea7ddfcf-409b-4487-a4b4-b1d62ffc6d39.md) · *ft*
-- [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](eda780d3-265d-4d80-a28e-e291051ed5ee.md) · *ft*
-- [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](f5b98507-0c08-4997-a53d-d6bf578b6493.md) · *ft*
-- [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](f8af9b7a-3a67-4fc8-b7ff-0eb48451a627.md) · *ft*
 - [Letter: The City must do more to avail of Brexit freedoms](77b952e7-e9f6-4573-9507-5d0f0a89d531.md) · *ft*
 - [Letter: Drax will keep the lights on, whatever the weather](d32c02c4-ea7b-4b9b-9a10-a8f6a63952bd.md) · *ft*
 - [FT Crossword: Number 17,175](4e9f5d08-f347-4afb-a122-908ff42dd37b.md) · *ft*

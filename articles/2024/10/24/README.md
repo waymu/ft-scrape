@@ -1,6 +1,6 @@
 # 2024-10-24
 
-178 articles · [October 2024](../README.md)
+140 articles · [October 2024](../README.md)
 
 - [Letter: Blink and you’ll miss it — the UK’s tech vision](c061f64a-7b9c-4a41-9543-5378287ed33c.md) · *ft*
 - [Letter: The obvious solution confronting the chancellor](14005a67-cc05-49e6-ab6d-a883799e49ec.md) · *ft*
@@ -130,45 +130,7 @@
 - [Transcript: What do bond markets know about the election?](68de4e60-a66d-4efc-9795-57cbd163cada.md) · *ft*
 - [Michael Kors owner Capri’s shares crater after $8.5bn merger blocked](a56e981f-e3e8-473f-9eea-2251b64c6e4f.md) · *ft*
 - [US High School Economics class: Cuba plunged into crisis by long power blackouts](6a7c72f1-c4f7-4b1f-8c7e-9d7c98be4881.md) · *ft*
-- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](09996356-3724-4f2d-9d77-70ab7d063c34.md) · *ft*
-- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](0a7bac8f-89b1-42c4-a952-99f053671784.md) · *ft*
-- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](0f2eb54b-1a44-47b2-89bd-cd73002993a9.md) · *ft*
-- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](1056ba56-6ed7-4085-b9a8-558b9047ca9e.md) · *ft*
-- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](1be9a7ac-6734-4813-9109-7d625c659859.md) · *ft*
-- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](1c3b3952-9504-45fb-be14-e8412e5e42d8.md) · *ft*
-- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](277d3f64-26b2-4c0c-9805-8402ffdb6087.md) · *ft*
-- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](29a3d55b-62a6-471a-820a-9636a30772b9.md) · *ft*
-- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](2f337201-7e87-41a4-9371-be5c2b64e025.md) · *ft*
-- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](310e943b-b029-4495-838b-2f867c5e2203.md) · *ft*
-- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](39effb61-2be0-4165-853d-a53f797b0bc5.md) · *ft*
-- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](3fd9279f-733b-4f4e-98bd-dab7c4f67c8a.md) · *ft*
-- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](40e062de-90e7-432f-b350-9380328eb06a.md) · *ft*
-- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](42509c6f-98fe-4a0e-96de-aba6141fcc37.md) · *ft*
-- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](497a2d20-5ea1-43fc-816f-9c45b4796b8f.md) · *ft*
-- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](4d98caa6-4711-4a0f-a456-159c28dc7282.md) · *ft*
-- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](5f3a9563-14ce-4593-bbec-0c926d1df599.md) · *ft*
-- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](61fccf09-df8d-49a1-95e4-de9e0c208761.md) · *ft*
-- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](6b4531ac-dc0f-4725-9942-800bf6bf0152.md) · *ft*
-- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](6b5cae32-ed61-4a5e-9769-ed4434d010cc.md) · *ft*
-- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](79cd1a6a-3d0f-4aa6-a1fa-e9f75e1085b1.md) · *ft*
-- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](83b3dda0-454a-4cf4-babf-86847a803105.md) · *ft*
 - [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](894e0963-d1b6-480e-bb0c-36f16af2c8a5.md) · *ft*
-- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](8a6a939e-b48c-4392-9ffa-c90d7e13d7bb.md) · *ft*
-- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](901af8ed-db9f-4f3d-b9ac-aeacc44cbe89.md) · *ft*
-- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](9d78986f-8546-4cc3-b246-18c2558eff54.md) · *ft*
-- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](a087b7dd-17fd-4a2f-a771-342fbbeb7b47.md) · *ft*
-- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](a93b898e-f91b-406b-82de-b1913f8644a2.md) · *ft*
-- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](abf58a6e-8e34-4701-af15-c50c949eff0d.md) · *ft*
-- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](b4b0430d-27fe-4e0d-a0d8-a6e47b6bd4df.md) · *ft*
-- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](b7cc3941-e249-481d-b213-5230788bee5e.md) · *ft*
-- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](c3112e6d-b27f-4eb3-850f-d81c4cf197ef.md) · *ft*
-- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](c892e38a-a693-419d-a872-33ce70b95232.md) · *ft*
-- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](ca657277-8e13-4915-916a-74bc07e532bd.md) · *ft*
-- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](caab45a0-80e4-47d7-9202-4ecfa3c07bf1.md) · *ft*
-- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](d297e01b-ddf0-4deb-8c03-2236d3764fa7.md) · *ft*
-- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](d6c5b999-a50d-4506-b975-53bfca05d0cc.md) · *ft*
-- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](dfebdcc8-492f-48e6-8b96-e792977dcb07.md) · *ft*
-- [News updates from October 25: Nasdaq notches 7-week winning streak; FBI investigates claims China tried to hack Trump’s phone](e347709e-021c-43dc-99f3-bc41ef9bbddd.md) · *ft*
 - [Letter: The ironclad commitment to Israel hurts US interests](0a92f7ed-c8f3-4f6d-9447-81838c763881.md) · *ft*
 - [Letter: Remember, our prehistoric bodies must take exercise](18d6a67f-db0d-4316-a09d-16705b231b00.md) · *ft*
 - [Letter: How governance reform at IMF has ground to a halt](09dee37e-a6a5-48eb-b2b6-af62558198b4.md) · *ft*

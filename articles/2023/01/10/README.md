@@ -1,6 +1,6 @@
 # 2023-01-10
 
-148 articles · [January 2023](../README.md)
+109 articles · [January 2023](../README.md)
 
 - [Letter: Don’t overlook benefits of innovation and reform](8a20df54-dfd4-41be-992a-2a4cde7a282e.md) · *ft*
 - [FT Crossword: Number 17,301](9ea57da7-6fb7-46af-a599-1cc718728d8b.md) · *ft*
@@ -107,46 +107,7 @@
 - [Ambulance workers to strike as tensions with ministers flare](2f1937d3-6eff-4e64-be85-712ac270bb46.md) · *ft*
 - [Four US senators question Sullivan & Cromwell’s role in FTX bankruptcy](f760ae83-9802-4f12-a90b-c37773b1616c.md) · *markets*
 - [FirstFT: Goldman employees await their fate](0eba8e9d-f8fa-4bea-ac34-2e0553ba926d.md) · *martin-wolf*
-- [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](08b02698-e3d2-4db7-bdc7-6d3d2f6d2680.md) · *ft*
-- [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](08e8cdfe-a4ea-4d24-b7a9-34b5c5153cdc.md) · *ft*
-- [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](134c34db-400c-426c-8518-2d1bc95762ca.md) · *ft*
-- [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](291d6ee7-dce5-42b8-b13e-b02a1bde074e.md) · *ft*
-- [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](297d94e6-22f5-477c-913b-1d32bc6f0fa2.md) · *ft*
-- [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](29e0d83e-2641-4216-90e1-3f5d21267ff0.md) · *ft*
-- [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](2b6e7f90-7e43-4daa-8778-027afbabe0bf.md) · *ft*
-- [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](2de46219-d507-42b2-b04b-64efee809bcb.md) · *ft*
-- [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](2f5f8c3f-7504-477d-acea-939d9cffb0df.md) · *ft*
-- [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](3729e8f8-c50e-4f4b-81e0-b57a91de0a36.md) · *ft*
-- [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](3b971ff0-dcdc-4bb1-80c7-6bb45da1f68b.md) · *ft*
-- [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](3ff4d616-34c7-4f03-8804-dbfa4bbb1ebe.md) · *ft*
-- [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](44460b29-e3f9-4950-a15b-3908a1a5c486.md) · *ft*
-- [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](44a43b4e-995c-4c74-a600-4131914c3939.md) · *ft*
-- [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](45e63a94-bb89-4a7f-931a-7f97484400fa.md) · *ft*
-- [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](67df97cf-30fc-49bd-8382-cccebf22d00f.md) · *ft*
-- [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](7174a2cb-ece4-4cff-bda8-b5a09f941d0f.md) · *ft*
-- [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](737990af-1476-4505-ad77-445e5b0f89c0.md) · *ft*
-- [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](75194d80-6b70-49e5-9e78-8b9451964664.md) · *ft*
-- [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](769b9a88-7792-4fd3-979b-230a2eeb0d3e.md) · *ft*
 - [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](77343660-1487-479b-a044-d6bd0d3aa857.md) · *ft*
-- [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](80ddec93-6577-4d4f-a29c-9bd66a50dca2.md) · *ft*
-- [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](850b1a50-98d1-4109-a0f1-cb2c8b3007ad.md) · *ft*
-- [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](86314089-4645-41be-a2b2-eb5627934ca5.md) · *ft*
-- [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](96fdf210-3f3e-4a62-a152-4b7f56b62f77.md) · *ft*
-- [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](97d9861c-407b-4cfb-b1d5-fe79b3ecfdca.md) · *ft*
-- [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](9d86ae3e-12a2-4e24-a0c8-6c62a563d93c.md) · *ft*
-- [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](a0805844-a093-4d3d-a388-d38b2194ecc9.md) · *ft*
-- [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](a871f14b-1292-4b2a-839a-d81e1138f1a4.md) · *ft*
-- [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](b2a41bf9-f7ea-4da5-867e-621f9281d8a0.md) · *ft*
-- [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](c0808d08-7c57-49fc-b50d-4e3055ed28e9.md) · *ft*
-- [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](c0c91701-fed1-456a-932e-2ab6eeed42a6.md) · *ft*
-- [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](ca647593-d832-47fe-a9e5-69646f748723.md) · *ft*
-- [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](d1070610-e91d-422b-9548-cbce619df89d.md) · *ft*
-- [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](d787b30f-729d-4d3c-b977-d3b84f0a910b.md) · *ft*
-- [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](e4234a1e-debb-4adf-a121-9f268b2060d5.md) · *ft*
-- [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](e5be3462-6c2e-4d9b-bb79-dc6b6ac2b64f.md) · *ft*
-- [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](e6240c00-c3ba-4497-b552-96688d9b1d1a.md) · *ft*
-- [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](e92c5bf1-e5a2-4896-8fda-5eb954fd18b9.md) · *ft*
-- [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](ed8ef92d-2414-453e-a2a2-355db2f2abff.md) · *ft*
 - [Professional failures? Rejections? We’ve all had a few …](5cb7e55c-e5a5-4979-aca6-298207d8d1d3.md) · *ft*
 - [Professional failures? Rejections? We’ve all had a few . . .](fe2a89a8-2252-4243-ae62-b2ea2c5b4837.md) · *ft*
 - [FTX boss invested in Paradigm fund that backed his crypto exchange](756f4268-5d9b-42e5-8fdd-d007e60b8d00.md) · *markets*

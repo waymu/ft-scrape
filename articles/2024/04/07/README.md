@@ -1,6 +1,6 @@
 # 2024-04-07
 
-71 articles · [April 2024](../README.md)
+39 articles · [April 2024](../README.md)
 
 - [Aukus weighs expanding security pact to deter China in Indo-Pacific](bd94b87a-0395-420b-a35c-909b1762650a.md) · *ft*
 - [Transcript: Swamp Notes — Inside Trump’s new inner circle](4398d28b-16f4-44c9-9ead-403c9b7a8f85.md) · *ft*
@@ -40,36 +40,4 @@
 - [FT Crossword: Number 17,702](a3ef7df4-2c2c-4bb4-a1a1-96935e118609.md) · *ft*
 - [Export potential of new equipment key for MoD procurement shake-up, says minister](348df660-0ce4-4d1a-b350-445c419eeff2.md) · *ft*
 - [US regulator to investigate engine mishap on Boeing 737 aircraft](c444bf73-de90-48b1-926a-f0019ae7acec.md) · *ft*
-- [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](035d466a-534c-4707-ab2c-87862ec92133.md) · *ft*
-- [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](0bba0e9a-72ab-46b7-ab97-e35499d5d2f7.md) · *ft*
-- [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](0e34eb41-19ba-4252-a88a-70e28a23b828.md) · *ft*
-- [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](0e6d78eb-30d3-4434-a284-6f5653c695eb.md) · *ft*
-- [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](142ef678-164a-4e3a-97d3-ac93bcc559d1.md) · *ft*
-- [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](237f3446-acfa-4db8-8402-7ca67041949d.md) · *ft*
-- [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](252dcfb5-d536-4329-bfe6-4693ed33f080.md) · *ft*
-- [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](2c4368ce-7727-44e5-9018-d4e6a4572e37.md) · *ft*
 - [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](317776c4-0f02-4ac1-abf6-c3c570122290.md) · *equities*
-- [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](3ecc3d1a-e170-4f5f-986e-959b63b56b97.md) · *ft*
-- [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](3f043029-68c8-4264-8a4e-f5c9070f5884.md) · *ft*
-- [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](4fd6e9a5-ef13-4a06-8fe1-ec7116252249.md) · *ft*
-- [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](59700d32-87cd-48b2-b8aa-89434590a0b0.md) · *ft*
-- [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](639e8103-8b90-4588-ab00-a05ac2248d61.md) · *ft*
-- [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](68293977-72b8-482c-9ad7-0b1586697246.md) · *ft*
-- [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](6895fa95-da30-4b97-99e9-05ca9cfcc0e5.md) · *ft*
-- [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](75e4b62d-5f3f-415d-973c-06ea66c90122.md) · *ft*
-- [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](7bba16a3-18d8-4481-8676-066453264ced.md) · *ft*
-- [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](892c3b75-8900-4e85-9516-6aa7cc8219a7.md) · *ft*
-- [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](906ba09a-7d4c-488e-98ee-bc44b2791f64.md) · *ft*
-- [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](96e60c48-5a0a-4168-a484-c1867f98ee57.md) · *ft*
-- [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](9ac52dd5-ba32-4e33-97fd-59a61bede8f0.md) · *ft*
-- [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](9f50c377-5aa2-4b79-9722-d0ffae8109c0.md) · *ft*
-- [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](a5eed491-a6a7-406c-9cbc-8b73bc9e8ca4.md) · *ft*
-- [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](a68dfe67-c4c9-4c8d-aabb-39b796a1bb4b.md) · *ft*
-- [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](beacc4e6-8a4b-49d1-a55f-f5f1e9f15b85.md) · *ft*
-- [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](bf5d7842-a640-4142-8fa4-9c6f1e4230d3.md) · *ft*
-- [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](c6552b41-7ca4-4e74-9833-91a9e7d16bc7.md) · *ft*
-- [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](c7d30faa-4247-4a0c-ad6d-4e2558bfafc3.md) · *ft*
-- [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](d28e9f49-fe8b-4496-89ec-906faa2c29ca.md) · *ft*
-- [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](d44ff406-5745-49e3-be1b-d3270b5f0cc1.md) · *ft*
-- [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](da6b6aa7-a6b6-44ea-818b-2acb960eb433.md) · *ft*
-- [News updates from April 8: Millions watch solar eclipse; Elon Musk predicts AI will overtake human intelligence in 2025](e69e3c15-b51f-4611-9909-2d5e7f55173b.md) · *ft*

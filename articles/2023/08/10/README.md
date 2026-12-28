@@ -1,6 +1,6 @@
 # 2023-08-10
 
-146 articles · [August 2023](../README.md)
+109 articles · [August 2023](../README.md)
 
 - [Global law firm Dentons’ retreat exposes China risks](9d120769-02ac-47d5-bb56-92c643fbed4b.md) · *ft*
 - [Singapore’s scandalous summer stokes unease over succession planning](f203596b-6d03-4f1f-a18b-b8570148c07d.md) · *ft*
@@ -101,44 +101,7 @@
 - [FirstFT: California gives the green light to driverless taxis](50e589b4-2ba0-4c23-a8b6-e7b92d74433e.md) · *martin-wolf*
 - [Icahn has problems?](d0d3330f-eee8-44e9-8f71-4a8b256ef42a.md) · *ft*
 - [US-Japan whaling spat threatens Indo-Pacific trade deal](bad6fb05-8836-4f9e-9b71-1a5183be816c.md) · *ft*
-- [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](021f4382-de9a-437b-81ff-c9e171771080.md) · *ft*
-- [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](08fb3bd8-5e5b-4d13-9979-683ac8b5fa2f.md) · *ft*
-- [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](0a67f13d-f24b-4ff0-af47-12280088fc42.md) · *ft*
-- [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](17622314-2871-447f-85d0-238b14fc2cd4.md) · *ft*
-- [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](2056b3b1-e564-4098-8b4d-41b8a466754e.md) · *ft*
-- [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](2062007b-30a2-4a01-8128-a54af02b5f3c.md) · *ft*
-- [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](2eec2640-22a3-4d87-84fe-dc0456ac191d.md) · *ft*
-- [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](2f68fc29-5090-46c5-ba56-0bb5b75c222b.md) · *ft*
-- [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](314706cf-a487-4d54-97a9-c4b7ea8c1ef7.md) · *ft*
-- [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](3a0197eb-ca42-4731-8c4a-b4e6c66029ef.md) · *ft*
-- [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](40d8b36d-3585-44cb-bc52-afa0e1fb2450.md) · *ft*
-- [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](56757f05-2acb-4b02-865a-d6d6ab901aee.md) · *ft*
-- [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](57355231-919b-4bee-8532-61e33b6c98e7.md) · *ft*
-- [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](58d91a88-d055-4dd3-b3e0-a3f30c7792b5.md) · *ft*
-- [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](5d346b2f-a91d-4682-89a5-564e9f43afc0.md) · *ft*
-- [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](5de358a2-a710-47d1-8409-ee3220e71e0c.md) · *ft*
-- [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](688e241d-a9d6-485f-9841-865c248c9dbb.md) · *ft*
-- [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](6e9a414a-53f3-4f0a-b696-2a2056a8a8e6.md) · *ft*
-- [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](749b57ec-eeca-4843-8cd7-835e8501568d.md) · *ft*
-- [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](7ebe45c0-16cb-4101-b45d-2cccea6f8e8f.md) · *ft*
-- [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](80f92a1e-7748-4247-9a50-a1a65e464c21.md) · *ft*
-- [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](87adb6e1-170e-43f7-aefe-c092d9639fa9.md) · *ft*
-- [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](99af34f1-cd4c-443b-bbcb-684961c0e20b.md) · *ft*
-- [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](a7ef7ed4-5862-4e04-993a-d37023c813d3.md) · *ft*
-- [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](c702b064-dcd6-45e2-bcf6-c159406495bd.md) · *ft*
 - [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](ce0b1c77-6d28-4ec6-b6a8-f09fc3b20ece.md) · *ft*
-- [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](cf937838-d5e3-4505-a05a-0da218f67bac.md) · *ft*
-- [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](d2e9b1e6-aed9-44f7-ac34-8205bb36bcec.md) · *ft*
-- [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](d5e45566-1c53-4661-bb99-1dfb4e7cae28.md) · *ft*
-- [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](d7f49e48-83de-4ebd-9067-04f0098b161f.md) · *ft*
-- [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](da1028f5-2ce0-4d17-ad63-a364e4210720.md) · *ft*
-- [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](e5336fcf-76f9-4115-8359-8b254c3a76d1.md) · *ft*
-- [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](ec61b55f-5d0b-462c-9e19-70cf9f9af759.md) · *ft*
-- [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](eeba1f37-ad94-44f0-bf9a-e3257822a1f2.md) · *ft*
-- [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](f13f07bb-582a-470d-a6f7-6250b7975d97.md) · *ft*
-- [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](f1e39935-4fa9-43b9-8c91-9fe50c97d6c2.md) · *ft*
-- [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](f4adcc33-69de-4942-8033-eff7bccbc15d.md) · *ft*
-- [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](f8a44374-f8d7-4b04-bc1c-d569b52a1d3d.md) · *ft*
 - [Letter: An archipelago nation the FT too often ignores](a8b1983a-95f2-4160-95f4-3af0905c0c71.md) · *ft*
 - [Letter: UK policy: ‘cruel, inhuman and quite possibly illegal’](96f78794-d05f-41fe-949f-6e9e2c40d113.md) · *ft*
 - [Letter: Why Beeching’s railways cuts are still controversial](93635c83-951c-460a-b298-f16322b577a6.md) · *ft*

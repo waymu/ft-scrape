@@ -1,6 +1,6 @@
 # 2023-12-03
 
-94 articles · [December 2023](../README.md)
+55 articles · [December 2023](../README.md)
 
 - [Chinese borrowers default in record numbers as economic crisis deepens](f144f763-873c-4b4d-99e7-5e71ae07316d.md) · *ft*
 - [How alcohol became a crutch for professional women](5ea8756f-b444-4af5-ad8c-6ea81bd14b3d.md) · *ft*
@@ -55,44 +55,5 @@
 - [Business class: Nissan to lead £2bn electric-car investment in Sunderland plant](fd55d66f-dfe5-4e97-b057-bd0c36709d6a.md) · *ft*
 - [FirstFT: Evergrande creditors press for last-minute agreement to avert liquidation order](8af95ff6-2f70-4341-b564-e58c2fa6edef.md) · *ft*
 - [Benefit limit one of ‘biggest drivers’ of child poverty in England, say charities](dedaf066-f182-400a-afd0-58d0870b7bb6.md) · *ft*
-- [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](01756c8b-1c7a-4aa0-83ce-11850f877372.md) · *ft*
-- [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](0b2ff76e-edfb-470b-8485-8693d3aa8583.md) · *ft*
-- [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](15e7bfed-eab1-47ec-bc65-a031ccd2214f.md) · *ft*
-- [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](188cfe0b-419e-41dd-8b22-24eb5971f1fe.md) · *ft*
-- [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](2f515f3a-c602-48eb-b337-2c5475bb75f0.md) · *ft*
-- [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](36a07f1e-c600-4fca-82a0-3200ace6985f.md) · *ft*
-- [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](3c15adf8-2025-4224-9e70-11ed22cb7e53.md) · *ft*
-- [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](3e8962db-6f9b-419f-a0c7-b7cc85d36752.md) · *ft*
-- [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](52745a34-d543-4a15-bd34-92f50ee93572.md) · *ft*
-- [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](6304bc46-d7eb-435c-9660-951c5fbd1d2c.md) · *ft*
-- [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](6345f0d8-5395-41db-9af9-23bd2647c61a.md) · *ft*
-- [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](63717645-e4da-4bdc-93eb-b3470a8b68ef.md) · *ft*
-- [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](66251968-981e-49b3-8c79-5da3d2be09d9.md) · *ft*
-- [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](788a3c75-7514-4bea-9778-41914aa478d6.md) · *ft*
-- [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](7a4318f9-21d4-4d8f-b8f3-c181634e4b93.md) · *ft*
-- [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](7cd72fe1-dd6b-4e94-82dc-9b451fc4184e.md) · *ft*
-- [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](80192f49-59d1-4cfc-a3d8-2dba26421f84.md) · *ft*
-- [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](8bd3f430-c6b6-4d06-9293-0a1b6d2772b9.md) · *ft*
-- [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](8d358044-d6c5-4c7f-8786-c80d526f474c.md) · *ft*
-- [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](90e228b2-ff36-455b-9bda-3ae413164bd4.md) · *ft*
 - [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](91015779-9617-4979-baaf-b33a9fe5f447.md) · *ft*
-- [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](93ce306b-8a0b-44ff-9428-1973f582b271.md) · *ft*
-- [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](96a27387-efcc-4311-a3c2-f222de638e31.md) · *ft*
-- [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](98305564-244a-422d-847f-3f635580b5be.md) · *ft*
-- [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](98fe7e9e-5904-4ced-b826-e30202f25882.md) · *ft*
-- [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](9cb428ff-3568-4eb7-8653-6db0fa39c8f5.md) · *ft*
-- [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](9d6935d4-c0e6-430b-b50b-4f76ab08b9b6.md) · *ft*
-- [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](a16b0c2e-9b3b-4902-819d-6596bebdbdb0.md) · *ft*
-- [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](a39b46e9-193e-4c2f-ab49-06dee6104b19.md) · *ft*
-- [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](af8a1959-d54c-491e-bb98-d3cb024f4437.md) · *ft*
-- [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](b52fe07f-8544-47c9-a278-704d34a37f59.md) · *ft*
-- [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](cb8b794b-1179-409c-a9e1-c42e7d246d0c.md) · *ft*
-- [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](ced6d96b-8d18-40f1-acd5-bf9ad31a4a93.md) · *ft*
-- [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](dd0a1178-43f5-44fa-a5f7-da0d4557a924.md) · *ft*
-- [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](e1cfbba2-6620-4fd0-8118-5de59ed81105.md) · *ft*
-- [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](e5562cbd-efe3-4e89-ac8e-b2b328b1d1ee.md) · *ft*
-- [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](e5c8895e-6502-4feb-a658-6395b3353363.md) · *ft*
-- [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](f034bf2e-e996-404e-a848-355c193e3fce.md) · *ft*
-- [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](f582886b-71fc-4811-890a-c7173e242cca.md) · *ft*
-- [News updates from December 4: Spotify and Telefónica slash jobs, Qatar cuts stake in Barclays](f726ff5e-1f5f-44e3-b37b-ccbe64fa1415.md) · *ft*
 - [Geography class: How each country’s emissions and climate pledges compare](2269a92d-5707-4a00-a7e4-6154f2e079e3.md) · *ft*

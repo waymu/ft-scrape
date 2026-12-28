@@ -1,6 +1,6 @@
 # 2024-12-17
 
-138 articles · [December 2024](../README.md)
+109 articles · [December 2024](../README.md)
 
 - [FT Crossword: Number 17,922](3977dbd3-e1ef-42bc-9381-958addcf4085.md) · *ft*
 - [Letter: Drugs, yes, education, no](caa40609-b3b4-4c11-932b-ae4582004501.md) · *ft*
@@ -106,36 +106,7 @@
 - [FirstFT: Microsoft buys twice as many Nvidia AI chips as its rivals in 2024](668883d6-f5ad-4512-874e-2741807caf49.md) · *ft*
 - [Transcript: Will IPOs ever come back?](cd38b4a8-50c1-4abb-a226-c47b56d3b5be.md) · *ft*
 - [How to get ahead (without getting promoted)](0c7fb756-fdc1-4f83-87a3-985bbccc7f58.md) · *ft*
-- [News updates from December 18: Fed cuts rates but ‘hawkish’ forecast hits stocks; UK inflation accelerates in November](0e1f3261-bdaa-4556-8783-85952b4a21cd.md) · *ft*
-- [News updates from December 18: Fed cuts rates but ‘hawkish’ forecast hits stocks; UK inflation accelerates in November](0eaab58b-09ae-49e2-b475-8fdacf920f41.md) · *ft*
-- [News updates from December 18: Fed cuts rates but ‘hawkish’ forecast hits stocks; UK inflation accelerates in November](1cba9d27-7906-4afe-b94a-08fd3025884a.md) · *ft*
-- [News updates from December 18: Fed cuts rates but ‘hawkish’ forecast hits stocks; UK inflation accelerates in November](1d2d3888-7894-44f6-8c74-53a0bd274d60.md) · *ft*
-- [News updates from December 18: Fed cuts rates but ‘hawkish’ forecast hits stocks; UK inflation accelerates in November](2f365780-3829-413f-8635-5087d39eedf9.md) · *ft*
-- [News updates from December 18: Fed cuts rates but ‘hawkish’ forecast hits stocks; UK inflation accelerates in November](2ffe28f5-4899-4ed2-b39c-07bbf801d5bc.md) · *ft*
-- [News updates from December 18: Fed cuts rates but ‘hawkish’ forecast hits stocks; UK inflation accelerates in November](4b450ba2-a1ba-4505-8d8a-4fee151ca63c.md) · *ft*
-- [News updates from December 18: Fed cuts rates but ‘hawkish’ forecast hits stocks; UK inflation accelerates in November](50cb6c7c-a29f-4ccc-a54b-7a25b1073dab.md) · *ft*
-- [News updates from December 18: Fed cuts rates but ‘hawkish’ forecast hits stocks; UK inflation accelerates in November](5d7a73b2-513d-455e-86fb-2e01cca2db92.md) · *ft*
-- [News updates from December 18: Fed cuts rates but ‘hawkish’ forecast hits stocks; UK inflation accelerates in November](5e5937fd-7b18-4904-bcfa-db56c9a9e6aa.md) · *ft*
-- [News updates from December 18: Fed cuts rates but ‘hawkish’ forecast hits stocks; UK inflation accelerates in November](76f888ee-5154-4b5b-b8d5-c6535209ac62.md) · *ft*
-- [News updates from December 18: Fed cuts rates but ‘hawkish’ forecast hits stocks; UK inflation accelerates in November](77337da2-86ad-4b7d-bf57-79349198261b.md) · *ft*
-- [News updates from December 18: Fed cuts rates but ‘hawkish’ forecast hits stocks; UK inflation accelerates in November](82ab3db1-efff-44e0-8dfd-d8f0f3ea4f0e.md) · *ft*
-- [News updates from December 18: Fed cuts rates but ‘hawkish’ forecast hits stocks; UK inflation accelerates in November](86d40014-4c88-478d-9940-8b57694407a3.md) · *ft*
-- [News updates from December 18: Fed cuts rates but ‘hawkish’ forecast hits stocks; UK inflation accelerates in November](8ce2d8c3-a250-4b24-868f-b6ae5d142cfe.md) · *ft*
-- [News updates from December 18: Fed cuts rates but ‘hawkish’ forecast hits stocks; UK inflation accelerates in November](90905ab8-27b5-45e5-afd4-da344025d625.md) · *ft*
-- [News updates from December 18: Fed cuts rates but ‘hawkish’ forecast hits stocks; UK inflation accelerates in November](9651cbf0-5ff2-4e17-a41a-87c876d35ecf.md) · *ft*
-- [News updates from December 18: Fed cuts rates but ‘hawkish’ forecast hits stocks; UK inflation accelerates in November](9c6974db-634c-49b1-992f-546a709d97bc.md) · *ft*
-- [News updates from December 18: Fed cuts rates but ‘hawkish’ forecast hits stocks; UK inflation accelerates in November](a8cba10b-d13a-478f-a4da-0fa91c32129d.md) · *ft*
-- [News updates from December 18: Fed cuts rates but ‘hawkish’ forecast hits stocks; UK inflation accelerates in November](ba3d96a9-1415-45ca-8ca7-43db13e9e585.md) · *ft*
-- [News updates from December 18: Fed cuts rates but ‘hawkish’ forecast hits stocks; UK inflation accelerates in November](c249c223-d38d-4a02-a1c1-c2fecad5406e.md) · *ft*
-- [News updates from December 18: Fed cuts rates but ‘hawkish’ forecast hits stocks; UK inflation accelerates in November](ceebab13-4285-4dfb-a226-c948ba1f115d.md) · *ft*
-- [News updates from December 18: Fed cuts rates but ‘hawkish’ forecast hits stocks; UK inflation accelerates in November](d713adfa-9ecc-4621-95ad-98308cc7efc1.md) · *ft*
-- [News updates from December 18: Fed cuts rates but ‘hawkish’ forecast hits stocks; UK inflation accelerates in November](dfd3ee8f-7535-4a20-8817-1cf73a2e91a3.md) · *ft*
 - [News updates from December 18: Fed cuts rates but ‘hawkish’ forecast hits stocks; UK inflation accelerates in November](e616c3cc-3854-409e-94a3-13c514a3219f.md) · *ft*
-- [News updates from December 18: Fed cuts rates but ‘hawkish’ forecast hits stocks; UK inflation accelerates in November](e9138bb2-1280-406d-a6aa-6ce4a28fdb88.md) · *ft*
-- [News updates from December 18: Fed cuts rates but ‘hawkish’ forecast hits stocks; UK inflation accelerates in November](ef432829-3944-47e9-b9f5-780bc3400b89.md) · *ft*
-- [News updates from December 18: Fed cuts rates but ‘hawkish’ forecast hits stocks; UK inflation accelerates in November](ef9d271f-c6da-442d-b634-341faff82dda.md) · *ft*
-- [News updates from December 18: Fed cuts rates but ‘hawkish’ forecast hits stocks; UK inflation accelerates in November](f9618d9f-8210-4d12-9fff-f5eb6691e1ac.md) · *ft*
-- [News updates from December 18: Fed cuts rates but ‘hawkish’ forecast hits stocks; UK inflation accelerates in November](feaa4d27-9e7a-43e7-b0b8-76c0a485d25d.md) · *ft*
 - [Letter: New headline suggestion](a2bb38d2-74ce-4096-8efe-e14947ea84a3.md) · *ft*
 - [Letter: I operate a ‘zero-employee autonomous company’](43855489-9138-4795-8eeb-94930637192b.md) · *ft*
 - [Letter: Lack of policy certainty is an urgent issue for Labour](407e390b-3fe3-4010-ac1c-ad6c751928d2.md) · *ft*

@@ -1,6 +1,6 @@
 # 2023-06-05
 
-150 articles · [June 2023](../README.md)
+112 articles · [June 2023](../README.md)
 
 - [Letter: China is becoming more hostile to foreign groups](00fae2c2-0dff-42c3-9416-19bd95257d04.md) · *ft*
 - [Letter: It wouldn’t do any harm to ask AI to be nice](642918fb-e2aa-4a95-bd91-6cafccf43e12.md) · *ft*
@@ -107,45 +107,7 @@
 - [Apple: Vision Pro headset looks good but offers no new ideas for VR](efbaff77-6e6d-4e25-aa19-1347e682a94f.md) · *lex* (technology)
 - [FirstFT: Apple launches ‘mixed reality’ headset](332b87b0-e9fd-4911-ab1e-016c75a9283f.md) · *ft*
 - [Bored at work? How AI could come to the rescue](d148ba53-e5fd-44bf-bd7a-a39a21d91816.md) · *ft*
-- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](053be507-5f86-4311-a490-1a481dd25ba9.md) · *ft*
-- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](1734094b-952c-48f4-8d93-ae8d5f5ed6c9.md) · *ft*
-- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](2faafe9b-06ef-4515-b411-dc1308f5751a.md) · *ft*
 - [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](3456776c-955f-4d15-b877-13dfda11be05.md) · *ft*
-- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](3a2a14cb-727f-47e5-95a2-8e3344cff228.md) · *ft*
-- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](432f2b10-5151-49f2-b963-9c17b2d6a3b1.md) · *ft*
-- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](46c415fa-040e-4720-90ff-bc07637a5f21.md) · *ft*
-- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](4d35a2ec-4417-49d7-844c-8426470bcc13.md) · *ft*
-- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](4fd7ab22-3b31-41c3-b615-8e67e11280dd.md) · *ft*
-- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](5332eef2-7776-4b60-ac2b-5230bf718ba5.md) · *ft*
-- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](546ebd10-a454-473a-81c1-da6f8f33d02c.md) · *ft*
-- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](591679a1-6668-4b29-b6ad-cac35a22235e.md) · *ft*
-- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](5a21cad9-abf5-48fc-948c-560587859b1d.md) · *ft*
-- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](5ca777c5-69ca-4cc5-81b3-e0b4fa878e00.md) · *ft*
-- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](60382303-1ca2-4c33-b73b-4a71e78bfed3.md) · *ft*
-- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](63def51e-a232-4136-8431-2a54bb012d64.md) · *ft*
-- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](655b422a-0352-4a92-9aab-159b155a0106.md) · *ft*
-- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](65b905b8-3f43-4b0a-b8bc-a490b49c0dc5.md) · *ft*
-- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](764f857d-d902-400d-b3a1-dd48bf5f685a.md) · *ft*
-- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](85c9e1c9-2b7d-467d-ab83-8e530572dd84.md) · *ft*
-- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](87b12595-4d30-4467-8656-f7690a4c64a7.md) · *ft*
-- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](8eaec03d-9000-4485-bc2f-5591dce513bc.md) · *ft*
-- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](9d8417f4-3111-461d-beae-803e7e4ce0f8.md) · *ft*
-- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](9f5b6b8a-569e-42db-9f5e-091ad76af3fa.md) · *ft*
-- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](ba51dd3c-44d8-4145-9611-fef88b0072b1.md) · *ft*
-- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](bb2615b7-2e88-4654-a64d-00a1bbf243f6.md) · *ft*
-- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](c40b435d-256e-49c6-9666-abbef076b108.md) · *ft*
-- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](c5468e9b-da48-497c-9a6b-8b1c37ea430f.md) · *ft*
-- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](c6dbdd6f-cee7-457d-9134-ee5130b00cdc.md) · *ft*
-- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](c7c62b06-3a9e-47ae-9ce3-aeba7e2b5ee0.md) · *ft*
-- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](ca44eddd-a665-4e7c-b1d6-4c592032f4e4.md) · *ft*
-- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](d4a6476b-1cfd-4598-b873-bb4069007fb0.md) · *ft*
-- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](d8940fc9-4f9c-46fb-9bc0-0be14077c0a8.md) · *ft*
-- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](e0b1cb36-d409-43cf-a6b2-808732f5f754.md) · *ft*
-- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](e61557e7-c977-4fdd-9a7f-f66ffd01ca41.md) · *ft*
-- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](ed126d85-e59d-4206-b46f-a66a0fc35401.md) · *ft*
-- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](f00b9ffd-1ef0-467c-a8d3-ac8ec0070e60.md) · *ft*
-- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](f469311e-be81-4cc2-ac3d-d6cbd120ceb2.md) · *ft*
-- [Live news updates from June 6: SEC sues Coinbase, PGA Tour and Saudi-backed LIV Golf agree to merge](fe69b1b6-954c-4fd9-adff-59c98296a534.md) · *ft*
 - [FT Crossword: Number 17,435](86e40a2a-b809-408a-8f67-6658e1c16496.md) · *ft*
 - [Curator’s pick: Pierre Bonnard at the National Gallery of Victoria, Melbourne](989793ca-3101-4b8c-afeb-324e1c064113.md) · *ft*
 - [Australia’s self-image shaken by disgraced war hero](76de0ae6-fc9d-4295-92ae-6e1879516d9b.md) · *ft*

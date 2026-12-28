@@ -1,6 +1,6 @@
 # 2024-04-03
 
-147 articles · [April 2024](../README.md)
+112 articles · [April 2024](../README.md)
 
 - [Letter: Let down by the theatre of the House of Commons](a3d4c58e-8f91-4551-83a2-4bc56a408769.md) · *ft*
 - [Letter: Vienna was at the centre of global crisis once before](b163b23b-9c13-45b8-b710-b165da11bbde.md) · *ft*
@@ -113,39 +113,4 @@
 - [UK delays new airport security scanners deadline](27f66c49-aa13-4d37-8017-4f47d8149fcd.md) · *ft*
 - [Asia-Pacific start-ups adapt to drop in VC funding](a081feb6-467b-4e6f-b8cf-268f7546033e.md) · *technology*
 - [Tokyo in talks with Manila over sending troops to the Philippines](2bf4cb90-bc86-4db2-a0d5-21973f7b2765.md) · *ft*
-- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](018da7de-d268-4145-977c-1f9a6d0717a7.md) · *ft*
-- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](07cdea09-6956-494d-bbbc-9fae9b918ec4.md) · *ft*
-- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](18cce8cf-5691-4dd1-9bd7-c8c4b5245894.md) · *ft*
-- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](215f9753-28a4-46a0-885b-6e367d7993ae.md) · *ft*
-- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](21c7c632-462d-4ecd-9e51-4f41e477e6fb.md) · *ft*
-- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](3ad59cda-f234-42a7-b1e2-7c14dae096fa.md) · *ft*
-- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](3c28f1e8-e46d-4ab4-a8fd-4caaba481516.md) · *ft*
-- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](57df7559-db1c-426e-940a-65293f6c5f96.md) · *ft*
-- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](5aac146b-bb01-404c-bb63-c94da29ca13b.md) · *ft*
-- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](6468a528-771a-491c-9593-cd287ed68d6a.md) · *ft*
-- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](6d30460f-c7ae-40f0-80c3-d9321a5e16b1.md) · *ft*
-- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](6f133ec1-f58f-48c8-852b-f16144ff2c99.md) · *ft*
-- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](79eb9fcf-73fd-46f7-8599-75eec60db8ac.md) · *ft*
-- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](7da6dfff-8d6e-40fd-b1fe-d3d9f1cda86e.md) · *ft*
-- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](7dc2988e-dbee-4dc9-aab2-57a4464945ae.md) · *ft*
 - [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](865df161-53fc-4e28-b383-999428800c6c.md) · *ft*
-- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](955d1377-1950-4c69-9cd9-13780022e0e5.md) · *ft*
-- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](a0e8ca94-9173-41c0-8def-f789c02bc8e4.md) · *ft*
-- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](a11e1f66-35c6-4b3a-b054-8b0e556e9bc4.md) · *ft*
-- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](a5b5dcde-a36b-40f5-bc44-ec7b35b5aa04.md) · *ft*
-- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](a72dca1d-4a43-4ab5-89e3-f9730c3caceb.md) · *ft*
-- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](a8f5c537-ddf5-4845-93a9-5f65fa2178d0.md) · *ft*
-- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](ad82909d-ee07-4f9a-b5fa-ecd2c75cdb3e.md) · *ft*
-- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](ade51f43-e813-4de3-b08b-72603c0dbe8d.md) · *ft*
-- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](aef093aa-0add-4d9b-92b7-df6d4aec7684.md) · *ft*
-- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](afe232ad-3459-4550-8755-1d3f3de37733.md) · *ft*
-- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](b4bea1e4-8b90-46d3-993d-b5019574663c.md) · *ft*
-- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](c2f02cb2-73fa-4134-95b3-9204d8b27a78.md) · *ft*
-- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](c75995c5-fa57-498a-beaa-083a704417eb.md) · *ft*
-- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](cf64836c-64d7-4e1c-af80-940eca9f8733.md) · *ft*
-- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](d1a9be41-fe00-49dc-8b2b-0d17b929d810.md) · *ft*
-- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](e6656a4d-b533-4cd0-b19d-6be45d489e69.md) · *ft*
-- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](eb3135be-d0ae-477a-b350-57304c578eef.md) · *ft*
-- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](ee076df0-2a10-49cb-94b0-c9e124343254.md) · *ft*
-- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](fc8af7f1-5a04-4fb6-ad0f-d3d6fa7cb378.md) · *ft*
-- [News updates from April 4: British billionaire avoids prison for insider trading; Italy seizes assets in EU fund fraud case](fd7eb5fc-1983-42bf-b59c-633fd558e38d.md) · *ft*

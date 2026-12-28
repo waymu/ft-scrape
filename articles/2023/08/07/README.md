@@ -1,6 +1,6 @@
 # 2023-08-07
 
-148 articles · [August 2023](../README.md)
+106 articles · [August 2023](../README.md)
 
 - [Letter: Ground zero for fossil fuels](282ffa4f-2b4b-4c9a-bfba-ba1b55172bb0.md) · *ft*
 - [Letter: The BoE needs its ‘seigniorage’ earnings](4095676b-7d6b-4058-8bf9-1eb132f5ccac.md) · *ft*
@@ -99,49 +99,7 @@
 - [Hun Manet’s path to power contrasts with father’s Khmer Rouge past](c75014ff-7cba-423e-9fec-ef10d95fe841.md) · *ft*
 - [Correction: Rebecca Patterson](4d4bb129-c3bc-4fa8-af68-ff57d491a569.md) · *ft*
 - [Antibiotic resistance linked to air pollution, study suggests](7c57e077-3656-45d0-a6c4-167b2f6e921f.md) · *ft*
-- [Live news updates from August 8: Chinese exports tumble, July sets heat record](06db1e78-89bb-4319-acd6-8d4283fa6108.md) · *ft*
-- [Live news updates from August 8: Chinese exports tumble, July sets heat record](0affb084-b25b-4a12-8207-1ac85da4b68e.md) · *ft*
-- [Live news updates from August 8: Chinese exports tumble, July sets heat record](106e767b-3705-4986-8457-0645d9bc1532.md) · *ft*
-- [Live news updates from August 8: Chinese exports tumble, July sets heat record](1458f679-342e-4f5d-8272-be272e71d69d.md) · *ft*
-- [Live news updates from August 8: Chinese exports tumble, July sets heat record](1b57f323-c92a-43ed-b148-33f900a393a8.md) · *ft*
-- [Live news updates from August 8: Chinese exports tumble, July sets heat record](1fafbedb-d409-4e61-add3-6d2d7bfa9b46.md) · *ft*
-- [Live news updates from August 8: Chinese exports tumble, July sets heat record](1fea237c-e457-4e27-a8a0-35bdd3d9b794.md) · *ft*
-- [Live news updates from August 8: Chinese exports tumble, July sets heat record](24f0c214-8aca-49ad-b37a-0529b55e4701.md) · *ft*
-- [Live news updates from August 8: Chinese exports tumble, July sets heat record](3270f027-1ba7-4da8-a019-c4e31b70f2c5.md) · *ft*
-- [Live news updates from August 8: Chinese exports tumble, July sets heat record](34722119-7e8f-4faa-b8d6-308560b1306e.md) · *ft*
-- [Live news updates from August 8: Chinese exports tumble, July sets heat record](36f33fdc-1f53-4289-8103-df2702554fe9.md) · *ft*
-- [Live news updates from August 8: Chinese exports tumble, July sets heat record](3baa15a1-dfdd-4948-9710-36a756928506.md) · *ft*
-- [Live news updates from August 8: Chinese exports tumble, July sets heat record](42b54c98-f1e7-4145-8a16-e2e91d9b627a.md) · *ft*
-- [Live news updates from August 8: Chinese exports tumble, July sets heat record](55d979cd-1fd9-4de2-b904-cf21998fa809.md) · *ft*
-- [Live news updates from August 8: Chinese exports tumble, July sets heat record](57a72475-a141-42dc-8378-cf5bd919166b.md) · *ft*
-- [Live news updates from August 8: Chinese exports tumble, July sets heat record](600218f4-468e-405a-953f-70eea4f6f646.md) · *ft*
-- [Live news updates from August 8: Chinese exports tumble, July sets heat record](74a493cf-8dab-4f79-931d-82f6958c902a.md) · *ft*
-- [Live news updates from August 8: Chinese exports tumble, July sets heat record](7a7bd216-dd8a-4b5d-877a-04cf06a0d7b3.md) · *ft*
-- [Live news updates from August 8: Chinese exports tumble, July sets heat record](88bc109e-b673-4939-b9f9-27da711beea1.md) · *ft*
-- [Live news updates from August 8: Chinese exports tumble, July sets heat record](8a24ce35-f1ad-47e5-9bfc-ff62210bdd79.md) · *ft*
-- [Live news updates from August 8: Chinese exports tumble, July sets heat record](9e023bfd-d7ec-49c4-8bdf-229595b29de9.md) · *ft*
-- [Live news updates from August 8: Chinese exports tumble, July sets heat record](a1b4d4c9-6842-4c41-815e-b3e090626bdb.md) · *ft*
-- [Live news updates from August 8: Chinese exports tumble, July sets heat record](a5cd0d29-a92f-400f-92b6-72dc4d92e7eb.md) · *ft*
-- [Live news updates from August 8: Chinese exports tumble, July sets heat record](ab1a6be8-ffaa-4484-83d9-10ff02620925.md) · *ft*
-- [Live news updates from August 8: Chinese exports tumble, July sets heat record](ab4a7187-d842-4f82-8327-d6ebc034d91d.md) · *ft*
-- [Live news updates from August 8: Chinese exports tumble, July sets heat record](af5c0b09-ab1c-4538-a200-57052a5ac103.md) · *ft*
-- [Live news updates from August 8: Chinese exports tumble, July sets heat record](b212a401-f390-490c-8f8e-db508e1ae141.md) · *ft*
-- [Live news updates from August 8: Chinese exports tumble, July sets heat record](b905ec0a-8bfb-4202-a8a8-780b4ddd4fcd.md) · *ft*
-- [Live news updates from August 8: Chinese exports tumble, July sets heat record](bee0308f-a108-47e0-9cef-2867ea61898d.md) · *ft*
-- [Live news updates from August 8: Chinese exports tumble, July sets heat record](c02c95fa-5a49-44cc-9a33-a604cba05d7b.md) · *ft*
-- [Live news updates from August 8: Chinese exports tumble, July sets heat record](c2177239-65a9-4a7e-a455-e4769ccb509d.md) · *ft*
-- [Live news updates from August 8: Chinese exports tumble, July sets heat record](c73ad57a-1519-4416-b1c6-ce570cabba82.md) · *ft*
-- [Live news updates from August 8: Chinese exports tumble, July sets heat record](caf706d7-7d29-432b-8833-1a4f966d3e67.md) · *ft*
-- [Live news updates from August 8: Chinese exports tumble, July sets heat record](cb0b03f6-8691-4669-a529-78760b85a0ef.md) · *ft*
-- [Live news updates from August 8: Chinese exports tumble, July sets heat record](ce874a96-98d6-46d7-81a3-20bdc697e128.md) · *ft*
-- [Live news updates from August 8: Chinese exports tumble, July sets heat record](d19fe71c-65b9-4c7a-9cfb-374ef26aa3be.md) · *ft*
 - [Live news updates from August 8: Chinese exports tumble, July sets heat record](dcee6fdc-859f-4641-9afd-55d41e325776.md) · *ft*
-- [Live news updates from August 8: Chinese exports tumble, July sets heat record](e1d00bcd-e43e-4b8d-a44a-12b5120bfb94.md) · *ft*
-- [Live news updates from August 8: Chinese exports tumble, July sets heat record](e28b5f6a-8617-40cd-aae0-e5e145a6e2e0.md) · *ft*
-- [Live news updates from August 8: Chinese exports tumble, July sets heat record](e9e0b27d-a544-4c97-ac7f-bc85657b8fce.md) · *ft*
-- [Live news updates from August 8: Chinese exports tumble, July sets heat record](e9eda23f-3232-4d2b-ac06-3d8eb3f8c314.md) · *ft*
-- [Live news updates from August 8: Chinese exports tumble, July sets heat record](ea91abeb-de17-438d-ad49-0f26c5429553.md) · *ft*
-- [Live news updates from August 8: Chinese exports tumble, July sets heat record](fba023c4-175c-45c6-87d5-922bbd52b1d6.md) · *ft*
 - [Letter: A plea to the chancellor to reinstate aid budget in full](1e4af55d-f306-46be-97f6-111628ad5644.md) · *ft*
 - [FT Crossword: Number 17,489](308ce761-6676-45c7-8aa2-0f483c72aa0b.md) · *ft*
 - [Blinken backs West African efforts to restore Niger’s constitutional order](0a8fee1b-4848-4bc1-b64b-28cac6592798.md) · *ft*

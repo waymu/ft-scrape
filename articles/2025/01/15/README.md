@@ -1,6 +1,6 @@
 # 2025-01-15
 
-139 articles · [January 2025](../README.md)
+101 articles · [January 2025](../README.md)
 
 - [Letter: Praise for a columnist who digs behind the headlines](bfa2d9b5-950c-4922-b665-51d9a1a6d631.md) · *ft*
 - [Letter: Remember, bosses come in all shapes and sizes](7888716a-d248-47b6-aeaf-3b15f1736d39.md) · *ft*
@@ -58,45 +58,7 @@
 - [German economy shrinks for second consecutive year](1c377688-5ddf-4e31-95d9-15de1e5df2af.md) · *ft*
 - [Badenoch’s call for new grooming gangs probe reflects old fixations](73b4ba88-c691-44d2-b86d-4006f0b3fbc3.md) · *ft*
 - [Canada warns of ‘tit-for-tat’ tariffs on US if Donald Trump imposes levies](29a083c9-72f6-4d00-a9e3-18c9496b8fdd.md) · *markets*
-- [US bank earnings as it happened: Shares jump as investors cheer bumper results](04b8d0b0-6f67-4457-95dc-7dfadd1d0f33.md) · *ft*
 - [US bank earnings as it happened: Shares jump as investors cheer bumper results](06e2a5a0-2fd9-4e74-95c0-8d02d50d9e91.md) · *ft*
-- [US bank earnings as it happened: Shares jump as investors cheer bumper results](07b0b7ef-07ad-453c-8a5f-61ba77a313ac.md) · *ft*
-- [US bank earnings as it happened: Shares jump as investors cheer bumper results](094ad854-1d1d-4664-8912-f40dab6e0c6b.md) · *ft*
-- [US bank earnings as it happened: Shares jump as investors cheer bumper results](11628d92-5f14-4536-99f8-233fe4b2f926.md) · *ft*
-- [US bank earnings as it happened: Shares jump as investors cheer bumper results](1dba72df-2a3e-4a64-bc71-4ed92a1ee9d0.md) · *ft*
-- [US bank earnings as it happened: Shares jump as investors cheer bumper results](1e1eec4e-fc25-4db7-991a-c059f536337c.md) · *ft*
-- [US bank earnings as it happened: Shares jump as investors cheer bumper results](2ab6bf62-85c9-468f-a9b8-702bedaa9edc.md) · *ft*
-- [US bank earnings as it happened: Shares jump as investors cheer bumper results](2febf6e4-772d-48b4-9bdd-9ee1d78bc2a7.md) · *ft*
-- [US bank earnings as it happened: Shares jump as investors cheer bumper results](39e2ab82-163f-45cd-9506-87d67752c873.md) · *ft*
-- [US bank earnings as it happened: Shares jump as investors cheer bumper results](400409ef-be0c-4ae3-a770-57ee57be4168.md) · *ft*
-- [US bank earnings as it happened: Shares jump as investors cheer bumper results](47d71896-2665-4ca7-9395-3c6187474713.md) · *ft*
-- [US bank earnings as it happened: Shares jump as investors cheer bumper results](4eb3d770-f4f3-4b1b-8067-88c209e66a21.md) · *ft*
-- [US bank earnings as it happened: Shares jump as investors cheer bumper results](58144a4f-f746-47d3-8399-c864bf465042.md) · *ft*
-- [US bank earnings as it happened: Shares jump as investors cheer bumper results](59d24b16-aa67-45fe-91a7-db949297fa5b.md) · *ft*
-- [US bank earnings as it happened: Shares jump as investors cheer bumper results](63b01ccd-45f9-45a1-b52b-7ed9ef5703f2.md) · *ft*
-- [US bank earnings as it happened: Shares jump as investors cheer bumper results](6e43abd8-b530-4116-a94e-eaf06d8ef656.md) · *ft*
-- [US bank earnings as it happened: Shares jump as investors cheer bumper results](71d0b57f-ea0a-4aec-a77c-4251f0506752.md) · *ft*
-- [US bank earnings as it happened: Shares jump as investors cheer bumper results](77c3d4a2-30bd-4b45-b22d-5c07c90cfc7a.md) · *ft*
-- [US bank earnings as it happened: Shares jump as investors cheer bumper results](8bc756ab-79c4-4a3d-9757-144146da8daa.md) · *ft*
-- [US bank earnings as it happened: Shares jump as investors cheer bumper results](915ad5b3-2292-45df-833f-a75f6501a2a7.md) · *ft*
-- [US bank earnings as it happened: Shares jump as investors cheer bumper results](917f1ca3-284a-43ed-8bca-6787ec43d05b.md) · *ft*
-- [US bank earnings as it happened: Shares jump as investors cheer bumper results](97180df9-8b63-4113-8d73-e2ac7d2afec2.md) · *ft*
-- [US bank earnings as it happened: Shares jump as investors cheer bumper results](9e85f230-3d56-48c0-a8ee-ab566ce22d66.md) · *ft*
-- [US bank earnings as it happened: Shares jump as investors cheer bumper results](a37ff31d-8127-414e-be31-88fc711ce402.md) · *ft*
-- [US bank earnings as it happened: Shares jump as investors cheer bumper results](a3e38f09-808a-46bb-8c63-cb294fb5b19e.md) · *ft*
-- [US bank earnings as it happened: Shares jump as investors cheer bumper results](aa76450a-546a-43b7-85b7-bec209798c29.md) · *ft*
-- [US bank earnings as it happened: Shares jump as investors cheer bumper results](bc1ed93e-86e3-4843-a92c-3a065397a7c9.md) · *ft*
-- [US bank earnings as it happened: Shares jump as investors cheer bumper results](be9ac703-042c-48a5-9c59-1f00b1a05984.md) · *ft*
-- [US bank earnings as it happened: Shares jump as investors cheer bumper results](cd4ff294-9030-4753-96e2-97908431b44e.md) · *ft*
-- [US bank earnings as it happened: Shares jump as investors cheer bumper results](d77320b7-dc8c-4ef7-a12f-be0fa03a7266.md) · *ft*
-- [US bank earnings as it happened: Shares jump as investors cheer bumper results](dec05f80-5eef-4d92-880e-6d34a2a82d10.md) · *ft*
-- [US bank earnings as it happened: Shares jump as investors cheer bumper results](e044f95b-869b-4726-acfb-a33638eded11.md) · *ft*
-- [US bank earnings as it happened: Shares jump as investors cheer bumper results](e39e2386-4938-4eab-b747-40a54907581f.md) · *ft*
-- [US bank earnings as it happened: Shares jump as investors cheer bumper results](e5c154c8-dec0-44aa-9fd3-87f526ef2033.md) · *ft*
-- [US bank earnings as it happened: Shares jump as investors cheer bumper results](e95a2ece-a182-40fb-8def-1b7ec84fa4c1.md) · *ft*
-- [US bank earnings as it happened: Shares jump as investors cheer bumper results](ed96e980-3146-4b4a-9b42-fcf2e819ca18.md) · *ft*
-- [US bank earnings as it happened: Shares jump as investors cheer bumper results](efac8ae1-dc6b-4bf1-af1b-24296b288fdd.md) · *ft*
-- [US bank earnings as it happened: Shares jump as investors cheer bumper results](f5b7f4a3-a5a7-4779-a2bd-1ffedc6a70d6.md) · *ft*
 - [Recipe Club: how to pull your own biangbiang noodles](b11f610a-e705-4eef-b240-0fc0ebc4e204.md) · *ft*
 - [Indonesia unexpectedly cuts rates and lowers growth forecast](92785b89-e2fa-4fc5-bcb7-bb40332fec93.md) · *markets*
 - [Britain should stop pretending it wants more economic growth](8178b984-cf92-4313-8381-d8e2f6fc7fa0.md) · *ft*

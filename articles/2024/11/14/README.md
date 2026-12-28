@@ -1,6 +1,6 @@
 # 2024-11-14
 
-168 articles · [November 2024](../README.md)
+123 articles · [November 2024](../README.md)
 
 - [FT Crossword: Number 17,894](0674a0dc-0897-409e-9989-81147e0b8470.md) · *ft*
 - [Letter: Recalling an earlier bid to farm Canada’s Clay Belt](5441422e-392b-4989-9783-111744c89809.md) · *ft*
@@ -122,51 +122,6 @@
 - [Donald Trump picks Robert Kennedy Jr to run US health department](04465c09-8100-4cb9-a604-172cf65edf5f.md) · *ft*
 - [FirstFT: US companies rush to cash in on Trump market rally](4af3a215-33cf-40eb-8b41-a5a8864a7303.md) · *ft*
 - [Liberty’s John Malone calls for media merger wave under Donald Trump](a442e07d-1fd0-4ce4-b918-7bc0803c1b91.md) · *ft*
-- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](00331996-f064-4792-8e4e-6181369c1d9f.md) · *ft*
-- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](07dc2264-fbb8-42eb-829c-8184efc98e72.md) · *ft*
-- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](09179c10-4fe6-46a7-b075-2bb217d738d4.md) · *ft*
-- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](0c154718-34b0-4d79-88ca-effed745b724.md) · *ft*
-- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](198da8b3-28f2-4789-ba96-ea27ba27b2bf.md) · *ft*
-- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](1a925306-2bec-4a90-aa2c-a00960d951c5.md) · *ft*
-- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](1b8e31d0-bfb8-48a5-8b19-9b12255712f1.md) · *ft*
-- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](1ea784b4-d97a-473b-88fa-58f07d9a8f7f.md) · *ft*
-- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](1fda3b43-48ac-498c-88e6-590f9407da03.md) · *ft*
-- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](1fe6294a-b7b4-4fc9-86ec-0952a31252a7.md) · *ft*
-- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](2169d67b-dfbd-49d9-bb25-0053eb318ee3.md) · *ft*
-- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](232a274f-b559-44fc-b015-3d7ec8a8c17e.md) · *ft*
-- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](28ddd480-6b8c-4f7f-ad13-ecff1c2e1c84.md) · *ft*
-- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](29c663ac-5dce-4302-a8c0-499d903b3c69.md) · *ft*
-- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](2a13dbe8-fb0a-471e-a6ed-2623dfded182.md) · *ft*
-- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](2e1417fe-8582-4869-993a-b39e9228a5d0.md) · *ft*
-- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](34ff2746-1c10-4e24-a906-6e119366079d.md) · *ft*
-- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](40bf9dec-80e6-4838-ba7d-5492868deb78.md) · *ft*
-- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](4fc44a99-04e8-4432-92d0-0d84adbb0c39.md) · *ft*
-- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](64268c1a-849b-4b90-8108-0574bcfa585c.md) · *ft*
-- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](6a2c5fc5-2a21-4b41-88e6-1230bc868ff9.md) · *ft*
-- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](6c67acda-873a-48da-a7bd-1f930f47438f.md) · *ft*
-- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](77b515f6-e46d-4555-86ea-9c87a64a2f18.md) · *ft*
-- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](78edaead-c8f8-4f43-9e7b-850b9c6e4f53.md) · *ft*
-- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](79aab091-aedf-4efb-a334-9ed758337e73.md) · *ft*
-- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](7f1442b7-c756-4fc2-861d-66883c5cf537.md) · *ft*
-- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](8096e640-a0da-4cc5-a742-55cf7b29dff8.md) · *ft*
-- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](80c84baa-dbb6-4120-bdcf-c7b854aa3ced.md) · *ft*
-- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](81281f91-9793-47b5-be64-73e146e599f9.md) · *ft*
-- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](8e89a868-fa70-47e2-a0b7-635cf9e635fd.md) · *ft*
-- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](954d95e6-af50-4687-b1ec-ec29e414efa2.md) · *ft*
-- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](95f5086d-2a62-4280-8723-8ddc3e42f16e.md) · *ft*
 - [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](97b1d572-227c-450c-a47f-03dc2ee89068.md) · *ft*
-- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](9a0d590e-9d73-4999-94d2-432c5f73c10c.md) · *ft*
-- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](9ff9cc08-0955-46a5-8b64-9c84f9ffee2b.md) · *ft*
-- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](a9f8038a-fc23-4771-abe9-47d279206189.md) · *ft*
-- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](bb9626e1-3489-4958-ab0d-338428bea524.md) · *ft*
-- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](c500dcd0-d54e-4721-9551-b5b67a615db2.md) · *ft*
-- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](cbd37b56-da8b-433a-8170-e3a8bae8a094.md) · *ft*
-- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](d5781452-3ffe-4792-b792-145d32e2689c.md) · *ft*
-- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](e02de416-d463-4044-82dc-0cba694bf8f5.md) · *ft*
-- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](e132a0b4-cc05-4ea2-86de-517f929b2c39.md) · *ft*
-- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](eef7a0ea-fc55-42f2-b45b-f2502dca4f02.md) · *ft*
-- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](f777f319-3382-420f-ac82-bb32642be827.md) · *ft*
-- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](fa8e0e2e-5955-4c9a-8c07-6627ca9688d1.md) · *ft*
-- [News updates from November 15: Germany’s Scholz phones Russia’s Putin; US stocks suffer worst weekly decline in more than 2 months](fec0bde1-30e9-4786-91a5-0d9855fbb3f0.md) · *ft*
 - [NHS rolls out ‘stop smoking’ pill](67dfbe18-fa2d-43ab-a942-e0cbcb090fad.md) · *ft*
 - [Former SEC chair Jay Clayton tapped as Wall Street’s top cop](3822b377-ef70-465f-ba04-5befd7edec33.md) · *markets*

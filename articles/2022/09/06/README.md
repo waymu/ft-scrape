@@ -1,6 +1,6 @@
 # 2022-09-06
 
-144 articles · [September 2022](../README.md)
+100 articles · [September 2022](../README.md)
 
 - [Taiwan’s military struggles to adapt as China threat grows](ae5b85db-e87c-4478-90b3-58bc48cb49f9.md) · *ft*
 - [Broadcaster vs billionaire: the battle for control of India’s media](50758480-a908-4311-ae6b-402606bd668e.md) · *ft*
@@ -93,51 +93,7 @@
 - [Fund backed by Li Ka-shing bolsters south-east Asia deals](a44a1270-aa3b-459b-be40-8b14bbd7d1bd.md) · *ft*
 - [Best of Working It: ‘Flight shame’ and the return of business travel](6d578651-3c2f-4aa9-9a01-60bb8c4f2c55.md) · *ft*
 - [AIG to launch cut-price IPO of life and asset management unit](18da0be5-5fb8-43ed-9f06-3576267c1004.md) · *markets* (equities)
-- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](05436753-c171-42f3-b36f-7d2035eb50a7.md) · *ft*
 - [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](07fd2b62-1b40-4725-8f58-e01ca4926f1b.md) · *ft*
-- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](0f0f5b31-c8cd-48f0-926f-835719f3fbd7.md) · *ft*
-- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](116774ad-8ffa-4b70-847b-5570568eac99.md) · *ft*
-- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](12d31699-9d9c-4665-978e-bbacee9364a9.md) · *ft*
-- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](1410d4d0-2a27-45d6-9f22-baeb236fab7c.md) · *ft*
-- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](183f77fd-42a1-4ddb-89d8-d10f0344312a.md) · *ft*
-- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](1d92c148-3323-42e2-84d7-f1b39c8db4a5.md) · *ft*
-- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](241200a7-69a6-48f4-82c8-4e7e8e0e4210.md) · *ft*
-- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](2715a647-b026-4905-816a-04ee8d746e12.md) · *ft*
-- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](2fe543e7-0f69-4176-af1b-be0ba189f845.md) · *ft*
-- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](438d7fcd-aa7d-4a60-84a7-df36c079ea32.md) · *ft*
-- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](43ec1096-ab51-454d-9179-4577de7339b4.md) · *ft*
-- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](50b96d1a-8c3b-43a0-9751-d1b0d4c2c36e.md) · *ft*
-- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](58554f75-2ed7-4ba8-8e5f-1bbcbcc08625.md) · *ft*
-- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](59a3b194-b1e3-426f-9cb2-de7af18a69a8.md) · *ft*
-- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](63532cad-09a2-49ea-b53a-8ec572d83935.md) · *ft*
-- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](63aeb5e6-b118-4391-99a7-c568f179652b.md) · *ft*
-- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](65577dd8-8c53-420a-97ad-20369d1eef3f.md) · *ft*
-- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](67798e3d-0564-45f7-bb02-eb758611649c.md) · *ft*
-- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](69519e43-fe38-4433-9f02-4cdffa979d47.md) · *ft*
-- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](6a9d74f0-6eb8-422f-a9c0-0d6ed6a22b46.md) · *ft*
-- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](6acdbff8-2e39-48d3-8300-acdc46ad4357.md) · *ft*
-- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](6ad125a9-41c1-4c73-862f-6db97352a77d.md) · *ft*
-- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](73c5640d-27b5-40d8-b3b4-13bfa19789ce.md) · *ft*
-- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](7a3fcbd5-a3da-4714-b3b5-0b6ec7b2049f.md) · *ft*
-- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](8322efda-500f-4361-906c-1cc17a48c537.md) · *ft*
-- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](904a16e1-ab7c-4cc9-882a-ff2b08e7f98c.md) · *ft*
-- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](92fd5e1d-a1d5-4c1f-8b68-80ee16a031f1.md) · *ft*
-- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](9d6df995-119f-45c0-a15e-fd1fc8304265.md) · *ft*
-- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](a0b1612e-04d4-4734-959b-737693cc4afd.md) · *ft*
-- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](a57057ae-bbc0-4ce1-b581-f6fe104c669f.md) · *ft*
-- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](aa8734e0-720b-4b52-ae8d-e73522cca217.md) · *ft*
-- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](ae023bff-d62c-4229-bc1a-eaef4a3d511c.md) · *ft*
-- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](b8d1fca8-71bf-450d-9980-2b6fc628631f.md) · *ft*
-- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](b970a3b7-928e-45c1-b8e0-ea03e539cf09.md) · *ft*
-- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](c03accab-d686-4d90-a696-ed98b215c659.md) · *ft*
-- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](cf21daa7-a319-446d-b576-58cad8d6a539.md) · *ft*
-- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](d70b56cd-ebdb-47cb-aa22-00a3dca67fa0.md) · *ft*
-- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](daaf8f11-1d95-4b3d-88e7-8ed12a4fb612.md) · *ft*
-- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](dcfc8df3-6955-4069-9563-aed5e6afd9ff.md) · *ft*
-- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](e654cee6-8f56-4b09-bb20-04357ca80975.md) · *ft*
-- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](e9278de2-998e-4092-8722-f015fc6012cb.md) · *ft*
-- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](f4f8a638-a7ff-4b92-98a5-79edc09a3eb3.md) · *ft*
-- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](fbb92d45-54ae-437a-9e6d-d34644ec347f.md) · *ft*
 - [Letter: A misreading of Beijing’s south-east Asia ambitions](49b8813c-bcf7-40e8-91af-4e5bfa6fe883.md) · *ft*
 - [Letter: Is it time for a windfall tax on the big banks too?](1e3dc15e-d962-4d35-b083-6a51fc66070e.md) · *ft*
 - [FT Crossword: Number 17,193](f9505ec0-0f86-4638-9af2-0bceb92ddb31.md) · *ft*

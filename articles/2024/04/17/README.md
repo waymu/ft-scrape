@@ -1,6 +1,6 @@
 # 2024-04-17
 
-163 articles · [April 2024](../README.md)
+124 articles · [April 2024](../README.md)
 
 - [Letter: Bank of England financial stability is an issue too](6ec94988-5573-400e-bbdb-949658d5be95.md) · *ft*
 - [Letter: England’s metro mayors — give them more powers](01a6e8d4-7ded-4173-a099-fc43e56de384.md) · *ft*
@@ -120,46 +120,7 @@
 - [FirstFT: Iran oil exports hit 6-year high](9a63516b-e4be-44b8-9541-9ab3c2e42119.md) · *ft*
 - [Cathie Wood takes her Ark ETFs to Europe as US investors jump ship](324e695e-34ee-4499-a12f-931644e5e8f8.md) · *markets*
 - [Christine Lagarde says US plan to raise debt against Russian assets carries legal risk](f4996537-329d-4946-821e-67d11f5928b7.md) · *ft*
-- [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](0151e9bf-a026-46ff-9244-f9899800d218.md) · *ft*
-- [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](02684178-8b86-4dac-9331-a57635b8fb67.md) · *ft*
-- [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](073bee0e-b160-4cbf-8465-9db1317738b6.md) · *ft*
-- [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](0f7f34c4-a706-4181-a993-0bbb4f677252.md) · *ft*
-- [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](11044d71-494a-4c4f-a8f9-de2ecc172308.md) · *ft*
-- [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](17fd410a-588b-422c-baca-edd17977a9e3.md) · *ft*
-- [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](21dc5833-fab3-4c39-9494-8cc007057bd4.md) · *ft*
-- [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](2310ace1-5a78-4aa1-9498-b49cf98e249a.md) · *ft*
-- [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](2bdca86b-f731-49ce-a79f-9a76b8b1d4cd.md) · *ft*
-- [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](3affc357-07a9-4178-b587-228036123562.md) · *ft*
-- [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](432a1a05-9727-4d2d-93a3-fde10868249e.md) · *ft*
-- [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](4c2d95a7-500a-4460-ba7a-5952b01b52f3.md) · *ft*
-- [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](4e91a5c0-6eae-4138-b25e-4a0a63eb9693.md) · *ft*
-- [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](58b6923e-cfc8-4e8d-be49-a27c91ccfa34.md) · *ft*
-- [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](5aa01f31-445e-44a7-8e13-a4977630ffb3.md) · *ft*
-- [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](5d4ac909-b731-4926-b53b-c002691a8c39.md) · *ft*
-- [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](5e225da2-d961-4405-a272-3a3eab759ba6.md) · *ft*
-- [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](758b85cc-ddc8-4aca-8081-5db2e6bf27a3.md) · *ft*
-- [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](7b807668-2399-46e9-9355-156a5f727e81.md) · *ft*
-- [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](7d96f3ac-80c8-42fc-b866-024f76668e9a.md) · *ft*
-- [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](80988af7-1920-4037-a752-d2d3b1927159.md) · *ft*
-- [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](8ee5ccb4-560d-4649-b9ce-f7cf9aba20c9.md) · *ft*
-- [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](900b9fb0-1bc1-4ca3-baa1-c990e16f99e6.md) · *ft*
-- [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](91c55689-4e83-47e9-976a-cdcf828715c6.md) · *ft*
-- [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](9b720372-5204-4e4c-a355-b95679d19fb4.md) · *ft*
-- [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](a2a009f8-369d-41d9-b362-0e47287ba88f.md) · *ft*
-- [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](aca996fb-1574-4542-a6d6-ddda7b17752d.md) · *ft*
-- [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](acaf74b4-71ec-4ae9-9145-3222f8497730.md) · *ft*
-- [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](b1274d24-88e9-4e5e-9a3d-e7e5fbbfcf5b.md) · *ft*
-- [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](bfe0eabc-b876-477e-b1b8-49abad39154d.md) · *ft*
-- [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](c5275137-1077-4631-ad90-8eebd3d4076c.md) · *ft*
-- [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](cb902d76-e406-4bec-bf74-df338a8857e2.md) · *ft*
-- [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](ccce8cb9-84cb-4206-af3c-24e426b7331a.md) · *ft*
-- [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](cd9eee94-b0cd-4e86-9a70-2b8f5a2b13bc.md) · *ft*
-- [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](cf8170ca-9d4b-4b53-a4b8-9937ef6c246f.md) · *ft*
-- [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](d48b3053-a660-4783-86d3-4192540f40d2.md) · *ft*
 - [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](d53fc2e5-66f4-476a-a4dc-4a2ddfbdee07.md) · *equities*
-- [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](f241a9ad-e8df-4e33-94f4-963a7c22e96b.md) · *ft*
-- [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](f7121a04-f689-4638-b0d8-1c9b14f99ff0.md) · *ft*
-- [News updates from April 18: Netflix profits surge; Jurors selected for Trump’s ‘hush money’ trial](f8eb3848-c099-4cb2-b04b-655c878b55e1.md) · *ft*
 - [FT Crossword: Number 17,711](3851ee19-fc0a-4808-b6e7-ffe6bf766a7d.md) · *ft*
 - [London Tide, National Theatre review — Dickens turned into restless river drama with music by PJ Harvey](936e1ce9-3d7d-4ed5-bcb6-61c1008b9155.md) · *ft*
 - [TUC calls for law to protect UK workers when employers use AI](025f1775-8e9a-4ab6-868a-98f1bacec61e.md) · *technology*

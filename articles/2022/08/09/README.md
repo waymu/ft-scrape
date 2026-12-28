@@ -1,6 +1,6 @@
 # 2022-08-09
 
-120 articles · [August 2022](../README.md)
+87 articles · [August 2022](../README.md)
 
 - [Xi Jinping grasps ‘knife’ of internal security to complete grip on power](cff2160d-a279-4562-ba43-3d56ba99f06d.md) · *ft*
 - [Colombia’s new president admits war on drugs is lost](fbc2b4d3-80f2-4bce-8c99-29506ed17dcd.md) · *ft*
@@ -84,40 +84,7 @@
 - [FirstFT: FBI raid casts cloud on Trump’s 2024 bid for presidency](6a92857f-a853-4b2e-a50f-a1523fe235dd.md) · *ft*
 - [How to break up with your employer](36d28671-827b-4a3b-903f-0368d85f764b.md) · *ft*
 - [Liz Truss rejects business appeal to join emergency panel on UK cost of living](cbea2d8e-304a-48a3-aad0-32c1c189eda1.md) · *ft*
-- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](20ce19d3-cc25-426e-836a-be8565b8996e.md) · *ft*
-- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](22b3351a-50ac-42aa-8682-1667a2798584.md) · *ft*
-- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](278cc211-52eb-468c-ac53-d03e71e46cdb.md) · *ft*
-- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](320da56a-ac9c-4392-ac73-d315a0223658.md) · *ft*
-- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](3bb67008-fb8f-44d7-9d2b-e22945cb7cd7.md) · *ft*
-- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](48375ad6-09c8-464a-83c8-94468dd622ea.md) · *ft*
-- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](49861c3e-86b7-4088-a6eb-793a03ddf5df.md) · *ft*
-- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](52f088fa-eb16-4165-a846-f020b2540b05.md) · *ft*
-- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](54454001-0b26-4cf9-bf5c-fa82a2754bc9.md) · *ft*
-- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](5540cb4f-de27-4666-9376-d15768ab8ca4.md) · *ft*
-- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](589cf236-45cf-4cba-bbda-6b602de4c807.md) · *ft*
-- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](5e661a5d-c18a-4f76-b8c8-ef05d53cd646.md) · *ft*
-- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](5f0bad6b-8f13-446c-8331-4f302b77366b.md) · *ft*
-- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](64713f20-12a9-4cab-a0fd-05bc99a5d23b.md) · *ft*
-- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](6f69036e-27e8-4340-8f43-c8cd4916a99a.md) · *ft*
-- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](7736459b-2c52-4b18-9d96-02b95e27b70d.md) · *ft*
-- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](799c56e9-014e-4e09-897a-8c0c4eb985e0.md) · *ft*
-- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](7b3d2c0b-cbf5-46a9-a6b2-8a56facaafb9.md) · *ft*
-- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](7e3b169a-271d-4738-a9cd-9a41f5ca9dc7.md) · *ft*
-- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](893fc71c-b86b-463a-be46-aa7cfc5abdc0.md) · *ft*
-- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](8a809ee7-f9fb-4493-a1ff-fd6eb42a0e75.md) · *ft*
-- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](9740eafb-d2f4-4613-a29c-cf1ecb270179.md) · *ft*
-- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](98a00c1d-961a-4366-947b-15145214c13f.md) · *ft*
-- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](9d22640e-72df-44a4-bd8c-b0b20fa9cf2d.md) · *ft*
-- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](a2d2cfbb-b56b-47d9-8e0d-78caee07fcbf.md) · *ft*
-- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](aa0f8e3b-c95f-4dc8-9b81-24c2157a3e2b.md) · *ft*
 - [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](b7c8ad1e-395a-456d-bc74-644e959ef6be.md) · *ft*
-- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](c567595a-4686-4b1c-8a6d-e7b772a8cf90.md) · *ft*
-- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](d68649d6-801c-4c5a-8952-800f6146c2fd.md) · *ft*
-- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](dba438a6-9173-4c50-9e0a-dbf7b9124f0c.md) · *ft*
-- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](e8446083-8658-442a-a33e-67eb1c2507da.md) · *ft*
-- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](e9dbb11b-a1c7-43f5-894f-895ebffae747.md) · *ft*
-- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](f7c74504-e14d-4990-a9aa-b07b0abce74b.md) · *ft*
-- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](fb8f0d82-62b9-4fc4-9bb1-52f796e76b78.md) · *ft*
 - [FT Crossword: Number 17,169](a364dbf8-116d-4673-be28-83f5f3ce1332.md) · *ft*
 - [Letter: The west is right to call China’s bluff on Taiwan](2fbd3f5a-2341-4aab-9483-2115f47272d9.md) · *ft*
 - [Letter: The ingredient missing in the Latin America leader](a9a99677-5007-47c5-86fb-49e0221b896c.md) · *ft*

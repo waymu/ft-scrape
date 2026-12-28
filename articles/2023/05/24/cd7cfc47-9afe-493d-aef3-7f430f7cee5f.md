@@ -9,7 +9,7 @@ rss_pub_date: "2023-05-24T22:54:40.766Z"
 barrier: null
 word_count: null
 paragraphs: 5
-fetched_at: "2026-12-17T13:51:47.110Z"
+fetched_at: "2026-12-17T13:09:26.584Z"
 sections: []
 tags: []
 source: "sweep"
@@ -19,7 +19,7 @@ source: "sweep"
 
 *[ft.com](https://www.ft.com/content/cd7cfc47-9afe-493d-aef3-7f430f7cee5f?syn-25a6b1a6=1) · Published 2023-05-24T22:54:40.766Z*
 
-![Bunge office building](https://images.ft.com/v3/image/raw/ftcms%3Ada13966c-4d39-43c6-9ae1-610c8a1c014b?source=next-article&fit=scale-down&quality=highest&width=700&dpr=1)
+![Bunge office building](https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fda13966c-4d39-43c6-9ae1-610c8a1c014b.jpg?source=next-article&fit=scale-down&quality=highest&width=700&dpr=1)
 *© Bloomberg*
 
 Shares in Bunge, the world’s largest oilseed processor, jumped as much as 5 per cent on Thursday after reports of preliminary deal talks with Glencore-backed grain trader Viterra.

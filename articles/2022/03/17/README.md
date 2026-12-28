@@ -1,6 +1,6 @@
 # 2022-03-17
 
-146 articles · [March 2022](../README.md)
+113 articles · [March 2022](../README.md)
 
 - [Letter: ‘Strategic ambiguity’ looks like it has run its course](0ae23f37-3c01-447f-875d-f6b32ca3e763.md) · *martin-wolf*
 - [Letter: Send oligarchs home to share fruits of democracy](964c1565-5b31-474a-bf35-53d06367de95.md) · *ft*
@@ -114,37 +114,4 @@
 - [US pours cold water on hopes of diplomatic solution in Ukraine](7deae048-a327-42a0-9dea-e612822c76ec.md) · *ft*
 - [FirstFT: Biden to warn Xi over Ukraine](b2e3af28-5021-4747-a1f0-923b9b04cb1f.md) · *ft*
 - [GE chief Larry Culp agrees $10mn cut to annual stock incentive grant](3b554f23-9b8f-41f9-8a64-d773cf0e4f79.md) · *ft*
-- [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](01128bc1-6698-40e5-b7eb-7ba9f6a74228.md) · *ft*
-- [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](01f48ac6-52c4-4b8f-a769-5c3ee4df08e4.md) · *ft*
-- [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](058a73b9-13a2-4fca-8a2e-9f2501620f07.md) · *ft*
-- [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](0f9a577a-2e3f-489a-b6a2-0f12e831e677.md) · *ft*
 - [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](232f07d1-5c90-4819-a637-397e14760339.md) · *ft*
-- [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](25136e14-17e7-43ad-b3ae-9868f8681b8d.md) · *ft*
-- [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](2601d78c-3b2f-4730-a5cd-26af2810edd1.md) · *ft*
-- [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](268507e0-5641-4df0-a38c-f50b56739f03.md) · *ft*
-- [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](3019707e-f717-4944-98c1-746c5db2c9fb.md) · *ft*
-- [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](3b7b8187-cd2d-4c09-bc38-40af6c5d3f08.md) · *ft*
-- [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](427ac91f-eb6a-4ec1-800c-f7dba6049502.md) · *ft*
-- [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](4c16d574-7c35-4a30-b58f-e68c11ba02b1.md) · *ft*
-- [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](52d86932-985a-4e11-8a4a-b71aaf4b9e5e.md) · *ft*
-- [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](5ae44f27-e9ed-4818-bed0-39617c871313.md) · *ft*
-- [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](6dcbc661-1303-4043-a695-369b4c432d5e.md) · *ft*
-- [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](7087aa72-2705-4821-9c5b-ea03eddedff4.md) · *ft*
-- [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](70d67b55-ae9c-4ef1-ab0b-dc3b4acae78c.md) · *ft*
-- [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](7e535cbc-8796-4b70-ab00-3f7b9e1be44f.md) · *ft*
-- [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](87454d2e-e6ad-498a-9a5e-190dff359f11.md) · *ft*
-- [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](8c725187-c00f-4ff7-923e-329e2817d28f.md) · *ft*
-- [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](a828a061-c426-4db5-a78c-25c647db3bdd.md) · *ft*
-- [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](adafb14e-a830-4b7e-80e1-fc3d38f95704.md) · *ft*
-- [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](b3b2c8f8-3454-41cc-a69b-9f49d792cbf7.md) · *ft*
-- [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](be33389a-82c9-4013-aa14-0991735160a6.md) · *ft*
-- [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](c174521a-c8f2-4a19-9f50-d8356f847732.md) · *ft*
-- [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](c1acc297-6944-44a9-9094-2b43505fca1c.md) · *ft*
-- [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](c4bc894b-7248-4296-8bad-a727eec1fde7.md) · *ft*
-- [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](c9b8626c-d102-4f2e-bda1-c7ec96a2ef9a.md) · *ft*
-- [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](d5794258-579e-4d71-b9c0-5e950c1f2f32.md) · *ft*
-- [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](d5dba98d-bf2d-49a5-a7b9-a82aa8a230bb.md) · *ft*
-- [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](dc86d994-9ea5-4f74-9bd1-cd06b3e33d28.md) · *ft*
-- [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](eff150ed-7ea3-450b-95cf-5ec774c468e4.md) · *ft*
-- [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](f4e5c2ac-693a-40c5-aa30-27d3bc550295.md) · *ft*
-- [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](fa401b59-c300-4d51-8753-030375ee4965.md) · *ft*

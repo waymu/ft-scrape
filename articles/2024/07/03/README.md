@@ -1,6 +1,6 @@
 # 2024-07-03
 
-113 articles · [July 2024](../README.md)
+96 articles · [July 2024](../README.md)
 
 - [UK general election polling day approaches](2519f3f8-a4d7-4d0e-8333-b5c31218179c.md) · *ft*
 - [Letter: MPs take the blame](55a8ad63-14a4-4b0a-b826-f2be9431a5cb.md) · *ft*
@@ -42,24 +42,7 @@
 - [Why the ECB is more focused on risks than recovery](0cfee6b4-9a08-4d56-93a8-1f8ca2d0e641.md) · *ft*
 - [The triumph of big boring stocks](6f8338a1-b000-494a-9d9d-6c9072b46f8a.md) · *unhedged*
 - [The mystery of the £39 orange](b3344d4b-65a2-4ab1-9f6c-46006400ffb8.md) · *alphaville*
-- [UK general election latest: YouGov poll gives Labour 212-seat majority](1c9706aa-3a50-4e05-89b8-ab01b2eee112.md) · *ft*
-- [UK general election latest: YouGov poll gives Labour 212-seat majority](2492f5e9-e215-4452-8bbb-2e023b7e642a.md) · *ft*
-- [UK general election latest: YouGov poll gives Labour 212-seat majority](24d6c013-a5f0-4ce0-afbf-6e6a2cc859c7.md) · *ft*
-- [UK general election latest: YouGov poll gives Labour 212-seat majority](413b5a99-46f8-4fc6-ab7b-412d5da0387a.md) · *ft*
-- [UK general election latest: YouGov poll gives Labour 212-seat majority](4346b003-50c0-497f-a257-cc1afb22c8f4.md) · *ft*
-- [UK general election latest: YouGov poll gives Labour 212-seat majority](4350719d-40a4-4eba-b9b9-4df424e054ff.md) · *ft*
-- [UK general election latest: YouGov poll gives Labour 212-seat majority](4ebeb363-c7cc-41e3-8dad-8784734a3f19.md) · *ft*
-- [UK general election latest: YouGov poll gives Labour 212-seat majority](51c9f5d2-3889-4351-889c-e0d3a70cb4ee.md) · *ft*
-- [UK general election latest: YouGov poll gives Labour 212-seat majority](531c678b-f6dc-4e68-aaf4-b47213aa7f31.md) · *ft*
-- [UK general election latest: YouGov poll gives Labour 212-seat majority](5b8d2437-9365-4e6a-b537-798082e4ca2f.md) · *ft*
-- [UK general election latest: YouGov poll gives Labour 212-seat majority](5bf284d1-e837-4129-bb44-2ee20afc9baa.md) · *ft*
-- [UK general election latest: YouGov poll gives Labour 212-seat majority](5e3bf38a-185e-4872-9f61-00d98bf7c94a.md) · *ft*
-- [UK general election latest: YouGov poll gives Labour 212-seat majority](8a2ed154-7e22-409b-aed3-3d9da7ebd5bb.md) · *ft*
 - [UK general election latest: YouGov poll gives Labour 212-seat majority](a2017f03-44a5-4b52-aad3-eaafbc8ab0f9.md) · *ft*
-- [UK general election latest: YouGov poll gives Labour 212-seat majority](dff5db06-6d66-4df2-b5f8-81012264d5b9.md) · *ft*
-- [UK general election latest: YouGov poll gives Labour 212-seat majority](e015d716-d8c8-4b1a-8ee4-dc5b87b2dceb.md) · *ft*
-- [UK general election latest: YouGov poll gives Labour 212-seat majority](f0b5642f-e4f3-4234-bec0-d416202b8c62.md) · *ft*
-- [UK general election latest: YouGov poll gives Labour 212-seat majority](f5064b65-0940-4738-94cb-94c68f0411a8.md) · *ft*
 - [GSK signs €1.4bn mRNA vaccine deal with troubled biotech CureVac](9974696e-ab2c-497b-853a-ee81f949e356.md) · *ft*
 - [FTAV’s further reading](21001fb5-6f11-4ef2-be6d-463f87cf2fb0.md) · *alphaville*
 - [Turkish inflation cools for first time in 8 months](cb3beb0c-96d4-43e5-a13b-2fb1eee51bc9.md) · *ft*

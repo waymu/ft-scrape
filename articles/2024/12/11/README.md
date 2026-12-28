@@ -1,6 +1,6 @@
 # 2024-12-11
 
-156 articles · [December 2024](../README.md)
+117 articles · [December 2024](../README.md)
 
 - [Letter: South Korea’s leader and lesson learnt from Blighty](bd067989-485a-467f-aadb-64fe43035453.md) · *ft*
 - [FT Crossword: Number 17,917](392605bd-13dc-4b4d-8f21-e6b7494511ff.md) · *ft*
@@ -118,43 +118,4 @@
 - [FirstFT: Nato’s European members discuss raising defence spending targets](fee60b50-bee9-4c22-9f42-dca74e93e5a9.md) · *ft*
 - [GM’s robotaxi dream has been prematurely clamped](7e819e60-a3dc-40aa-a36d-9f82043da8e4.md) · *lex*
 - [FCA looks to fill advice gap on pensions](ce980b58-8911-4dea-bead-1e8889676263.md) · *markets*
-- [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](031e1308-d005-406f-995f-c451fc027a1f.md) · *ft*
-- [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](032eb330-bc75-44e5-a332-7106e4c6e8cd.md) · *ft*
-- [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](10fb0304-698e-4144-881d-5624881f54ca.md) · *ft*
-- [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](1a751060-6c34-4c89-96da-81f418771682.md) · *ft*
-- [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](31ce9443-ca1a-4011-9e7e-498061409246.md) · *ft*
-- [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](36cfc4a0-4bdd-4379-b65a-91073328cfb3.md) · *ft*
-- [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](42e816cb-7f51-4ec6-8133-28e21c97ce51.md) · *ft*
-- [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](4525c0e0-7e8c-4fab-bffa-556352171253.md) · *ft*
-- [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](48f5e81b-9e1f-4122-a680-246ffaa36245.md) · *ft*
-- [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](5afe129c-806a-403a-9a95-37e63168cabf.md) · *ft*
-- [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](65dad660-3cf5-4d6f-9a19-1ec35fe26df5.md) · *ft*
-- [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](682faaa8-817b-4b4f-9da7-c163237d08af.md) · *ft*
-- [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](8249fc24-9fc9-4e1d-a179-ecda80626447.md) · *ft*
-- [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](8aff1453-655b-42c0-b790-281b99f86d0e.md) · *ft*
-- [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](94bcae6e-f3dc-4c20-89bc-b74c79bea184.md) · *ft*
-- [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](96078a2a-eb6c-47b4-ade8-a5f8fde0c053.md) · *ft*
-- [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](974b52e2-ee62-429c-9332-490769058c05.md) · *ft*
-- [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](9848b7e9-cbfe-4261-82b7-f9eedb5da745.md) · *ft*
-- [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](9a2713ea-662b-45f4-887e-7d57959d1e6b.md) · *ft*
-- [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](a36051ff-bcc9-46fe-bb94-7037008f2c63.md) · *ft*
-- [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](a8deb6de-8714-48f1-a16d-4a5bea678c3e.md) · *ft*
-- [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](ad1c482c-911b-449a-ac05-3f71bd8068a7.md) · *ft*
-- [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](ae3fd7b9-d64f-47f3-937c-7c5f561654dc.md) · *ft*
-- [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](b05d689a-8c1d-4de7-aaae-71631c3c2f51.md) · *ft*
-- [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](b1991346-aa01-4e78-809a-6373cae87bca.md) · *ft*
-- [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](b827d58b-7918-4e58-9902-16dc5f373403.md) · *ft*
-- [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](bd231a87-2aef-49fe-9eb6-0080185aef80.md) · *ft*
-- [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](c10a145e-6962-44c6-a136-f449fef79d7f.md) · *ft*
-- [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](c2ca9cf6-a5ed-4e63-8fca-636a9c9a2755.md) · *ft*
-- [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](c980cba1-0962-4c71-b73a-637fd56e6a5f.md) · *ft*
-- [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](d0b10c91-bc92-463a-9c05-cd3c26a9dbd7.md) · *ft*
-- [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](d904c6e8-c9eb-4f09-b706-dd383087806c.md) · *ft*
-- [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](e0319afd-82e2-45bd-b49d-327a7e5c4bf4.md) · *ft*
-- [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](e70818a1-46e0-4a6d-8d42-d1cd14b29050.md) · *ft*
-- [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](ebba499f-24d6-44ff-b110-9ca92f6ee9ae.md) · *ft*
-- [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](ebd30f9e-5485-4196-b07d-20587bd7c117.md) · *ft*
-- [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](f51731a7-2821-4434-b772-feab45796c20.md) · *ft*
-- [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](f5a90ab5-8c8b-4be7-9167-2757c1f45624.md) · *ft*
-- [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](f82a8530-b032-4e5b-9d63-9bbdc6d57e76.md) · *ft*
 - [News updates from December 12: Trump invites Xi to his inauguration; British hedge fund trader jailed in Denmark over tax fraud](fda9762e-ca67-4c0a-8a93-2f06b98210cb.md) · *ft*

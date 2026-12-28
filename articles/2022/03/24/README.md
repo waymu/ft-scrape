@@ -1,6 +1,6 @@
 # 2022-03-24
 
-155 articles · [March 2022](../README.md)
+115 articles · [March 2022](../README.md)
 
 - [Letter: Trump’s analysis of Nato was right on the money](206eac78-c2d8-4621-aefd-b91e65da7ea0.md) · *ft*
 - [Letter: Churchill saw a role for Russia in the new Europe](97820230-5cd4-4649-9603-858a4d74ef32.md) · *ft*
@@ -116,44 +116,4 @@
 - [FirstFT: US agrees to ramp up gas exports to EU](654fb4a2-f68b-45fd-aabb-23d3e8e24f4f.md) · *martin-wolf* (gillian-tett)
 - [Four Russian state employees charged with hacking energy sector](10f2d24e-4f15-4ceb-84f7-9c46e2558c47.md) · *technology*
 - [Correction: Amazon](256506c3-ce41-41e0-a91b-bee4face0110.md) · *ft*
-- [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](057467a9-29ce-44bb-a129-eb8da63c497f.md) · *ft*
-- [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](058189ff-281b-4f09-b935-e77c3d85857e.md) · *ft*
-- [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](1042ab56-a493-4f11-a9a4-74cd8efe9aa5.md) · *ft*
-- [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](11d241f8-1fdd-4398-9f35-3c3f00990e8a.md) · *ft*
-- [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](15b07bbc-6f75-4db6-8c25-59275095773e.md) · *ft*
-- [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](15e27de5-efca-4963-bf6c-da7d24b01f21.md) · *ft*
 - [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](2720bdf1-0ac4-4b3d-9592-b68556a303b4.md) · *ft*
-- [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](2bceebf7-644f-4d3b-9c85-cd568a58f57b.md) · *ft*
-- [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](2def6435-5097-4f93-9a88-af4229873588.md) · *ft*
-- [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](3d918656-29b0-44b8-b9d8-3318ccb3d0c3.md) · *ft*
-- [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](3eae610a-9801-4305-901b-ddf2b665c7f7.md) · *ft*
-- [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](4055bee2-4f68-473b-bd85-69c0e7518a87.md) · *ft*
-- [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](4146e97c-d2f6-4a60-bc81-f11fbcdf0bff.md) · *ft*
-- [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](42ba9341-37ca-4c02-809e-8982f2068378.md) · *ft*
-- [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](43de2a5f-e890-45d3-a6dd-737c8c192377.md) · *ft*
-- [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](572c3e06-bbdb-4713-9713-760d017722b1.md) · *ft*
-- [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](575720d0-abae-480c-8681-64fbc8edf36d.md) · *ft*
-- [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](58c9856d-da2b-469f-a027-07bcc3c7c695.md) · *ft*
-- [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](5a131379-6317-4359-a8cf-5b4fa292d3b6.md) · *ft*
-- [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](62162118-84a9-4208-962f-b680152fe5c4.md) · *ft*
-- [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](709cbf17-d823-4bc5-acf3-1084678b5f8a.md) · *ft*
-- [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](739299c0-e105-4a74-b0db-4f9aab7fef6c.md) · *ft*
-- [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](771c0e7e-98ce-436a-b368-d0c9df2585d1.md) · *ft*
-- [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](88e58cfb-e914-49e3-a5ea-17bae677b077.md) · *ft*
-- [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](9851546f-39ef-4cdf-af00-4cdbb36feca4.md) · *ft*
-- [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](9ed76ae2-2842-4154-8d89-8ac0b45546aa.md) · *ft*
-- [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](a1367c6d-a731-4fc7-945d-420e79ef010f.md) · *ft*
-- [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](a336cc89-2061-4e93-8497-fd982de720ef.md) · *ft*
-- [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](a3999493-a491-41c3-824c-c60d4686f81f.md) · *ft*
-- [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](a85c4c51-455b-4fa7-b4c5-a5516915d8f4.md) · *ft*
-- [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](ad27773b-7593-4914-aacf-c944aa4fb0a5.md) · *ft*
-- [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](af3adb31-0757-4d33-a6be-1ae0247ffbac.md) · *ft*
-- [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](c6f072cf-e3f7-4a04-94f3-83c24a80f8fd.md) · *ft*
-- [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](ca1c05ef-e6f0-49ba-8e47-d539dc885e10.md) · *ft*
-- [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](cea57072-1a4d-4f87-91a5-63cc6a9b7d53.md) · *ft*
-- [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](d11cf297-13f2-4b40-bc0b-3731ad57d71d.md) · *ft*
-- [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](d676bb95-2e08-488e-aa97-78f257b8f3e0.md) · *ft*
-- [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](e6b14007-dff9-464d-b359-99851788bf01.md) · *ft*
-- [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](e98bcbab-8155-43f4-b4ab-24413f295d24.md) · *ft*
-- [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](f3940af9-d15f-4e01-9d0e-87f2dbbfbf56.md) · *ft*
-- [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](f813367f-c1f0-4ad2-98af-98471e0eb29a.md) · *ft*

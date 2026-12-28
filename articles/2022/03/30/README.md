@@ -1,6 +1,6 @@
 # 2022-03-30
 
-163 articles · [March 2022](../README.md)
+119 articles · [March 2022](../README.md)
 
 - [Letter: ECB inflation policy faces the horns of a dilemma](a2176f6c-7320-41d7-822a-641ba0224c2f.md) · *ft*
 - [Letter: Abiy might have won the war but must win peace](888cf503-c2f6-42b8-b0c1-de283fdfe159.md) · *ft*
@@ -118,50 +118,6 @@
 - [Australian groups pledge to invest £28.5bn in UK over next decade](7b85e974-2ce7-4b8f-893b-5d466242ad0b.md) · *ft*
 - [FirstFT: Putin ‘massively misjudged’ Ukraine war](d0a7ec4a-76c2-4c4c-9a79-21960df5210d.md) · *ft*
 - [FT Crossword: Number 17,057](97166fc8-f81c-4d2f-a6e3-dd1956fdeef5.md) · *ft*
-- [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](00096e61-1c82-4a8a-8b8f-f36223c25029.md) · *ft*
-- [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](09623f69-31ad-4fd2-bae6-b995ba06ebff.md) · *ft*
-- [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](0f9d4d8d-8ad4-4671-aa14-80cbfdbf09d2.md) · *ft*
-- [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](1a60664c-182c-4e80-a70d-c95d1702e7c0.md) · *ft*
-- [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](1c1be568-f815-480e-b89c-2d8dbe65b8df.md) · *ft*
-- [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](23964eae-2f62-434a-ae2b-d97ffb9d3ba7.md) · *ft*
-- [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](23bae17b-7bc4-4f45-af26-7100e2ffdb21.md) · *ft*
-- [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](29fb387f-801d-4c82-a9e8-65bfaa38fd91.md) · *ft*
-- [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](3528581a-1763-4eb9-8ef6-cea098791c6c.md) · *ft*
-- [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](35b4bc83-43e5-4ee4-a56d-229ff710813b.md) · *ft*
-- [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](3ce0851a-d5c3-44ad-b149-b086d3344ee1.md) · *ft*
-- [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](40c09438-1a24-4cd2-86b4-dce560bd779f.md) · *ft*
-- [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](426fe13d-ecfe-407f-9b3d-32671b9dc18f.md) · *ft*
-- [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](486d27ac-5b4d-403c-b613-af7887328d4e.md) · *ft*
-- [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](4eb4cb97-e716-46a7-ae60-fdf66f4fc7af.md) · *ft*
-- [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](519089b8-a0bc-4ac6-8b8b-83a1898f1c6f.md) · *ft*
-- [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](5460648c-2993-4b91-8521-b06f6ada951d.md) · *ft*
-- [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](623d6193-8a8a-4d5b-86aa-153dfd6f5164.md) · *ft*
-- [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](641b223c-d836-48b8-96bf-8847bc9ec27b.md) · *ft*
-- [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](64651302-39d7-4856-a1c5-cac1898fc1ab.md) · *ft*
-- [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](64fe2314-0901-4ccf-b08a-c322af90c690.md) · *ft*
-- [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](67e280fd-52dc-4948-8a23-b8f78befa300.md) · *ft*
-- [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](6b0e3f54-5772-41d3-b0b4-38e14372961a.md) · *ft*
-- [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](78b2b9a8-3eda-47e3-9fa7-1f3849001d2e.md) · *ft*
-- [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](79faf822-95f8-4ab5-8a39-b5b4e5b344b6.md) · *ft*
-- [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](81ee4944-f6c7-4047-8fee-b105cef99ca2.md) · *ft*
-- [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](82eb0c26-73f3-454a-87bb-b72df91aed0d.md) · *ft*
-- [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](84daf7db-f562-4d0f-8c75-d7f26a3c07b7.md) · *ft*
-- [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](8fb2413c-88ce-4df7-a79e-3a695297f3cf.md) · *ft*
-- [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](90e10336-8feb-46fd-a895-3a475cc22323.md) · *ft*
-- [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](96321aff-6275-4d26-8684-06096cd70312.md) · *ft*
 - [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](9b901f0b-8033-439b-93f5-7f944757e0c6.md) · *ft*
-- [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](9d24fa81-c72c-408b-adc8-750d98a4dc01.md) · *ft*
-- [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](9eab9039-6b57-4611-a352-61d9f027886c.md) · *ft*
-- [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](ac3c96e5-baf5-419e-8d32-293531465588.md) · *ft*
-- [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](ac64953a-a9ea-4911-be6d-87d5f1b46865.md) · *ft*
-- [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](ba323e4d-a0bd-4071-8337-fb9513385c0f.md) · *ft*
-- [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](bd17f94b-aeef-4873-a3eb-0311e704a9e3.md) · *ft*
-- [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](cb025546-1454-4686-8329-a4270ad13c1f.md) · *ft*
-- [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](cb49f453-1c93-4915-9893-d89d2059a009.md) · *ft*
-- [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](cc8d8cdc-864d-456c-9c0b-26a902d47a87.md) · *ft*
-- [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](ce1f2af0-4915-4c39-9388-4dd43b0c5156.md) · *ft*
-- [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](ddf8bf4e-7669-4258-831c-cc9c480a23c2.md) · *ft*
-- [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](ebf4e04b-92bf-4423-b436-b949b9becbb4.md) · *ft*
-- [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](f47987a0-c6cf-46e1-a90e-d07fa7a78235.md) · *ft*
 - [Russia’s invasion of Ukraine forges new unity of EU purpose on China](4701809b-dc8e-4045-8806-f32f791975d0.md) · *ft*
 - [Hong Kong to stick with zero-Covid despite easing, says Carrie Lam adviser](dc5933da-ab55-47f8-bf4a-b1cf6175551d.md) · *ft*

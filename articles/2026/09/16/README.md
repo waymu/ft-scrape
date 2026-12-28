@@ -1,6 +1,6 @@
 # 2026-09-16
 
-135 articles · [September 2026](../README.md)
+102 articles · [September 2026](../README.md)
 
 - [Letter: Awarding shares to all employees is a better idea](fd9629d8-8995-4809-b3dc-566a207529c3.md) · *ft*
 - [Letter: Time for a new generation of Longitude Prize winners](e72d7cba-5a4f-4e92-802f-0fd8bb921618.md) · *ft*
@@ -85,40 +85,7 @@
 - [From Ralph Lauren to Coach: the major shows at New York Fashion Week](139b836f-ee00-4fcb-b93b-87dc6b7d14ec.md) · *ft*
 - [Bach choir is a rare symbol of unity in a swing state](fc08dba8-3e16-4262-9e2c-0d59d049efdc.md) · *ft*
 - [Resident Evil review — a video game movie with the propulsive thrill of . . . a video game](9bcd4e37-9257-4982-af61-127ff52b2f73.md) · *ft*
-- [Federal Reserve decision as it happened: US central bank raises interest rates for first time since 2023, Donald Trump calls for borrowing costs to be 1% or less](018dcc00-70f3-48de-8568-9dee0732852a.md) · *ft*
-- [Federal Reserve decision as it happened: US central bank raises interest rates for first time since 2023, Donald Trump calls for borrowing costs to be 1% or less](025a5ee1-f9de-4260-ab9a-f45e1cfa5c69.md) · *ft*
-- [Federal Reserve decision as it happened: US central bank raises interest rates for first time since 2023, Donald Trump calls for borrowing costs to be 1% or less](0840bad3-1f0d-4271-995d-0df6b78a03f7.md) · *ft*
-- [Federal Reserve decision as it happened: US central bank raises interest rates for first time since 2023, Donald Trump calls for borrowing costs to be 1% or less](0ad1cfc6-638a-4120-b0e6-bc7b7b3bea8e.md) · *ft*
-- [Federal Reserve decision as it happened: US central bank raises interest rates for first time since 2023, Donald Trump calls for borrowing costs to be 1% or less](1b6ea981-210e-4592-8b59-1cf4e82f4a1c.md) · *ft*
-- [Federal Reserve decision as it happened: US central bank raises interest rates for first time since 2023, Donald Trump calls for borrowing costs to be 1% or less](30d4977c-9d9f-40aa-97fa-21a3cfdd44a9.md) · *ft*
-- [Federal Reserve decision as it happened: US central bank raises interest rates for first time since 2023, Donald Trump calls for borrowing costs to be 1% or less](3e760e5a-1375-4fdd-afd3-8eb291794f9d.md) · *ft*
-- [Federal Reserve decision as it happened: US central bank raises interest rates for first time since 2023, Donald Trump calls for borrowing costs to be 1% or less](414f1019-ad2b-4017-9426-229d2bfcd737.md) · *ft*
-- [Federal Reserve decision as it happened: US central bank raises interest rates for first time since 2023, Donald Trump calls for borrowing costs to be 1% or less](4187b112-b783-4769-846f-86071f6a19ec.md) · *ft*
-- [Federal Reserve decision as it happened: US central bank raises interest rates for first time since 2023, Donald Trump calls for borrowing costs to be 1% or less](4572c163-958f-4954-8980-67484f22df2c.md) · *ft*
-- [Federal Reserve decision as it happened: US central bank raises interest rates for first time since 2023, Donald Trump calls for borrowing costs to be 1% or less](4f46f8bd-9567-4912-993b-1470f64fb62d.md) · *ft*
-- [Federal Reserve decision as it happened: US central bank raises interest rates for first time since 2023, Donald Trump calls for borrowing costs to be 1% or less](54ed8631-66ee-4bbb-a0dd-2e9de73618ba.md) · *ft*
 - [Federal Reserve decision as it happened: US central bank raises interest rates for first time since 2023, Donald Trump calls for borrowing costs to be 1% or less](61b5fbae-9dd6-4980-bd1f-effe54b72d84.md) · *markets*
-- [Federal Reserve decision as it happened: US central bank raises interest rates for first time since 2023, Donald Trump calls for borrowing costs to be 1% or less](638601db-1235-47cf-b553-2f05fab9367a.md) · *ft*
-- [Federal Reserve decision as it happened: US central bank raises interest rates for first time since 2023, Donald Trump calls for borrowing costs to be 1% or less](78105e61-bd72-4723-afa6-2c02c602b87a.md) · *ft*
-- [Federal Reserve decision as it happened: US central bank raises interest rates for first time since 2023, Donald Trump calls for borrowing costs to be 1% or less](79bacb42-60a6-41e6-81a6-b14ca96d3956.md) · *ft*
-- [Federal Reserve decision as it happened: US central bank raises interest rates for first time since 2023, Donald Trump calls for borrowing costs to be 1% or less](852d0414-677a-4d87-8252-f8a300f8c9ee.md) · *ft*
-- [Federal Reserve decision as it happened: US central bank raises interest rates for first time since 2023, Donald Trump calls for borrowing costs to be 1% or less](89bf259d-d627-448b-b355-21320131e646.md) · *ft*
-- [Federal Reserve decision as it happened: US central bank raises interest rates for first time since 2023, Donald Trump calls for borrowing costs to be 1% or less](9ce08c09-bec3-4d5e-9b08-66ecdfd744ec.md) · *ft*
-- [Federal Reserve decision as it happened: US central bank raises interest rates for first time since 2023, Donald Trump calls for borrowing costs to be 1% or less](a691e391-0efc-45e8-9df0-2464b0e9c9f3.md) · *ft*
-- [Federal Reserve decision as it happened: US central bank raises interest rates for first time since 2023, Donald Trump calls for borrowing costs to be 1% or less](aadf49f2-71b6-445d-8f49-834b50e6e90b.md) · *ft*
-- [Federal Reserve decision as it happened: US central bank raises interest rates for first time since 2023, Donald Trump calls for borrowing costs to be 1% or less](ad715268-8cb7-4420-be09-f60819d2b9f2.md) · *ft*
-- [Federal Reserve decision as it happened: US central bank raises interest rates for first time since 2023, Donald Trump calls for borrowing costs to be 1% or less](af0a972e-dbd2-464e-8710-45dda332da7a.md) · *ft*
-- [Federal Reserve decision as it happened: US central bank raises interest rates for first time since 2023, Donald Trump calls for borrowing costs to be 1% or less](afffc693-b13f-461e-afe3-ddfa8db298ab.md) · *ft*
-- [Federal Reserve decision as it happened: US central bank raises interest rates for first time since 2023, Donald Trump calls for borrowing costs to be 1% or less](b1d14159-86ee-414f-8410-673ccaefbefc.md) · *ft*
-- [Federal Reserve decision as it happened: US central bank raises interest rates for first time since 2023, Donald Trump calls for borrowing costs to be 1% or less](b87407ec-7b77-4548-9385-099160d2176f.md) · *ft*
-- [Federal Reserve decision as it happened: US central bank raises interest rates for first time since 2023, Donald Trump calls for borrowing costs to be 1% or less](bc9d372a-d9b7-429f-af4e-0edeaf24f6be.md) · *ft*
-- [Federal Reserve decision as it happened: US central bank raises interest rates for first time since 2023, Donald Trump calls for borrowing costs to be 1% or less](c1a0b957-71dc-4417-80fc-374f95886c8b.md) · *ft*
-- [Federal Reserve decision as it happened: US central bank raises interest rates for first time since 2023, Donald Trump calls for borrowing costs to be 1% or less](c3ff6869-33ad-4738-9210-75ba5dd60c60.md) · *ft*
-- [Federal Reserve decision as it happened: US central bank raises interest rates for first time since 2023, Donald Trump calls for borrowing costs to be 1% or less](ca258ee0-168f-45ca-becc-78d512780faa.md) · *ft*
-- [Federal Reserve decision as it happened: US central bank raises interest rates for first time since 2023, Donald Trump calls for borrowing costs to be 1% or less](dc822376-99ec-48fd-af11-8898211e4229.md) · *ft*
-- [Federal Reserve decision as it happened: US central bank raises interest rates for first time since 2023, Donald Trump calls for borrowing costs to be 1% or less](e2a17d77-50b5-4fe3-9126-f43b24769303.md) · *ft*
-- [Federal Reserve decision as it happened: US central bank raises interest rates for first time since 2023, Donald Trump calls for borrowing costs to be 1% or less](e92249fe-79d4-41c6-8d34-7bc81d01b3bd.md) · *ft*
-- [Federal Reserve decision as it happened: US central bank raises interest rates for first time since 2023, Donald Trump calls for borrowing costs to be 1% or less](ed2a443e-e101-42d8-a70f-8ccb9f91b5fe.md) · *ft*
 - [AI is creating ghostwriting jobs on LinkedIn](7a5e15e4-799a-4476-ba9f-018b1d82c76f.md) · *technology*
 - [Turkish stocks slide in ‘fund run’ as investors withdraw $1bn](3f9013b1-11a8-4dbd-a985-b0577fd95313.md) · *markets*
 - [Britain’s unsustainable pensions lock](d4368014-a79f-4887-a839-1fc43b52fca1.md) · *ft-view*

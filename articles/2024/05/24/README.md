@@ -1,6 +1,6 @@
 # 2024-05-24
 
-155 articles · [May 2024](../README.md)
+127 articles · [May 2024](../README.md)
 
 - [Letter: The ageing ‘problem’ has a climate change upside](c22d3e58-a070-4ef0-af59-367cf363627c.md) · *martin-wolf*
 - [Letter: Risk aversion checklist for any incoming government](85a30538-8a7b-4385-88ec-f1f7bf3c88ce.md) · *ft*
@@ -44,35 +44,7 @@
 - [Stephen Bird steps down as Abrdn chief executive](d76b7a45-b7aa-4fd8-baf3-2a80e2617fd8.md) · *ft*
 - [British retail sales fall in April as rain deters shoppers](f1f35e41-975e-4709-b6b3-41b5dde4cbce.md) · *ft*
 - [FTAV’s further reading](de7ca6fd-4990-410a-8095-a6a514a3ff8d.md) · *alphaville*
-- [Day 2 of UK election campaign: as it happened](02637cc5-8381-4562-a736-bd579fb7f340.md) · *ft*
-- [Day 2 of UK election campaign: as it happened](5c4e59df-4b8d-44e0-8041-d921529aefdd.md) · *ft*
-- [Day 2 of UK election campaign: as it happened](5c76f4fd-a656-4424-9bad-2308d0d8e2fd.md) · *ft*
-- [Day 2 of UK election campaign: as it happened](6ff39efc-ce91-4653-bf18-ee37b639215f.md) · *ft*
-- [Day 2 of UK election campaign: as it happened](701164c0-397f-428f-952e-850bd43d0005.md) · *ft*
-- [Day 2 of UK election campaign: as it happened](768e7743-82bd-4cd9-a8c0-7f805211329c.md) · *ft*
-- [Day 2 of UK election campaign: as it happened](7b17e7a8-2b2e-41bf-a089-15fa679b5cb0.md) · *ft*
-- [Day 2 of UK election campaign: as it happened](7bc02225-9b7d-4ca8-b6bd-bd84ea7344d2.md) · *ft*
-- [Day 2 of UK election campaign: as it happened](7dcd01aa-6b69-40f3-babe-7761fb8914f4.md) · *ft*
-- [Day 2 of UK election campaign: as it happened](84df1871-b707-4e4d-8a43-b24041f31ca4.md) · *ft*
-- [Day 2 of UK election campaign: as it happened](9d8067b9-8c49-4777-b8ba-f5c40ff7f638.md) · *ft*
-- [Day 2 of UK election campaign: as it happened](9df4b3a3-1ac3-4ba1-b657-ee6fea07df88.md) · *ft*
-- [Day 2 of UK election campaign: as it happened](b15e7141-0066-4232-8f1a-f39c3ff9096a.md) · *ft*
-- [Day 2 of UK election campaign: as it happened](b1be806a-4d4e-45d6-951d-b9057baebd23.md) · *ft*
-- [Day 2 of UK election campaign: as it happened](b3de5d78-03d1-4cd9-968b-31d806c5bd5f.md) · *ft*
-- [Day 2 of UK election campaign: as it happened](be307e41-e80c-4580-91da-0718667b8b91.md) · *ft*
-- [Day 2 of UK election campaign: as it happened](bee52c30-7436-49b0-839e-9fe519f77cd7.md) · *ft*
-- [Day 2 of UK election campaign: as it happened](c7c567ed-654e-422c-86ba-18ce74b43896.md) · *ft*
-- [Day 2 of UK election campaign: as it happened](dfedfe72-6b86-4980-977c-83957ddb6eb6.md) · *ft*
-- [Day 2 of UK election campaign: as it happened](e1417722-f6fc-4408-ae58-cebe311d2cd7.md) · *ft*
-- [Day 2 of UK election campaign: as it happened](e79580ac-320a-4806-a7be-1b7131c1dd67.md) · *ft*
-- [Day 2 of UK election campaign: as it happened](ea78a808-9755-4d70-9838-d15bed254a86.md) · *ft*
-- [Day 2 of UK election campaign: as it happened](eafc51ec-65c6-4ba6-9538-10a98152345c.md) · *ft*
-- [Day 2 of UK election campaign: as it happened](ed294291-2997-4c24-a303-cc33fc1c2695.md) · *ft*
 - [Day 2 of UK election campaign: as it happened](eff4255c-b754-439e-93dc-cca194979881.md) · *ft*
-- [Day 2 of UK election campaign: as it happened](f23de795-4f9b-45d2-99ce-b820c2bad836.md) · *ft*
-- [Day 2 of UK election campaign: as it happened](f832a7eb-6b4c-49c5-8f8a-93b8a91c296d.md) · *ft*
-- [Day 2 of UK election campaign: as it happened](fdddbb88-c3d3-46ed-a5c8-97324099f782.md) · *ft*
-- [Day 2 of UK election campaign: as it happened](ff04fd3a-20bb-4e8d-b975-4515da97b300.md) · *ft*
 - [UK household energy price cap to fall 7%](78e8c91d-f252-4bba-b43b-4a52dc1c2f80.md) · *ft*
 - [House of Lords votes through leasehold reform bill without cap on ground rents](054c8029-39cb-49fd-b026-251b742c905d.md) · *ft*
 - [Model, muse and novelist Penelope Tree talks taste](1743b755-de16-4eee-8403-2d196454a5ce.md) · *ft*

@@ -1,6 +1,6 @@
 # 2023-01-22
 
-71 articles · [January 2023](../README.md)
+40 articles · [January 2023](../README.md)
 
 - [All bets are off on Japan’s sports gambling craze](f67c0771-1114-4c6f-9887-083d1b4d8e7f.md) · *ft*
 - [India plots digital diplomacy push during G20 presidency](46760429-a246-4dca-892f-d9a627ea80d7.md) · *ft*
@@ -41,35 +41,4 @@
 - [FirstFT: Citadel sets new record](25df05f0-737c-42e9-b515-b9403e602424.md) · *markets*
 - [China’s drug-pricing policy impedes biotech profits](be0c2ec4-f0c3-411c-81d0-86d20058722c.md) · *ft*
 - [Joe Biden set to appoint Jeff Zients as White House chief of staff](91527147-b939-4099-8cf5-68dee341f693.md) · *ft*
-- [Live news updates from January 23: Microsoft invests in OpenAI, Sunak urged to join NHS talks](03a2ac03-d7ea-4e29-9df6-a904cdc0a9cc.md) · *ft*
-- [Live news updates from January 23: Microsoft invests in OpenAI, Sunak urged to join NHS talks](05d80aeb-b14f-4e9e-8eea-2f647498e3c3.md) · *ft*
-- [Live news updates from January 23: Microsoft invests in OpenAI, Sunak urged to join NHS talks](0affdc00-9d17-4d21-b948-7df6fbf2d28e.md) · *ft*
-- [Live news updates from January 23: Microsoft invests in OpenAI, Sunak urged to join NHS talks](0c4bfd11-10d8-400d-8fb6-323061e3f26c.md) · *ft*
-- [Live news updates from January 23: Microsoft invests in OpenAI, Sunak urged to join NHS talks](21a137fc-bfdd-4779-8ec1-ff70bb9a649d.md) · *ft*
-- [Live news updates from January 23: Microsoft invests in OpenAI, Sunak urged to join NHS talks](21cf1640-efab-4a8d-b545-a70e6fd142a2.md) · *ft*
-- [Live news updates from January 23: Microsoft invests in OpenAI, Sunak urged to join NHS talks](23ad5cf5-7237-4cf5-877a-f3b111dbd926.md) · *ft*
-- [Live news updates from January 23: Microsoft invests in OpenAI, Sunak urged to join NHS talks](2d6deb2b-34ec-4089-9bd6-0419cbb922b2.md) · *ft*
-- [Live news updates from January 23: Microsoft invests in OpenAI, Sunak urged to join NHS talks](35f7669f-e522-4684-82b7-03f70f67d29e.md) · *ft*
-- [Live news updates from January 23: Microsoft invests in OpenAI, Sunak urged to join NHS talks](4de8a66b-d7a5-4597-bb4c-5cf5a68deed6.md) · *ft*
-- [Live news updates from January 23: Microsoft invests in OpenAI, Sunak urged to join NHS talks](525395ea-5c16-4a4d-8256-b23eb27c39c0.md) · *ft*
-- [Live news updates from January 23: Microsoft invests in OpenAI, Sunak urged to join NHS talks](5a652ae7-db53-483b-a813-251002202a12.md) · *ft*
-- [Live news updates from January 23: Microsoft invests in OpenAI, Sunak urged to join NHS talks](5b7e7688-a85f-486d-bb9e-f407bbc1aefa.md) · *ft*
-- [Live news updates from January 23: Microsoft invests in OpenAI, Sunak urged to join NHS talks](6191e0ca-ccc2-4d2c-bea6-94a36e22ab75.md) · *ft*
-- [Live news updates from January 23: Microsoft invests in OpenAI, Sunak urged to join NHS talks](6e7d6a5a-9c9c-4993-8cc4-083067e10f73.md) · *ft*
-- [Live news updates from January 23: Microsoft invests in OpenAI, Sunak urged to join NHS talks](924409d7-a935-4fe6-bc66-28e16ee2ab72.md) · *ft*
-- [Live news updates from January 23: Microsoft invests in OpenAI, Sunak urged to join NHS talks](979fa016-18da-47bd-a98b-f9bf2650d621.md) · *ft*
-- [Live news updates from January 23: Microsoft invests in OpenAI, Sunak urged to join NHS talks](98eb167a-30eb-4ed1-91f5-81048ea7cd44.md) · *ft*
-- [Live news updates from January 23: Microsoft invests in OpenAI, Sunak urged to join NHS talks](9f279fee-8349-42ca-a372-83d33b0cfb8f.md) · *ft*
-- [Live news updates from January 23: Microsoft invests in OpenAI, Sunak urged to join NHS talks](b0fb5230-4580-40e9-aebf-ce5c2c8871d4.md) · *ft*
-- [Live news updates from January 23: Microsoft invests in OpenAI, Sunak urged to join NHS talks](b3c79e1e-2385-40df-8141-c06ec3b0164d.md) · *ft*
 - [Live news updates from January 23: Microsoft invests in OpenAI, Sunak urged to join NHS talks](bf849627-a8fa-4dc5-a746-afb3612489f0.md) · *ft*
-- [Live news updates from January 23: Microsoft invests in OpenAI, Sunak urged to join NHS talks](c24d778c-407b-4ce7-b685-6502bf3d67c2.md) · *ft*
-- [Live news updates from January 23: Microsoft invests in OpenAI, Sunak urged to join NHS talks](da6f8299-c7be-4734-8ed8-e9833dcc46ba.md) · *ft*
-- [Live news updates from January 23: Microsoft invests in OpenAI, Sunak urged to join NHS talks](e497e189-fdd1-4660-9a41-b1221789dd43.md) · *ft*
-- [Live news updates from January 23: Microsoft invests in OpenAI, Sunak urged to join NHS talks](e53775f6-573c-49b2-be56-c2b620d83956.md) · *ft*
-- [Live news updates from January 23: Microsoft invests in OpenAI, Sunak urged to join NHS talks](ea3b2826-eff3-44a3-8cb4-303e6fd42ea5.md) · *ft*
-- [Live news updates from January 23: Microsoft invests in OpenAI, Sunak urged to join NHS talks](eda0b1e4-f5f8-4d2c-ad51-d8fae51a5b51.md) · *ft*
-- [Live news updates from January 23: Microsoft invests in OpenAI, Sunak urged to join NHS talks](ee287e13-9039-40ee-a7b9-7258648abbc2.md) · *ft*
-- [Live news updates from January 23: Microsoft invests in OpenAI, Sunak urged to join NHS talks](ee385530-31e4-4444-8906-8d762b48b4d0.md) · *ft*
-- [Live news updates from January 23: Microsoft invests in OpenAI, Sunak urged to join NHS talks](f3047144-cd7b-49c4-ae24-b1e0a6d99de8.md) · *ft*
-- [Live news updates from January 23: Microsoft invests in OpenAI, Sunak urged to join NHS talks](ffd2bee4-4d87-4041-9719-86ee847212ab.md) · *ft*

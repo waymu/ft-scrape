@@ -1,6 +1,6 @@
 # 2023-02-15
 
-148 articles · [February 2023](../README.md)
+108 articles · [February 2023](../README.md)
 
 - [Letter: Republicans could win in 2024, but not with Trump](358f09c6-7a86-456b-9ece-48b596b88c62.md) · *ft*
 - [FT Crossword: Number 17,333](674c3da0-e9e8-4cb0-9acf-9202e610f387.md) · *ft*
@@ -109,44 +109,4 @@
 - [New SBF bail docs just dropped](8602b8af-64e3-40f6-b61c-26d0cac51f51.md) · *alphaville*
 - [FirstFT: CBO warns US government risks default as soon as July](e670b020-934c-44ed-a9bd-ce35d41bfc6c.md) · *ft*
 - [Thai pandemic borrowing binge prompts calls for repayment delays](4e9e6e11-cfd8-472e-95bc-bfd2673b1e15.md) · *ft*
-- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](06517728-e4b1-4f11-8af6-20b3b669cf8f.md) · *ft*
-- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](0cdc75a1-0085-43ec-baec-702a4b582b97.md) · *ft*
-- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](122e9c68-627b-4feb-9fb5-2598f993f3ad.md) · *ft*
-- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](140e9c8d-6b0d-4826-99d0-cc0879779e12.md) · *ft*
-- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](18cfce8d-0675-4a9e-9d8d-cb16fd986d8b.md) · *ft*
-- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](1df72fe4-c856-4746-abda-94369ec1771a.md) · *ft*
-- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](298b5726-3f33-4ab8-874f-1405fc5b46e1.md) · *ft*
-- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](29cec393-9236-4e59-91a0-06372148674a.md) · *ft*
-- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](2fb7d65e-8f42-4a2b-bd58-ee442541746c.md) · *ft*
-- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](3b79d999-fd4d-4e96-a165-683913e6c640.md) · *ft*
-- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](3dd7a3c5-0bf6-4c58-b7ec-dfd09b9a2a99.md) · *ft*
-- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](5455af5f-70d1-4b22-ab55-b75178b691c4.md) · *ft*
-- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](5535d3a7-38a5-4ad8-9b28-1a803197b5aa.md) · *ft*
-- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](59a4b263-5f5f-4904-97fd-05e42774cfd0.md) · *ft*
-- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](5b8cc715-e0bc-44e0-95f5-5f73351d440a.md) · *ft*
-- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](7fbf5505-21a8-4eb9-bc6b-977f09c9fb83.md) · *ft*
-- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](87c11204-5a41-44ae-9c3e-297a4bc36d2b.md) · *ft*
-- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](8a28d844-444b-4aa6-a328-8692f9ab8671.md) · *ft*
-- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](a3a6e5d9-447e-43b3-a619-1b35b4f72400.md) · *ft*
-- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](aab5b692-6d63-45c0-a89c-d430a212c3d4.md) · *ft*
-- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](afe5fee5-8f1f-461d-b7b9-2ae0a25dbd91.md) · *ft*
-- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](b3d1e315-b419-4ad7-ac45-1670ec48b5e6.md) · *ft*
-- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](ba6fea90-0e7a-4a43-8909-bfbd7a4d97c0.md) · *ft*
-- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](bca25368-7dc3-445b-94fe-4b8d00993c77.md) · *ft*
-- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](c216bf0b-5151-413a-b820-2ef52ffa1f01.md) · *ft*
-- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](c334a6bc-5847-4e0b-89d8-08456c7fa41e.md) · *ft*
 - [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](c65c720d-0691-4e6a-a087-29fc80bd4735.md) · *ft*
-- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](c6c33305-c6ec-49ad-b3d4-6122ee30dcf5.md) · *ft*
-- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](cabf49cf-da22-4661-8124-65328fd58484.md) · *ft*
-- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](d68a8cc2-cdc1-4b10-8e04-99830801bc68.md) · *ft*
-- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](dd6e98d5-41cd-4779-946f-fa459f5773c2.md) · *ft*
-- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](e45876ea-4960-476b-b9a3-6ae87dfbad4d.md) · *ft*
-- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](e589ddf3-cc40-4b43-8ef7-fdaf5195856a.md) · *ft*
-- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](e8a079c1-bafb-4c55-819f-575447d49af1.md) · *ft*
-- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](e8ad3527-86a0-45b5-b07d-1af95efc43a6.md) · *ft*
-- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](eb0f8691-3b4f-4889-9863-7caabc5129ae.md) · *ft*
-- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](eb683db5-3ecc-45fc-b3dc-a21f69321f10.md) · *ft*
-- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](ebe1116b-7e45-410e-8c26-0b9879a4200b.md) · *ft*
-- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](f1e96892-2932-41e7-97b8-e57a88c3a307.md) · *ft*
-- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](f25153a8-5139-47b3-b824-a19d3b693b68.md) · *ft*
-- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](fc241927-88e3-4f0b-a0d2-4c345fd36c5a.md) · *ft*

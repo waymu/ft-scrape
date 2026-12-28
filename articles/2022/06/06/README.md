@@ -1,6 +1,6 @@
 # 2022-06-06
 
-136 articles · [June 2022](../README.md)
+102 articles · [June 2022](../README.md)
 
 - [Letter: Disruption — the world’s looming existential threat](6e5c867d-1b66-40ff-a4ce-db57be950e16.md) · *martin-wolf*
 - [South Korean steelmaker warns green push will benefit China and India](714208c6-32f4-4973-a398-6a730d54d59e.md) · *markets*
@@ -95,41 +95,7 @@
 - [FirstFT: Weakened Boris Johnson survives no-confidence vote](ab41acc1-96b8-4872-adc1-59303844a450.md) · *gillian-tett*
 - [Correction: Diagnostic and Statistical Manual of Mental Disorders](0bd54ff3-2bcf-43c0-9038-8a1090a5d32f.md) · *ft*
 - [Correction: Al Gore](f4cbd7ba-b376-40c0-8621-24828551a1a3.md) · *ft*
-- [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](0555207e-3e96-491b-8102-4396de33841a.md) · *ft*
-- [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](16cdcd5d-8393-4abb-9d21-8c7063029df6.md) · *ft*
 - [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](1960a644-fb40-494c-a80c-68f961c546dc.md) · *ft*
-- [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](22818719-1bd5-4d6f-b1c7-b06ed77e5ff5.md) · *ft*
-- [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](2ac4e26f-3895-43cb-83e9-2ad84e6149ad.md) · *ft*
-- [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](2dd0a870-da61-49fe-997c-381833e8dddd.md) · *ft*
-- [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](2fe45d11-f452-4856-8e24-50f47e711c74.md) · *ft*
-- [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](3ecc5436-4aec-431e-a340-336a765af1e2.md) · *ft*
-- [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](4132bde3-3a0a-4b50-95b5-3c82e46dc1f6.md) · *ft*
-- [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](4a3bd3a4-83a1-47f4-af7e-d03c4b5732f7.md) · *ft*
-- [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](4a9010fe-ac58-41bd-9cdd-6ee7a1e842e1.md) · *ft*
-- [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](4ff0104b-741e-4b35-8a47-f95e6247e076.md) · *ft*
-- [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](5b9b2c6a-635a-4e6c-8ec9-9e2ef9240a01.md) · *ft*
-- [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](5c24f8a3-8499-470e-81c1-b69beb4cf3eb.md) · *ft*
-- [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](645ceb72-8de6-463d-8df5-f0594517602c.md) · *ft*
-- [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](686994cf-1071-4f8b-933e-2fee2f2f4f59.md) · *ft*
-- [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](75317240-3937-4712-ae54-b9b3057e9e4a.md) · *ft*
-- [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](77cd9133-8e17-4bfe-84af-b932338d4041.md) · *ft*
-- [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](7a039027-6572-4c84-8eb7-9f9b3b806fe6.md) · *ft*
-- [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](8abaf64a-e3f0-4267-94ed-d80d540ff045.md) · *ft*
-- [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](9bc11a26-84e5-4fd7-b37c-3089a2fe0779.md) · *ft*
-- [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](a269f96d-22df-4e94-8b15-d670985ed303.md) · *ft*
-- [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](a53ae3f9-80de-468b-9e1e-d6af6ae0f35d.md) · *ft*
-- [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](ab404ed0-f7a3-4361-9464-68414efcbfed.md) · *ft*
-- [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](b806513b-76f8-4342-9057-0e849fdc1747.md) · *ft*
-- [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](b8bebf1a-68af-4828-9649-8daae7c8611d.md) · *ft*
-- [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](c0e9ab17-7d6a-4333-9586-c063cd3a40a2.md) · *ft*
-- [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](c2869d58-c770-4047-b4dd-28774f5453a1.md) · *ft*
-- [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](d5198c77-1fde-4d60-9d4b-71c2dfcd993c.md) · *ft*
-- [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](d51ea208-e204-4686-a908-d544f6049755.md) · *ft*
-- [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](decdb16a-2532-4ff7-9f96-5b240741b70d.md) · *ft*
-- [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](e707115c-2c2b-45cd-9d11-78e04cc94294.md) · *ft*
-- [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](f3f3a6e2-27c8-4d48-81d1-68fb74211838.md) · *ft*
-- [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](f6676450-300c-4a6f-9ccf-19fae55f0a6f.md) · *ft*
-- [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](fc5a2d8a-2270-4220-966a-e3cfd792c8b9.md) · *ft*
 - [SEC chair Gary Gensler to set out overhaul of US equity market](0b70572f-2968-4a96-a0e8-d2f76dc62d95.md) · *markets* (equities)
 - [Letter: Why Waitrose Woman is not for turning](23e12659-d2d1-4fa1-b648-874b52804d6c.md) · *ft*
 - [FT Crossword: Number 17,114](89fa7206-3c61-443b-a5b3-119e08bff386.md) · *ft*

@@ -1,6 +1,6 @@
 # 2021-12-22
 
-132 articles · [December 2021](../README.md)
+95 articles · [December 2021](../README.md)
 
 - [Israel plans to administer fourth dose of Covid vaccine](6ad2496c-a51b-468f-b9cf-8015cec18662.md) · *ft*
 - [Letter: BoE rate rise and the Fed tapering are right response](3dba47e8-92c8-47f0-8338-d7bef9502b42.md) · *ft*
@@ -96,41 +96,4 @@
 - [FirstFT: Studies suggest reduced severity from Omicron](324fa0f2-81bc-44fa-b192-079a9758045c.md) · *martin-wolf* (gillian-tett)
 - [White House warns Pfizer Covid-19 pill will not be widely available for months](9077c439-27ff-482a-906c-9c2887b6a97c.md) · *ft*
 - [Novavax jab triggers immune response to Omicron](0152fb86-21a4-4a13-a7d1-bcb046b84aff.md) · *ft*
-- [Live news from December 23: UK daily Covid infections hit record of almost 120,000, S&P 500 closes at record high, US and Russia to hold talks in early January, says Putin](04a237e0-58a8-41da-b06b-30a2d9166887.md) · *ft*
-- [Live news from December 23: UK daily Covid infections hit record of almost 120,000, S&P 500 closes at record high, US and Russia to hold talks in early January, says Putin](1bed8db5-d20d-4625-964d-43051a5a4ae6.md) · *ft*
-- [Live news from December 23: UK daily Covid infections hit record of almost 120,000, S&P 500 closes at record high, US and Russia to hold talks in early January, says Putin](2a4ad65a-ec07-4cc8-a634-315fcf16883b.md) · *ft*
-- [Live news from December 23: UK daily Covid infections hit record of almost 120,000, S&P 500 closes at record high, US and Russia to hold talks in early January, says Putin](3bdbf721-86bb-4737-bc7c-fe89e87da599.md) · *ft*
-- [Live news from December 23: UK daily Covid infections hit record of almost 120,000, S&P 500 closes at record high, US and Russia to hold talks in early January, says Putin](3f2cb8c4-9a49-449c-aa25-3982c01aaf12.md) · *ft*
-- [Live news from December 23: UK daily Covid infections hit record of almost 120,000, S&P 500 closes at record high, US and Russia to hold talks in early January, says Putin](4343bd15-9a27-4605-b0cf-56b9d4fb6122.md) · *ft*
-- [Live news from December 23: UK daily Covid infections hit record of almost 120,000, S&P 500 closes at record high, US and Russia to hold talks in early January, says Putin](47b18a2f-d717-4424-8d99-920fda45f033.md) · *ft*
-- [Live news from December 23: UK daily Covid infections hit record of almost 120,000, S&P 500 closes at record high, US and Russia to hold talks in early January, says Putin](4eb51c6c-2ecd-4a4a-b81d-e08edc0f8702.md) · *ft*
-- [Live news from December 23: UK daily Covid infections hit record of almost 120,000, S&P 500 closes at record high, US and Russia to hold talks in early January, says Putin](50f50cea-a01c-4b0a-be6c-2c1c3dd248c3.md) · *ft*
-- [Live news from December 23: UK daily Covid infections hit record of almost 120,000, S&P 500 closes at record high, US and Russia to hold talks in early January, says Putin](65072ba0-095b-4708-88b6-e552b8e59510.md) · *ft*
-- [Live news from December 23: UK daily Covid infections hit record of almost 120,000, S&P 500 closes at record high, US and Russia to hold talks in early January, says Putin](6ac61b9b-8682-47d8-aba2-db42f1908de4.md) · *ft*
-- [Live news from December 23: UK daily Covid infections hit record of almost 120,000, S&P 500 closes at record high, US and Russia to hold talks in early January, says Putin](6f9359b0-4609-42b7-a28b-7804760150c4.md) · *ft*
-- [Live news from December 23: UK daily Covid infections hit record of almost 120,000, S&P 500 closes at record high, US and Russia to hold talks in early January, says Putin](72a60b1d-7dd2-4f8f-bdb4-d41241faa3a8.md) · *ft*
-- [Live news from December 23: UK daily Covid infections hit record of almost 120,000, S&P 500 closes at record high, US and Russia to hold talks in early January, says Putin](79e81881-50cb-4d2f-9eec-38caa5fff5cb.md) · *ft*
-- [Live news from December 23: UK daily Covid infections hit record of almost 120,000, S&P 500 closes at record high, US and Russia to hold talks in early January, says Putin](7aa82e69-283c-4a6e-97cd-78b7aa04b68e.md) · *ft*
-- [Live news from December 23: UK daily Covid infections hit record of almost 120,000, S&P 500 closes at record high, US and Russia to hold talks in early January, says Putin](7f878496-bae5-4381-bc55-5e8b41b8adb4.md) · *ft*
-- [Live news from December 23: UK daily Covid infections hit record of almost 120,000, S&P 500 closes at record high, US and Russia to hold talks in early January, says Putin](82b68fc7-1a11-4e98-8c3d-da8b51c6ccb7.md) · *ft*
-- [Live news from December 23: UK daily Covid infections hit record of almost 120,000, S&P 500 closes at record high, US and Russia to hold talks in early January, says Putin](8b52333f-58fa-4d08-8334-bb0687e7f8b4.md) · *ft*
-- [Live news from December 23: UK daily Covid infections hit record of almost 120,000, S&P 500 closes at record high, US and Russia to hold talks in early January, says Putin](90b8f7a7-555b-4741-8c80-5a157b0a516f.md) · *ft*
-- [Live news from December 23: UK daily Covid infections hit record of almost 120,000, S&P 500 closes at record high, US and Russia to hold talks in early January, says Putin](a5037fa7-0cb8-4df3-9068-c963d027acd8.md) · *ft*
-- [Live news from December 23: UK daily Covid infections hit record of almost 120,000, S&P 500 closes at record high, US and Russia to hold talks in early January, says Putin](a872cf5e-94ba-4ea7-9d60-194b76d4917e.md) · *ft*
-- [Live news from December 23: UK daily Covid infections hit record of almost 120,000, S&P 500 closes at record high, US and Russia to hold talks in early January, says Putin](ac07dd08-4df1-4029-9e45-1b74b6258057.md) · *ft*
-- [Live news from December 23: UK daily Covid infections hit record of almost 120,000, S&P 500 closes at record high, US and Russia to hold talks in early January, says Putin](adc81831-39a6-4982-a1e2-77d4601de2ca.md) · *ft*
-- [Live news from December 23: UK daily Covid infections hit record of almost 120,000, S&P 500 closes at record high, US and Russia to hold talks in early January, says Putin](ae43c0b7-06e6-4987-be08-60f24b0fac6a.md) · *ft*
-- [Live news from December 23: UK daily Covid infections hit record of almost 120,000, S&P 500 closes at record high, US and Russia to hold talks in early January, says Putin](b17d1df4-f4f2-4237-97bc-380ea5a75569.md) · *ft*
-- [Live news from December 23: UK daily Covid infections hit record of almost 120,000, S&P 500 closes at record high, US and Russia to hold talks in early January, says Putin](c515e11f-3fb7-432c-924f-4d17c82add48.md) · *ft*
 - [Live news from December 23: UK daily Covid infections hit record of almost 120,000, S&P 500 closes at record high, US and Russia to hold talks in early January, says Putin](d8741069-9517-4cc8-ae3b-e585ee6cb5a1.md) · *ft*
-- [Live news from December 23: UK daily Covid infections hit record of almost 120,000, S&P 500 closes at record high, US and Russia to hold talks in early January, says Putin](db1f5744-1c57-4758-bd7e-5406fec8a969.md) · *ft*
-- [Live news from December 23: UK daily Covid infections hit record of almost 120,000, S&P 500 closes at record high, US and Russia to hold talks in early January, says Putin](dd55b50a-d097-4cac-93a0-45ead8ea183f.md) · *ft*
-- [Live news from December 23: UK daily Covid infections hit record of almost 120,000, S&P 500 closes at record high, US and Russia to hold talks in early January, says Putin](e016e394-db5d-4001-99bd-688027e09e07.md) · *ft*
-- [Live news from December 23: UK daily Covid infections hit record of almost 120,000, S&P 500 closes at record high, US and Russia to hold talks in early January, says Putin](e28b6460-a026-4254-8d23-74492aa83f99.md) · *ft*
-- [Live news from December 23: UK daily Covid infections hit record of almost 120,000, S&P 500 closes at record high, US and Russia to hold talks in early January, says Putin](ef386ff4-4832-43d1-87ca-757942bb6df2.md) · *ft*
-- [Live news from December 23: UK daily Covid infections hit record of almost 120,000, S&P 500 closes at record high, US and Russia to hold talks in early January, says Putin](f3016c4d-384a-42e3-946d-a7d9efe08f89.md) · *ft*
-- [Live news from December 23: UK daily Covid infections hit record of almost 120,000, S&P 500 closes at record high, US and Russia to hold talks in early January, says Putin](f8f89d5c-3e4b-402a-ab65-59ca6a5f1b98.md) · *ft*
-- [Live news from December 23: UK daily Covid infections hit record of almost 120,000, S&P 500 closes at record high, US and Russia to hold talks in early January, says Putin](f8f9ea42-8a1c-4499-a4c4-64437a79d11e.md) · *ft*
-- [Live news from December 23: UK daily Covid infections hit record of almost 120,000, S&P 500 closes at record high, US and Russia to hold talks in early January, says Putin](fc992ff1-0d29-4a30-acd2-5d15d8cd4311.md) · *ft*
-- [Live news from December 23: UK daily Covid infections hit record of almost 120,000, S&P 500 closes at record high, US and Russia to hold talks in early January, says Putin](fca2a235-ec44-4323-ac0c-0002fe36f4fc.md) · *ft*
-- [Live news from December 23: UK daily Covid infections hit record of almost 120,000, S&P 500 closes at record high, US and Russia to hold talks in early January, says Putin](fd7b0cfd-6fd5-41bd-9fc3-476b89b8f166.md) · *ft*

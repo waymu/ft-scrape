@@ -1,6 +1,6 @@
 # 2026-10-07
 
-147 articles · [October 2026](../README.md)
+119 articles · [October 2026](../README.md)
 
 - [Jaguar takes a leap into luxury EV market with new £130,000 model](d152b96c-cf71-4a93-8e76-6813fd98c4a5.md) · *ft*
 - [Letter: What London’s empty bike racks really tell us](019b1d0a-1561-4d3d-b52c-8a0c498b486d.md) · *ft*
@@ -57,35 +57,7 @@
 - [August wage growth poses no obstacle to more BoJ tightening](2895a744-9538-4bc9-ac9b-686677f5cdb2.md) · *ft*
 - [Japan to slash hundreds of stocks from Topix index in record revamp](84d9a203-7231-452d-846b-8e502ca2e2a5.md) · *equities*
 - [Mike Ashley’s Frasers Group snaps up stake in Under Armour](87155c48-b8fc-4a24-bace-5d20b3f40162.md) · *ft*
-- [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](15b1a79e-1d17-4d20-8b73-d3e7999018f1.md) · *ft*
-- [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](17d092f1-dc73-4dea-a7f5-8e36b00cd7a3.md) · *ft*
-- [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](2a18a4a3-260b-438d-b9a1-19e597adb5eb.md) · *ft*
-- [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](2f95a128-cd3f-4280-b884-5095094fc7c9.md) · *ft*
-- [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](38155a00-2f76-482b-9b44-1232220a43fe.md) · *ft*
-- [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](3f1d4028-f160-4feb-9058-cdf6acacff59.md) · *ft*
-- [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](49cee52a-326e-4694-9767-dca2c8f21584.md) · *ft*
-- [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](4aa9f797-0491-4016-a805-f8ed528ffcb5.md) · *ft*
-- [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](5c2fd8a5-8b9b-471a-815f-e9ed1b8353e6.md) · *ft*
-- [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](62343fdb-18c1-4330-b012-5484819bab88.md) · *ft*
-- [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](6ca472c6-24b9-4d28-903e-96282a89a8d7.md) · *ft*
-- [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](779e468c-e33c-45b5-835d-4bd9a6134d48.md) · *ft*
-- [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](79809f1c-60c2-4f53-abcc-a5a47f3b4b26.md) · *ft*
-- [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](861e6266-abc2-4fc1-8f38-0e83ba566c14.md) · *ft*
-- [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](86402678-6e64-4e00-a55d-ffa3f7bcd351.md) · *ft*
-- [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](87daafc9-3d1b-4299-903f-38455cc5a479.md) · *ft*
-- [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](884f9d36-4362-402b-94bc-f0467b4fefb3.md) · *ft*
-- [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](8f58514d-f770-4249-8ce3-a3fe558cd477.md) · *ft*
 - [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](9e1cf8ac-68b7-44bf-8e99-0bc1c75e2c21.md) · *ft*
-- [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](9f196635-76bf-422d-a191-481175da99d5.md) · *ft*
-- [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](ca7044ae-c29e-4798-8adb-7a63d2ff2999.md) · *ft*
-- [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](def3a866-67ca-426f-ab41-db0015453b56.md) · *ft*
-- [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](e1e72658-e48d-41fd-bf80-cda3989165fd.md) · *ft*
-- [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](e7e854ac-ec8c-45ba-a8a6-e1073ba26b71.md) · *ft*
-- [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](e858f718-e172-484b-8bd5-85aeb7001ec0.md) · *ft*
-- [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](eb18399f-c693-4b67-bbd8-ca22f9879877.md) · *ft*
-- [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](ed9c4c68-58aa-49d6-ad00-bdb609d22535.md) · *ft*
-- [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](fabca3c8-976e-4f6d-85af-be5f6e86806b.md) · *ft*
-- [Tory conference as it happened: Kemi Badenoch pledges to scrap inheritance tax on family homes](ff0da577-381d-479b-8f52-c4fa74ddfb33.md) · *ft*
 - [Five things Kemi Badenoch must do to win](8b0ad0c9-88a1-412e-8658-7f93f510d008.md) · *ft*
 - [AI agents could cost banks $500bn — by winning savers better rates](a21ec190-edcd-454e-886a-302b0a16ea82.md) · *lex*
 - [Deadly Russian strikes cut power in several Kyiv districts](a5bd820e-fc7c-4414-ad90-f77bd7aa3a44.md) · *ft*

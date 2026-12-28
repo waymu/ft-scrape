@@ -1,6 +1,6 @@
 # 2022-09-22
 
-151 articles · [September 2022](../README.md)
+111 articles · [September 2022](../README.md)
 
 - [Putin mobilises troops in Ukraine](4c1499b4-83c2-4ae6-ae0e-8e655fa709c4.md) · *ft*
 - [Britain’s ‘Big Four’ supermarkets have an Aldi problem](c2bb1e80-8eba-44f4-83a8-e6adae5ded87.md) · *ft*
@@ -106,47 +106,7 @@
 - [Kwasi Kwarteng to unveil his plan to kick-start UK economic growth](ff7ec897-0eb2-43d3-aafd-bebab0f2a612.md) · *ft*
 - [FirstFT: US senators increase pressure on Apple](1c2d75ec-65a0-464c-9cd5-b34926e8f6e5.md) · *ft*
 - [Boeing to pay $200mn penalty over misleading investors about 737 Max](21e64fcd-6e0f-442f-b434-044832e83cc7.md) · *ft*
-- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](003a7f95-3ac9-4cdc-8805-7f6596c062f0.md) · *ft*
-- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](01d5ad1b-f2f8-4ec7-80c1-9105b237bfb9.md) · *ft*
-- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](0831b994-580b-4e02-8d25-9d1489daffde.md) · *ft*
-- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](0a0db8a0-e35e-4236-bb7a-44f69a02a4b1.md) · *ft*
-- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](1a02b548-f747-4eea-91de-240be5f5f45f.md) · *ft*
-- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](1a7ec85d-d6c7-4a33-a3c2-e12ec5ff48c3.md) · *ft*
-- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](21d66553-60a0-42ff-ae0f-fa863e549330.md) · *ft*
-- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](25ef0464-4588-431f-b147-c69c10492a31.md) · *ft*
-- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](394d6c3e-5fcb-46fc-a7c6-1ada1a9d4459.md) · *ft*
-- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](3ab97cfe-9205-4581-be11-5a66690543d0.md) · *ft*
-- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](3b0e6fd8-a723-419e-bf1f-96eb13e2eaa4.md) · *ft*
-- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](3d340af8-32df-47d5-ad84-66cfec3f7c77.md) · *ft*
-- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](41897ea0-cf17-4f80-8f0c-a96cd4e3c054.md) · *ft*
-- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](44e89834-f316-45e0-a7fd-368f2afa9440.md) · *ft*
-- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](49e91b0b-f798-46e2-9594-d3405a1de03c.md) · *ft*
-- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](5a408d93-b099-4777-8c47-393ef914365c.md) · *ft*
 - [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](5cd01b3e-80c9-4f94-8b24-67fe00c19936.md) · *ft*
-- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](6c192bfa-bf47-42c2-a3bc-0ec4e1cad030.md) · *ft*
-- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](6dd2d55c-4847-47da-8401-d9dbc4b03516.md) · *ft*
-- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](7983af2c-1191-494b-9dc4-889e8e481422.md) · *ft*
-- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](85b59031-ffe8-4508-b36f-caaef6f926ba.md) · *ft*
-- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](8e54a218-2956-4ca0-9856-14d73f30985e.md) · *ft*
-- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](95e86292-ea99-416b-a4f6-7b1875978672.md) · *ft*
-- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](99c6e409-1693-4e0d-8ff2-5fe3624fa45a.md) · *ft*
-- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](a3589105-1f2a-4a3a-b4ed-3fd02c88ce2a.md) · *ft*
-- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](ae5eff09-9ca2-44b8-864a-3190b4fe737b.md) · *ft*
-- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](af76d491-348d-4a13-b6f1-5b2bfa71f151.md) · *ft*
-- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](b9aae9b8-8978-4c42-9a20-ea2b98432ce4.md) · *ft*
-- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](c274cff9-c8dc-4e80-95fe-f49e5fef5e18.md) · *ft*
-- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](c6ab59b5-b95f-4c9a-b68e-0dcc89176d9e.md) · *ft*
-- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](c6c9de91-eacf-41c1-9708-d686ec730184.md) · *ft*
-- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](c8f401a8-a516-4725-9ca7-693573e2bafb.md) · *ft*
-- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](d8713a59-8cbf-456d-a4b2-bf2127ba28ed.md) · *ft*
-- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](db328bb3-a1d6-4a48-ab78-1a30aa1305a9.md) · *ft*
-- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](dd1e32c9-6d7f-4627-886e-187c120c1ac9.md) · *ft*
-- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](df0ca750-6eab-4aa0-9da5-cd95931bad11.md) · *ft*
-- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](e2c43442-fe71-401a-919e-b4d67ddf8c47.md) · *ft*
-- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](e58688c2-d0af-44a2-badd-2b1928416560.md) · *ft*
-- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](f5e78231-8278-48c1-a61f-11daab421298.md) · *ft*
-- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](f681ecb5-1e4b-4513-b689-afbd94a7fdd6.md) · *ft*
-- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](fd5fafd3-3119-4d1d-afeb-68a1d2b27d79.md) · *ft*
 - [FT Crossword: Number 17,207](d9dbec81-632f-478a-adf7-3e5fcf301993.md) · *ft*
 - [Letter: Why cold homes pose a risk for asthmatic children](c3204a96-f68e-4d5b-8e8d-194fd21d9d3d.md) · *ft*
 - [Letter: Arm IPO would test PM’s free market credentials](9d11cf09-cbd2-4f9d-9d5f-418fd4dc51fc.md) · *ft*

@@ -1,6 +1,6 @@
 # 2023-06-07
 
-150 articles · [June 2023](../README.md)
+111 articles · [June 2023](../README.md)
 
 - [Correction: Newcastle United](b5c4955c-9257-41e7-934d-51745df9f5a4.md) · *ft*
 - [Letter: They’re really milking it](6cf2dad9-d500-4412-b3b8-66a14d69df41.md) · *ft*
@@ -108,46 +108,7 @@
 - [Lionel Messi says he will join Major League Soccer’s Inter Miami](52b84c2e-93fe-4954-acea-d31bab99e92c.md) · *ft*
 - [Britain to host first global AI regulation summit in autumn](3929908e-0f6a-4223-9c1c-5cd68d82a828.md) · *technology*
 - [FirstFT: US to link up with Japan and Taiwan in drone supply deal](17923e2b-1d80-4529-bce8-97175f040e8c.md) · *ft*
-- [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](02e85630-ce1b-43b7-a18d-dc5bce3820e0.md) · *ft*
-- [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](0463bd42-6e7e-4b96-b970-19b109d34c73.md) · *ft*
-- [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](09afdd35-73a4-4ec8-b6fb-8b9c401ef959.md) · *ft*
-- [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](120eeade-adec-45ce-ae28-392349bf9e42.md) · *ft*
-- [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](1db0b9aa-bd61-43e3-adfa-1efff1381c00.md) · *ft*
-- [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](1e910a0e-dc5a-4ecf-9c88-78911edcbbe4.md) · *ft*
-- [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](22418bdb-a2bc-45b2-9b51-f70c5c61a35d.md) · *ft*
-- [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](257f5d33-e087-46c7-b47d-d9979735ebab.md) · *ft*
-- [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](3012b63d-9d03-41bc-b422-784e2425709d.md) · *ft*
-- [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](33f87deb-c9bc-4c10-960c-d07a9d2ba0ac.md) · *ft*
-- [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](34aece78-094b-4d25-83b7-43c092fcd609.md) · *ft*
-- [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](35095582-3f5a-4b77-8a66-c242b11525c8.md) · *ft*
-- [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](3b9b3526-b8f9-45ef-a3eb-24fb95a9e317.md) · *ft*
-- [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](40670644-1689-4ad2-95d2-57d836cefc12.md) · *ft*
-- [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](56701916-b0dd-4ad7-a5fd-9831c010000e.md) · *ft*
-- [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](59a2fa10-f472-4b7c-a1a2-7376f4a22911.md) · *ft*
-- [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](59ab55bf-1c75-48c1-8ad6-c91f49f988c4.md) · *ft*
-- [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](631c9fbb-0d7b-434e-96c0-9effcc61f794.md) · *ft*
-- [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](6e3354bf-3dc4-4204-a20d-428d727a7832.md) · *ft*
-- [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](783ec531-ac01-47e7-9f6e-db593c2dc4aa.md) · *ft*
-- [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](7bd6dadb-2595-4c21-86c7-31d6a10f93ee.md) · *ft*
-- [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](84c9deac-6b33-40fa-a9db-26e1f085ea45.md) · *ft*
-- [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](865499e9-4047-45ca-8dbe-5eae6f72a95f.md) · *ft*
-- [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](8984b4a9-f911-4eb1-8f09-fed1563b3421.md) · *ft*
-- [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](8c471ed6-6c37-4cce-9fbd-17d3cd7445dd.md) · *ft*
-- [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](8df58e5e-82d9-49fb-9795-57c0e9d0f37b.md) · *ft*
-- [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](934f9465-9a7b-42d8-ba8f-38ef1600d91d.md) · *ft*
-- [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](9b393cf8-50fd-4249-a796-f08b365ad0b7.md) · *ft*
-- [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](a6698ae6-dff3-455a-b8d0-9c2ce783674e.md) · *ft*
-- [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](aa3718c1-0fa6-4a14-aac5-2c99949246da.md) · *ft*
 - [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](b593c9b9-abff-46c6-ac18-8676913860ef.md) · *ft*
-- [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](c19c59fe-7d2c-4613-92a8-85817a312e19.md) · *ft*
-- [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](cb4aee9b-470e-4a95-993a-d822c46da4ff.md) · *ft*
-- [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](d2379b3e-61aa-4b8c-8e78-01691e308898.md) · *ft*
-- [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](d2bc6020-4102-44d6-ae57-ae657d7c9a82.md) · *ft*
-- [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](d3b2992a-b9ed-45ec-9139-1ef69f44a254.md) · *ft*
-- [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](d738ff56-f192-4d79-80a2-dd2ff10eb690.md) · *ft*
-- [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](d8fdef2e-0d61-48cf-b556-a06e9ae0ee91.md) · *ft*
-- [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](dd613ad1-438e-4449-bd00-8451e439ed90.md) · *ft*
-- [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](de1baf2f-0cd9-4ce2-84f1-8de6169d6fbb.md) · *ft*
 - [FT Crossword: Number 17,437](e60ccd89-3cff-4a63-9508-140bab0ac89c.md) · *ft*
 - [Crypto ownership doubles in UK before new rules kick in](0de17dc3-5f70-45c2-a933-2f914bac32d2.md) · *markets*
 - [UK data watchdog warns of bias risks from neurotechnology](4545931c-bc25-4ed3-873f-730258be31ec.md) · *technology*

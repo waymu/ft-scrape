@@ -1,6 +1,6 @@
 # 2024-10-27
 
-97 articles · [October 2024](../README.md)
+59 articles · [October 2024](../README.md)
 
 - [Sunday Number 64: News Puzzle](647cf00b-2bd4-4cb1-a3a5-17ea345126d3.md) · *ft*
 - [Japan plunged into political turmoil after voters punish ruling LDP](d6df1b34-2ac7-4f3c-b251-f97ef5a9c10d.md) · *ft*
@@ -57,45 +57,7 @@
 - [FirstFT: Japan plunges into political chaos](2010d8c5-5923-418d-acb7-7b5a370fc7b6.md) · *ft*
 - [Starmer to pledge to ‘embrace fiscal reality’ in the Budget](f8e948f6-4f5c-49f7-95e4-469e8b215552.md) · *ft*
 - [São Paulo loss caps dismal local elections for Brazil’s Lula](450cd4a6-b234-4e7f-b1e8-0d2f27bcea32.md) · *ft*
-- [News updates from October 28: Volkswagen to close German plants and cut jobs; Elon Musk sued over $1mn voter giveaway](04071083-27e7-4a19-bb22-f6f52d65c884.md) · *ft*
-- [News updates from October 28: Volkswagen to close German plants and cut jobs; Elon Musk sued over $1mn voter giveaway](044f9ea7-c956-4f86-93a4-2e1076c82ec7.md) · *ft*
-- [News updates from October 28: Volkswagen to close German plants and cut jobs; Elon Musk sued over $1mn voter giveaway](06d36188-46d1-4164-aa98-9076e7c732ea.md) · *ft*
-- [News updates from October 28: Volkswagen to close German plants and cut jobs; Elon Musk sued over $1mn voter giveaway](0a7dd744-302c-4465-81f2-ca800a9b5885.md) · *ft*
-- [News updates from October 28: Volkswagen to close German plants and cut jobs; Elon Musk sued over $1mn voter giveaway](0cf64252-041f-4a75-8103-8d48d7d51d1b.md) · *ft*
-- [News updates from October 28: Volkswagen to close German plants and cut jobs; Elon Musk sued over $1mn voter giveaway](0e0794ba-c623-48d8-a470-d67eed130515.md) · *ft*
-- [News updates from October 28: Volkswagen to close German plants and cut jobs; Elon Musk sued over $1mn voter giveaway](17b22fd2-3e53-4cd9-af95-8f99bf7b1f9b.md) · *ft*
-- [News updates from October 28: Volkswagen to close German plants and cut jobs; Elon Musk sued over $1mn voter giveaway](23c384a3-acd3-4384-a1df-ae1737ac7cef.md) · *ft*
-- [News updates from October 28: Volkswagen to close German plants and cut jobs; Elon Musk sued over $1mn voter giveaway](2d3a6248-f01f-4075-922a-e473e6252086.md) · *ft*
-- [News updates from October 28: Volkswagen to close German plants and cut jobs; Elon Musk sued over $1mn voter giveaway](2ec47ef5-eda7-4a40-b9d4-869ea6f8c80a.md) · *ft*
-- [News updates from October 28: Volkswagen to close German plants and cut jobs; Elon Musk sued over $1mn voter giveaway](3918eb82-25d5-4782-a13f-5b6b2a4e7a0e.md) · *ft*
-- [News updates from October 28: Volkswagen to close German plants and cut jobs; Elon Musk sued over $1mn voter giveaway](3c6ef7e7-7bca-4fd2-bd95-87285396dbaf.md) · *ft*
-- [News updates from October 28: Volkswagen to close German plants and cut jobs; Elon Musk sued over $1mn voter giveaway](3d328688-c2f1-4f28-bf37-afeb255539ad.md) · *ft*
-- [News updates from October 28: Volkswagen to close German plants and cut jobs; Elon Musk sued over $1mn voter giveaway](418bc408-7afb-44dd-b379-f361233fc53b.md) · *ft*
-- [News updates from October 28: Volkswagen to close German plants and cut jobs; Elon Musk sued over $1mn voter giveaway](467c5783-c796-428c-a147-44172212edd9.md) · *ft*
-- [News updates from October 28: Volkswagen to close German plants and cut jobs; Elon Musk sued over $1mn voter giveaway](4ce07c32-cb9c-42f9-aef4-9f8905b4ad5e.md) · *ft*
-- [News updates from October 28: Volkswagen to close German plants and cut jobs; Elon Musk sued over $1mn voter giveaway](4d0c8816-ebac-4a2d-b80b-b94fc46c2414.md) · *ft*
-- [News updates from October 28: Volkswagen to close German plants and cut jobs; Elon Musk sued over $1mn voter giveaway](7235fb84-c7f9-46e7-b75b-f6acc2d1f19c.md) · *ft*
-- [News updates from October 28: Volkswagen to close German plants and cut jobs; Elon Musk sued over $1mn voter giveaway](73888d76-9cb8-4251-8b89-eb5b5c855b2a.md) · *ft*
-- [News updates from October 28: Volkswagen to close German plants and cut jobs; Elon Musk sued over $1mn voter giveaway](7ff5ea07-6727-4ec4-a717-ec98e2edbc45.md) · *ft*
-- [News updates from October 28: Volkswagen to close German plants and cut jobs; Elon Musk sued over $1mn voter giveaway](80156be8-7d8b-46c6-94ee-40f7ac3cb70a.md) · *ft*
-- [News updates from October 28: Volkswagen to close German plants and cut jobs; Elon Musk sued over $1mn voter giveaway](8390cfaf-52d0-402e-80a6-867378a24bac.md) · *ft*
-- [News updates from October 28: Volkswagen to close German plants and cut jobs; Elon Musk sued over $1mn voter giveaway](9093c775-425a-4248-ac50-b8e17312bb4c.md) · *ft*
-- [News updates from October 28: Volkswagen to close German plants and cut jobs; Elon Musk sued over $1mn voter giveaway](91d2206b-7a76-4a2d-8112-56b20ca8f59f.md) · *ft*
-- [News updates from October 28: Volkswagen to close German plants and cut jobs; Elon Musk sued over $1mn voter giveaway](920f0ead-f27f-49ae-88fd-b84de0c5a7e2.md) · *ft*
-- [News updates from October 28: Volkswagen to close German plants and cut jobs; Elon Musk sued over $1mn voter giveaway](9c21a314-27b3-4f71-98af-b7af10e80d21.md) · *ft*
 - [News updates from October 28: Volkswagen to close German plants and cut jobs; Elon Musk sued over $1mn voter giveaway](a31f2a5b-5449-4bc7-94fb-b00753f6266d.md) · *ft*
-- [News updates from October 28: Volkswagen to close German plants and cut jobs; Elon Musk sued over $1mn voter giveaway](a83789bd-164d-492b-b15c-68774996ed33.md) · *ft*
-- [News updates from October 28: Volkswagen to close German plants and cut jobs; Elon Musk sued over $1mn voter giveaway](a84c035e-39de-42df-a8fc-1b5b3e73897b.md) · *ft*
-- [News updates from October 28: Volkswagen to close German plants and cut jobs; Elon Musk sued over $1mn voter giveaway](ba4ae2fb-db11-4ac4-93d6-0f281675a87c.md) · *ft*
-- [News updates from October 28: Volkswagen to close German plants and cut jobs; Elon Musk sued over $1mn voter giveaway](bd498dfe-3422-4b2e-afb5-0f072a4590a0.md) · *ft*
-- [News updates from October 28: Volkswagen to close German plants and cut jobs; Elon Musk sued over $1mn voter giveaway](c3eeb0fb-ec65-4895-acf9-c42794a9c090.md) · *ft*
-- [News updates from October 28: Volkswagen to close German plants and cut jobs; Elon Musk sued over $1mn voter giveaway](cf7277bf-f701-4f8c-8745-4d1b763b41b3.md) · *ft*
-- [News updates from October 28: Volkswagen to close German plants and cut jobs; Elon Musk sued over $1mn voter giveaway](d6be5f88-1f9d-4550-8f75-198fab3f2123.md) · *ft*
-- [News updates from October 28: Volkswagen to close German plants and cut jobs; Elon Musk sued over $1mn voter giveaway](d7da619d-e3bd-49cb-bf14-b82dffe4b096.md) · *ft*
-- [News updates from October 28: Volkswagen to close German plants and cut jobs; Elon Musk sued over $1mn voter giveaway](e563e4e6-43f1-48c7-b55f-505dec234598.md) · *ft*
-- [News updates from October 28: Volkswagen to close German plants and cut jobs; Elon Musk sued over $1mn voter giveaway](ec4fcefc-6bc9-4e31-b634-8355b284ddb7.md) · *ft*
-- [News updates from October 28: Volkswagen to close German plants and cut jobs; Elon Musk sued over $1mn voter giveaway](ee7ce806-7ea4-4928-8d90-7d9251eedcc5.md) · *ft*
-- [News updates from October 28: Volkswagen to close German plants and cut jobs; Elon Musk sued over $1mn voter giveaway](f4154b9c-abd2-489a-a8e3-b95c784b4a22.md) · *ft*
 - [IB Geography class. ‘We’re running out of time’: UN warns of 3.1C temperature rise](ba50c624-d8e8-4034-b584-cc86012ea5b3.md) · *ft*
 - [Politics class: Everything you need to know about the White House race](f2171c86-9dad-44cc-9331-fb16e20f7b4e.md) · *ft*
 - [Correction: London’s after-hours economy](58aa674d-d2e8-44d7-b23a-8fca1432439b.md) · *ft*

@@ -9,7 +9,7 @@ rss_pub_date: "2023-05-03T22:50:26.079Z"
 barrier: null
 word_count: null
 paragraphs: 5
-fetched_at: "2026-12-17T11:54:33.836Z"
+fetched_at: "2026-12-17T11:35:29.106Z"
 sections: []
 tags: []
 source: "sweep"
@@ -19,7 +19,7 @@ source: "sweep"
 
 *[ft.com](https://www.ft.com/content/ee203df2-7bbc-4dc8-bad6-80b629dd81da?syn-25a6b1a6=1) · Published 2023-05-03T22:50:26.079Z*
 
-![Lyft sign](https://images.ft.com/v3/image/raw/ftcms%3A27f35a89-7544-474e-b63c-2a12d12e6081?source=next-article&fit=scale-down&quality=highest&width=700&dpr=1)
+![Lyft sign](https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F27f35a89-7544-474e-b63c-2a12d12e6081.jpg?source=next-article&fit=scale-down&quality=highest&width=700&dpr=1)
 *© Reuters*
 
 A weak outlook for the current quarter sent Lyft shares down in after-hours trading on Thursday, despite the ride-sharing company reporting forecast-beating figures for its first quarter.

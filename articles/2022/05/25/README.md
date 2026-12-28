@@ -1,6 +1,6 @@
 # 2022-05-25
 
-151 articles · [May 2022](../README.md)
+107 articles · [May 2022](../README.md)
 
 - [Letter: Big companies should pay suppliers more promptly](5fa1bde9-c257-447f-af9f-a90b3176d25f.md) · *ft*
 - [Letter: How setting targets for business has Soviet echoes](5b6e9880-1d17-4276-9edc-2e432352566f.md) · *ft*
@@ -103,51 +103,7 @@
 - [FirstFT: Fed considers ‘restrictive’ policy to fight inflation](1031ba10-8bd0-4ef1-a497-df28aa2b4125.md) · *ft*
 - [Elon Musk must find more cash for Twitter deal after scrapping margin loan](238ac003-cda2-41e8-934f-b21ab38fa91e.md) · *technology*
 - [China’s Xiaomi, Vivo and Oppo trim smartphone orders by 20%](63367bce-6db6-4bed-80f2-090a4fcda804.md) · *technology*
-- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](00d97994-9f3a-4fa4-bc86-4e6cd612e11a.md) · *ft*
-- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](0591eb6f-8e57-477e-9d87-7b823451cf43.md) · *ft*
-- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](144aceeb-8b82-4839-ad73-5e06a493e64f.md) · *ft*
-- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](1d1c44ac-f4b4-4f50-b3f7-1134c19858de.md) · *ft*
-- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](2320c567-7896-4200-a518-259e17c0753d.md) · *ft*
-- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](2d297a38-cf12-49a3-afd2-a8615dfb6067.md) · *ft*
-- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](2dda59a5-3f58-41be-8594-07d1974d5441.md) · *ft*
-- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](2f114ec3-5e1c-48e6-a863-4a70892f2b3e.md) · *ft*
-- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](32a46fba-4f88-4f71-94bc-8fd681b1a1fa.md) · *ft*
-- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](34940580-49f1-4d1a-83ba-cd86325d6308.md) · *ft*
-- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](37fb9825-1a0a-4fa2-b1cc-db80f4ae9da2.md) · *ft*
-- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](3e239b14-77fb-4603-a042-aab4bae66982.md) · *ft*
 - [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](40ea0017-1397-4d68-8d3d-d1eb134cb4b1.md) · *ft*
-- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](43ebe448-3141-49d1-a0b9-366f1a3e551c.md) · *ft*
-- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](4a80f0cd-43a5-4c81-a6d9-48b5e578b381.md) · *ft*
-- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](5603ca3a-f6e2-4d7a-aa5b-221147dec91c.md) · *ft*
-- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](5d5a145b-a63f-4c5b-bc3c-d516e33e0adc.md) · *ft*
-- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](5e278a9a-0ada-483b-be3a-6617dabac610.md) · *ft*
-- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](6d6797e4-5947-416a-b05d-ce082835c509.md) · *ft*
-- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](7750ab38-1127-4f9b-96eb-2f74569927dd.md) · *ft*
-- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](7d7f1279-220f-4cfc-a44c-dc1e61771e2b.md) · *ft*
-- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](7d9fa794-99df-4318-9401-58911336258e.md) · *ft*
-- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](856c01db-0955-44ea-869e-7ff00e4720a0.md) · *ft*
-- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](8ad5694e-395b-4f8c-84ce-b4d763c13b96.md) · *ft*
-- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](8e05fd7e-e332-4eac-9366-9fee6d771e2c.md) · *ft*
-- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](8e8190d1-8f75-49f1-95e6-9ed8c1dcd34a.md) · *ft*
-- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](920aadb6-f015-40d3-8ed4-59960d252683.md) · *ft*
-- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](926cdbed-f80e-4506-961e-9a4c3812983c.md) · *ft*
-- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](962f24bd-3aac-41e2-9a53-89f78ca7632b.md) · *ft*
-- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](993bac9e-7b44-479c-944f-a7c8ae4958b3.md) · *ft*
-- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](9b3285f0-f783-4c25-98b6-00e751a8517c.md) · *ft*
-- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](a1be93ae-b326-41a6-a4f8-bbc94db27109.md) · *ft*
-- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](b8d072d3-5a63-4302-a081-d88f8b6eb2cd.md) · *ft*
-- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](b93d51ce-3775-414e-9158-d425f7fb27cb.md) · *ft*
-- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](ba27454e-0013-4648-89ed-aac67b1fae42.md) · *ft*
-- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](c1dd752d-6a27-4692-bc06-6e8f7a4c8d93.md) · *ft*
-- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](cc41a053-e58d-4782-954b-b3f9eb4965f9.md) · *ft*
-- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](ceed8ab4-74f4-4405-a0fb-97ca27a864f3.md) · *ft*
-- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](d6feb2c8-6c89-44b2-901c-58474538cd11.md) · *ft*
-- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](e77ae070-6d66-420b-b667-4c5f58953fbf.md) · *ft*
-- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](ee586b12-f31c-4705-ba98-d1dee12904d7.md) · *ft*
-- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](eeed265f-20e3-43e3-9f3f-d13d68e00b64.md) · *ft*
-- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](f05a52d6-f92e-4f83-90c0-d600f823aa63.md) · *ft*
-- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](f6640b53-d3a2-4268-98b1-8da48daf7dca.md) · *ft*
-- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](fed54b00-506b-4cf4-83ad-923868d27711.md) · *ft*
 - [Letter: My choice for captain of spaceship Planet Earth](dee1236b-097d-49fe-84e6-da4d33a74a7b.md) · *ft*
 - [FT Crossword: Number 17,104](fa33be90-a2ab-43b6-b6d9-a1342fb57481.md) · *ft*
 - [Correction: European Court of Human Rights](9eb6f356-974e-4e60-8730-30bbf14df73f.md) · *ft*

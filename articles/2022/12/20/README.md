@@ -1,6 +1,6 @@
 # 2022-12-20
 
-131 articles · [December 2022](../README.md)
+96 articles · [December 2022](../README.md)
 
 - [An epicurean tour of Hong Kong with Rosewood Hotel Group’s Ivan Suardi](81ce5b35-1fc4-4593-89f8-6971d397d10e.md) · *ft*
 - [FT Crossword: Number 17,282](b8db7a3d-cec9-464e-9cee-cf0b63f1ac81.md) · *ft*
@@ -97,39 +97,4 @@
 - [Asian airlines rush to restore routes as air travel recovers from Covid](6f06ebc1-74eb-412e-a20d-eb8c75072ed7.md) · *ft*
 - [Sam Bankman-Fried signs documents paving way for US extradition](9f8c50bc-adeb-4ace-a155-eacc13ed2c18.md) · *markets*
 - [Tesla share slide sends valuation below ExxonMobil](0f051e02-da07-4d7f-a2fc-0a62b96cc790.md) · *markets* (equities)
-- [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](009bbc16-94ca-4f3f-a819-0898d82e16c6.md) · *ft*
-- [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](045ddd97-2a24-4cc1-9fb6-962165e9b9a4.md) · *ft*
-- [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](1587ce80-98ce-4abc-b983-c04a5a2c49c1.md) · *ft*
-- [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](17462e62-024f-4fa5-89a4-c0019c0ddb80.md) · *ft*
 - [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](1875351a-187c-47d8-b911-37d4d730cc5c.md) · *ft*
-- [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](2b9a8765-3d0c-413a-973b-3a1fa12025ce.md) · *ft*
-- [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](4b97203c-1c11-4356-9ea6-136c9702bca5.md) · *ft*
-- [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](4e03338b-c0c6-42da-a84f-38b2c60b8965.md) · *ft*
-- [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](4eaaff20-7fd8-457e-8f6e-a5b07ce1c9b5.md) · *ft*
-- [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](50deb860-ac95-47f6-b7ec-f5ccf67bd756.md) · *ft*
-- [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](51a2c9e5-a318-440d-b443-bc35213f96d4.md) · *ft*
-- [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](55e923a7-4c64-412c-833b-ae13ac4219e1.md) · *ft*
-- [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](741ec879-f2d3-44f1-85bc-f816992515f7.md) · *ft*
-- [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](783df22c-b156-4367-86a0-5f053c9f8727.md) · *ft*
-- [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](7bbd1c88-13eb-4582-bd04-fd65423a053c.md) · *ft*
-- [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](7bc0e77f-776c-49bf-b883-22ea0c1d0fcf.md) · *ft*
-- [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](7c0a42fc-0658-438b-b4f4-872d3a2c5ec7.md) · *ft*
-- [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](86b00090-64fa-4b77-9c12-d45e7b1a726d.md) · *ft*
-- [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](909c1468-2c32-4988-86e2-741d6ce9b3b7.md) · *ft*
-- [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](914e762c-74de-43aa-8259-78018727a1ff.md) · *ft*
-- [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](94a0214a-05b0-438d-a850-1875a21ea46f.md) · *ft*
-- [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](9a6402f5-f101-40eb-bd5b-8bc44118511f.md) · *ft*
-- [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](9bd12757-b87e-4347-9ef8-35c09cfde91e.md) · *ft*
-- [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](9c95c947-417e-4b9f-8469-1ff76e516713.md) · *ft*
-- [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](afb90da9-a325-45dc-9423-ce1a74c53af0.md) · *ft*
-- [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](c084ae1f-f5f9-40bb-ac06-88f325e14f0a.md) · *ft*
-- [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](c29cd1e9-953a-4ee1-af54-0786236c3985.md) · *ft*
-- [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](c4cf0a69-8c82-4922-ac93-e99167354898.md) · *ft*
-- [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](c61b033e-64f6-4bd4-9fcd-c76138abcf3b.md) · *ft*
-- [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](ca302997-5e25-4ca7-b6bd-7cc4f7cb2290.md) · *ft*
-- [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](dc9bf45a-52ba-41e9-8cef-69ac8d60bc89.md) · *ft*
-- [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](e3c54b79-b138-426a-a607-c15d9f9b469c.md) · *ft*
-- [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](e68c4561-5083-4631-a78b-22287d6b959d.md) · *ft*
-- [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](e6fb2c60-2003-41a9-8e82-8235fc763425.md) · *ft*
-- [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](fbc75b2c-5041-4bca-92b6-571a10a54d75.md) · *ft*
-- [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](fedf8282-f597-43ae-bd16-8343fcace2c9.md) · *ft*

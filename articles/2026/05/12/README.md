@@ -1,6 +1,6 @@
 # 2026-05-12
 
-149 articles · [May 2026](../README.md)
+109 articles · [May 2026](../README.md)
 
 - [Correction: proceeds from IPO](8501d56e-4166-41a3-bff9-04b6998bea97.md) · *ft*
 - [Correction: election results](87a05ad4-4969-4e51-8d95-f3336fecc053.md) · *ft*
@@ -49,47 +49,7 @@
 - [South Koreans should all get an AI bonus, says presidential adviser](fefa0641-7fb0-4d78-81c8-0180f1b618ed.md) · *technology*
 - [Two ex-Carillion finance directors fined by accountancy regulator](0e4afd5a-f08b-497f-8b19-256ed2cbbf10.md) · *markets*
 - [Rachel Reeves and Ed Miliband among contenders for chancellor if Keir Starmer ousted](dda9a79c-2b5c-486b-a011-52324f4b2c6f.md) · *ft*
-- [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](0262c5b0-ca8d-4833-9c8e-c39d77d1e18e.md) · *ft*
-- [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](076f47c3-86e4-4aab-afec-07e96af8f307.md) · *ft*
-- [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](1499ae96-a968-4d37-8c6b-c5ab797509d5.md) · *ft*
-- [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](1f40c294-02c0-4cbd-9452-e016a49a1793.md) · *ft*
-- [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](22dcb2a5-79a6-4eaf-882c-54788286cebe.md) · *ft*
-- [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](23c72d70-8b2b-45d9-aafc-dab3d743fa91.md) · *ft*
-- [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](2492f23f-bc70-4395-8f89-af20fcb0c9eb.md) · *ft*
-- [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](2f6e9d8f-a4ad-4887-9536-4cb803987ed9.md) · *ft*
-- [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](37231588-b75b-4e2a-bd35-1967a1dd6d8f.md) · *ft*
-- [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](47511323-8a5c-40c2-bebb-d92690085856.md) · *ft*
-- [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](48c83d6a-b813-4e47-b626-db384b29bbff.md) · *ft*
-- [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](49dd73e4-9c63-4394-981e-55783279589e.md) · *ft*
-- [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](5a992513-ed6d-4f61-bcd2-a39b386e0a25.md) · *ft*
-- [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](5fee722d-d6d1-47d5-9676-49f603f6e190.md) · *ft*
-- [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](64206627-acd1-46c1-bc9b-b788ee3e5cdc.md) · *ft*
-- [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](67f7cc8b-dbc3-4186-a97b-603a69619091.md) · *ft*
-- [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](6b13409a-e120-4858-a601-ff829edad9c7.md) · *ft*
-- [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](798de6a7-4601-4314-8677-a6809f8bcccb.md) · *ft*
-- [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](7c42a31b-7031-48c0-8e41-1ab5819118bb.md) · *ft*
-- [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](89b2b169-65df-4fa0-b9e4-36a323b36234.md) · *ft*
-- [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](8e941f9f-cddd-4867-b07a-29b585617df5.md) · *ft*
-- [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](9400dc0d-fd5f-48dc-b232-d048dcf25521.md) · *ft*
-- [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](95fa97d0-a114-4973-9aa7-729a4edda283.md) · *ft*
-- [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](9930aa64-38fa-4e97-87cf-e10842623f95.md) · *ft*
-- [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](9d1dcf6e-6890-4b34-b70c-387abaf0eaf7.md) · *ft*
-- [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](aee3e68a-3a47-4207-89a4-86f4d6d0c6cf.md) · *ft*
-- [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](af05a2f9-eaa0-40f4-8be8-b7c9c6725e9c.md) · *ft*
-- [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](af87141b-d853-4451-9139-e74c3a4361ba.md) · *ft*
-- [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](b050a083-7496-43b9-ad28-6ed6ff804df7.md) · *ft*
-- [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](b5e4ba22-cbdd-41b6-9d3a-f7bedcd0ee8a.md) · *ft*
-- [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](c0384dbe-b901-45e1-87f0-8e2681ff7507.md) · *ft*
 - [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](c2455a7b-8cb5-42f9-9515-6ae664341e26.md) · *ft*
-- [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](c2afdb50-4125-413e-b7d1-c1a33fb42df1.md) · *ft*
-- [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](c6fd3d7b-c879-45e3-a276-8cbe76eaaa50.md) · *ft*
-- [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](caa24dd1-15aa-4c73-acd1-ea7354d54870.md) · *ft*
-- [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](d6f0099d-7ce1-4dbe-88fa-5323a0d15c71.md) · *ft*
-- [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](da24ee50-121e-4f30-83b3-5df76b19550a.md) · *ft*
-- [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](e6b4a56b-48b7-4657-aea5-5027bc804dbb.md) · *ft*
-- [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](e7bcf007-d11d-4429-bc89-eae1b74394f3.md) · *ft*
-- [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](ee9cf887-30ef-435e-9a2a-552abe176262.md) · *ft*
-- [Starmer crisis day 2 as it happened: UK premier appoints four new ministers after resignations](f6e85dc2-f280-4e99-8335-4d9ad9dee619.md) · *ft*
 - [UAE gas plant hit by Iranian attacks will not be fully repaired until 2027](ca7434f9-28f0-4a36-a8c1-1bd2c46c8154.md) · *markets*
 - [Japanese snack maker goes black and white on Iran war supply crunch](3b40f017-16c7-4540-874a-58227071f636.md) · *markets*
 - [Zack Polanski admits ‘mistake’ over houseboat council tax](26e2d482-928c-478f-9078-a02e51c8f140.md) · *ft*

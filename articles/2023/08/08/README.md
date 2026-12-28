@@ -1,6 +1,6 @@
 # 2023-08-08
 
-138 articles · [August 2023](../README.md)
+99 articles · [August 2023](../README.md)
 
 - [India’s ‘shadow banks’ resurgent as consumer demand for credit rises](4c02cd9f-4122-45b4-b08c-7ed76e056526.md) · *ft*
 - [Cross-border debt boom aids China’s efforts to widen renminbi use](5063dc0b-f08f-4260-b86e-88b96ac30e9a.md) · *markets*
@@ -91,46 +91,7 @@
 - [Rivian boosts EV production target as supply problems ease](b2e558e8-eb98-43ba-afcc-ed9da15e31d2.md) · *ft*
 - [Donald Trump admits criminal charges will damage 2024 presidential campaign](f0bc80d3-2e7b-43cf-a143-79ca0e3c123b.md) · *ft*
 - [Northern Ireland police data breach reveals names and roles of serving officers](8ad48f3e-f6ab-42a1-a776-3f4b98ceba43.md) · *technology*
-- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](03ef1212-3477-45cb-a3f9-3551a4f3e9f1.md) · *ft*
-- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](09f1e4b9-8729-4322-98ab-2bd4f65ebe8f.md) · *ft*
-- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](0d4799e4-0d10-4d76-ad9c-d934378b1981.md) · *ft*
-- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](12244e55-4e5b-44c4-9712-95cc9cf30f1b.md) · *ft*
-- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](17d89a81-e8bc-4ccf-bc09-ba9c382dca9a.md) · *ft*
-- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](1d8a0470-80bd-4c62-ad2f-1d2f65e82e7e.md) · *ft*
-- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](2d980ff2-f1e9-4734-b934-a9a2081e4982.md) · *ft*
-- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](30f746b2-f6be-4de1-a9cc-7610108f0445.md) · *ft*
-- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](3369f0c1-1316-405f-9b3c-6245885c9ed3.md) · *ft*
-- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](351a1012-97a9-4a09-aeb1-cff2e92e1bb7.md) · *ft*
-- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](36a9bd2a-bc4c-4e17-aa08-16581bd9ac7e.md) · *ft*
-- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](3b6886e1-5a49-498f-81cd-f337df2c516b.md) · *ft*
-- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](3d9ac267-2f3a-42e9-8f9b-8a2f855f9b3e.md) · *ft*
-- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](4171e55a-b808-4682-869d-b09c1e51c70e.md) · *ft*
-- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](53a4e132-9b30-4dee-980b-9733c07ccc8f.md) · *ft*
-- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](53db9a05-5dc1-4361-9888-d1d9203a8c26.md) · *ft*
-- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](57dd0c85-8c2a-4f3f-b486-2dd22f2bda52.md) · *ft*
-- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](58410705-3643-457c-a2ab-b6f6f6dfdce0.md) · *ft*
-- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](652402d4-7445-45fb-8708-37ed3a18def3.md) · *ft*
-- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](6568b4ba-b79a-432b-a3f8-cf69f2b3a061.md) · *ft*
 - [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](67c16b7b-24fc-4a74-b386-f91e0036efcb.md) · *ft*
-- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](7cf4f195-8b06-45af-9534-4e25740ba694.md) · *ft*
-- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](85b1c509-bbfa-4d7d-8f87-f3b1e43f28fb.md) · *ft*
-- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](8afee456-8a24-4822-96ac-79a1cffd5a83.md) · *ft*
-- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](8dc0de4a-1ea7-4d07-8966-88da180e1c07.md) · *ft*
-- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](90e7a0f3-babd-4d4f-a558-1a2557be563a.md) · *ft*
-- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](9882709a-c7e1-4981-ae20-2108753fa7a2.md) · *ft*
-- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](b013c84d-16af-478c-bb4f-a7be46034997.md) · *ft*
-- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](b811bbe6-14e1-4df9-9714-1323dfe877dc.md) · *ft*
-- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](bd8850e2-1970-45d1-8402-5083a6c96152.md) · *ft*
-- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](be117383-1c2d-494b-bb94-81c4c7c10d48.md) · *ft*
-- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](c4ee1d17-b222-4d2e-b3d3-73640676d329.md) · *ft*
-- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](c50ef7ae-e260-47e1-919a-3335fdb18cb9.md) · *ft*
-- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](c7ffb9af-b6fe-4dc2-b7f0-100bbc3f4ada.md) · *ft*
-- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](ca331437-72d3-4558-84fc-8a3ef33389aa.md) · *ft*
-- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](d8ba89fd-7393-424f-9a47-bc5743c4054b.md) · *ft*
-- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](e95ff5bd-aad5-49a4-9b0e-cedf0bb89ae6.md) · *ft*
-- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](ecdae120-c77a-407f-bcd2-3a0def832cb3.md) · *ft*
-- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](f0d9592c-2fe8-473e-8584-06d7b4225427.md) · *ft*
-- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](f786153c-4104-40a9-94e5-4b69a953c695.md) · *ft*
 - [Letter: How rural bank closures affect local communities](9551046c-c01a-47e5-89e1-c97eef3f0430.md) · *ft*
 - [Letter: Water reckoning awaits mining’s energy transition](e16fc7cf-6f9b-481e-b024-79c835ea2797.md) · *ft*
 - [FT Crossword: Number 17,490](e5fc2081-841c-4c7c-aad0-21bd25996d7f.md) · *ft*

@@ -1,6 +1,6 @@
 # 2022-09-05
 
-152 articles · [September 2022](../README.md)
+113 articles · [September 2022](../README.md)
 
 - [Letter: My dachshund is happy to misread the Lex note](5915b283-7027-4022-9037-f0eb37e57f90.md) · *ft*
 - [Need for stability is behind Japanese investment spree, says US ambassador](7c56079f-9290-43f9-99d9-4bc5f5752133.md) · *technology*
@@ -105,46 +105,7 @@
 - [Volkswagen confirms IPO plan for Porsche sports car brand](c8f63447-aa65-4620-9fcc-cd0d495f8d26.md) · *markets*
 - [FirstFT: Judge approves Trump’s ‘special master’ request](91351b50-6cac-4f24-b773-7f82f81834f2.md) · *martin-wolf*
 - [CVS buys home healthcare group Signify Health for $8bn](6a41c9c9-9d47-4c69-8d4c-b221c2d25073.md) · *ft*
-- [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](15f57ac5-fcbb-4afc-a9c1-4ecb8d62fb51.md) · *ft*
-- [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](17a3b669-00d6-46e2-8494-933d6b44069a.md) · *ft*
-- [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](2052933f-b978-4571-8621-258a4a3511c9.md) · *ft*
-- [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](2384210b-0d79-4dd0-adff-72c679ddd5ef.md) · *ft*
-- [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](2465419a-2c85-4b7d-ba22-a3b5f8bd5da7.md) · *ft*
-- [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](383eddd8-48d7-4eff-82c1-d3103cd6a367.md) · *ft*
-- [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](559924e3-bb73-4903-971b-b13104308040.md) · *ft*
-- [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](55b2b854-4d28-49a9-8a2a-c862efed003c.md) · *ft*
-- [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](59773cdd-d682-4af6-a6ab-5df2dba7ff4b.md) · *ft*
-- [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](5a4dd962-1df9-434a-9592-90b3f020edf5.md) · *ft*
-- [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](5cfdc96e-033c-4784-be55-69b62598b0de.md) · *ft*
-- [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](6039a50c-99d9-4008-a52e-ea9db63f11ea.md) · *ft*
-- [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](6bcd4417-cbb8-46d6-af9b-7fe42bc96486.md) · *ft*
-- [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](6fdc2e14-cbf4-42fd-b205-d450e9fe7ce5.md) · *ft*
-- [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](71790ec9-0693-46e3-b271-d8fd7942ef4a.md) · *ft*
-- [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](7b015fe2-8138-41c5-b636-9a9f2c079dc4.md) · *ft*
-- [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](7c9c1627-f9b0-4c52-a1ef-9caec437dc74.md) · *ft*
-- [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](8224e826-f39e-4329-a354-92b944e9c06e.md) · *ft*
-- [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](86ba8480-8d46-4c4c-979f-fd6b3a053563.md) · *ft*
 - [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](88d2a7f0-4c81-4c35-ba72-cafcd36559de.md) · *ft*
-- [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](8fa6d2ab-0b5e-4415-a229-a7576374b59b.md) · *ft*
-- [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](925c27bb-0d00-4157-9651-eca140b4d3a2.md) · *ft*
-- [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](9abb8195-e25a-410b-949b-daeb51008457.md) · *ft*
-- [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](9cd160ef-2f38-4611-9188-abf3b667a695.md) · *ft*
-- [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](9f4d88d6-a26b-46c1-aa20-44132b7758c0.md) · *ft*
-- [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](9f6ef8f6-2fa7-4997-917e-c5ff34962807.md) · *ft*
-- [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](a12e30a2-b625-4b4b-82ce-abb1f8fec753.md) · *ft*
-- [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](a152dbf7-cc4e-43b1-83a9-4a9b2e71622a.md) · *ft*
-- [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](aa32b57f-b854-42db-8e2e-3348e6d6e89a.md) · *ft*
-- [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](ae631918-2c90-4368-8745-89904d8ed117.md) · *ft*
-- [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](b85717a6-8bbb-40c7-a845-c75a2af24425.md) · *ft*
-- [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](bde9528d-8e5f-4b34-9f93-5c494e7dd00d.md) · *ft*
-- [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](c2ce13a1-8793-4863-8b1c-1f1b03b5717d.md) · *ft*
-- [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](c92b60ea-06fe-4f54-bd54-d089d74a10a9.md) · *ft*
-- [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](cdfdb6ff-e861-4176-892f-739be1c720e4.md) · *ft*
-- [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](d3636dc1-1be4-4f4f-a8ed-13e55d830763.md) · *ft*
-- [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](db613e5a-b037-4fca-84cf-57a0730c9275.md) · *ft*
-- [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](dc72e4d2-e5ca-49d1-9109-95429ebb37ad.md) · *ft*
-- [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](efa10189-ce4f-4795-963b-de29a566ceab.md) · *ft*
-- [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](f3227087-df70-4893-8b9f-0a4ec5c11e59.md) · *ft*
 - [Letter: Keynes changed his mind, even if the quote isn’t his](76e6fae7-f273-49e6-8238-288d9e4991c7.md) · *ft*
 - [FT Crossword: Number 17,192](4b06c4c3-0a78-47d6-abe8-8a40c7e0200d.md) · *ft*
 - [Letter: Interesting juxtaposition was not deliberate, surely?](6ddb1f7c-cee5-46c6-9a98-58b361d74d7d.md) · *ft*

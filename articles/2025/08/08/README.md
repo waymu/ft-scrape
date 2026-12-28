@@ -1,6 +1,6 @@
 # 2025-08-08
 
-127 articles · [August 2025](../README.md)
+110 articles · [August 2025](../README.md)
 
 - [Letter: Management challenge of teams with too much talent](486b9e36-4fd3-453c-a2c6-daedc0d4163d.md) · *ft*
 - [Putin and Trump agree to meet](371406b2-ea7b-4a81-a1fa-f5897df9d272.md) · *ft*
@@ -93,24 +93,7 @@
 - [Can OpenAI’s GPT-5 model live up to sky-high expectations?](63435cb1-832d-4154-b2a5-60ccd609d75c.md) · *technology*
 - [Reeves hopes promise of fairness will cushion potential Budget tax rises](297b01f4-e629-4811-8726-aed9dceea334.md) · *ft*
 - [White House to issue order ‘clarifying’ tariff on gold bars](c2868087-9951-4f04-818f-5082437f603a.md) · *markets*
-- [US foreign policy as it happened: Donald Trump to meet Vladimir Putin in Alaska and signals Ukraine may need to cede land; Armenia and Azerbaijan sign joint peace declaration](19fa6531-8331-437f-bf31-6e20dd0d4ae1.md) · *ft*
-- [US foreign policy as it happened: Donald Trump to meet Vladimir Putin in Alaska and signals Ukraine may need to cede land; Armenia and Azerbaijan sign joint peace declaration](3ac74da9-28c2-4dc6-b265-0c6d834f4d6b.md) · *ft*
-- [US foreign policy as it happened: Donald Trump to meet Vladimir Putin in Alaska and signals Ukraine may need to cede land; Armenia and Azerbaijan sign joint peace declaration](41fffcb0-9483-4300-b0d9-3fbdcac66e03.md) · *ft*
-- [US foreign policy as it happened: Donald Trump to meet Vladimir Putin in Alaska and signals Ukraine may need to cede land; Armenia and Azerbaijan sign joint peace declaration](50793e38-9fa8-4197-8ad0-3a88f59cf172.md) · *ft*
-- [US foreign policy as it happened: Donald Trump to meet Vladimir Putin in Alaska and signals Ukraine may need to cede land; Armenia and Azerbaijan sign joint peace declaration](5a4177ae-d42f-413f-adfc-b801a0c2b3b5.md) · *ft*
-- [US foreign policy as it happened: Donald Trump to meet Vladimir Putin in Alaska and signals Ukraine may need to cede land; Armenia and Azerbaijan sign joint peace declaration](6646d409-3ebb-4ec7-82d4-1badddf33cc0.md) · *ft*
-- [US foreign policy as it happened: Donald Trump to meet Vladimir Putin in Alaska and signals Ukraine may need to cede land; Armenia and Azerbaijan sign joint peace declaration](811734fc-2652-452c-8b40-80994ff841d9.md) · *ft*
-- [US foreign policy as it happened: Donald Trump to meet Vladimir Putin in Alaska and signals Ukraine may need to cede land; Armenia and Azerbaijan sign joint peace declaration](811c29e3-38f5-477b-84bc-49e547b837a1.md) · *ft*
-- [US foreign policy as it happened: Donald Trump to meet Vladimir Putin in Alaska and signals Ukraine may need to cede land; Armenia and Azerbaijan sign joint peace declaration](9ba6d609-41d7-414c-b124-2a6b58d9950f.md) · *ft*
 - [US foreign policy as it happened: Donald Trump to meet Vladimir Putin in Alaska and signals Ukraine may need to cede land; Armenia and Azerbaijan sign joint peace declaration](a237d285-7033-4d46-9718-63e17b481e54.md) · *ft*
-- [US foreign policy as it happened: Donald Trump to meet Vladimir Putin in Alaska and signals Ukraine may need to cede land; Armenia and Azerbaijan sign joint peace declaration](adb5564d-5856-4cba-95c8-3b11dc0a61be.md) · *ft*
-- [US foreign policy as it happened: Donald Trump to meet Vladimir Putin in Alaska and signals Ukraine may need to cede land; Armenia and Azerbaijan sign joint peace declaration](c2c56540-c08a-4bdb-8aee-3dbaf6afca08.md) · *ft*
-- [US foreign policy as it happened: Donald Trump to meet Vladimir Putin in Alaska and signals Ukraine may need to cede land; Armenia and Azerbaijan sign joint peace declaration](c73029b8-cc12-427d-bc96-d9134fd8e528.md) · *ft*
-- [US foreign policy as it happened: Donald Trump to meet Vladimir Putin in Alaska and signals Ukraine may need to cede land; Armenia and Azerbaijan sign joint peace declaration](c82ca432-7ff7-4a60-be05-223ae8a98ca3.md) · *ft*
-- [US foreign policy as it happened: Donald Trump to meet Vladimir Putin in Alaska and signals Ukraine may need to cede land; Armenia and Azerbaijan sign joint peace declaration](d28e9a7a-29d4-4def-baa1-eadc3cb20171.md) · *ft*
-- [US foreign policy as it happened: Donald Trump to meet Vladimir Putin in Alaska and signals Ukraine may need to cede land; Armenia and Azerbaijan sign joint peace declaration](d5dea282-425e-4be7-b13e-934e4aea2a69.md) · *ft*
-- [US foreign policy as it happened: Donald Trump to meet Vladimir Putin in Alaska and signals Ukraine may need to cede land; Armenia and Azerbaijan sign joint peace declaration](d8c2315f-b50b-436d-858a-dfe93a70aa7a.md) · *ft*
-- [US foreign policy as it happened: Donald Trump to meet Vladimir Putin in Alaska and signals Ukraine may need to cede land; Armenia and Azerbaijan sign joint peace declaration](f2d4d2f5-92e4-4301-aeab-741c1237ddbf.md) · *ft*
 - [Ukrainian bonds rally as Trump and Putin gear up for talks](df0babf3-7be0-4969-9b69-594d796da60b.md) · *markets*
 - [Donald Trump pushes ahead with plans to take Fannie and Freddie public](b0966f29-1acc-4e2f-9d5a-419dabad91c7.md) · *ft*
 - [US high-grade corporate bond market notches up biggest inflows since 2020](51ecaa00-c674-48d6-b2ce-eb6211e8cdd5.md) · *equities*

@@ -1,6 +1,6 @@
 # 2022-08-31
 
-157 articles · [August 2022](../README.md)
+113 articles · [August 2022](../README.md)
 
 - [Letter: Cabinet has duty to bring capricious leaders to heel](1f0dedee-32c8-4319-90c2-0e82b45998f2.md) · *ft*
 - [Letter: Who needs a wendigo if you’ve got Boris as leader](78f34097-40ee-470e-97ab-39d77623d079.md) · *ft*
@@ -106,51 +106,7 @@
 - [FirstFT: Sarah Palin’s bid at political comeback fails](6ba659d6-4af9-4c97-9869-a35da016c636.md) · *ft*
 - [Liz Truss rules out new taxes in final push to become UK prime minister](1fd1c785-9be4-4bee-8c80-e022adb52f53.md) · *ft*
 - [Indonesia’s high-carbon nickel key challenge in global EV uptake](2ca51587-4b51-4019-9040-4ddedac252d9.md) · *markets*
-- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](0ba96330-7f91-48b8-b7bf-4966e9752f02.md) · *ft*
-- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](1059bc9a-5715-4bad-b2d6-a7e4802ae6b4.md) · *ft*
-- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](13520275-6051-4d99-bdd7-ea9ea8462d18.md) · *ft*
-- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](136e3323-f298-41ec-85c6-62d025ab41c8.md) · *ft*
-- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](19734b2b-f1bf-45e7-b475-eabf08120415.md) · *ft*
-- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](1ae61300-6e32-482c-9992-d654e340d863.md) · *ft*
-- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](2c467a96-efe6-4d9e-9af7-0a2796a36a37.md) · *ft*
-- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](3c23eda1-7ed3-432b-951b-2e17e1460e24.md) · *ft*
-- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](3ccf6e64-4c67-4759-a9ce-b120d7d6b297.md) · *ft*
-- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](46758df2-93fd-4bc2-99e1-c74baae5950c.md) · *ft*
-- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](47a5dc18-8b87-4c77-a314-ac67615d100a.md) · *ft*
-- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](49a79cac-7026-410c-9041-8cf0fa1e8605.md) · *ft*
-- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](4b4eb6f3-405c-4013-a68e-0ab3107eebe8.md) · *ft*
-- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](4e3720d7-8270-4bcc-be57-ca86a93a771b.md) · *ft*
-- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](5262c8a4-cdba-4bcf-899b-72948307aeb0.md) · *ft*
-- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](575a3c3c-c0c6-4312-b40b-6613b94c9440.md) · *ft*
-- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](5fd4226b-0d80-4b5d-9dcc-dd51971fa010.md) · *ft*
-- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](68e89902-3fca-4e80-bfe2-b9a2e05dfd3c.md) · *ft*
-- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](7b8e1866-14c6-4ba6-8d84-a407725c412f.md) · *ft*
-- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](86cbdda7-9b1b-424e-be99-0e189b630f2f.md) · *ft*
-- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](8748af4e-cd96-4e2d-a02c-7736111e6526.md) · *ft*
-- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](87ab9c6e-c69c-40d8-aa76-5d243761a733.md) · *ft*
-- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](9388bf39-abd0-4b0c-90b1-9a224905ddb0.md) · *ft*
-- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](9b1111fa-f660-441f-9140-1c09dee48ed4.md) · *ft*
-- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](9bca0f0f-3610-4c72-81f6-49d835bb7e54.md) · *ft*
-- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](9d34c123-8d77-4621-989d-b3a13308e32a.md) · *ft*
-- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](a0920e00-cc84-40ab-9585-04bd65d685a2.md) · *ft*
-- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](a146d6d6-6f37-428a-9f56-379202ef60f5.md) · *ft*
-- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](ae774fe4-1043-4e26-8f7f-59fcb5a943c0.md) · *ft*
-- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](b1d913ed-1a92-4562-bb5b-49ee45169e79.md) · *ft*
-- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](bd20a1ef-450e-4626-be00-fe2e11ae7908.md) · *ft*
-- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](bd97ecc4-ec03-4903-8aa5-291735241fae.md) · *ft*
-- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](bfa075e9-068d-45b2-a8fa-a520fc71420b.md) · *ft*
-- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](d3fc473c-561c-458c-a908-b8bb70017a23.md) · *ft*
-- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](d489038c-c00b-42ee-999b-796e261dc9e3.md) · *ft*
-- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](dc3f8e3f-71b0-4d9e-badb-2f763c59efa9.md) · *ft*
-- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](dc58b509-28fd-4e39-8d44-65ac7705d51b.md) · *ft*
-- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](e07d7bc9-8cbb-4ebf-97fc-f034735ae3ed.md) · *ft*
-- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](e829facb-e422-4807-9138-db9c47225d17.md) · *ft*
-- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](e8e779ca-b9e4-4ecb-8312-77199b4cfa98.md) · *ft*
-- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](ee2d9cd2-1068-4cad-9dbc-2c81ab1d4750.md) · *ft*
-- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](f1dbc8ec-d8d6-4742-931a-489868c74ec3.md) · *ft*
-- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](f324013c-c83e-4db4-9fe6-e4bfcc9c54ae.md) · *ft*
 - [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](f79e0c3a-d771-4cf5-a1aa-f0322a19639a.md) · *ft*
-- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](fb3af44c-f673-447b-a1c9-6e9f27ce0024.md) · *ft*
 - [FT Crossword: Number 17,188](d3e028a0-d0e8-4d9a-bcb3-2138b15c7d0c.md) · *ft*
 - [Letter: Would Proust’s baron have quizzed Kyiv’s war aims?](f6dc9ec5-d00a-49b4-b742-60013d736eb2.md) · *ft*
 - [Letter: How brothers and partners in trade become enemies](6f706283-237a-4117-a847-9ba2c0ef6156.md) · *ft*

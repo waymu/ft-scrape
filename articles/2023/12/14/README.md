@@ -1,6 +1,6 @@
 # 2023-12-14
 
-170 articles · [December 2023](../README.md)
+124 articles · [December 2023](../README.md)
 
 - [Outlook improves for UK housing market, property survey finds](520a6a90-6d67-4956-8573-59bf04c2c24a.md) · *ft*
 - [Homelessness and rough sleeping rise sharply in England](15ec1e12-6e63-4545-a4b7-f2b8ed41748c.md) · *ft*
@@ -124,51 +124,5 @@
 - [Transcript: Thirty-seven years of wisdom](2cc8b637-5d7d-4769-acae-73125637afc2.md) · *martin-wolf*
 - [AI presents growing risk to financial markets, US regulator warns](1296448b-ade5-476b-b6ac-81eff32b0e22.md) · *markets* (technology)
 - [FirstFT: Chinese spies recruited European politician in operation to divide west](2375ce9f-be23-41a4-b229-6c0b4f703292.md) · *gillian-tett*
-- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](131a79d0-e166-42a6-821d-316b56c213a9.md) · *ft*
-- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](1c0ed1d6-b72a-4f89-8d2f-352a3263b48b.md) · *ft*
-- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](26c42d19-7d7d-49d8-86cb-f7c32fe65f68.md) · *ft*
-- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](2b7a01bc-6665-4c74-9964-0a4410176bec.md) · *ft*
-- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](306e2f6e-a130-457f-b334-3161a1c7a5b4.md) · *ft*
-- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](33054e02-e006-431f-9847-8f04242eea0f.md) · *ft*
-- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](36115394-38aa-4374-8639-165124d66f49.md) · *ft*
 - [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](43ce085e-0233-4fb1-9ce2-6255915b120d.md) · *ft*
-- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](4a553c08-b6ef-4f4b-b771-e035b2809be8.md) · *ft*
-- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](57c75dd3-a144-4ba7-b438-505ff02a9892.md) · *ft*
-- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](583655c2-532d-45ce-bc28-4ec35d57948d.md) · *ft*
-- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](593cc132-bf3d-4e9d-90c9-c73a9586bafe.md) · *ft*
-- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](5ab528eb-8bc0-4534-904f-25023f374c0b.md) · *ft*
-- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](5dac1b4e-93bd-47cd-bf9f-6a1cf51b6085.md) · *ft*
-- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](5ed91ed1-bb1c-46bd-9cf6-0edb7536e72f.md) · *ft*
-- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](66176ed8-7c56-4269-85a1-cf761ef2f58b.md) · *ft*
-- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](692d81a7-8659-4f51-8291-b6c1aa7da0fc.md) · *ft*
-- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](7046726c-b661-4179-81de-fdd58ffbf5b4.md) · *ft*
-- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](7124c7e6-64a0-416b-9462-aa1110ecf786.md) · *ft*
-- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](75aff067-9fba-4130-a954-ea6a3e303ed2.md) · *ft*
-- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](7e21d299-e76f-4415-b8ba-c453bf4918dc.md) · *ft*
-- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](8368e595-3924-45de-adda-7be4b7b7b42c.md) · *ft*
-- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](894e1af1-24a6-48d2-96e0-3788ef0b953a.md) · *ft*
-- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](961b60ef-8d57-44ad-bca4-b444f847a2f1.md) · *ft*
-- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](967eadec-cc32-4552-bb78-b91503f59911.md) · *ft*
-- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](96915010-d36e-4700-9a68-c57d158967ef.md) · *ft*
-- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](9fe9eccc-9326-46d7-993e-b0b8ebd88784.md) · *ft*
-- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](a8d90674-2980-41b3-a495-943eeb83c92c.md) · *ft*
-- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](afa4bb61-7029-4fdb-8641-e53b89f0a8f3.md) · *ft*
-- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](b0e7f634-6427-4fc6-a573-8e4f0fbad8eb.md) · *ft*
-- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](b75c5c25-adcd-423c-a1cb-2403275ec514.md) · *ft*
-- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](ba19380b-e961-460e-9b22-743869c783dc.md) · *ft*
-- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](ba8b54b5-c4fc-4e07-a0a7-85c00e92cb82.md) · *ft*
-- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](befe45a0-2eb2-4cd1-9bd2-678a385a43dd.md) · *ft*
-- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](bfad1767-5b9c-41de-b96f-34691d1ac200.md) · *ft*
-- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](c164abde-d934-4afa-959e-e59408f1bb5b.md) · *ft*
-- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](c1b99e1f-253d-4b59-b4c3-b300b2880671.md) · *ft*
-- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](c99f94f8-2e35-4cf2-80be-487ed8c47e76.md) · *ft*
-- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](ca3972c1-d58a-4d4e-bbb3-8018b5ef7e94.md) · *ft*
-- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](cbea0712-5b6b-42c9-831b-5af992dc2464.md) · *ft*
-- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](d1ae7dac-a279-4c94-ad68-07ed91997ec9.md) · *ft*
-- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](d52df131-65c5-4b62-b3cf-4b06202ac330.md) · *ft*
-- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](e9b069b9-e1fa-4843-ad76-30f74365d8dc.md) · *ft*
-- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](ea4c6a30-23bb-41bd-a737-472503eeffc4.md) · *ft*
-- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](ee6310a1-2e3a-4538-88be-f120d23c0c11.md) · *ft*
-- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](f2458adb-d7e3-41cc-bf18-4e1852607183.md) · *ft*
-- [News updates from December 15: Rudy Giuliani ordered to pay $148mn to 2020 election workers, Israel mistakenly kills three hostages in Gaza](f29e86c5-fed1-406c-9462-d19c049b9729.md) · *ft*
 - [Argentina’s security minister announces crackdown on protests](ed108b24-c2b8-4f0b-8d12-6d17c0707af7.md) · *ft*

@@ -1,6 +1,6 @@
 # 2023-07-31
 
-156 articles · [July 2023](../README.md)
+112 articles · [July 2023](../README.md)
 
 - [BHP expects Indian steelmaking boom to drive its coal business](0833e5d8-af1e-4494-8503-ab43a4504932.md) · *ft*
 - [Altice fraud arrests throw spotlight on Patrick Drahi’s elusive right-hand man](3e0322ee-276b-45e5-8aef-76ce951fda14.md) · *ft*
@@ -103,51 +103,7 @@
 - [FirstFT: Trump supporter bankrolls Robert F Kennedy Jr’s White House bid](a139edc5-a991-47d5-8403-ae90635d2d1b.md) · *ft*
 - [Correction: Paramount Energy & Commodities SA](66d7fed9-38a2-4944-8ea6-c03f62890141.md) · *ft*
 - [Farage says Coutts will allow him to retain his bank accounts](2ccd6eac-d56b-4d86-8373-37772b3776dd.md) · *ft*
-- [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](00b994b0-9817-4920-bbf4-d564b68f2b67.md) · *ft*
-- [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](07a32bc4-fb48-49de-a77a-d6be325d62cb.md) · *ft*
-- [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](0983eb97-3723-47c4-b04e-54ee93a8484d.md) · *ft*
-- [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](098825d3-0115-4093-9049-8a94b9d1f119.md) · *ft*
-- [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](16cdc8a2-727e-44d6-8a41-94d606937731.md) · *ft*
-- [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](174c3694-8ec3-4b60-99cf-cea96e904cb2.md) · *ft*
-- [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](185cc484-9faa-462a-acc6-f1a7b22b4d4d.md) · *ft*
-- [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](26b034a4-a23e-49fc-be80-0316c186579e.md) · *ft*
-- [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](287f8795-bf5b-4dce-9e42-5bb1c14c5225.md) · *ft*
-- [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](2b9a0587-90cc-40f3-91d0-13267ed9e6ec.md) · *ft*
-- [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](324a2bca-9754-4af3-b251-c515ebe5317d.md) · *ft*
-- [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](3f858900-c812-404c-8ee7-b143c0a3d8aa.md) · *ft*
-- [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](45d26222-fcfb-4b70-836e-8b69754951c9.md) · *ft*
-- [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](4ae72cec-d785-4e83-876a-0eb9dff27a64.md) · *ft*
-- [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](4b3cf7bb-2632-4263-b337-0e89004cacb2.md) · *ft*
-- [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](4be60d74-3b98-4ffb-bfb9-95ab599529bf.md) · *ft*
-- [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](5404c2b7-062c-48db-ad0b-947eb1687bf4.md) · *ft*
-- [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](585cda28-76e7-4cea-97ea-38c724d0ef90.md) · *ft*
-- [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](5fd3d1d0-adb5-474e-ade0-7ae6d3e0a5f5.md) · *ft*
-- [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](61cca14d-ed6b-49d8-92e5-5a414aab1aa4.md) · *ft*
-- [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](66d98f31-cfce-4d00-84c4-4a7fe316c4ff.md) · *ft*
-- [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](6d01be68-617c-4ae5-9ee4-977122d97591.md) · *ft*
-- [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](731c54c5-181b-4b11-bfa0-c6044b6287a9.md) · *ft*
-- [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](793508d7-b9a8-464d-8731-e16c2e18cffe.md) · *ft*
-- [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](843f04c7-0bd7-485f-9564-20a6943d1ced.md) · *ft*
-- [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](8645a628-5c17-43f7-8a3b-529ec2d25767.md) · *ft*
-- [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](88a538bd-0717-4aae-87cd-b7fac54ef3ea.md) · *ft*
-- [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](91ca1fe8-d439-4182-89ac-33e2e1602f51.md) · *ft*
-- [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](948a9a30-bc2f-451b-8777-b2309dabaa4d.md) · *ft*
-- [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](9683a8d4-be97-4287-84c1-2b53a74c6218.md) · *ft*
-- [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](9b29019f-dd1b-4ca5-8d99-452b28800a5d.md) · *ft*
-- [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](a1872d6c-ffd2-4103-83f8-864cbb50df9a.md) · *ft*
-- [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](b0f6ddf8-4ef0-414b-84c1-dfccdfb8f7dc.md) · *ft*
-- [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](bcc23c55-674c-4e3a-a30f-31be9d79b98e.md) · *ft*
-- [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](c5fa7949-d3d6-4239-ac77-97036614ee41.md) · *ft*
-- [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](c621fff8-9764-4756-be6a-423c5bcd7da6.md) · *ft*
-- [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](c7e9760c-3ed6-475a-b405-e2d7a2d78e1f.md) · *ft*
-- [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](d74457a1-24e6-45b7-9e3c-b444d3b28d13.md) · *ft*
 - [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](d85af421-09cb-4886-b735-a46bb7de0bed.md) · *ft*
-- [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](e1fbcced-7656-4e19-92c9-f5c8ab057159.md) · *ft*
-- [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](f244df5f-d56b-4381-bf52-6802df93f02b.md) · *ft*
-- [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](f78d23e0-6aef-43de-ba65-5bf81171d49e.md) · *ft*
-- [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](fa036ccd-1107-4fc5-a1f4-40f2f7cdae2f.md) · *ft*
-- [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](fbb157a5-17e6-4ae1-a014-89f69f4f98ce.md) · *ft*
-- [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](fcfd00ec-93d7-4d1e-8baf-1cf0a4bdb16f.md) · *ft*
 - [Letter: Ministers have shown a contempt for governance](722ed3b9-29a4-4fa3-b05b-c3c385d91cde.md) · *ft*
 - [FT Crossword: Number 17,483](1ee6d979-0cac-4e1e-a5a8-0bf21b5c1aba.md) · *ft*
 - [UK shop prices dip for first time in two years, industry data shows](f9f49c9b-096b-4baa-a1ce-92954d554e08.md) · *ft*

@@ -1,6 +1,6 @@
 # 2023-09-07
 
-153 articles · [September 2023](../README.md)
+122 articles · [September 2023](../README.md)
 
 - [Former Proud Boys leader sentenced to longest prison term for US Capitol riot](2dff95f7-f3f9-4a7b-b463-fc1ca132639f.md) · *ft*
 - [Japan and South Korea’s rapprochement is shakier than it looks](73b274f9-3244-4cda-9228-326e04d14a1a.md) · *ft*
@@ -118,38 +118,7 @@
 - [Letter: Getting the most out of large language model AI](cc4fead5-6f97-4c38-90de-30a2d20aa473.md) · *ft*
 - [Letter: Transparency is ‘hallmark’ of Singapore’s government](58b4aeae-9b65-4e18-8c9f-467d379c516c.md) · *ft*
 - [Letter: West must set conditions for Niger to receive aid](34b290c2-5811-4a53-a5b6-2bf28bba2a91.md) · *ft*
-- [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](02a9e8b3-4375-46cf-898d-bb1826eebb50.md) · *ft*
-- [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](0ae3e0f0-1260-4ddf-923c-717ba42177bf.md) · *ft*
-- [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](0ec6c4ad-b67d-4654-830f-537c7c99ff12.md) · *ft*
-- [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](0ef37d95-570d-4099-afa1-e4b04dfbe071.md) · *ft*
-- [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](32c87c41-5295-4da1-925e-64420cb5d664.md) · *ft*
-- [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](383039d3-4c77-41fe-82eb-ccdb584e3c9a.md) · *ft*
-- [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](4fe896c8-2d48-4cfd-9d79-329707ef2241.md) · *ft*
-- [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](6a6b0ede-c02e-40fa-9094-23bf4f498bab.md) · *ft*
-- [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](6d417c0b-c756-4f45-bf8e-c5cd881eaad3.md) · *ft*
-- [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](7011060c-d8c2-4d21-abb6-bfde46f0e32e.md) · *ft*
-- [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](70503939-9ce9-4c2f-bdb5-5b3171a15510.md) · *ft*
-- [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](7329f6d3-7f5d-4061-9971-277c0a390ea4.md) · *ft*
-- [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](7685e64a-a32c-48cb-b46f-2f5427f4495a.md) · *ft*
-- [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](7ea59da5-8d1f-494d-a32d-62d97fde2f09.md) · *ft*
-- [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](883fbffa-0699-49da-80e3-187b7c9db522.md) · *ft*
-- [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](8fd2594e-c4dd-43b2-a5f2-cdbf5b7da941.md) · *ft*
-- [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](910d1288-631e-4003-8154-c0101554e4c0.md) · *ft*
-- [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](9158edc0-a208-4eff-83d1-3b707309ceec.md) · *ft*
-- [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](97d411e8-9385-4c1c-8b1a-befa4b708021.md) · *ft*
-- [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](99f3c822-cec7-4122-8062-57b39fd2cfe1.md) · *ft*
-- [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](9afd5792-bc4b-4aad-ae43-a4a6309f8d17.md) · *ft*
-- [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](9b6535d5-a075-437a-bd33-119ba07d0b7d.md) · *ft*
-- [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](bee4e9e8-7f42-468a-881d-90201b0d5ab0.md) · *ft*
-- [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](c0aff944-4b0a-4778-a915-bdb3d257279a.md) · *ft*
-- [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](c8f0fb68-cae1-404e-a5d1-cdd1db075fe7.md) · *ft*
-- [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](ca29ed60-cac6-4617-9d29-ffd70dca2a79.md) · *ft*
-- [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](d0710051-9614-4a89-ab2c-0af6f2f46c22.md) · *ft*
-- [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](d4227c64-7182-4d15-ae53-975f09b1c309.md) · *ft*
 - [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](d8344dc0-3a7b-4f26-a9b2-828a8b2f4ecd.md) · *ft*
-- [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](ddb70bf5-105b-48ab-852c-6e123e120ea1.md) · *ft*
-- [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](e4cb3336-7cb5-4a52-9060-872f47a5d775.md) · *ft*
-- [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](f360d87a-3628-416b-bf96-c8bab66f0575.md) · *ft*
 - [Letter: Conference is party time!](8da54ba5-43b8-4d2f-a999-7a527c52052c.md) · *ft*
 - [Letter: Why Brown commission report merits attention](1d0246ee-8d51-473a-b80b-87435fb10814.md) · *ft*
 - [Federal Reserve officials back rate rise pause in September](5c71445c-b7bc-459c-898e-7e1c927da237.md) · *ft*

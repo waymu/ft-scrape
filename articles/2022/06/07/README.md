@@ -1,6 +1,6 @@
 # 2022-06-07
 
-152 articles · [June 2022](../README.md)
+114 articles · [June 2022](../README.md)
 
 - [Letter: Tether shows there’s no such thing as a free lunch](ca8ecdc3-61c3-4047-8d0f-8ba56b41da4f.md) · *ft*
 - [BYD pollution probe heaps pressure on China’s stuttering electric vehicle sector](1b61d2e2-c635-46b4-9e21-3a1ea0a5fecf.md) · *ft*
@@ -107,45 +107,7 @@
 - [Has hybrid working made it harder to take time off sick?](7db736fa-bd5c-4350-9be4-4dd504e75912.md) · *ft*
 - [Combative Angela Merkel denies appeasing Vladimir Putin over Ukraine](fa4c141d-4969-48fe-9add-e40df25d4376.md) · *ft*
 - [Correction: UK electricity generation](77cca918-b591-4fd6-9e43-c3d53e930217.md) · *ft*
-- [Live news updates from June 8: Twitter to share ‘fire hose’ of data with Musk, Turkey warns Ukraine war fueling food crisis](059b4943-03ed-44cd-a637-702294f96a3a.md) · *ft*
-- [Live news updates from June 8: Twitter to share ‘fire hose’ of data with Musk, Turkey warns Ukraine war fueling food crisis](121a3995-6863-4098-b863-084efd0317b7.md) · *ft*
-- [Live news updates from June 8: Twitter to share ‘fire hose’ of data with Musk, Turkey warns Ukraine war fueling food crisis](14e6ca8b-6421-4bdc-8d42-84804b7b0e59.md) · *ft*
-- [Live news updates from June 8: Twitter to share ‘fire hose’ of data with Musk, Turkey warns Ukraine war fueling food crisis](17cea5d6-a50e-4286-8076-ef1beca4dded.md) · *ft*
-- [Live news updates from June 8: Twitter to share ‘fire hose’ of data with Musk, Turkey warns Ukraine war fueling food crisis](180645e6-7f28-48ec-83da-28f5d83a97ca.md) · *ft*
-- [Live news updates from June 8: Twitter to share ‘fire hose’ of data with Musk, Turkey warns Ukraine war fueling food crisis](1f695ab3-30f3-48a8-9d27-c8ff7122595c.md) · *ft*
-- [Live news updates from June 8: Twitter to share ‘fire hose’ of data with Musk, Turkey warns Ukraine war fueling food crisis](2238a835-72b5-4363-9f06-e3941b4c7ab3.md) · *ft*
-- [Live news updates from June 8: Twitter to share ‘fire hose’ of data with Musk, Turkey warns Ukraine war fueling food crisis](23c1b6cc-944b-4d54-bc14-ff32fa1c28a6.md) · *ft*
-- [Live news updates from June 8: Twitter to share ‘fire hose’ of data with Musk, Turkey warns Ukraine war fueling food crisis](2b7c9e8b-e4f4-4955-b72a-22348f54530c.md) · *ft*
-- [Live news updates from June 8: Twitter to share ‘fire hose’ of data with Musk, Turkey warns Ukraine war fueling food crisis](350c3dd1-d712-4b30-b61a-e3b900ae507f.md) · *ft*
-- [Live news updates from June 8: Twitter to share ‘fire hose’ of data with Musk, Turkey warns Ukraine war fueling food crisis](37221b30-667b-46ac-9bd8-73951ac10b10.md) · *ft*
-- [Live news updates from June 8: Twitter to share ‘fire hose’ of data with Musk, Turkey warns Ukraine war fueling food crisis](38693390-007c-4cfa-940e-846cdc2fb306.md) · *ft*
-- [Live news updates from June 8: Twitter to share ‘fire hose’ of data with Musk, Turkey warns Ukraine war fueling food crisis](3c1d0d33-f8d5-4181-ae96-3c6229ab26d6.md) · *ft*
-- [Live news updates from June 8: Twitter to share ‘fire hose’ of data with Musk, Turkey warns Ukraine war fueling food crisis](3fd21f6d-18d0-430e-9ea7-d0a6c8c6e7fe.md) · *ft*
-- [Live news updates from June 8: Twitter to share ‘fire hose’ of data with Musk, Turkey warns Ukraine war fueling food crisis](4c9ed70b-dc14-46be-9ad1-959bc1227e66.md) · *ft*
-- [Live news updates from June 8: Twitter to share ‘fire hose’ of data with Musk, Turkey warns Ukraine war fueling food crisis](5359d1b4-5643-4a19-85c1-a474a413c25b.md) · *ft*
-- [Live news updates from June 8: Twitter to share ‘fire hose’ of data with Musk, Turkey warns Ukraine war fueling food crisis](57398e27-ab8a-4297-8e78-712bf28696a4.md) · *ft*
-- [Live news updates from June 8: Twitter to share ‘fire hose’ of data with Musk, Turkey warns Ukraine war fueling food crisis](5773c8a9-8c93-461d-882d-552c44272aec.md) · *ft*
-- [Live news updates from June 8: Twitter to share ‘fire hose’ of data with Musk, Turkey warns Ukraine war fueling food crisis](64e1ca0d-38d4-4e21-9c1a-45fd7a46cd89.md) · *ft*
-- [Live news updates from June 8: Twitter to share ‘fire hose’ of data with Musk, Turkey warns Ukraine war fueling food crisis](669c111e-ea31-4a6b-81a8-fd631f6f26b3.md) · *ft*
-- [Live news updates from June 8: Twitter to share ‘fire hose’ of data with Musk, Turkey warns Ukraine war fueling food crisis](74d6344c-d62b-485c-b7ed-152e292b2ac2.md) · *ft*
-- [Live news updates from June 8: Twitter to share ‘fire hose’ of data with Musk, Turkey warns Ukraine war fueling food crisis](836c6b89-e2d7-4135-a7b2-fa946a96b3ab.md) · *ft*
-- [Live news updates from June 8: Twitter to share ‘fire hose’ of data with Musk, Turkey warns Ukraine war fueling food crisis](886c4b4f-e6fc-4eb9-a19b-355169d803da.md) · *ft*
-- [Live news updates from June 8: Twitter to share ‘fire hose’ of data with Musk, Turkey warns Ukraine war fueling food crisis](903ab429-b605-4eb7-9380-0380b3611018.md) · *ft*
-- [Live news updates from June 8: Twitter to share ‘fire hose’ of data with Musk, Turkey warns Ukraine war fueling food crisis](a5c3d214-b064-4595-bce4-6595afa1b3b4.md) · *ft*
-- [Live news updates from June 8: Twitter to share ‘fire hose’ of data with Musk, Turkey warns Ukraine war fueling food crisis](a76f22fb-b0a4-4e85-8f63-0eb3625f9c3d.md) · *ft*
-- [Live news updates from June 8: Twitter to share ‘fire hose’ of data with Musk, Turkey warns Ukraine war fueling food crisis](a8152d22-8171-46f8-bfc5-044397f8958c.md) · *ft*
 - [Live news updates from June 8: Twitter to share ‘fire hose’ of data with Musk, Turkey warns Ukraine war fueling food crisis](b9d16fb8-aa69-40bf-a3fb-ea0b8bcd5491.md) · *ft*
-- [Live news updates from June 8: Twitter to share ‘fire hose’ of data with Musk, Turkey warns Ukraine war fueling food crisis](c5f47a8e-e080-4f41-b2b5-d3f38c03abdf.md) · *ft*
-- [Live news updates from June 8: Twitter to share ‘fire hose’ of data with Musk, Turkey warns Ukraine war fueling food crisis](cb62a328-b110-46f2-8b9e-51e1109b1ff2.md) · *ft*
-- [Live news updates from June 8: Twitter to share ‘fire hose’ of data with Musk, Turkey warns Ukraine war fueling food crisis](cc94182d-d2e9-401c-998d-3ee0ccfb07ca.md) · *ft*
-- [Live news updates from June 8: Twitter to share ‘fire hose’ of data with Musk, Turkey warns Ukraine war fueling food crisis](ce18ca52-47ad-44b2-a54d-7d8257db7679.md) · *ft*
-- [Live news updates from June 8: Twitter to share ‘fire hose’ of data with Musk, Turkey warns Ukraine war fueling food crisis](d2c1cf84-1b1c-4def-8b09-491884f4e66e.md) · *ft*
-- [Live news updates from June 8: Twitter to share ‘fire hose’ of data with Musk, Turkey warns Ukraine war fueling food crisis](d4230573-e6f7-4506-882e-a6577347d0aa.md) · *ft*
-- [Live news updates from June 8: Twitter to share ‘fire hose’ of data with Musk, Turkey warns Ukraine war fueling food crisis](deaa4892-d8c3-4b0c-9807-afec61eea295.md) · *ft*
-- [Live news updates from June 8: Twitter to share ‘fire hose’ of data with Musk, Turkey warns Ukraine war fueling food crisis](e73c784c-0f7b-4796-b9ec-61b94fbc0291.md) · *ft*
-- [Live news updates from June 8: Twitter to share ‘fire hose’ of data with Musk, Turkey warns Ukraine war fueling food crisis](f15ad062-0970-4473-9a6c-439db5ad7fcc.md) · *ft*
-- [Live news updates from June 8: Twitter to share ‘fire hose’ of data with Musk, Turkey warns Ukraine war fueling food crisis](f8f1612a-1f13-4c7c-b7fe-9b15af6e29fa.md) · *ft*
-- [Live news updates from June 8: Twitter to share ‘fire hose’ of data with Musk, Turkey warns Ukraine war fueling food crisis](ff393554-216a-4b7a-bf7c-5df776e7ca5c.md) · *ft*
 - [No VR, but Apple shows OS vision](2c11e0f0-5968-4cb5-88d6-895a3d41052c.md) · *technology*
 - [Letter: China irked by Taiwan title](f07eefbf-fabd-4833-8e5e-0f6c6870e985.md) · *ft*
 - [Letter: Making Russia pay — politically and legally](d097799d-cb37-46b0-a6bf-9e768104fb6d.md) · *ft*

@@ -1,6 +1,6 @@
 # 2022-07-07
 
-156 articles · [July 2022](../README.md)
+118 articles · [July 2022](../README.md)
 
 - [India and UK to seal trade deal in ‘next few months’, minister says](ba1c2233-8e1d-4c35-bbe3-0a703fcbdc1d.md) · *ft*
 - [New Covid variants threaten China’s mRNA vaccine hopes](1ce91ee9-5e74-40db-80ec-fc2cbe97533d.md) · *ft*
@@ -114,45 +114,7 @@
 - [FirstFT: Japan’s former prime minister Shinzo Abe assassinated](a7ba388a-3b41-4ab1-ad80-a0818d740c91.md) · *ft*
 - [Correction: World’s largest private polluters](f3c39d04-d164-4c86-86a9-d0494fb3177e.md) · *ft*
 - [Correction: Babel Finance](56eda04f-3aba-4da9-87db-2aa6d7f5515d.md) · *ft*
-- [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](004293b8-9cf7-4485-a7a2-2cd33e3b9f0c.md) · *ft*
-- [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](019cecff-096e-4fd5-89d7-601411e13a8a.md) · *ft*
-- [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](042667c6-eb1e-4cef-9707-799993f09078.md) · *ft*
-- [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](081a3f67-2aaa-4052-9f11-35850b175236.md) · *ft*
-- [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](0df62843-7201-49cc-ba80-6e27724e7993.md) · *ft*
-- [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](0e6f018d-0410-4526-b245-6885f6f92ef6.md) · *ft*
-- [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](10d19e69-012c-4e22-a4c7-6e439e6fd5c3.md) · *ft*
 - [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](1525cd24-e03f-4f1b-9f58-2f1e90a57116.md) · *ft*
-- [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](19f33338-4f45-4965-8505-aeb3b2b34aee.md) · *ft*
-- [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](2761505b-4b99-4e3c-a9ce-9fe5f69d3015.md) · *ft*
-- [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](362b86bb-1d92-4246-8a0b-0b947f0c6701.md) · *ft*
-- [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](4baff32c-62f2-4fdd-ade8-0d3287dc52d8.md) · *ft*
-- [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](4d2d49c0-19fe-4962-a867-dba49b4e2094.md) · *ft*
-- [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](4fc42df3-6a83-46a8-9f20-08380a27ea05.md) · *ft*
-- [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](555b8849-f421-4736-9150-48fa3f4d23e6.md) · *ft*
-- [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](668de219-7caf-4c05-b3d7-de1d0f59e87d.md) · *ft*
-- [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](693439f5-78e3-4bdb-a0ea-667d32caa9bf.md) · *ft*
-- [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](7b3e1f28-cfcf-464b-ba86-b0e825742d8c.md) · *ft*
-- [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](8a88d082-d150-46ec-ba83-8b19152b233b.md) · *ft*
-- [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](93c43608-1550-4a50-ba98-15aab5757a04.md) · *ft*
-- [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](96dd3d9b-b1a4-4289-b150-67dd379cfa91.md) · *ft*
-- [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](9e83ef8e-cde6-4ade-a7df-bc6e11dcc03a.md) · *ft*
-- [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](a01c891c-2d1b-4241-b2ca-100baaa36c88.md) · *ft*
-- [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](a22eecbc-c603-46f6-a4c0-6b6a321c8245.md) · *ft*
-- [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](aa3b5889-549a-422e-b87e-f764fdc4ab2c.md) · *ft*
-- [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](b4e10a7f-8462-4550-a741-6a93eba52ced.md) · *ft*
-- [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](b673c96c-c38a-4833-a1dc-c4e0a6d400e9.md) · *ft*
-- [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](bd07aee2-77ab-48e5-a913-fc46c25dadc3.md) · *ft*
-- [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](bf0c62e1-650f-4f45-baaf-3359c95c7ee5.md) · *ft*
-- [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](c008e59f-bd31-47cd-9834-a0b892df40ee.md) · *ft*
-- [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](caef44fd-5d0c-427b-a988-cc171eed791a.md) · *ft*
-- [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](d921383a-59ae-4e73-a541-0066e4768555.md) · *ft*
-- [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](ddf85047-0358-4cfd-b8b4-688741393d7d.md) · *ft*
-- [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](dfaae112-c4f6-4088-8585-d34c9471981c.md) · *ft*
-- [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](e9c4add6-b5bb-4420-9560-5a02c4c771e1.md) · *ft*
-- [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](efdc96e3-68dd-43e8-a24a-35ab7061671e.md) · *ft*
-- [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](f903bda9-96c3-456d-8bdd-3adc3e954f89.md) · *ft*
-- [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](fad5e473-7dc0-4cd2-bebb-14b7b413292c.md) · *ft*
-- [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](fb18c584-e578-4f1f-8483-161b4638d38d.md) · *ft*
 - [Letter: Reading of history stokes fears of a third world war](f9621105-d32a-4ac4-a473-6ff1a9d55a07.md) · *ft*
 - [Letter: Greenspan, Keynes and the perfect market myth](3f04dd68-8f14-4489-985a-31eaf41af13c.md) · *ft*
 - [Letter: An existential question unionists have to answer](cb251505-47b3-4470-9664-0516db452df3.md) · *ft*

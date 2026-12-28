@@ -1,6 +1,6 @@
 # 2023-01-03
 
-122 articles · [January 2023](../README.md)
+84 articles · [January 2023](../README.md)
 
 - [FT Crossword: Number 17,295](3b2a116e-cc7b-4f68-a4cf-e88a866aad79.md) · *ft*
 - [Letter: Pandemic has changed our perceptions of office noise](730d5385-d1b5-4544-b395-67cf836e7069.md) · *ft*
@@ -82,45 +82,7 @@
 - [Why is the NHS in its worst ever crisis?](b593116d-f948-4757-b2fa-c74adadc8b42.md) · *ft*
 - [Downing St admits some Britons will find it ‘very difficult’ to use NHS](dcb6cf6a-25aa-4067-8a01-06636fe6a383.md) · *ft*
 - [Correction: Joni Mitchell](611e4c0f-1a4c-4119-84a1-aeb2950d2ba8.md) · *ft*
-- [Live news updates from January 4: McCarthy loses sixth Speaker vote, Sunak presents ‘vision for change’](0b3aeea9-2d0d-47d1-8027-0b6a059b4f6f.md) · *ft*
-- [Live news updates from January 4: McCarthy loses sixth Speaker vote, Sunak presents ‘vision for change’](133e5b33-0a17-4911-83e5-b3eaca3d3f91.md) · *ft*
-- [Live news updates from January 4: McCarthy loses sixth Speaker vote, Sunak presents ‘vision for change’](1b84b182-8471-483c-9732-8bb3e933a193.md) · *ft*
-- [Live news updates from January 4: McCarthy loses sixth Speaker vote, Sunak presents ‘vision for change’](1e4c06fb-0744-4250-95c8-42bee52c9dc8.md) · *ft*
-- [Live news updates from January 4: McCarthy loses sixth Speaker vote, Sunak presents ‘vision for change’](2e0f4653-b250-4066-ac9d-1d9e42b08e60.md) · *ft*
-- [Live news updates from January 4: McCarthy loses sixth Speaker vote, Sunak presents ‘vision for change’](30e59402-1b8f-4310-a92f-5e9c167f264a.md) · *ft*
-- [Live news updates from January 4: McCarthy loses sixth Speaker vote, Sunak presents ‘vision for change’](31e456d4-95e9-4f0f-8b90-39091ec06fb6.md) · *ft*
-- [Live news updates from January 4: McCarthy loses sixth Speaker vote, Sunak presents ‘vision for change’](34dce52f-4fc1-4176-a0ca-2e353bf5af3f.md) · *ft*
-- [Live news updates from January 4: McCarthy loses sixth Speaker vote, Sunak presents ‘vision for change’](39f0bfa8-6d30-42b6-a028-8bd8fea843d2.md) · *ft*
-- [Live news updates from January 4: McCarthy loses sixth Speaker vote, Sunak presents ‘vision for change’](39fd7e55-e9b7-4123-b718-6cd588a0edea.md) · *ft*
-- [Live news updates from January 4: McCarthy loses sixth Speaker vote, Sunak presents ‘vision for change’](410c0948-c2aa-44b2-8009-399cd4c12cbb.md) · *ft*
-- [Live news updates from January 4: McCarthy loses sixth Speaker vote, Sunak presents ‘vision for change’](46f6fca5-1bf1-455f-8be9-2cc8ad64f2f6.md) · *ft*
-- [Live news updates from January 4: McCarthy loses sixth Speaker vote, Sunak presents ‘vision for change’](48da35e4-ea48-47e7-a0dc-63cc866afde6.md) · *ft*
-- [Live news updates from January 4: McCarthy loses sixth Speaker vote, Sunak presents ‘vision for change’](4c2147e8-926a-42ee-8390-6e40d4a7e101.md) · *ft*
-- [Live news updates from January 4: McCarthy loses sixth Speaker vote, Sunak presents ‘vision for change’](547a791d-6c71-4bf0-b650-3efb9d585ddf.md) · *ft*
-- [Live news updates from January 4: McCarthy loses sixth Speaker vote, Sunak presents ‘vision for change’](55c21625-bd11-45e0-b79d-8a25de45734c.md) · *ft*
 - [Live news updates from January 4: McCarthy loses sixth Speaker vote, Sunak presents ‘vision for change’](5ce367ba-9197-4302-b71a-4779bbb93056.md) · *ft*
-- [Live news updates from January 4: McCarthy loses sixth Speaker vote, Sunak presents ‘vision for change’](5f59091d-ae9a-4f73-9367-32bd6c77bfa3.md) · *ft*
-- [Live news updates from January 4: McCarthy loses sixth Speaker vote, Sunak presents ‘vision for change’](5fc16e73-7178-4189-9697-dc2b9453288c.md) · *ft*
-- [Live news updates from January 4: McCarthy loses sixth Speaker vote, Sunak presents ‘vision for change’](668e7921-6a7c-4fdc-a15b-573346ce425c.md) · *ft*
-- [Live news updates from January 4: McCarthy loses sixth Speaker vote, Sunak presents ‘vision for change’](7aada16f-a477-43eb-aa1d-8b41b14c2a65.md) · *ft*
-- [Live news updates from January 4: McCarthy loses sixth Speaker vote, Sunak presents ‘vision for change’](7ab4b67b-9eb0-49ad-8268-0897ce07d1bf.md) · *ft*
-- [Live news updates from January 4: McCarthy loses sixth Speaker vote, Sunak presents ‘vision for change’](839b6381-d4e3-40f3-ae3e-a2ce28f1c0a8.md) · *ft*
-- [Live news updates from January 4: McCarthy loses sixth Speaker vote, Sunak presents ‘vision for change’](897fe6fc-f661-4580-a405-ec0acb462000.md) · *ft*
-- [Live news updates from January 4: McCarthy loses sixth Speaker vote, Sunak presents ‘vision for change’](8f8b64e7-8121-4f5d-a681-0bd0a2d88583.md) · *ft*
-- [Live news updates from January 4: McCarthy loses sixth Speaker vote, Sunak presents ‘vision for change’](98b6dc64-a170-4a2a-a708-b23c1e562175.md) · *ft*
-- [Live news updates from January 4: McCarthy loses sixth Speaker vote, Sunak presents ‘vision for change’](a71e7131-f6f2-418e-a8e0-caea7a101383.md) · *ft*
-- [Live news updates from January 4: McCarthy loses sixth Speaker vote, Sunak presents ‘vision for change’](b76115df-fba3-4f5d-be51-572aa1061f49.md) · *ft*
-- [Live news updates from January 4: McCarthy loses sixth Speaker vote, Sunak presents ‘vision for change’](cdde5e4f-0008-42d5-babd-9d0ec3e05cd3.md) · *ft*
-- [Live news updates from January 4: McCarthy loses sixth Speaker vote, Sunak presents ‘vision for change’](de66f524-8e93-4472-be9b-6621f72576b9.md) · *ft*
-- [Live news updates from January 4: McCarthy loses sixth Speaker vote, Sunak presents ‘vision for change’](de88e343-51f5-4c57-bff2-977d5357c3d7.md) · *ft*
-- [Live news updates from January 4: McCarthy loses sixth Speaker vote, Sunak presents ‘vision for change’](df35dafa-b544-4dca-bd0b-145bae4b7e87.md) · *ft*
-- [Live news updates from January 4: McCarthy loses sixth Speaker vote, Sunak presents ‘vision for change’](e298cc15-4a0a-4805-b29b-0d69a557757d.md) · *ft*
-- [Live news updates from January 4: McCarthy loses sixth Speaker vote, Sunak presents ‘vision for change’](e81081be-4cf7-4b0b-92ef-f7451f67481f.md) · *ft*
-- [Live news updates from January 4: McCarthy loses sixth Speaker vote, Sunak presents ‘vision for change’](ef4544ba-5946-49c3-8fef-c5c6641e54d9.md) · *ft*
-- [Live news updates from January 4: McCarthy loses sixth Speaker vote, Sunak presents ‘vision for change’](f214e024-20bc-4a2c-95a4-f751ac0b5fff.md) · *ft*
-- [Live news updates from January 4: McCarthy loses sixth Speaker vote, Sunak presents ‘vision for change’](f5ad6508-dfd0-4047-a0cf-7c2627addbf6.md) · *ft*
-- [Live news updates from January 4: McCarthy loses sixth Speaker vote, Sunak presents ‘vision for change’](f970e466-38de-4f40-adbc-a688e0ab6a90.md) · *ft*
-- [Live news updates from January 4: McCarthy loses sixth Speaker vote, Sunak presents ‘vision for change’](ffdd2710-d2bc-4bbc-80c3-7e68477dbf50.md) · *ft*
 - [The future of work: predictions for 2023](52d78cb5-fac3-41fc-8758-2ad77a8f96e4.md) · *ft*
 - [TSMC reaffirms ‘commitment to Taiwan’ despite US chip push](6621d22b-b353-4504-a857-425e9fc8a92d.md) · *technology*
 - [The future of work: predictions for 2023](7abc6cb3-e3a6-4a44-93ba-a1cd30591bcb.md) · *ft*

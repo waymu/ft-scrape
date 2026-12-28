@@ -1,6 +1,6 @@
 # 2026-04-10
 
-175 articles · [April 2026](../README.md)
+130 articles · [April 2026](../README.md)
 
 - [Correction: WilmerHale fees](c8ba9df1-6bbb-4a47-9b09-cfcf7bf66f99.md) · *ft*
 - [Artemis astronauts prepare to splashdown on Earth](459325c2-af26-4cf6-94be-ef43d9dd5851.md) · *ft*
@@ -8,51 +8,6 @@
 - [Letter: UK signs away its leverage over Mauritius on Chagos](f2e45bba-9463-4744-aab8-be1d9fa9ca5d.md) · *ft*
 - [Letter: Oxfordshire landowner makes case for housing](eaa46465-1f0d-4de4-b3d0-7588a15e41d3.md) · *ft*
 - [Letter: Plea for cooler heads](a6f39fc2-5d96-4d8d-948c-14b70a061f07.md) · *ft*
-- [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](02b0be76-b078-4028-82eb-1443c8b224a9.md) · *ft*
-- [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](06ccf190-7074-46c7-a9c9-c58d324da1b0.md) · *ft*
-- [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](0b1c1d01-35d7-4f52-bcab-886433bbde28.md) · *ft*
-- [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](0de87544-5ae7-4333-9ecf-bf1cfa9a5a23.md) · *ft*
-- [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](0f400485-43ba-440a-90c4-4abddfa6bb79.md) · *ft*
-- [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](0f98b11d-95b1-4197-8939-a15ea29a76ae.md) · *ft*
-- [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](1b0c0881-6a8c-421b-8491-191294feb176.md) · *ft*
-- [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](1e43c182-1760-4d0d-9358-ba70b00cf1de.md) · *ft*
-- [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](1ff298b9-4430-4dae-b396-5f27c06ab435.md) · *ft*
-- [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](2384dda1-fea0-4e15-bfda-884c0fbd2f8f.md) · *ft*
-- [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](23ef83d4-5322-4e79-bf24-77713860597f.md) · *ft*
-- [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](24ddc3e8-fa9b-45f7-98b4-6a73706bb595.md) · *ft*
-- [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](4a004972-67ae-4422-b583-2a71248e409e.md) · *ft*
-- [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](4d8e4a61-eaaa-4288-89d0-8eee113e2708.md) · *ft*
-- [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](5aa82e97-ec7d-4d1b-b59c-eb1cc017ca9f.md) · *ft*
-- [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](5b8ed463-b422-43ba-bf16-dc4465a9d9c9.md) · *ft*
-- [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](6135b2a0-b704-47bb-b8a6-3848d0c39fdb.md) · *ft*
-- [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](66c71c7e-470e-42d5-a7f7-53ebb57eed05.md) · *ft*
-- [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](752e2dc3-31f6-4e80-a2ea-3fc1c4eda851.md) · *ft*
-- [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](79a627c9-edfd-4b09-a4dc-4555243c5d56.md) · *ft*
-- [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](7d70090e-4c37-4ecb-8f66-36b6dfef5974.md) · *ft*
-- [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](80a95012-019b-456b-b2ce-6cd227871026.md) · *ft*
-- [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](8c084138-a189-46a1-86ea-41ce0997d57b.md) · *ft*
-- [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](8ff5b357-c0ce-461a-b495-27d05caeefdd.md) · *ft*
-- [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](927348ab-c6ef-4163-a55e-f3e70f5a5341.md) · *ft*
-- [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](97a2cf3d-76d1-49dd-a902-35b83e27480c.md) · *ft*
-- [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](97c955d1-d618-41ca-8cd5-b51f3831680a.md) · *ft*
-- [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](a47dd665-238a-45f8-89a5-7bfbcdd0aa17.md) · *ft*
-- [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](a84c857f-3520-4980-a148-e385ced33de6.md) · *ft*
-- [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](a972dc35-947c-4795-968d-a55e9e4f9384.md) · *ft*
-- [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](adb2aa43-576e-4f7d-9b4a-d4844c75a463.md) · *ft*
-- [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](b1eece87-31b6-4872-a314-0792c6afb510.md) · *ft*
-- [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](b3d2b0f6-ab18-4c8e-9d67-72512a6b54e2.md) · *ft*
-- [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](b41906de-2106-471a-861b-df0a33f04464.md) · *ft*
-- [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](b4581459-014e-4418-9004-3e9a42b6ded7.md) · *ft*
-- [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](b9266c15-763b-494d-9551-ffdab8491727.md) · *ft*
-- [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](bc4a3666-8e9e-451c-9fa0-31ffa743728a.md) · *ft*
-- [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](c5a8fc7f-bd0e-4fc0-908a-d634ed9e5f3d.md) · *ft*
-- [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](ce2a3df6-cbf7-4eff-b4df-56d7bcfadbc5.md) · *ft*
-- [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](d88db9ea-914e-49b3-a5e6-506d70c24fcf.md) · *ft*
-- [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](e3c52c60-399d-4f2b-981e-08dc1207f01b.md) · *ft*
-- [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](e4af7ddd-4055-4b04-9852-23856b7e2672.md) · *ft*
-- [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](e8b4b0e5-e49c-4a61-bcde-db6531c64718.md) · *ft*
-- [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](edcbb7b3-3d48-4327-b06b-fb8bddc37e34.md) · *ft*
-- [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](f6a26147-c118-47bd-9907-713687bf5b0e.md) · *ft*
 - [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](ffef195c-8b3c-48fc-bddd-64036880dc6f.md) · *markets*
 - [Letter: A ‘resilient’ global economy is not quite what it seems](ae8984f4-0323-4036-837a-bd6f6aba1188.md) · *martin-wolf*
 - [Letter: I’d be a yen millionaire if I policed Japan’s cycling rules](a01e5db0-803d-438f-8b4d-1f1ebe7f1db6.md) · *ft*

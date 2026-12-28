@@ -1,6 +1,6 @@
 # 2023-06-19
 
-136 articles · [June 2023](../README.md)
+96 articles · [June 2023](../README.md)
 
 - [Letter: Johnson’s intervention and Sir Evelyn’s forewarning](2115af26-93d0-4064-93f9-61dea0dc0b6b.md) · *ft*
 - [Letter: India’s present-day leaders should study this emperor](7a208884-9e09-4b5a-a558-a73f13ee921d.md) · *ft*
@@ -90,47 +90,7 @@
 - [EU ministers deadlocked on reforms to electricity market](6e7e99ef-05dc-4a08-9ffc-7eb901ce0986.md) · *ft*
 - [UBS faces hit of hundreds of millions of dollars over Credit Suisse’s Archegos failings](a25bc840-c640-4cd3-bd45-4aeb2186ad08.md) · *ft*
 - [FirstFT: Abu Dhabi’s sovereign wealth fund held detailed talks to buy Lazard](0bc2e838-f67b-4368-ab38-df4850fa341c.md) · *martin-wolf*
-- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](0089aed1-3ba6-41dc-a9ca-bdf98638afc9.md) · *ft*
-- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](026d128a-a4d9-4cfa-83ac-28be83587f3a.md) · *ft*
-- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](0c4c1c46-b549-45d1-b631-5529c4b680f4.md) · *ft*
-- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](1c510f69-ca68-4711-95ab-d7461266f894.md) · *ft*
-- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](20bb44d8-2cab-43f2-966d-f474c9bceeac.md) · *ft*
-- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](23e3ed88-e867-43b4-ab7d-f648e37fbf87.md) · *ft*
-- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](29964d65-cc6b-4d61-86e0-c226233c8672.md) · *ft*
-- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](3245e3f0-3423-45ca-b395-6351c35cc904.md) · *ft*
-- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](35ffbb68-111b-446a-ae35-cbaaf323ac9b.md) · *ft*
-- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](3f0b6792-12d2-4892-97d2-6e4808dc167a.md) · *ft*
-- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](45ef4431-4bee-4190-bdd0-1578da2ee331.md) · *ft*
-- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](4ff79692-31a8-49bb-ba42-be11d02ed11a.md) · *ft*
-- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](5448152f-94af-4dd2-83a9-ebdf0070030a.md) · *ft*
-- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](6361710a-a97d-4ec2-afe1-904820183da8.md) · *ft*
-- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](6c389db4-66cd-451e-b046-7eab37140d2a.md) · *ft*
-- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](6fb1d177-9ca3-470d-945c-b97f3c3be97f.md) · *ft*
-- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](7170d533-4428-4234-b300-a4c73eeade97.md) · *ft*
-- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](75fb1203-7782-4ed9-af6b-a09d69fe743d.md) · *ft*
-- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](800099a9-7206-4060-a251-2583b9b20ddd.md) · *ft*
-- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](87f1bee5-8444-4642-abd0-8111503bcc9b.md) · *ft*
 - [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](88d0b35c-c884-4260-a043-4a2d2b26114e.md) · *ft*
-- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](8e914fc2-5818-465e-ab4e-779e072af240.md) · *ft*
-- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](93462102-11ac-4903-a52f-0ed5925e8626.md) · *ft*
-- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](99f0255e-e7d7-4f5c-9dd6-2432769b132a.md) · *ft*
-- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](9aaf8850-442c-4b32-9e6a-bebe5912d5d2.md) · *ft*
-- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](a311247c-7d25-47ba-9353-6489a8130201.md) · *ft*
-- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](a4f144ee-ecdd-49e6-9fe5-d179b9ce8555.md) · *ft*
-- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](aaf6acd1-98c6-49a0-bf7b-29523816d879.md) · *ft*
-- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](ac4a8818-d540-44cf-ab1c-bbd715bf71d4.md) · *ft*
-- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](ad2a90fb-3fcd-47dd-9da0-5ae68ba2ec07.md) · *ft*
-- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](b3cf4e21-617e-4ff0-a6a3-a7a1fc733359.md) · *ft*
-- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](bbea7fb9-966f-4347-904d-e67662188d2c.md) · *ft*
-- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](c17b3211-015b-49e7-a651-51d2d0f96e6e.md) · *ft*
-- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](c17d40be-99f9-4909-9de2-847d316a7ec4.md) · *ft*
-- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](c273701b-8446-478c-a806-20fee53a58f5.md) · *ft*
-- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](e0910cee-9ecc-4514-9fd7-abddc69695eb.md) · *ft*
-- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](e94191b3-22ac-4b60-bc1e-fdda46a245aa.md) · *ft*
-- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](ecae1493-094b-44b5-88ce-584a94537cab.md) · *ft*
-- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](eeca4ebe-358a-4045-813e-bdbc37e6bf13.md) · *ft*
-- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](eed3c0ea-83b9-4e58-8548-503d1d602d02.md) · *ft*
-- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](f7b55848-2bc7-4850-be8f-8d3130d739ba.md) · *ft*
 - [Jeffrey Epstein claimed to have set up meetings with senior UK ministers](2710193e-0188-4269-ba56-166c6effa234.md) · *ft*
 - [FT Crossword: Number 17,447](f83af7e0-521f-42aa-a29a-ee9fc71b3d6e.md) · *ft*
 - [Letter: Have boards been too busy box ticking to spot abuse?](bdeec43a-2192-4a20-aaef-642d706cf8b4.md) · *ft*

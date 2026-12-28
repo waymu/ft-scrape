@@ -1,6 +1,6 @@
 # 2023-10-28
 
-68 articles · [October 2023](../README.md)
+36 articles · [October 2023](../README.md)
 
 - [US urges Beijing to temper Iran’s response to Israel-Hamas war](badc81e7-e804-4de2-86f4-d737bb6744d7.md) · *ft*
 - [How Thai workers became integral to Israel’s economy](9ddbdee8-c566-47b1-b514-b3ad6c45f641.md) · *ft*
@@ -21,39 +21,7 @@
 - [Overheard in the courtroom: all eyes on Sam Bankman-Fried](16a6397a-a1ec-4bb8-a582-b2dac5aa2722.md) · *ft*
 - [House museums #40: Kettle’s Yard](9099b43a-9269-4bee-bd2e-cfc191e86980.md) · *ft*
 - [Rugby World Cup’s push for growth](006b73a9-5eaa-4d2f-8b01-73a72175ce9a.md) · *ft*
-- [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](14671a6c-f77c-4758-bd69-34c495aafbff.md) · *ft*
-- [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](1554c373-971d-46fb-848a-23c2ec2f60b4.md) · *ft*
-- [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](15ba1cd8-7654-443c-a639-1e7840724f3f.md) · *ft*
-- [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](1613a179-824d-41c6-a0df-fb2370011ac9.md) · *ft*
-- [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](3527edc2-135c-4301-888c-71c15c4df465.md) · *ft*
-- [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](3cfe2a7c-6973-42f8-88df-a663da60c7cf.md) · *ft*
-- [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](47fe9481-9ab6-473e-a3ef-aae8ff77145a.md) · *ft*
-- [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](4833a693-ee3f-464f-a9ac-f1a46716b37f.md) · *ft*
-- [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](52aa90b1-80aa-441d-ae13-6fa68dfcd13e.md) · *ft*
-- [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](567a4ffe-4e56-43b5-8308-dca715f91ee5.md) · *ft*
-- [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](5eaad775-7ff6-4c5d-af50-b59f9230dbee.md) · *ft*
-- [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](61f938d8-2838-43ac-897b-5ea72b5c7038.md) · *ft*
-- [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](62c96efd-f7f9-43b3-8bef-706ae7785f77.md) · *ft*
-- [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](8711164d-d29f-4ede-99ca-49dea5a78404.md) · *ft*
-- [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](91c5088e-2ed6-4e0a-802b-676d96b58c06.md) · *ft*
-- [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](945fe468-a2e6-4840-8385-923a8e591e75.md) · *ft*
-- [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](95c74b7f-adbc-4a1a-a067-a1f871ad081e.md) · *ft*
-- [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](9a93d252-9c49-43e0-8614-d22f3905b7d5.md) · *ft*
-- [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](a385a4fd-b443-473b-b3a8-706b302e69a7.md) · *ft*
 - [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](a7be8957-2808-4fa0-8e60-29787675f754.md) · *ft*
-- [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](a8a7417f-eb01-46ca-8e4d-f45fa78f7e13.md) · *ft*
-- [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](b13abfd4-eb42-4ddf-b8a3-1db7401c1df7.md) · *ft*
-- [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](b44c4269-c156-4bcc-9271-7c25082e6046.md) · *ft*
-- [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](b4d004f9-dc3d-497f-8de8-2ece0fe47199.md) · *ft*
-- [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](ca2970e7-3570-47ba-acec-0199164989f9.md) · *ft*
-- [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](ca65a2f0-f3a1-430d-acfc-51c7890158a6.md) · *ft*
-- [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](caf49575-92a3-49df-9c20-2bbcaaab6713.md) · *ft*
-- [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](ce8bf0a8-9684-4b43-aabb-b6f19192eccc.md) · *ft*
-- [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](df049841-a81b-4d90-b153-cd061c9c1ffb.md) · *ft*
-- [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](e14ed91f-6cb4-44b4-b3ed-274dfac0edd5.md) · *ft*
-- [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](e80926ed-28ea-45c0-a670-3490f493c818.md) · *ft*
-- [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](edd36aca-638e-4b15-bc6f-57a9792ae911.md) · *ft*
-- [Day 22 of Israel conflict as it happened: Israeli forces expand ground offensive in Gaza](eef09c73-3f8c-4ac8-935d-2e2b0db4da63.md) · *ft*
 - [Israeli forces hold part of northern Gaza for second night](244ac777-e713-4b97-9a0f-7c0ecdee3e86.md) · *ft*
 - [HTSI editor’s letter: autumn travel special](f26baa66-3d32-4346-a113-d05073f96205.md) · *ft*
 - [War exposes cracks in European foreign policy](ba564832-8999-4a4a-9e08-743898ca4e60.md) · *ft*

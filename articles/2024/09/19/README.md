@@ -1,6 +1,6 @@
 # 2024-09-19
 
-134 articles · [September 2024](../README.md)
+102 articles · [September 2024](../README.md)
 
 - [Letter: Italy woos wealth creators, Britain drives them away](a8b9c405-ab4e-498e-b6f6-879279d4bef4.md) · *ft*
 - [Letter: What higher public investment would entail](cb4c17d7-deaf-4372-b12a-9e4a260cdb03.md) · *ft*
@@ -99,39 +99,7 @@
 - [John Paulson brushes aside Wall Street worries about Donald Trump’s tariff plan](0f42ddd8-eb51-4463-ad17-7d70b44f6beb.md) · *ft*
 - [Nike shares jump after sportswear maker replaces chief executive](7d8bda0f-eec8-4414-b76a-351f6fa6e0c8.md) · *ft*
 - [FirstFT: Wall Street titan John Paulson defends Trump’s tariff talk](5565a223-7db5-4251-a554-c31c15920478.md) · *ft*
-- [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](1142f7fe-679f-428b-8a09-5472f64d8f2d.md) · *ft*
-- [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](11f0656e-c02c-467b-bdea-cc2f273fc8f0.md) · *ft*
-- [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](1db75ec8-1002-46f9-ae55-f312d52b8927.md) · *ft*
-- [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](21fcd3b6-114a-4d33-8ff5-0498c9eb7bc4.md) · *ft*
-- [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](2214c52c-3269-4ff1-b97a-a60e9840a150.md) · *ft*
-- [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](23183fc0-7120-4246-8072-100c7eab1fc9.md) · *ft*
-- [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](242f3f93-5227-4afe-a911-e7fc8e69a723.md) · *ft*
-- [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](2a15cb73-717a-4337-8e86-2bed4d529089.md) · *ft*
-- [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](3d9dae2e-e3d9-447f-9326-7cb9f1725ddc.md) · *ft*
-- [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](3e5660c6-d483-48d8-8cb5-c8b9066e7935.md) · *ft*
-- [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](41588736-3c54-4d76-8dbb-1b55996a2744.md) · *ft*
-- [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](4cde153b-bb75-4cbd-8389-622b7572caaf.md) · *ft*
-- [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](567aad6d-646f-43db-8563-b0e4aa4300b5.md) · *ft*
-- [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](5887e8b5-d122-4465-9698-89dfcb86e7fc.md) · *ft*
-- [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](5da96a87-61b6-46a5-9a97-6639c119e9b7.md) · *ft*
-- [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](6d90e0be-c98f-4ae3-ba79-a7eb63d2c25d.md) · *ft*
-- [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](7fc73eca-2100-456e-8a82-e4c9a4229501.md) · *ft*
-- [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](8edf3e68-9038-40a3-8ec7-090747fb78fb.md) · *ft*
-- [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](8f961c11-84b8-4da0-b229-0d9809bc256d.md) · *ft*
 - [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](9240f409-e5dd-4eb6-a77a-12fa804710ef.md) · *ft*
-- [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](9b6823ba-39cb-4a6e-abad-e35961cd6c01.md) · *ft*
-- [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](a304b7d7-5565-4d0a-a7f5-0c6e6c72fa0f.md) · *ft*
-- [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](a3778881-4b9d-44f9-bc26-63e488f90e2e.md) · *ft*
-- [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](af935e2b-77e5-445d-a7b6-e7bd02329ca5.md) · *ft*
-- [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](af9d8514-379b-46b3-ba3e-84b643749470.md) · *ft*
-- [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](b49c4f69-f97c-46d7-a2b4-9f91ace75054.md) · *ft*
-- [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](bf2fb382-a3a4-40c3-bdda-abf79155f9ac.md) · *ft*
-- [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](c27bd7d1-5108-4d74-a327-1d8ee8b0f045.md) · *ft*
-- [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](c9861b67-a9f9-447c-a43a-df7505bf0e9d.md) · *ft*
-- [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](cb158be2-9f0d-44a2-acef-6299bcba2649.md) · *ft*
-- [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](cd0dc47b-2036-454c-bfb6-e2099e18b425.md) · *ft*
-- [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](d7e0a905-cb78-44f2-a393-b1fbf9216fff.md) · *ft*
-- [News updates from September 20: Israel says it killed Hizbollah commanders in Beirut; Nuclear plant to reopen in Microsoft AI deal](e70d699d-fc74-4bb0-a9ac-200ec950bf37.md) · *ft*
 - [Correction: Netflix](aebafddd-42cb-44bf-9307-3ab97251fb53.md) · *ft*
 - [FT Crossword: Number 17,847](a1e48a2d-7e14-415b-ad4b-c482327605e1.md) · *ft*
 - [UK consumer confidence tumbles in anticipation of ‘painful’ Budget](8d3c1ec2-361f-43af-bda7-68a45c0e4f1c.md) · *ft*

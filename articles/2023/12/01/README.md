@@ -1,6 +1,6 @@
 # 2023-12-01
 
-182 articles · [December 2023](../README.md)
+145 articles · [December 2023](../README.md)
 
 - [Letter: Harsh words for the PM’s foreign investor fandango](605c8fe0-aba0-48c7-938d-516a0287c24c.md) · *martin-wolf*
 - [Letter: Slap­ping a green label on mort­gages ‘won’t cut it’](50e13af8-fc04-42c9-b2b7-9095023afea1.md) · *ft*
@@ -12,44 +12,7 @@
 - [Letter: Hiroshima and Nagasaki — the debate continues](2e8a2adb-f014-4825-aeb2-f3456c2e6141.md) · *ft*
 - [Letter: Remember, it all goes back to an act of parliament](0b7186f0-2187-453c-bce2-28d3fe1f83fe.md) · *ft*
 - [Letter: Japan’s charm offensive in south-east Asia has China in mind](7a669b31-4247-4278-a18f-245c47d26788.md) · *ft*
-- [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](00b979b6-f2e5-449b-bcf9-e68399564652.md) · *ft*
-- [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](0f0cf6ae-bbd2-41d7-b5de-c9a95add1924.md) · *ft*
-- [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](1461f1a2-ae5d-43d3-bff4-8116b2fc6226.md) · *ft*
-- [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](18435a92-c064-478e-a65b-4b0ac510a591.md) · *ft*
-- [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](22d8c218-6897-4e18-be9d-607b237afe1d.md) · *ft*
-- [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](2e510e42-56bc-4cd1-bb4e-a74823e133e3.md) · *ft*
-- [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](31d559af-a9e3-49de-adb8-61f181cf2c51.md) · *ft*
-- [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](43fdd0d1-9209-400b-8487-f4e901c4e184.md) · *ft*
-- [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](4444a738-5e3d-4feb-925d-f6bcb9c63206.md) · *ft*
-- [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](44bf969b-c0bf-45e5-ad36-0c4478b02014.md) · *ft*
-- [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](47480f70-f445-4bdb-be23-cbe5f8adbe83.md) · *ft*
-- [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](49045e6b-1d5b-4241-a467-b5859a08eb39.md) · *ft*
-- [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](4f10106b-5fd9-401a-a0dd-3f71b6b5392f.md) · *ft*
-- [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](5190c331-bc76-4edb-9a2d-c7cd768bd8b7.md) · *ft*
-- [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](585b29ea-9683-441e-9916-2121cc93ca58.md) · *ft*
-- [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](5b7dba20-c6f6-4b13-94be-22d958f7c96f.md) · *ft*
-- [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](5ca32172-e913-4d94-ba3b-e791e949f801.md) · *ft*
-- [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](5eb17831-d227-46cb-bd51-af380739cbf8.md) · *ft*
-- [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](6b2b4a07-aa98-466a-853b-2da78c99fdc4.md) · *ft*
-- [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](7496d3b0-c44c-4cdb-970a-6056bfeca140.md) · *ft*
-- [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](76cd4dd8-ad0c-45de-b18c-aaba0ec821fd.md) · *ft*
-- [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](76ea6016-cf14-4dd5-ab6f-795d5746463d.md) · *ft*
-- [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](84506007-b794-41b9-bc64-e283af200ff6.md) · *ft*
-- [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](87e2750f-d5da-481e-bfca-a8c44ae7ca3d.md) · *ft*
-- [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](9567c00d-82da-4762-99a1-b0bf0525a34e.md) · *ft*
-- [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](972cc6df-b009-4502-b382-b5fc0b28197f.md) · *ft*
-- [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](a04cd8f3-41f8-4ed0-ba8b-df00845d7f10.md) · *ft*
-- [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](a15ccefa-64a3-47ab-a6cf-ee2ef940cc13.md) · *ft*
-- [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](a18df000-1a94-40d7-b589-443b82fc9272.md) · *ft*
-- [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](b9cb3d48-cbc7-45d5-8041-05efdb37834d.md) · *ft*
 - [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](bd0684bf-627f-4bfc-bfd9-6e4f91a2870e.md) · *ft*
-- [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](d2fede8b-572f-4fe5-a36c-ec3480e48b49.md) · *ft*
-- [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](e1e8b6a7-a4e8-44fc-8c22-3c469cb2d018.md) · *ft*
-- [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](e685183f-955d-4935-8bda-beca8ea770d7.md) · *ft*
-- [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](ecec9ae5-695e-430a-89fb-997a74838528.md) · *ft*
-- [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](f262ab2d-ceac-4511-ac10-5ab3f7faee75.md) · *ft*
-- [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](f7bb65f3-3351-4e8a-b1cf-289acd4a3ea7.md) · *ft*
-- [News updates from December 1: S&P 500 closes at 20-month high and gold hits record despite rate cut pushback from Powell, Israel resumes fighting against Hamas](feef1f87-28eb-40d4-874b-3515d6971688.md) · *ft*
 - [JAB’s Panera Brands files confidential IPO paperwork](77dceb43-e5f7-40ae-bb33-f15ea1b58386.md) · *markets*
 - [US judge blocks first-ever state ban on TikTok](0d394d9e-52a1-4b91-8f0a-8547d44e59f7.md) · *technology*
 - [Henry Kissinger lauded as ‘old friend’ in Beijing but White House more muted](11df5934-dc3c-4fa9-9214-36d0b0346bf8.md) · *ft*

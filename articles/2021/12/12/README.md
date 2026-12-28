@@ -1,6 +1,6 @@
 # 2021-12-12
 
-78 articles · [December 2021](../README.md)
+43 articles · [December 2021](../README.md)
 
 - [North Korea looks across the border for its biggest threat](4f468514-4336-4273-aaef-c427e920412c.md) · *ft*
 - [Crisis of confidence: can Britain’s police recover public trust?](7248ac3d-c2e5-46cd-b928-403365feae97.md) · *ft*
@@ -44,39 +44,4 @@
 - [South Korea applies to join CPTPP in wake of China’s bid](3bb1ee0e-ae04-4836-88bb-fa5c859992ed.md) · *ft*
 - [FirstFT: Democrats push for tougher action on inflation from the Fed](8e520ceb-5178-4b16-816a-67e136af0860.md) · *ft*
 - [South Africa’s leader Cyril Ramaphosa tests positive for Covid](13c8006b-f4fd-4d78-8905-3cbe1b35ea88.md) · *ft*
-- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](014eab94-397a-453f-8688-2f69c6b5f71b.md) · *ft*
-- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](0fe65cab-d1b8-46d9-acab-a85ea7a33795.md) · *ft*
-- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](1d5af992-963d-411f-a69e-2c9fa01cc33f.md) · *ft*
-- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](240a2ab7-0e06-4b19-8bba-72bc2af42b6a.md) · *ft*
-- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](2d464b55-bc1c-4680-9b90-b74f05d88d0e.md) · *ft*
-- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](3130647d-2377-4144-8333-1d9d7f9dbcec.md) · *ft*
-- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](36e1823a-e0d8-494c-99c7-798f3dddc792.md) · *ft*
-- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](3705d2dd-f366-42d1-be48-75bdc930bd7a.md) · *ft*
-- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](3ad33749-ab39-4699-bfc1-e3a30119b10e.md) · *ft*
-- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](3b0e740b-91c0-45c7-aa75-3508ab28ac38.md) · *ft*
-- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](484c92bb-a692-409c-8540-a47cfe3775fe.md) · *ft*
-- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](4ebbb9dc-b59e-4aa1-a324-e00a966dac71.md) · *ft*
-- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](5740226e-c252-404a-8c72-679e2244c686.md) · *ft*
-- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](575e699b-019e-47cc-a9df-6369eb124a78.md) · *ft*
 - [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](5aa670b2-531c-43c4-8a3f-04807f991fa1.md) · *ft*
-- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](70346edc-2bff-4a43-a115-8eabb0034219.md) · *ft*
-- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](739c1b86-7505-4ce6-b11d-fd1ea10e6768.md) · *ft*
-- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](74580e25-93f6-445e-8a9a-4f8a75fce880.md) · *ft*
-- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](7a0ff9e6-1d2c-4017-8195-72bc01f3e7dc.md) · *ft*
-- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](7a825a5b-ab88-437f-89eb-15dc2b1aee25.md) · *ft*
-- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](7ac1e223-7475-4d60-8c63-e23bb2f16a32.md) · *ft*
-- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](86a46ec1-775e-489b-a68a-899583085920.md) · *ft*
-- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](8d27c5cb-e16a-4daa-b909-234d985fc581.md) · *ft*
-- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](a8cadb70-91d9-4ee0-bc48-c358b3b87ad6.md) · *ft*
-- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](ac10b257-e0ec-4fbb-ad33-71758325e0b2.md) · *ft*
-- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](acdc065c-a0fc-43dc-90d6-831304b9f09f.md) · *ft*
-- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](b4b285e2-d949-47de-8b79-85e2673ce685.md) · *ft*
-- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](bfc18613-645f-4159-86f2-9ebd74c67882.md) · *ft*
-- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](c1fa90c6-ebc0-496d-ba20-044c2bea1e91.md) · *ft*
-- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](d4cd5cc9-5cc4-4d13-b850-cbd255cb417e.md) · *ft*
-- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](dbe777e6-dbf3-4819-86e0-83fb992a9a7b.md) · *ft*
-- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](e68264c2-38a7-492a-9c21-902920d7e2db.md) · *ft*
-- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](e8af65ee-3c7a-4b33-8766-146b9c9b0b28.md) · *ft*
-- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](efff617c-d462-4816-ba1a-828865e28beb.md) · *ft*
-- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](f6d624d0-2697-4991-8053-2f35799cc3b5.md) · *ft*
-- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](fc41888d-d4ed-4e46-b046-1ead85547b58.md) · *ft*

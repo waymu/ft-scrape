@@ -1,6 +1,6 @@
 # 2023-04-10
 
-128 articles · [April 2023](../README.md)
+82 articles · [April 2023](../README.md)
 
 - [China’s financial sector rocked by expansion of anti-corruption drive](eb144b2a-314e-4420-8ce5-10ee4fde549a.md) · *ft*
 - [Letter: Government action is key to closing gender pay gap](5b70032d-bfac-4f18-b352-6522f57c2d86.md) · *ft*
@@ -63,19 +63,7 @@
 - [Pentagon ‘working around the clock’ to find source of intelligence leak](5e33216c-267c-4d61-8635-af8050cdd3e1.md) · *ft*
 - [Yen slides as new Bank of Japan governor sticks to ultra-loose policy](b2f5a9d0-1602-4a3d-8640-1bb8d55d9166.md) · *markets*
 - [Fed rate rise fears weigh on US stocks](88f1d96f-6172-4996-b268-c04f729caf76.md) · *markets* (equities)
-- [Live news updates from April 10: Staley loses bid to sever Epstein case, Twitter’s former CEO sues company](27464ff4-8b01-4366-8e44-e35d4dffdb24.md) · *ft*
-- [Live news updates from April 10: Staley loses bid to sever Epstein case, Twitter’s former CEO sues company](34549769-8e7f-44f8-9049-402e65b34b3b.md) · *ft*
-- [Live news updates from April 10: Staley loses bid to sever Epstein case, Twitter’s former CEO sues company](7e98d03d-1b2a-4d62-af59-b0978d8f1b1e.md) · *ft*
 - [Live news updates from April 10: Staley loses bid to sever Epstein case, Twitter’s former CEO sues company](89ddae69-46d7-474e-ae48-8f7cff26746c.md) · *ft*
-- [Live news updates from April 10: Staley loses bid to sever Epstein case, Twitter’s former CEO sues company](95a81bd3-bb10-4ac6-a4c1-80b538795cd6.md) · *ft*
-- [Live news updates from April 10: Staley loses bid to sever Epstein case, Twitter’s former CEO sues company](a9b2b005-a7bb-44d8-a479-154fc3030854.md) · *ft*
-- [Live news updates from April 10: Staley loses bid to sever Epstein case, Twitter’s former CEO sues company](bb6936d7-cd62-43f6-a78e-7f575e5aa2cc.md) · *ft*
-- [Live news updates from April 10: Staley loses bid to sever Epstein case, Twitter’s former CEO sues company](e193af36-3af4-4355-a89f-b6966fefc715.md) · *ft*
-- [Live news updates from April 10: Staley loses bid to sever Epstein case, Twitter’s former CEO sues company](e3f06c5a-508c-4b80-b55a-05e74ae32f90.md) · *ft*
-- [Live news updates from April 10: Staley loses bid to sever Epstein case, Twitter’s former CEO sues company](ea45ac4b-479e-4d0b-849b-ea80c906fd34.md) · *ft*
-- [Live news updates from April 10: Staley loses bid to sever Epstein case, Twitter’s former CEO sues company](ed3dd3dd-38a4-4a66-99f8-c849c238286a.md) · *ft*
-- [Live news updates from April 10: Staley loses bid to sever Epstein case, Twitter’s former CEO sues company](f01eb22a-e56c-463a-8aa9-9d5b39805d7b.md) · *ft*
-- [Live news updates from April 10: Staley loses bid to sever Epstein case, Twitter’s former CEO sues company](fd3e6583-e354-4fec-891d-56ca94b70594.md) · *ft*
 - [OneWeb/Eutelsat: sky-high terminal cost brings valuation down to earth](4e399abe-f6f3-4bbe-8fa0-e09d35a72477.md) · *lex* (technology)
 - [US companies face biggest decline in profits since Covid shutdowns](a7dbefd3-7621-4cb0-98b1-efb74a51cf72.md) · *markets* (equities)
 - [BBC complains to Twitter over ‘government-funded media’ tag](5be884fe-c20f-4227-98f9-a4a5cd978e84.md) · *technology*
@@ -93,40 +81,6 @@
 - [Letter: One company’s bitter experience of Brexit](7d2fa6d1-1994-4f74-a59f-b2c63b301f1c.md) · *ft*
 - [UK consumer spending rises but still lags behind inflation](49036336-05ec-4e39-b7b8-de84dbbf9edc.md) · *ft*
 - [Letter: Politicians’ rival itineraries capture Taiwan’s divisions](0a8ca94f-1edd-4762-a4a0-c8330eceb75d.md) · *ft*
-- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](0533173e-3ed3-4059-b4a2-21df0cca2e94.md) · *ft*
-- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](0ccc84ef-d633-4a56-9ee0-59dfbc38ba43.md) · *ft*
-- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](13b8b06a-a27f-44c9-8c38-c11e4c27d6a2.md) · *ft*
-- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](15fb2e00-a9b4-4d70-ac4a-57a7f817fc9f.md) · *ft*
-- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](19eb2d2a-a928-4cd4-a162-e9abc2a12d46.md) · *ft*
-- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](1bcb58bf-f385-4ac3-9766-26d8d3cd86d5.md) · *ft*
-- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](271bdbfe-f03e-4bfa-9599-bdc02033ed4d.md) · *ft*
-- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](2816371e-8390-4144-8776-5f8a73bf7daa.md) · *ft*
-- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](31ba9383-e9bd-4a6a-b804-d2ef8c997d5e.md) · *ft*
 - [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](493a4c0d-c1ab-4c9d-bbc4-9242967d8553.md) · *ft*
-- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](5e6cede6-b2ac-423e-a00f-5414d2fc01d0.md) · *ft*
-- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](638f7a5d-6273-4e06-8c2c-4746074d5a0c.md) · *ft*
-- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](65bc00c0-dc1a-4646-9a83-64d2b555953c.md) · *ft*
-- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](6624754a-6adf-45aa-ad1c-a4f12135708f.md) · *ft*
-- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](712093db-4ff8-4a7d-9d1d-9dbfe31a391a.md) · *ft*
-- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](7f91bbf6-b46a-43b0-8071-3fc8c2bfac00.md) · *ft*
-- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](82f6be78-f4b0-4b4a-9f4f-ddb87781b79c.md) · *ft*
-- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](8b40b2f0-8c36-48d5-b22a-5e33557fc18f.md) · *ft*
-- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](8fdcfc74-a8b3-495b-bde0-1e749d7f3663.md) · *ft*
-- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](95fc7e14-401b-47ee-b07a-9fd166d8caf4.md) · *ft*
-- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](993e1246-cde6-4871-b4cb-9104d3f56366.md) · *ft*
-- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](a473a12e-88fe-492b-8fe5-5741c7af9e9a.md) · *ft*
-- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](b14530ea-105e-4385-a0d6-317ae1ce08df.md) · *ft*
-- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](b1c2f4a4-6cd2-46a0-b4e9-57ae9f9d97fc.md) · *ft*
-- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](c849b095-fa24-4d55-be09-e35d33bf02ae.md) · *ft*
-- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](ce12f6e1-645b-44a7-8b12-e16508314d45.md) · *ft*
-- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](ceebe0df-637c-4058-ab8b-8e374046efb3.md) · *ft*
-- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](d27fc84a-eee5-43fb-9d2f-eecd3914784f.md) · *ft*
-- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](d619e88d-436e-47ec-8e46-5bd7edd84c24.md) · *ft*
-- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](daa7aa33-05aa-4dbb-9205-c103a3edc2fd.md) · *ft*
-- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](dc8252fd-633a-4d8d-bfc6-d122ca10b7cb.md) · *ft*
-- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](df121313-c60f-4345-8d4c-18c39a48ab6c.md) · *ft*
-- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](f6c1f83f-f267-4f39-9d77-3abd83f9fdea.md) · *ft*
-- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](f9aa6112-8906-4376-8af2-2fecbb72bb1a.md) · *ft*
-- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](fdc0e6cf-4c0d-48fa-8740-1685c1817dab.md) · *ft*
 - [Letter: West’s challenge is to find new Marshall Plan models](413058e3-9e23-449e-9670-009f33d12eef.md) · *ft*
 - [Letter: It’s for legislators, not regulators, to codify EU investor hierarchy](1a7e29bd-a71d-4296-a1cf-56678ce05c4b.md) · *ft*

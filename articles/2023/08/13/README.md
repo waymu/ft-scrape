@@ -1,6 +1,6 @@
 # 2023-08-13
 
-62 articles · [August 2023](../README.md)
+38 articles · [August 2023](../README.md)
 
 - [China and Japan pass by on the stairs of inflation](217ca778-a02f-4225-94ef-9eb914eeca7f.md) · *ft*
 - [Hong Kong’s corporate lawyers test boundaries as Beijing’s influence grows](45b304bd-9b12-4fd4-8def-0b9813f08f46.md) · *ft*
@@ -37,30 +37,6 @@
 - [Russia exploits billion-dollar oil cap loophole](7c6998aa-a0d9-4ba7-9e35-e291978ca4d6.md) · *markets*
 - [Hunter Biden’s lawyer says it is ‘not inevitable’ his case will go to trial](a001ce04-2213-4801-85d4-21576a50c2cd.md) · *ft*
 - [FirstFT: Argentina’s presidential election plunged into uncertainty](72011f00-0498-424d-8554-33d49aee702c.md) · *ft*
-- [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](0240814b-9113-4f97-b648-e773ee692fea.md) · *ft*
-- [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](154edfa1-34f1-4a12-aae8-bffa1dfc66d5.md) · *ft*
-- [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](1ccf6391-467f-49ec-aa63-3bc71af8dc4e.md) · *ft*
-- [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](1ee17f8b-843d-44a3-b41e-35dba13f6d0a.md) · *ft*
-- [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](2701a91a-df96-4534-b38b-92a39e2a2312.md) · *ft*
-- [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](48530e62-c7cd-4f87-bb60-834f024097c9.md) · *ft*
-- [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](4dd4a3b6-890d-492a-923f-13236eb894bb.md) · *ft*
-- [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](5cdd5afb-6e0f-4bf9-a4fa-48e78c3e7b5c.md) · *ft*
-- [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](5cfa81a7-1882-49c8-96eb-abc69a9f6b2c.md) · *ft*
-- [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](5eba5e69-5c0f-45ed-9e5f-a9d307fdf556.md) · *ft*
-- [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](6bd00cc4-6f2c-43ce-8a4a-7e1cd3fd7a58.md) · *ft*
-- [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](7f126e35-4c3a-44e3-9679-d4794e0935ce.md) · *ft*
-- [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](7fb868e4-5c65-428c-9d8c-366f52aed967.md) · *ft*
-- [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](94519574-b502-4f15-bba7-476a0486ef44.md) · *ft*
-- [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](a3158cee-600b-4462-b156-a7ae97973ae8.md) · *ft*
-- [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](b42ba97f-b16a-4778-b4ed-7318605d38da.md) · *ft*
-- [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](ba60cafb-1172-41c2-8e16-9cc09eefaf52.md) · *ft*
 - [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](cb71e210-5183-43f9-b4aa-5d8f9f1bec75.md) · *ft*
-- [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](cb9df04c-4bc0-47e2-8af9-eb1b3655f397.md) · *ft*
-- [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](d148902a-99ce-4aa2-a375-c9f260e743bd.md) · *ft*
-- [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](d205ce1b-8c80-4b50-90ec-5647fdcbfa9f.md) · *ft*
-- [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](e4ab091f-e570-4a3c-972c-03210d184e2f.md) · *ft*
-- [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](e9306ea4-e967-4fbf-b083-3fe94e4088e1.md) · *ft*
-- [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](f3ee3c5e-6f20-4481-a255-4e12c0b2ff83.md) · *ft*
-- [News updates from August 14: Argentina devalues peso by 18% after shock primary poll, UBS pays $1.4bn to settle US mortgage case](ffb1eff8-f97c-4c11-bd35-edf9880e0c2e.md) · *ft*
 - [FT Crossword: Number 17,494](3d2af1a0-d9dd-41de-bb58-df72b3af27db.md) · *ft*
 - [UK employers increasingly resort to bidding wars to retain staff, says survey](0acbbb04-b2a5-4c2c-bfbb-339baef124e1.md) · *ft*

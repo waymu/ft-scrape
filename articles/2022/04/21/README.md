@@ -1,6 +1,6 @@
 # 2022-04-21
 
-159 articles · [April 2022](../README.md)
+126 articles · [April 2022](../README.md)
 
 - [Foreign investors ditch Chinese debt at record pace as US yields soar](62776836-724d-4fea-b7ac-3b1745fa7098.md) · *markets*
 - [UN asks Sri Lanka to negotiate ‘debt-for-nature’ swaps to ease economic meltdown](3e071d7a-2b6d-40a9-8aaf-a4fb3992d592.md) · *markets*
@@ -127,37 +127,4 @@
 - [Letter: Sanctions sometimes trap the wrong companies](f66a334c-e0fc-45db-bfb9-45849e6bf779.md) · *ft*
 - [UK consumer confidence plunges to near-record low](113d93fb-add5-46e2-a482-114cab7b00ea.md) · *ft*
 - [Wall St banks set on Shanghai expansion despite lockdown](ab315e01-1175-4254-8918-538bf5aec8f7.md) · *ft*
-- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](03d8a8be-1e32-465e-9ad9-96db25e3d705.md) · *ft*
-- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](122adf68-26e8-4f56-bd3c-1c0c1ed19f7f.md) · *ft*
-- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](1354d7fa-ca68-463e-babc-dfff14e8aef0.md) · *ft*
-- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](1d469d3d-2d6e-4b06-9c9b-658a4cee057c.md) · *ft*
-- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](2e0e9a00-4a4c-4c10-9576-6c57d8a119b7.md) · *ft*
-- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](2eb0660e-f814-4c6a-9df7-114795ce4510.md) · *ft*
-- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](30224b62-4537-4b70-ac58-1fc8afa18003.md) · *ft*
-- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](3068166b-4516-4e0b-8109-80558eb5f04c.md) · *ft*
-- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](38399dbe-8e1a-499f-87b6-0b38b98326f5.md) · *ft*
-- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](410cf973-f6d0-401b-b914-aa75f57f9fd7.md) · *ft*
-- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](4a44c072-8d4f-492b-bab6-b4c7b0fab2fd.md) · *ft*
-- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](77b26333-9001-4adf-8589-0f30945ad1e6.md) · *ft*
-- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](809cdb42-d52d-4f61-b6cd-c206e82e7f06.md) · *ft*
-- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](81697a00-1b3d-426a-a158-5546057287a0.md) · *ft*
-- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](875938d8-e681-475f-a56e-892ff53c5c79.md) · *ft*
-- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](8ba95b01-d797-4d9c-b125-60dc82e5fa36.md) · *ft*
-- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](9236a1bf-4827-4d20-8083-ff0e5d1f4872.md) · *ft*
 - [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](98eadbcc-2eaf-4a05-a509-6d91dcbcb583.md) · *ft*
-- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](9909e5ae-ddcc-4b06-95b6-682d75c40990.md) · *ft*
-- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](9a2ac6cb-5c49-422b-a7ee-65496319aa19.md) · *ft*
-- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](a4455f4f-fbf5-4bbf-93ac-9fa7e96173de.md) · *ft*
-- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](a488ccf5-2a94-4b56-a9ad-c84447e9a48b.md) · *ft*
-- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](b90bbcc8-d4d3-4334-af40-db8e1b7f5601.md) · *ft*
-- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](c1ab05b0-7bd6-4b94-bc53-d9a9c4c18f10.md) · *ft*
-- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](c1cea9ed-30d8-4824-87b9-e435999b6a54.md) · *ft*
-- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](c75d8d4d-906c-4c4a-8112-76fe14dc74b6.md) · *ft*
-- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](ca0226eb-cc0a-49c0-beca-edb47651cc00.md) · *ft*
-- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](cd2c0067-976a-4719-a497-575d7c5afa01.md) · *ft*
-- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](d120eaea-16d6-4cd8-b7b5-20e10e294818.md) · *ft*
-- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](d3a80027-e0fc-4ff2-aaf4-a69260ccbeea.md) · *ft*
-- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](d5e37296-256a-42be-9af5-65602c61356c.md) · *ft*
-- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](d5f60b2c-e43d-4de2-95aa-1b110f95f083.md) · *ft*
-- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](ef3866fc-b17e-4728-85d0-228ed4b605db.md) · *ft*
-- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](f6d6938d-ce2d-4896-97ad-c167e80bfc70.md) · *ft*

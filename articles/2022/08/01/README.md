@@ -1,6 +1,6 @@
 # 2022-08-01
 
-141 articles · [August 2022](../README.md)
+97 articles · [August 2022](../README.md)
 
 - [Letter: No need for such gloom over the west’s leaders](d14e8758-263f-40cd-afa5-8f2a095724b9.md) · *ft*
 - [Letter: Farmers let down by politicians on trade deal](304fcd4c-362c-48e5-80be-94fc664b2ca7.md) · *ft*
@@ -88,51 +88,7 @@
 - [Liz Truss vows to take on Whitehall ‘establishment’ in Conservative leadership bid](0487b6f2-c781-4b51-9c60-be2d15826f8d.md) · *ft*
 - [British Airways halts Heathrow short-haul ticket sales for seven days](6f9860f4-104a-4ee4-be19-090aadeeb2d2.md) · *ft*
 - [Made in China 2025 plan thrives with subsidies for tech and EV makers](f7df0f64-25b5-4526-82fa-ca1b554b541b.md) · *ft*
-- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](01429fad-2f64-452b-8b9b-5d3df1f9128e.md) · *ft*
-- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](034d92c0-c047-4f18-8075-37f017b59902.md) · *ft*
-- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](0fa1dd0c-5977-4004-95de-d2da21c6c7b1.md) · *ft*
-- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](1b08e3a9-de91-437e-b1b4-abe913c37940.md) · *ft*
-- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](28637585-da46-4d99-b065-5a5d6cf3d542.md) · *ft*
-- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](4ad8adbf-ba91-4e3f-a3cd-bd091be15129.md) · *ft*
-- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](4d5c5ee8-5e82-42db-9308-58d084975e59.md) · *ft*
-- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](51969d75-7c1d-49bf-b2c2-fa2ec3c53ea6.md) · *ft*
-- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](576dabcd-3232-4dc5-9d5c-c8029610b649.md) · *ft*
-- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](60de4543-34b2-4fc5-bb8a-6159144bbf08.md) · *ft*
-- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](62eb62f2-9306-4bf0-a407-b5e14c53fdf5.md) · *ft*
-- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](691bee2e-e7f1-4dbc-ae52-d540bec2b829.md) · *ft*
-- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](6a7d732e-caba-4485-84e8-7886b5c900cf.md) · *ft*
-- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](6daba9df-f4ff-4c87-a4c2-10cfb3618366.md) · *ft*
-- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](72182973-8f84-4a32-a9fa-f7b052fd4d7e.md) · *ft*
-- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](75a9918c-33f9-4091-b0e4-3b1b00cfaafd.md) · *ft*
-- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](75cc268f-c208-4585-9c9c-d337d8e7ada7.md) · *ft*
-- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](7cd744bf-ade4-4afb-a1aa-211c2cc8e149.md) · *ft*
-- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](7d505ef0-16b1-4331-9340-3bf81c18e847.md) · *ft*
-- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](7e7c5a98-1509-4930-91f9-6ba8ca23a3b0.md) · *ft*
-- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](8140ea75-5dc8-48da-83f9-f43c19032b5e.md) · *ft*
-- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](876ec8ea-02f0-4596-8e5e-95a7a6c69563.md) · *ft*
-- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](8f9b3c57-0c41-4e53-9e6f-10ff463ca950.md) · *ft*
-- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](943520d3-7818-454b-830e-c98156d607db.md) · *ft*
-- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](97935b2e-b630-4291-aca1-99830eb99edb.md) · *ft*
-- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](99d2ecd3-5dbf-446f-8526-f2220598b08a.md) · *ft*
-- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](9fdc6836-8b49-46e8-bb46-9d427044a6d2.md) · *ft*
-- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](a5eb986a-d069-4d59-ac1d-34500a736fe1.md) · *ft*
-- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](ac019603-6a65-48a5-ab09-1385b5e31bd9.md) · *ft*
-- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](ad6dd091-a234-44f8-8f81-9659eb34a831.md) · *ft*
-- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](ae23d4e9-1845-40bd-a85a-f19641519446.md) · *ft*
 - [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](ae639f94-21a7-4e22-9017-ec5629e60993.md) · *ft*
-- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](af76fb42-df9f-4087-8628-986472346c11.md) · *ft*
-- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](b2af24ad-7c02-4c52-9421-e22948734853.md) · *ft*
-- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](b7f254b6-4135-4377-b0d5-c7ff1b82d741.md) · *ft*
-- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](bac8a1a9-15e4-4db1-a90e-94d5cc31acca.md) · *ft*
-- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](bc1226d5-1eaf-412a-b474-879221cf4f4d.md) · *ft*
-- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](c2a5c4c8-3158-4802-9b2c-738fecb79d95.md) · *ft*
-- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](ce95b384-9268-4052-889f-2a353b9cf05b.md) · *ft*
-- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](d03b006a-8afc-4304-a2b9-f8f46c94d180.md) · *ft*
-- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](d0ef594d-5604-4f53-a9a4-00818cbe2903.md) · *ft*
-- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](d13b6393-083c-4f55-b641-a9bbbe995cc2.md) · *ft*
-- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](d246d052-5387-49e3-9605-dc458b6c1974.md) · *ft*
-- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](de4915d8-b136-4e11-8b7b-1c6f2811d485.md) · *ft*
-- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](ea574128-f157-4d3b-a450-a21b2ce14fce.md) · *ft*
 - [FT Crossword: Number 17,162](316f2cbc-41d5-4c30-adfc-f0c17c69b108.md) · *ft*
 - [Letter: Eliminating salary cap can protect US social security](fc84a2bf-4672-493d-8ef9-e3e7d49c2d6c.md) · *gillian-tett*
 - [Letter: Truss’s campaign anthem dances round a hidden joke](f844a8dd-b195-4e20-bfb3-0d7946086acd.md) · *ft*

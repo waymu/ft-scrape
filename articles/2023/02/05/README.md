@@ -1,6 +1,6 @@
 # 2023-02-05
 
-84 articles · [February 2023](../README.md)
+54 articles · [February 2023](../README.md)
 
 - [Death and Japan’s nuclear shelter salesman](5dbd0e08-5eec-4486-a1ba-fe1948d11159.md) · *ft*
 - [‘Horizons have shrunk’: Japanese tourists reluctant to venture abroad over Covid fears](86f5f643-149b-46ed-acb5-9bbc1d53a027.md) · *ft*
@@ -54,35 +54,5 @@
 - [Politics class: Nadhim Zahawi sacked as Tory party chair over his tax affairs](56cf12af-0495-44d9-a48a-e956c6a8d160.md) · *ft*
 - [Ukraine to replace defence minister in first major reshuffle since invasion](511b0e27-f001-41d3-9248-68614d731005.md) · *ft*
 - [Carlyle hires ex-Goldman Sachs executive Harvey Schwartz as chief](44ababbf-a6b0-4a4a-8e36-8765783271f3.md) · *markets*
-- [Live news updates from February 6: Quake hits Turkey and Syria, Rothschild family plans bank buyout](088b1fd1-575d-4719-b5af-5b8c04d8c3ec.md) · *ft*
-- [Live news updates from February 6: Quake hits Turkey and Syria, Rothschild family plans bank buyout](10e4d430-4dfe-46e0-a60f-0b76119a819e.md) · *ft*
-- [Live news updates from February 6: Quake hits Turkey and Syria, Rothschild family plans bank buyout](130ccb66-ab5a-41c7-985a-d04e8e98f61b.md) · *ft*
-- [Live news updates from February 6: Quake hits Turkey and Syria, Rothschild family plans bank buyout](1ba64753-f9b1-431a-9319-6298a814f85b.md) · *ft*
-- [Live news updates from February 6: Quake hits Turkey and Syria, Rothschild family plans bank buyout](1eaf0e67-955d-4d61-b59b-9c8c41bb3772.md) · *ft*
-- [Live news updates from February 6: Quake hits Turkey and Syria, Rothschild family plans bank buyout](21169853-171b-4243-a1a2-dd179d20735b.md) · *ft*
-- [Live news updates from February 6: Quake hits Turkey and Syria, Rothschild family plans bank buyout](21aefbcd-5f0e-49b9-98d6-cfbab3ec835a.md) · *ft*
-- [Live news updates from February 6: Quake hits Turkey and Syria, Rothschild family plans bank buyout](39b1886b-fe34-493c-96d5-882d593519d2.md) · *ft*
-- [Live news updates from February 6: Quake hits Turkey and Syria, Rothschild family plans bank buyout](39bf438a-77ff-4fba-9849-9db462ad6f2f.md) · *ft*
-- [Live news updates from February 6: Quake hits Turkey and Syria, Rothschild family plans bank buyout](3dfebc28-0142-4352-8502-a213d71d7d12.md) · *ft*
-- [Live news updates from February 6: Quake hits Turkey and Syria, Rothschild family plans bank buyout](40cb9e7f-d51a-475d-b3d3-8b75474ae7d4.md) · *ft*
 - [Live news updates from February 6: Quake hits Turkey and Syria, Rothschild family plans bank buyout](58e8db8b-01e6-4b16-972a-75d7460034b4.md) · *ft*
-- [Live news updates from February 6: Quake hits Turkey and Syria, Rothschild family plans bank buyout](5ab0a900-f46e-4de1-8358-203facc390ea.md) · *ft*
-- [Live news updates from February 6: Quake hits Turkey and Syria, Rothschild family plans bank buyout](5b1def0d-4404-46d3-bc61-ef7c9f88bf73.md) · *ft*
-- [Live news updates from February 6: Quake hits Turkey and Syria, Rothschild family plans bank buyout](6502c982-c16b-4109-a992-78feabb38f77.md) · *ft*
-- [Live news updates from February 6: Quake hits Turkey and Syria, Rothschild family plans bank buyout](6ba87ad4-8cb5-47df-82eb-7001df559013.md) · *ft*
-- [Live news updates from February 6: Quake hits Turkey and Syria, Rothschild family plans bank buyout](7921e354-72f5-44d9-ac45-5d873aa4b719.md) · *ft*
-- [Live news updates from February 6: Quake hits Turkey and Syria, Rothschild family plans bank buyout](82662962-f643-4c3d-b822-9338f5f3a316.md) · *ft*
-- [Live news updates from February 6: Quake hits Turkey and Syria, Rothschild family plans bank buyout](82a997c5-1e57-4d29-b389-3ade375264e3.md) · *ft*
-- [Live news updates from February 6: Quake hits Turkey and Syria, Rothschild family plans bank buyout](8b82753c-d494-4bbd-bf1d-671a35a186d3.md) · *ft*
-- [Live news updates from February 6: Quake hits Turkey and Syria, Rothschild family plans bank buyout](99aa0e9f-ff3c-46dc-b2a9-593c904c4bef.md) · *ft*
-- [Live news updates from February 6: Quake hits Turkey and Syria, Rothschild family plans bank buyout](a4b23b87-62a9-4e14-8f35-504b2dfd4249.md) · *ft*
-- [Live news updates from February 6: Quake hits Turkey and Syria, Rothschild family plans bank buyout](a9c3beb8-dec1-468b-9063-91a07f4a4535.md) · *ft*
-- [Live news updates from February 6: Quake hits Turkey and Syria, Rothschild family plans bank buyout](aac288e5-fee1-46c9-bc8c-1b6f2a327c14.md) · *ft*
-- [Live news updates from February 6: Quake hits Turkey and Syria, Rothschild family plans bank buyout](b0419654-083f-41a5-8dd5-3ca8b151905a.md) · *ft*
-- [Live news updates from February 6: Quake hits Turkey and Syria, Rothschild family plans bank buyout](c34cf326-ea06-4ce6-ae85-dc4c334e6bd0.md) · *ft*
-- [Live news updates from February 6: Quake hits Turkey and Syria, Rothschild family plans bank buyout](c6f65b86-5df2-45e6-ad94-b37e2cb0bec0.md) · *ft*
-- [Live news updates from February 6: Quake hits Turkey and Syria, Rothschild family plans bank buyout](d351389d-df8a-4a19-84ce-1615f0d1c292.md) · *ft*
-- [Live news updates from February 6: Quake hits Turkey and Syria, Rothschild family plans bank buyout](d67794ad-f725-4eef-b9dd-2c02cc19caae.md) · *ft*
-- [Live news updates from February 6: Quake hits Turkey and Syria, Rothschild family plans bank buyout](dad48846-512e-4416-b1d3-6abc6245abc4.md) · *ft*
-- [Live news updates from February 6: Quake hits Turkey and Syria, Rothschild family plans bank buyout](f8913685-e66b-497a-9cb6-432d3799fd1b.md) · *ft*
 - [Correction: Kepco](898ea3a4-b8a7-4f81-86ac-827e4561377a.md) · *ft*

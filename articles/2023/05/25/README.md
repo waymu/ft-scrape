@@ -1,6 +1,6 @@
 # 2023-05-25
 
-157 articles · [May 2023](../README.md)
+122 articles · [May 2023](../README.md)
 
 - [Boris Johnson accused of more parties during Covid](d72204a4-ae7a-4970-836b-005efa448804.md) · *ft*
 - [Wanted: in-house legal leaders who can interpret world events](100af542-9dec-4433-8a60-9f35e26753fa.md) · *ft*
@@ -113,42 +113,7 @@
 - [US debt ceiling talks progress as deadline approaches](3ffeea42-d5ed-45d9-add8-7cccfcd86a55.md) · *ft*
 - [FirstFT: Corporate bankruptcies rise as US credit squeeze tightens](388ec818-549f-4e53-bfe5-fa8889406c1f.md) · *markets*
 - [No ‘magic wand’ for financial pressures, Hunt tells pharma groups](8bdea0bd-6cea-47fb-9c5f-8becf456d32b.md) · *ft*
-- [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](048422ae-e8e2-489f-aaf4-8f9edb3fb33b.md) · *ft*
-- [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](0ace1930-68a4-4fd7-8e7b-a0dd33005b80.md) · *ft*
-- [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](0cd64caf-340c-4ae5-8d21-c945afb84fcc.md) · *ft*
-- [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](250fad92-07e8-4f36-ae11-e2ea7e34a7f9.md) · *ft*
-- [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](29cbd6cb-1d60-489c-9884-53f6c70295d7.md) · *ft*
-- [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](2fc5952d-12f6-4031-8d74-385eb71c773a.md) · *ft*
-- [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](31ce62a4-a730-4457-b4e2-7e98affe0113.md) · *ft*
-- [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](3947af95-1b8d-402a-b47a-0448b2c43100.md) · *ft*
-- [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](4e697b76-3197-4ba6-b359-b11318c9454c.md) · *ft*
-- [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](518f0417-83d4-4c74-91a5-f3d30df330a2.md) · *ft*
-- [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](659bee81-cfbb-4d20-a5b5-7c0478da6bc9.md) · *ft*
-- [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](69b1673b-8226-4ab6-aba8-1eed328ac7dd.md) · *ft*
 - [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](6fc4cbab-8d5d-44de-93da-f167c4f5128f.md) · *ft*
-- [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](6ffded48-0d63-43e1-96ef-1a18841a6f72.md) · *ft*
-- [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](720791b5-d687-4e05-9cd7-30266aa81e3e.md) · *ft*
-- [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](7444b0bf-7374-44ce-a805-48b328947e07.md) · *ft*
-- [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](78dc99cd-26ce-4cad-bf39-c5a8ac3aa32a.md) · *ft*
-- [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](827fb6bc-1161-455c-8d5d-43a041c2c93e.md) · *ft*
-- [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](893c49e8-ee35-412b-83a9-fc81867acf4e.md) · *ft*
-- [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](8ae0d39e-a214-4a15-a77f-9c22b0fde793.md) · *ft*
-- [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](8af8a6cb-104a-48cd-8096-f546f6d7d762.md) · *ft*
-- [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](8e7ac067-2c0a-4c84-b180-c24e7e3644cc.md) · *ft*
-- [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](92205ea3-0e2c-44da-b9e2-716ac30dd511.md) · *ft*
-- [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](9983d137-c27b-4499-a4ae-100cea319130.md) · *ft*
-- [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](9d4b2101-d0a7-4b9c-8055-48fd0dc98d6b.md) · *ft*
-- [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](a522c834-87c5-4fef-89d0-ab605aae4fb9.md) · *ft*
-- [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](b1831902-11ea-4a99-8f28-ad5bd3fdb6c3.md) · *ft*
-- [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](b52a7636-543b-4e92-bbf4-bc1f904ccae4.md) · *ft*
-- [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](b8bd60c4-231e-44d6-873e-50608464962a.md) · *ft*
-- [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](cbce7d39-00ac-4310-8277-41b6a46a4221.md) · *ft*
-- [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](cc71cbde-4fd8-4f50-b36d-8f33ed41e5e9.md) · *ft*
-- [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](db204c4e-33f4-4691-81f0-c082727f1af5.md) · *ft*
-- [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](e35e0dc2-96bb-46f7-9996-1eb1168b871f.md) · *ft*
-- [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](f4d633d4-450f-4585-bc65-0d662dc2b8ce.md) · *ft*
-- [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](f713da6b-506b-4ddf-8cb0-f3f053603d16.md) · *ft*
-- [Live news updates from May 26: Yellen says June 5 could be ‘X-date’, Turkish lira hits record low](fed2a9fa-15ba-40be-9fe3-0b0b4cbb59df.md) · *ft*
 - [Letter: Speedy resolution](1bc433df-dd40-4a3c-bd30-552827160a9f.md) · *ft*
 - [FT Crossword: Number 17,425](bb170de9-ec11-4256-a429-7f600bda0c98.md) · *ft*
 - [Letter: Taipei and Beijing are imagining the worst](0f66d587-0388-49fe-a2d2-68e223cf0caa.md) · *ft*

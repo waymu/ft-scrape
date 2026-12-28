@@ -1,6 +1,6 @@
 # 2022-03-15
 
-161 articles · [March 2022](../README.md)
+114 articles · [March 2022](../README.md)
 
 - [Letter: How Kissinger got it wrong predicting a ‘civil conflict’](34f6aabb-fa3d-4dbd-8a34-d112d3dc5b24.md) · *ft*
 - [FT Crossword: Number 17,043](6ec4fef5-9abb-40df-9659-eebdcfbde9c5.md) · *ft*
@@ -115,51 +115,4 @@
 - [FirstFT: Hopes for peace in Ukraine rise](386afa62-40d3-4fa1-a6ed-48e391ca5057.md) · *martin-wolf*
 - [Trafigura and Blackstone discussed investment of up to $3bn](bab6f685-4683-483f-b62f-c0a42143ffc8.md) · *markets*
 - [How influential are influencers at work?](d86590ca-039a-44c1-8e32-06c36b9009b6.md) · *ft*
-- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](0040c495-8142-4a16-8c17-ed51db45f412.md) · *ft*
-- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](00955e9d-751f-4e76-8219-2f8088de2087.md) · *ft*
-- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](0d1f8cbc-aadb-49c1-b59d-148a19b24357.md) · *ft*
-- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](1010b61f-e934-45af-ad1c-e9171e460bc8.md) · *ft*
-- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](141524e7-c044-42b0-9f69-9d3a7bc48f90.md) · *ft*
-- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](2aa55b3e-20b8-4e66-8cb1-5c42c4c73fe1.md) · *ft*
-- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](2aba26a2-d4ba-4370-aed1-f01b9c4e23e7.md) · *ft*
-- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](2efbf299-eaff-4eb9-bdf4-621621c04676.md) · *ft*
-- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](30c0d2d3-88a6-4fc6-a6e6-b89c9129d797.md) · *ft*
-- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](34effb67-c950-4c14-80fd-3ed127db84eb.md) · *ft*
-- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](37a5d682-75a9-4eb7-8054-bbbb744287a8.md) · *ft*
-- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](3800e1ee-d019-4345-aac0-b4dcc5277ddb.md) · *ft*
-- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](38b607fa-bd9b-4eb2-aa13-0cddd79ff932.md) · *ft*
-- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](3dfda8f5-f2ce-4079-8ce0-573a682e4e5e.md) · *ft*
-- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](3f21d053-d3e1-4b82-afac-7ac3df97e29b.md) · *ft*
-- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](42dce1b3-caf0-42a7-ac42-403553e1450d.md) · *ft*
-- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](4374e129-b48f-4dc9-98f3-90afdc75fcc6.md) · *ft*
-- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](449a1287-e913-41b6-9f24-ebfa5e53ab53.md) · *ft*
-- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](49827f98-bfdb-422f-955a-ac400926df62.md) · *ft*
-- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](56a3b98b-6811-4e68-b169-8aa431db7295.md) · *ft*
-- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](5a7c0648-f48b-4cfb-a163-95b922713201.md) · *ft*
-- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](5b080f66-fc7d-4eda-bae1-eceab6b2dc59.md) · *ft*
 - [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](6cf7229b-1aa7-435e-84d9-e3c7a094350d.md) · *ft*
-- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](7542ae42-cd2c-44a6-8de6-946cae5f57a0.md) · *ft*
-- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](76f13711-5687-4b12-bdfe-b28b9c715a60.md) · *ft*
-- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](79761e18-c3d3-4484-b201-4e98909a638d.md) · *ft*
-- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](7f2958c2-14d4-4803-9457-6d7886c550ac.md) · *ft*
-- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](810359ab-c6e4-4800-aaea-c20eae05af1c.md) · *ft*
-- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](85888c05-3872-48cc-bb44-70cea28a97d0.md) · *ft*
-- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](8ab108b3-b568-4a68-b007-d2bc7289d6bc.md) · *ft*
-- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](9d045769-030d-483d-b0df-7e3a93f9c181.md) · *ft*
-- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](a09a6b62-cece-4b75-81f0-ef03da3fd5fa.md) · *ft*
-- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](ae8b829a-f4f8-4be9-92a7-b6deb3d47d44.md) · *ft*
-- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](d3c85164-a1c9-4525-86a4-5c8f128d32fa.md) · *ft*
-- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](d5f86aa6-66d0-4b99-aa68-c8bf00b926cb.md) · *ft*
-- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](d6e30516-27a3-44de-9745-1f51768fd02d.md) · *ft*
-- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](d9c2bb85-49b5-4494-832a-27e46e152f2a.md) · *ft*
-- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](e2842c86-9831-480e-967c-e3799f898df4.md) · *ft*
-- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](e87eab2e-70f1-47d1-90ef-5f6dadf41091.md) · *ft*
-- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](e95247e0-12ce-4bbb-8259-a6fdc96f5d0e.md) · *ft*
-- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](ecdf2ad7-b00a-4a65-83cc-22da1bb7f177.md) · *ft*
-- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](ef199bfa-0c18-4894-baef-d9c67e0c8e83.md) · *ft*
-- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](f00abea9-1c91-4086-b092-66abbb5e2062.md) · *ft*
-- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](f1a21b87-0280-4761-9bf3-416db26452eb.md) · *ft*
-- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](f721f9f5-04c4-4e56-a4bd-6ed41c48c2e8.md) · *ft*
-- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](fd975e62-db21-4dd7-974e-1577c015f40c.md) · *ft*
-- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](ff66b421-d9b9-434b-a06d-44835aa59037.md) · *ft*
-- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](ffd517c5-affe-4b00-827f-7a94bfa2261d.md) · *ft*

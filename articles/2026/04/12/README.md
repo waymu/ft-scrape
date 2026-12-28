@@ -1,41 +1,8 @@
 # 2026-04-12
 
-79 articles · [April 2026](../README.md)
+46 articles · [April 2026](../README.md)
 
-- [Middle East war day 44 as it happened: US stock futures slide ahead of blockade; UK rules out role in key strait operation](0b851f8d-e15e-4deb-bb16-bb10508dea44.md) · *ft*
-- [Middle East war day 44 as it happened: US stock futures slide ahead of blockade; UK rules out role in key strait operation](1428fcd9-6c41-4a5b-9d04-aa4db2890120.md) · *ft*
-- [Middle East war day 44 as it happened: US stock futures slide ahead of blockade; UK rules out role in key strait operation](2937f3e5-efed-4a73-a5fa-2cced9a064f8.md) · *ft*
-- [Middle East war day 44 as it happened: US stock futures slide ahead of blockade; UK rules out role in key strait operation](29f4d003-dbae-4479-ac1f-bbb0a5d67ad2.md) · *ft*
-- [Middle East war day 44 as it happened: US stock futures slide ahead of blockade; UK rules out role in key strait operation](43987ba3-89b1-46b4-b789-829bd22432cc.md) · *ft*
-- [Middle East war day 44 as it happened: US stock futures slide ahead of blockade; UK rules out role in key strait operation](4ccd110a-a4ae-427c-be83-5d09901e5fad.md) · *ft*
-- [Middle East war day 44 as it happened: US stock futures slide ahead of blockade; UK rules out role in key strait operation](4ed38378-2441-46ba-ae3a-d1d491e30ec2.md) · *ft*
-- [Middle East war day 44 as it happened: US stock futures slide ahead of blockade; UK rules out role in key strait operation](51cfb762-a160-404e-875c-4034d4594bc2.md) · *ft*
 - [Middle East war day 44 as it happened: US stock futures slide ahead of blockade; UK rules out role in key strait operation](55e4467b-19c3-433e-851c-2966f60c9f84.md) · *ft*
-- [Middle East war day 44 as it happened: US stock futures slide ahead of blockade; UK rules out role in key strait operation](5a98931b-ef58-4518-ba13-f62615bc1965.md) · *ft*
-- [Middle East war day 44 as it happened: US stock futures slide ahead of blockade; UK rules out role in key strait operation](61d16ffa-5b30-4370-b3d6-a18c295a2c0a.md) · *ft*
-- [Middle East war day 44 as it happened: US stock futures slide ahead of blockade; UK rules out role in key strait operation](6c084de6-4cb7-4184-9e42-a36e0b1822ef.md) · *ft*
-- [Middle East war day 44 as it happened: US stock futures slide ahead of blockade; UK rules out role in key strait operation](78ea1723-ee61-4ff1-869c-6a3dcbe1c8a2.md) · *ft*
-- [Middle East war day 44 as it happened: US stock futures slide ahead of blockade; UK rules out role in key strait operation](8bb87171-60f1-425b-b3ab-fc6403f6c839.md) · *ft*
-- [Middle East war day 44 as it happened: US stock futures slide ahead of blockade; UK rules out role in key strait operation](98eb66f0-443f-4c7b-a3e7-f71083f2b0a1.md) · *ft*
-- [Middle East war day 44 as it happened: US stock futures slide ahead of blockade; UK rules out role in key strait operation](9916ab93-936a-41dd-8e83-21938509772a.md) · *ft*
-- [Middle East war day 44 as it happened: US stock futures slide ahead of blockade; UK rules out role in key strait operation](a4b4c5f3-d328-42c3-872c-b12e8e1b383c.md) · *ft*
-- [Middle East war day 44 as it happened: US stock futures slide ahead of blockade; UK rules out role in key strait operation](a697f697-922b-43aa-b7be-07c34defeb8d.md) · *ft*
-- [Middle East war day 44 as it happened: US stock futures slide ahead of blockade; UK rules out role in key strait operation](a726b3c2-36fc-4376-9e8f-691f064b7eb5.md) · *ft*
-- [Middle East war day 44 as it happened: US stock futures slide ahead of blockade; UK rules out role in key strait operation](a9376bf5-3ceb-48ac-84c6-10fbed9d9b85.md) · *ft*
-- [Middle East war day 44 as it happened: US stock futures slide ahead of blockade; UK rules out role in key strait operation](ad3eceb7-b5f4-4117-9cd7-0b2ff03a267d.md) · *ft*
-- [Middle East war day 44 as it happened: US stock futures slide ahead of blockade; UK rules out role in key strait operation](ad7170a4-4224-4d9a-9604-1685362695c4.md) · *ft*
-- [Middle East war day 44 as it happened: US stock futures slide ahead of blockade; UK rules out role in key strait operation](b144db53-c94e-4f0c-95bd-f4c11e3ab928.md) · *ft*
-- [Middle East war day 44 as it happened: US stock futures slide ahead of blockade; UK rules out role in key strait operation](bff5a6b0-86fc-47e2-9e60-064cb31aa9a3.md) · *ft*
-- [Middle East war day 44 as it happened: US stock futures slide ahead of blockade; UK rules out role in key strait operation](c93d9d40-e343-4885-886d-97dc5d645e91.md) · *ft*
-- [Middle East war day 44 as it happened: US stock futures slide ahead of blockade; UK rules out role in key strait operation](c9f29ee7-cc17-4efd-a59c-4fda24754d3f.md) · *ft*
-- [Middle East war day 44 as it happened: US stock futures slide ahead of blockade; UK rules out role in key strait operation](d7573c1d-909c-425b-9c76-d109ed0c2bce.md) · *ft*
-- [Middle East war day 44 as it happened: US stock futures slide ahead of blockade; UK rules out role in key strait operation](dba2dbc1-aa66-47de-a14b-0cbd3450edc3.md) · *ft*
-- [Middle East war day 44 as it happened: US stock futures slide ahead of blockade; UK rules out role in key strait operation](e1d44141-3300-4bee-868e-e20567b1f481.md) · *ft*
-- [Middle East war day 44 as it happened: US stock futures slide ahead of blockade; UK rules out role in key strait operation](e641e261-fc34-4f98-8994-6b8a92c4ae4b.md) · *ft*
-- [Middle East war day 44 as it happened: US stock futures slide ahead of blockade; UK rules out role in key strait operation](e6971309-71ae-4cec-afc2-de5be62c9389.md) · *ft*
-- [Middle East war day 44 as it happened: US stock futures slide ahead of blockade; UK rules out role in key strait operation](e798db2e-86d9-4675-98a4-61a99ab81351.md) · *ft*
-- [Middle East war day 44 as it happened: US stock futures slide ahead of blockade; UK rules out role in key strait operation](f72dbf82-0777-4c8c-a6a9-1c1f6e0052d6.md) · *ft*
-- [Middle East war day 44 as it happened: US stock futures slide ahead of blockade; UK rules out role in key strait operation](f9377717-b356-4393-9ccc-c184641bbac9.md) · *ft*
 - [US and Iran fail to reach deal after marathon talks](9ba4f9b7-8c8a-440c-87bf-f4de8b785f9f.md) · *ft*
 - [The historic Iranian palaces caught up in US-Israeli strikes](ae2855d8-f4e3-4138-ad14-d5bee53a804f.md) · *ft*
 - [Will Google’s TurboQuant algorithm hurt AI demand for memory chips?](12eaae3a-e1b8-47a0-9006-70fe319b130a.md) · *technology*

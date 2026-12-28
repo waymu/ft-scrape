@@ -1,6 +1,6 @@
 # 2021-12-13
 
-148 articles · [December 2021](../README.md)
+115 articles · [December 2021](../README.md)
 
 - [Letter: How film burnt benefits of peace into mass memory](89327f80-cdac-4c70-8194-75547b110f25.md) · *ft*
 - [Letter: Stay patient with Scottish and Southern Energy stock](5f6ad5a6-b389-4bb9-80f6-df4290f8dd9f.md) · *ft*
@@ -115,38 +115,5 @@
 - [FirstFT: China reports its first case of Omicron](94320618-229b-4f69-8ed2-c7a3d5825f9d.md) · *ft*
 - [Correction: MiniTV](13984ffe-084a-467e-a66f-08d9846cedd6.md) · *ft*
 - [US chip material maker Entegris doubles Taiwan investment to $500m](3d254834-1d0c-4bb1-b870-1efd158d1149.md) · *technology*
-- [News updates from December 14: Boris Johnson hit by big Tory rebellion on Covid restrictions, US Senate votes to lift debt ceiling, France considers tighter rules on UK travellers as Omicron spreads](08767bf4-b80c-4bd9-831f-42471aace250.md) · *ft*
-- [News updates from December 14: Boris Johnson hit by big Tory rebellion on Covid restrictions, US Senate votes to lift debt ceiling, France considers tighter rules on UK travellers as Omicron spreads](105842d7-f014-4e67-942c-5b3be4635e05.md) · *ft*
-- [News updates from December 14: Boris Johnson hit by big Tory rebellion on Covid restrictions, US Senate votes to lift debt ceiling, France considers tighter rules on UK travellers as Omicron spreads](166220b7-3cb6-405f-a465-adea83036fa8.md) · *ft*
 - [News updates from December 14: Boris Johnson hit by big Tory rebellion on Covid restrictions, US Senate votes to lift debt ceiling, France considers tighter rules on UK travellers as Omicron spreads](178c692f-82a4-407e-9992-f251c2f5d13d.md) · *ft*
-- [News updates from December 14: Boris Johnson hit by big Tory rebellion on Covid restrictions, US Senate votes to lift debt ceiling, France considers tighter rules on UK travellers as Omicron spreads](1a086965-2ee7-45af-8261-d315ca92d67b.md) · *ft*
-- [News updates from December 14: Boris Johnson hit by big Tory rebellion on Covid restrictions, US Senate votes to lift debt ceiling, France considers tighter rules on UK travellers as Omicron spreads](2e9a697d-49b3-4618-8720-d7164f447c5f.md) · *ft*
-- [News updates from December 14: Boris Johnson hit by big Tory rebellion on Covid restrictions, US Senate votes to lift debt ceiling, France considers tighter rules on UK travellers as Omicron spreads](3458afb7-1d74-4929-92a1-4407abdd104f.md) · *ft*
-- [News updates from December 14: Boris Johnson hit by big Tory rebellion on Covid restrictions, US Senate votes to lift debt ceiling, France considers tighter rules on UK travellers as Omicron spreads](3f7e5581-b000-41ae-98ab-fa9a1694c572.md) · *ft*
-- [News updates from December 14: Boris Johnson hit by big Tory rebellion on Covid restrictions, US Senate votes to lift debt ceiling, France considers tighter rules on UK travellers as Omicron spreads](44b96cb2-174a-4a97-8712-42a485347b83.md) · *ft*
-- [News updates from December 14: Boris Johnson hit by big Tory rebellion on Covid restrictions, US Senate votes to lift debt ceiling, France considers tighter rules on UK travellers as Omicron spreads](4d197127-8cf0-4d08-a24d-07f15431f787.md) · *ft*
-- [News updates from December 14: Boris Johnson hit by big Tory rebellion on Covid restrictions, US Senate votes to lift debt ceiling, France considers tighter rules on UK travellers as Omicron spreads](58410d9d-d0fa-4394-86fb-45b4cb1e76e1.md) · *ft*
-- [News updates from December 14: Boris Johnson hit by big Tory rebellion on Covid restrictions, US Senate votes to lift debt ceiling, France considers tighter rules on UK travellers as Omicron spreads](5f7db25d-aa3c-4ce5-a03d-0c0692486652.md) · *ft*
-- [News updates from December 14: Boris Johnson hit by big Tory rebellion on Covid restrictions, US Senate votes to lift debt ceiling, France considers tighter rules on UK travellers as Omicron spreads](62e7d66e-d76e-4c0b-870b-2f326261d1d7.md) · *ft*
-- [News updates from December 14: Boris Johnson hit by big Tory rebellion on Covid restrictions, US Senate votes to lift debt ceiling, France considers tighter rules on UK travellers as Omicron spreads](6ed7dd39-17e3-40d4-aeb2-d9802ead2a07.md) · *ft*
-- [News updates from December 14: Boris Johnson hit by big Tory rebellion on Covid restrictions, US Senate votes to lift debt ceiling, France considers tighter rules on UK travellers as Omicron spreads](72df88cb-368e-4575-a30c-5e7556d1f240.md) · *ft*
-- [News updates from December 14: Boris Johnson hit by big Tory rebellion on Covid restrictions, US Senate votes to lift debt ceiling, France considers tighter rules on UK travellers as Omicron spreads](74c9b6b2-ba59-4910-99ec-52c21a12cd04.md) · *ft*
-- [News updates from December 14: Boris Johnson hit by big Tory rebellion on Covid restrictions, US Senate votes to lift debt ceiling, France considers tighter rules on UK travellers as Omicron spreads](94a71122-c44b-4c9d-b1e0-be1407af1ca8.md) · *ft*
-- [News updates from December 14: Boris Johnson hit by big Tory rebellion on Covid restrictions, US Senate votes to lift debt ceiling, France considers tighter rules on UK travellers as Omicron spreads](989dc07a-79a6-46b8-9ab6-78d5371de054.md) · *ft*
-- [News updates from December 14: Boris Johnson hit by big Tory rebellion on Covid restrictions, US Senate votes to lift debt ceiling, France considers tighter rules on UK travellers as Omicron spreads](98b756c9-19e6-489c-9254-82e4ea0fadeb.md) · *ft*
-- [News updates from December 14: Boris Johnson hit by big Tory rebellion on Covid restrictions, US Senate votes to lift debt ceiling, France considers tighter rules on UK travellers as Omicron spreads](9cc07c4f-fd7b-474e-9bb9-949c37fda729.md) · *ft*
-- [News updates from December 14: Boris Johnson hit by big Tory rebellion on Covid restrictions, US Senate votes to lift debt ceiling, France considers tighter rules on UK travellers as Omicron spreads](9cce905d-da72-4a14-88c9-be852440802c.md) · *ft*
-- [News updates from December 14: Boris Johnson hit by big Tory rebellion on Covid restrictions, US Senate votes to lift debt ceiling, France considers tighter rules on UK travellers as Omicron spreads](a4c33e4a-06b2-4c20-b167-32855b2aab33.md) · *ft*
-- [News updates from December 14: Boris Johnson hit by big Tory rebellion on Covid restrictions, US Senate votes to lift debt ceiling, France considers tighter rules on UK travellers as Omicron spreads](a64ccef1-457a-47bd-92b3-b57b3eeac2ce.md) · *ft*
-- [News updates from December 14: Boris Johnson hit by big Tory rebellion on Covid restrictions, US Senate votes to lift debt ceiling, France considers tighter rules on UK travellers as Omicron spreads](ae6f2aa8-552b-4863-a024-c2543d1f09fd.md) · *ft*
-- [News updates from December 14: Boris Johnson hit by big Tory rebellion on Covid restrictions, US Senate votes to lift debt ceiling, France considers tighter rules on UK travellers as Omicron spreads](b3518001-bbf5-4a21-a852-a35994aa0484.md) · *ft*
-- [News updates from December 14: Boris Johnson hit by big Tory rebellion on Covid restrictions, US Senate votes to lift debt ceiling, France considers tighter rules on UK travellers as Omicron spreads](bd36a000-5375-48a0-ac2a-dc0a168b5c45.md) · *ft*
-- [News updates from December 14: Boris Johnson hit by big Tory rebellion on Covid restrictions, US Senate votes to lift debt ceiling, France considers tighter rules on UK travellers as Omicron spreads](d634f5fe-f709-4806-990b-65a8af42e80c.md) · *ft*
-- [News updates from December 14: Boris Johnson hit by big Tory rebellion on Covid restrictions, US Senate votes to lift debt ceiling, France considers tighter rules on UK travellers as Omicron spreads](d92ef4ad-e1e3-4f7a-b488-754a37167cf6.md) · *ft*
-- [News updates from December 14: Boris Johnson hit by big Tory rebellion on Covid restrictions, US Senate votes to lift debt ceiling, France considers tighter rules on UK travellers as Omicron spreads](dba9cb5d-e091-4057-ab26-a905beb157e2.md) · *ft*
-- [News updates from December 14: Boris Johnson hit by big Tory rebellion on Covid restrictions, US Senate votes to lift debt ceiling, France considers tighter rules on UK travellers as Omicron spreads](de299b93-3624-4164-a214-2e7da4f9be1d.md) · *ft*
-- [News updates from December 14: Boris Johnson hit by big Tory rebellion on Covid restrictions, US Senate votes to lift debt ceiling, France considers tighter rules on UK travellers as Omicron spreads](e44bad92-1261-4efe-aef8-2bffad7e4c35.md) · *ft*
-- [News updates from December 14: Boris Johnson hit by big Tory rebellion on Covid restrictions, US Senate votes to lift debt ceiling, France considers tighter rules on UK travellers as Omicron spreads](e4cf4fe9-c754-43a5-9d0e-cbd6a440e02a.md) · *ft*
-- [News updates from December 14: Boris Johnson hit by big Tory rebellion on Covid restrictions, US Senate votes to lift debt ceiling, France considers tighter rules on UK travellers as Omicron spreads](eb988d7b-b1c5-4a2b-abdc-eb23fc62777e.md) · *ft*
-- [News updates from December 14: Boris Johnson hit by big Tory rebellion on Covid restrictions, US Senate votes to lift debt ceiling, France considers tighter rules on UK travellers as Omicron spreads](fe244d85-785e-4ae1-9b4d-22704b976e36.md) · *ft*
 - [Lewis Hamilton comes second in controversial Abu Dhabi F1 ruling](d16f52df-8574-468a-959a-ee083d226ae4.md) · *ft*

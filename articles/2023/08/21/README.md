@@ -1,6 +1,6 @@
 # 2023-08-21
 
-123 articles · [August 2023](../README.md)
+92 articles · [August 2023](../README.md)
 
 - [Letter: Bosses must embrace their climate-conscious staff](43259f37-1968-4868-99e7-e73387d4addb.md) · *ft*
 - [Letter: Why Europe’s democratic deficit myth lives on in UK](285195bb-08bf-4878-9b41-16132b225dc1.md) · *ft*
@@ -88,38 +88,7 @@
 - [SoftBank’s Arm unveils plans for biggest US IPO in nearly 2 years](36bc706f-66a1-48e3-8c20-ab4966cb0fce.md) · *markets* (technology)
 - [Rishi Sunak’s policies will add to UK asylum backlog, think-tank warns](c1a8f665-d224-4635-9778-c95059100970.md) · *ft*
 - [FirstFT: UK chip designer Arm unveils US IPO plans](7c464758-4beb-400c-8b43-eb110db921be.md) · *ft*
-- [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](163c875e-10b6-44b6-be82-163d4221b5a7.md) · *ft*
-- [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](215a981c-bbd4-4b2d-9577-fc1809673d85.md) · *ft*
-- [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](256e68f3-9e40-4675-bc6b-d3a088472e72.md) · *ft*
-- [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](34b68db8-6ef4-41f2-a9cb-162974137a10.md) · *ft*
-- [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](48915f1f-0040-44b2-98bc-0fe49322b2d2.md) · *ft*
-- [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](4d63b4fd-69e6-42da-8618-48779e790cc9.md) · *ft*
-- [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](4e3ba252-4221-4686-91e8-bec497595482.md) · *equities*
-- [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](55e6f1b4-73ca-4b70-884d-45d82fcb4663.md) · *ft*
-- [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](59619283-2a74-41e0-81b0-a3e5f5336237.md) · *ft*
-- [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](5ac21f28-b8fd-475a-9999-7e872a5cf6a1.md) · *ft*
-- [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](5bccb38e-3760-43bf-9347-32c9366de998.md) · *ft*
-- [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](5e1d3573-8b9e-4310-981d-dd3b583f8fd2.md) · *ft*
-- [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](71307e38-f1af-4e02-9bd4-b8a96702659e.md) · *ft*
-- [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](7444e377-1b5a-4638-921e-0e3dcecaefed.md) · *ft*
-- [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](758ad685-6cc2-4b8f-965c-5eb17df3256f.md) · *ft*
-- [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](7f4077da-6fdc-4751-8378-7cde69eb061c.md) · *ft*
-- [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](8e54ef49-14f7-4545-b468-2ca3cbe61242.md) · *ft*
-- [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](937faa71-a232-47f6-876c-9cade37e41a5.md) · *ft*
-- [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](a1c5c3dc-6767-4be5-85dd-66e4610a2549.md) · *ft*
-- [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](a1f41169-f26d-4bca-b6a5-30342eaf2e6d.md) · *ft*
-- [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](a4b1711e-5dc1-4afb-83ed-b0f60f871a6b.md) · *ft*
-- [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](a730fd82-9ee7-4bf5-8af6-c89532dbb5a8.md) · *ft*
-- [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](a827d076-93e3-42de-a0f5-21917dbcf41b.md) · *ft*
-- [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](a83d8157-7506-41ea-8028-aa5080185d56.md) · *ft*
-- [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](bbcedf32-34b5-4420-966c-415fff331efc.md) · *ft*
-- [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](d10e580f-3573-4e48-ae1e-3de492508a43.md) · *ft*
-- [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](d5fa3ef5-9ecd-44d8-9576-84a47e927c43.md) · *ft*
-- [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](d7262fcf-dfb3-4416-a1ac-33d9f20ef702.md) · *ft*
-- [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](ddffb44c-e490-4e29-b379-c4baf9fbe3b0.md) · *ft*
-- [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](e3a035d2-f33a-461f-b657-6df631815666.md) · *ft*
-- [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](e4b6ea57-ad5b-45c2-abf6-9e9c7f990a01.md) · *ft*
-- [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](eac99f44-add1-4a08-94e9-d496d4821d6c.md) · *ft*
+- [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](4e3ba252-4221-4686-91e8-bec497595482.md) · *ft*
 - [Letter: Business benefits by being open on sustainability data](01ef8e4c-5a9b-459a-88fd-515e538d4614.md) · *ft*
 - [FT Crossword: Number 17,501](572ec397-e4cd-4a95-bb29-bf33e3328d2e.md) · *ft*
 - [Letter: Schumpeter’s view on the tax state is worth recalling](cafa550d-2ac7-4c23-bcca-cb871aaef19f.md) · *ft*

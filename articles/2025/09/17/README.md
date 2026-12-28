@@ -1,6 +1,6 @@
 # 2025-09-17
 
-137 articles · [September 2025](../README.md)
+110 articles · [September 2025](../README.md)
 
 - [China trials its first advanced tools for AI chipmaking](8fd79522-e34f-4633-bc87-ef0aae2d9159.md) · *technology*
 - [Robert Redford, Hollywood icon, dies](b1954a4c-2f08-43ad-8ce6-a315b43501b0.md) · *ft*
@@ -55,34 +55,7 @@
 - [August inflation in line with expectations marks a relief for BoE](50331f72-7a83-4bb0-8bfa-918c190ce6b1.md) · *ft*
 - [Transcript: Private equity’s public reckoning](a7b9886c-a0ec-4e76-bca1-1150bea93d3d.md) · *ft*
 - [Correction: tirzepatide weight loss](aac2f750-2a8e-4712-8fba-4257304a7712.md) · *ft*
-- [Trump’s state visit as it happened: US-UK special relationship will endure, says president](026ef5ef-d663-478f-8159-585d4de5a78a.md) · *ft*
-- [Trump’s state visit as it happened: US-UK special relationship will endure, says president](05f3e0b7-caa1-4d04-9039-b42ddfd2a5c1.md) · *ft*
-- [Trump’s state visit as it happened: US-UK special relationship will endure, says president](0765a394-f60d-4763-8cb0-afe390665a94.md) · *ft*
-- [Trump’s state visit as it happened: US-UK special relationship will endure, says president](07881b11-6919-4e77-bba3-00740eddcbdc.md) · *ft*
-- [Trump’s state visit as it happened: US-UK special relationship will endure, says president](12eb1d3b-067e-4f24-b2d1-43bc381edd97.md) · *ft*
-- [Trump’s state visit as it happened: US-UK special relationship will endure, says president](13adb342-953f-4f4a-a5c2-4a314e8b304e.md) · *ft*
-- [Trump’s state visit as it happened: US-UK special relationship will endure, says president](1ce023fd-c977-40ad-b726-d2830eb3be18.md) · *ft*
-- [Trump’s state visit as it happened: US-UK special relationship will endure, says president](1ed54bf3-6c88-44ee-a1b2-c460f78160f5.md) · *ft*
-- [Trump’s state visit as it happened: US-UK special relationship will endure, says president](1f53c09d-62ab-41cc-be4e-ef62ed013ebb.md) · *ft*
-- [Trump’s state visit as it happened: US-UK special relationship will endure, says president](3c2a4a68-ed32-4bf8-8726-e10db01c98ad.md) · *ft*
-- [Trump’s state visit as it happened: US-UK special relationship will endure, says president](43019b61-3236-41b6-b8f2-4bf958a2e969.md) · *ft*
 - [Trump’s state visit as it happened: US-UK special relationship will endure, says president](46875865-55fd-4b21-8fbe-ebda5b7ba22a.md) · *ft*
-- [Trump’s state visit as it happened: US-UK special relationship will endure, says president](46e02edc-96c6-44ad-89da-dd35b94c8f9e.md) · *ft*
-- [Trump’s state visit as it happened: US-UK special relationship will endure, says president](4d1706e5-9cb3-473e-809a-4c84d60e396b.md) · *ft*
-- [Trump’s state visit as it happened: US-UK special relationship will endure, says president](56586e6a-51f7-4455-bdca-0e33b5c214f8.md) · *ft*
-- [Trump’s state visit as it happened: US-UK special relationship will endure, says president](57c8c79c-a554-416f-ad9f-fc60ce62d3de.md) · *ft*
-- [Trump’s state visit as it happened: US-UK special relationship will endure, says president](63101dd5-70ba-46f3-9af5-4f781415580d.md) · *ft*
-- [Trump’s state visit as it happened: US-UK special relationship will endure, says president](6e2477bd-a719-4613-bf2c-bbbca7df80ef.md) · *ft*
-- [Trump’s state visit as it happened: US-UK special relationship will endure, says president](a1ef5b2b-d989-4969-8f0c-08de38980170.md) · *ft*
-- [Trump’s state visit as it happened: US-UK special relationship will endure, says president](bbadaac5-1ed7-4d0a-b5bb-ebb59aa83a91.md) · *ft*
-- [Trump’s state visit as it happened: US-UK special relationship will endure, says president](be882026-a113-47aa-8023-7f632a7a4282.md) · *ft*
-- [Trump’s state visit as it happened: US-UK special relationship will endure, says president](cb42d813-e72e-4bae-8b22-4496b1347b2e.md) · *ft*
-- [Trump’s state visit as it happened: US-UK special relationship will endure, says president](e784f486-fa22-4e17-bbf7-ba55853dc86c.md) · *ft*
-- [Trump’s state visit as it happened: US-UK special relationship will endure, says president](e94d2d26-048d-45c3-9c4c-8c672e95290b.md) · *ft*
-- [Trump’s state visit as it happened: US-UK special relationship will endure, says president](ed0454df-f220-484f-94c5-3b252fd5edf2.md) · *ft*
-- [Trump’s state visit as it happened: US-UK special relationship will endure, says president](f1053e67-1964-443c-bcb2-b52800622779.md) · *ft*
-- [Trump’s state visit as it happened: US-UK special relationship will endure, says president](f7441bba-b219-4d92-bcd9-c7cec1246258.md) · *ft*
-- [Trump’s state visit as it happened: US-UK special relationship will endure, says president](fa4cb016-7d3c-4ea7-8974-15a34e851ed5.md) · *ft*
 - [PwC UK cuts jobs as revenue growth slows sharply](48468901-2b38-4064-986a-39c35a1f377d.md) · *ft*
 - [China bans tech companies from buying Nvidia’s AI chips](12adf92d-3e34-428a-8d61-c9169511915c.md) · *technology*
 - [Labour’s strategy has been all pain, no gain](6567685b-115f-4ca3-ae94-8bc6cbdae247.md) · *ft*

@@ -1,6 +1,6 @@
 # 2023-08-03
 
-149 articles · [August 2023](../README.md)
+116 articles · [August 2023](../README.md)
 
 - [Donald Trump indicted for attempting to overthrow 2020 election](a9bd0aec-df39-4a0f-b1ce-e28e3c661c86.md) · *ft*
 - [Indian opposition corners Narendra Modi on Manipur violence as fears of wider unrest grow](64018b44-677a-4e7b-a5c3-3eee6af483ec.md) · *ft*
@@ -114,40 +114,7 @@
 - [Letter: AI tools must be open to scrutiny and public debate](d2e76759-b5e0-4161-98b1-7f50339d2d48.md) · *ft*
 - [Pay UK households to accept new power lines, report urges](8eee1ecd-59ef-474a-8d7f-909da735063a.md) · *ft*
 - [New diagnostic centres to boost NHS testing capacity in England](1f050548-feed-41dd-8775-0ad902a4bf96.md) · *ft*
-- [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](016d8637-a4ae-4d34-9d95-d83cdfc9c6ef.md) · *ft*
-- [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](06c17f15-214a-4f96-96d2-576398003e28.md) · *ft*
-- [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](09945a6a-7b1b-47e8-8b15-a052e7736cf4.md) · *ft*
-- [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](0c9c52a0-ccff-4829-b911-8ce3721b4ff5.md) · *ft*
-- [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](1d38bd38-cf57-468d-aa5a-6539abf9bfa8.md) · *ft*
-- [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](21213728-ae01-45c4-8d8f-77468f9fe83b.md) · *ft*
-- [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](21a3e4b4-8800-47bd-9369-f55dd5d6938a.md) · *ft*
-- [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](27651810-1d78-45b8-a271-4b5296f8242e.md) · *ft*
-- [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](2b073e10-ba08-4267-9c2f-b398789ac117.md) · *ft*
-- [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](311d131d-27e1-4a38-90d5-a6a217fbeb8f.md) · *ft*
-- [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](337a22a3-55fe-422c-86bb-0ad6cc353dca.md) · *ft*
-- [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](3ba9e036-65d4-4e5b-9580-40252d8e310a.md) · *ft*
-- [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](4092da63-7256-439b-88aa-707b987e40c4.md) · *ft*
-- [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](471ec0aa-f2e7-41fc-8967-f5f4f23811fb.md) · *ft*
-- [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](5340fb04-00e3-4d64-adc0-3b1844591d05.md) · *ft*
-- [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](60580b6f-3ddd-4e6e-af9b-ecff204a3edc.md) · *ft*
-- [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](6d7a40bf-c8bf-4410-9fd3-fd974eb678c2.md) · *ft*
-- [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](86e75982-9cec-4626-8c7d-49d8f8c237c7.md) · *ft*
-- [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](89dfdaa6-eea4-49bb-ae1d-fcfda2dd5cbd.md) · *ft*
-- [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](8d1a0dfb-4402-423e-8e92-67a91682fdad.md) · *ft*
-- [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](8d52bcc3-a671-4e7c-beb5-a18bf753f2f2.md) · *ft*
-- [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](90bb433d-b743-43bf-acc6-d1d5e8075eee.md) · *ft*
-- [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](95afc3aa-78ee-4991-bbb2-471a145741c0.md) · *ft*
-- [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](96a09972-0688-4ca7-93c4-459eb42d1f72.md) · *ft*
-- [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](a796de5a-9111-4a3a-b93a-2f2f39992bab.md) · *ft*
-- [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](a842692d-c648-4327-8523-18c08afc8c98.md) · *ft*
-- [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](ac4951ac-b1dc-4335-99fb-2bf7b5babe3f.md) · *ft*
-- [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](af26b938-f27c-487c-b1f5-5fbdc1a7fde6.md) · *ft*
-- [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](b073a38a-c7ea-4139-8295-3c4d0042bfa7.md) · *ft*
-- [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](c28b6fe1-0135-4102-8bff-9e11aaa65eaa.md) · *ft*
-- [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](df43390a-4c75-408b-a1a2-c512059c9cc0.md) · *ft*
-- [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](f4f4ac78-3340-46df-af91-85c10a732f0e.md) · *ft*
 - [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](f5711b56-e82e-441f-9e0c-41fa13cf603d.md) · *ft*
-- [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](fc73f25a-7ecd-4092-98c1-76acc3257faa.md) · *ft*
 - [KKR in talks to buy publisher Simon & Schuster for more than $1.6bn](8caf5427-c383-44ca-8330-50caab7280d5.md) · *ft*
 - [Rishi Sunak’s dash for oil and gas](f7d5c73d-4268-4c48-b8d4-2b34c591e6a1.md) · *ft*
 - [BoE pushes interest rates up to 5.25%](52559f1e-4c79-45bb-9b74-6affb8f20682.md) · *ft*

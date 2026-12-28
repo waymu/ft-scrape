@@ -1,6 +1,6 @@
 # 2023-05-17
 
-159 articles · [May 2023](../README.md)
+115 articles · [May 2023](../README.md)
 
 - [South Korea gets tough on tech leaks to China](9e72a96f-5d92-460f-a154-0715c343e7c9.md) · *technology*
 - [Populist rightwingers hold conference in Westminster](e10bafc3-795c-490b-9147-e33c27fb2c37.md) · *ft*
@@ -113,51 +113,7 @@
 - [Correction: OxyContin](f6beafc1-9207-4622-8f86-d979b978c0c2.md) · *ft*
 - [FT Crossword: Number 17,418](fb0fb931-858b-41e5-a197-628684e0fe1d.md) · *ft*
 - [Letter: Forecasting economic trends is a mug’s game](6608c979-6a09-42b2-aa6c-ac84834cb678.md) · *ft*
-- [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](0fda5171-f993-466c-90bc-b41a7c811d42.md) · *ft*
-- [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](10598639-80ab-4f8f-8c21-2c1b7d331931.md) · *ft*
-- [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](164ef054-0d19-434c-963d-91019c2cddc7.md) · *ft*
-- [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](1766f190-1900-4a5e-94e4-7a9875d78b3a.md) · *ft*
-- [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](18bf93b3-4590-49c6-b247-85e04d2aabdb.md) · *ft*
-- [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](210782dd-7ca0-4240-98f6-8b50fa7b12c9.md) · *ft*
-- [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](223f9cdc-cc84-437c-904b-258bc6beffc8.md) · *ft*
-- [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](265b774d-f4bf-4bef-a000-520ee8109c99.md) · *ft*
-- [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](316e6672-47d2-4536-9837-0199e31721ad.md) · *ft*
-- [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](3eb02dfd-e9f6-4d4d-a826-1d8a41f09b61.md) · *ft*
 - [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](455fce45-02ed-4fb8-aa1f-6992822c1915.md) · *ft*
-- [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](47106d0b-408d-4129-a9fb-b5d77a1b24b5.md) · *ft*
-- [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](4a15b7cf-25ca-4ab9-a53f-26afab4efd5d.md) · *ft*
-- [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](4cc94c3a-1654-45bf-8b94-de5dd7b1f0d8.md) · *ft*
-- [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](50d244cf-9c3d-4d78-853c-44f16392a695.md) · *ft*
-- [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](5877de84-c401-4e19-a447-77d6a84d3450.md) · *ft*
-- [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](625e7e8e-4913-4ad6-8c9d-e27e4748a880.md) · *ft*
-- [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](640c5030-d333-4709-a58c-16fb542a2109.md) · *ft*
-- [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](65b7ef2b-50a2-450d-bc37-744955958e6e.md) · *ft*
-- [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](6c5f3869-8cea-4097-ae81-265f91220336.md) · *ft*
-- [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](74c1bf91-91f4-42cd-8028-c304d3cfcd0e.md) · *ft*
-- [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](7d941a63-2b61-4c67-862c-8625f43d2594.md) · *ft*
-- [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](7ead0d85-50ed-4a83-af50-0583de257ec7.md) · *ft*
-- [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](804784db-2983-468c-94dc-8f2ed7549218.md) · *ft*
-- [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](82e91566-eb7e-49c7-9a03-7c440a790a8a.md) · *ft*
-- [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](845047a7-bb5f-4599-8487-f81cd31b74fd.md) · *ft*
-- [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](8969ace2-b193-4a51-afff-34e10159094c.md) · *ft*
-- [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](a938f89c-0011-4a28-ac2a-c872345bc8c8.md) · *ft*
-- [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](b152e1d3-f096-4dc9-8e25-bc16e4ec3ee7.md) · *ft*
-- [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](b1911874-1792-4ab2-b733-2eb029f68580.md) · *ft*
-- [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](b41af084-ef36-4e69-8853-1ffceb6e5045.md) · *ft*
-- [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](b88ef2fa-efce-47df-a388-22260ba303ed.md) · *ft*
-- [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](c487bd5e-86dc-4f8a-b857-4761d7563dee.md) · *ft*
-- [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](c82afa1c-9e7a-426e-aff7-765f956d34f6.md) · *ft*
-- [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](c82cb608-8296-42ca-ad65-1b2cbdcc75cf.md) · *ft*
-- [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](cbc22f64-0e43-4205-a0e0-9af3634dca0c.md) · *ft*
-- [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](d69a55c7-1ff6-47ea-a8ef-62b9db02ff24.md) · *ft*
-- [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](e140f30a-384a-4077-b647-fe37195cfb58.md) · *ft*
-- [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](e3d42747-06bd-432a-bbbf-9b41e19c8c23.md) · *ft*
-- [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](ea974c00-cda3-4ae4-8bdd-a92d814f73ce.md) · *ft*
-- [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](f28f6af8-9cda-4580-9beb-58e4f67cb7a0.md) · *ft*
-- [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](f2b9ded4-677b-422a-a108-dce9fd08c3a3.md) · *ft*
-- [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](f5bcc998-82d0-43f5-a026-2a90227ed073.md) · *ft*
-- [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](f9f29cf3-a146-4823-b748-9ea511a76dff.md) · *ft*
-- [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](fa564e58-0524-4d4f-825d-1b2e86de3e43.md) · *ft*
 - [Letter: Why Poles are right to seek reparations from Germany](c55c1434-3140-4669-885f-701b86c98a3e.md) · *ft*
 - [Letter: Ex-official takes offence at EU apparatchik ‘sneer’](372aec58-7fa6-472c-9bbc-d56915104b04.md) · *ft*
 - [Letter: Pension fund assets could be made to work for benefit of all](843c25b8-db04-4336-a1e6-22cb212028a6.md) · *ft*

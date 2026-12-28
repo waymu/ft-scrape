@@ -1,6 +1,6 @@
 # 2024-08-14
 
-160 articles · [August 2024](../README.md)
+113 articles · [August 2024](../README.md)
 
 - [Letter: Canada pensions may not be best model for Britain](67ba1871-3a60-4d9c-b8b0-d7845d88ceec.md) · *ft*
 - [Letter: No, our newts don’t rely on Brussels for protection](49efdb76-a081-4c59-9f67-9c850d5e374f.md) · *ft*
@@ -57,7 +57,6 @@
 - [Germany’s Rheinmetall in US defence push with $950mn acquisition](3daacd0e-93a7-44be-bb71-53f1b0e620af.md) · *ft*
 - [Recipe: Pork, pistachios and the perfect high summer peach](208a7b7d-849d-4ca6-86a9-bb6a4427767b.md) · *ft*
 - [FT series: the Uninsurable World](11ef021c-d95b-44d4-b8f8-e9b2624d3ff7.md) · *ft*
-- [FT series: the Uninsurable World](7991ebfc-b776-414d-8765-f9e35e86bb5c.md) · *ft*
 - [Hedge fund Caxton makes $270mn in market turmoil](bcf71461-3a38-4e50-8de4-69c7f532cc79.md) · *markets*
 - [Ukraine launches war’s ‘largest’ drone attack on Russian airfields](0c98c8b1-0f1e-49f6-8152-7aed007e3166.md) · *ft*
 - [UK needs no lessons from apologists for rioters](c3dd8dbd-e203-45af-b5b3-36c993900d2a.md) · *ft*
@@ -113,52 +112,6 @@
 - [Shareholders’ lawyers in $1bn Dell case clinch $267mn fee award](13f9c087-0c51-4cec-8468-66e78288d167.md) · *ft*
 - [FirstFT: SoftBank discussed AI chip tie-up with Intel to challenge Nvidia](4db0c297-2900-4943-b75f-0f4e1cc05923.md) · *ft*
 - [Donald Trump promises an ‘economic boom’ if he wins US election](f1f7c509-1d80-4d4b-ba1d-fcc29c11b80c.md) · *ft*
-- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](044c6c8b-cb44-4b6f-a7c7-dd19886b516a.md) · *ft*
-- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](0b5e480a-14ea-4022-859a-8ad5ba68473b.md) · *ft*
-- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](11a4699c-6023-4369-b1de-f03ce4d100b8.md) · *ft*
-- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](2746ceef-e137-4181-b0ed-72072e135cd8.md) · *ft*
-- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](2785ffbb-875a-4526-8610-3fdfa126c192.md) · *ft*
-- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](2abddbe2-c022-4ab7-8065-460ae2dabace.md) · *ft*
-- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](2cecc923-11bf-4b2e-a4db-ce65b2d7f8b4.md) · *ft*
-- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](361aa43d-1c76-4626-8bca-339f032e8897.md) · *ft*
-- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](41a40acc-56f2-416b-ac39-4adf183628b4.md) · *ft*
-- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](45132c39-1d85-479f-b961-5a67d8cae24d.md) · *ft*
-- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](45204214-22f5-4ea0-8fd9-a70e3facce44.md) · *ft*
-- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](4a7c4f48-2af5-4d1c-abcb-79865e352b7c.md) · *ft*
-- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](4ad4e95e-ea43-4b84-b0c4-e2fad6bdedd0.md) · *ft*
-- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](5cebcc60-7b15-4017-9b1a-726420b143c3.md) · *ft*
-- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](5d0e75d8-37dc-4fbf-9409-2c3d93ef3ae5.md) · *ft*
-- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](5e362027-f71d-4010-b24b-751a745db8b7.md) · *ft*
-- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](5ea608d7-6258-4cd3-8f9f-da2129917251.md) · *ft*
-- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](5ed6e6fe-df2d-40b5-aa1d-3cdb0d84d0b7.md) · *ft*
-- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](66809894-8f28-45ba-8c4a-030683c886eb.md) · *ft*
-- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](71447726-7b3f-469b-8989-904c8d8daa31.md) · *ft*
-- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](721724fd-df3e-40bf-8f68-f3cda100d53e.md) · *ft*
-- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](734ae900-b85b-4b58-8c79-2d05b3023a4b.md) · *ft*
-- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](7ce38012-e9bf-4525-91b7-4e74e19b8b27.md) · *ft*
-- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](80e45233-81f7-45fe-ad5d-53a2bafb3e07.md) · *ft*
-- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](814df31f-b67d-4a36-95f5-4cad97444ec9.md) · *ft*
-- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](82787470-9a9a-4baa-9e7e-a18435c75e29.md) · *ft*
-- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](82a8cb31-948d-40c5-bf8a-bebddb5d8007.md) · *ft*
-- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](92d18d3f-ef45-4697-acc3-ac919143f6c9.md) · *ft*
-- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](9ed5cf72-0988-42dd-8a88-3e50b198c9ff.md) · *ft*
-- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](a1c478c4-5a40-414b-8e53-50b92a32032d.md) · *ft*
-- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](a87c5c80-d1fb-4876-a303-e787610b4021.md) · *ft*
-- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](aa26a46a-5c0a-493a-8938-61d1c51d3d61.md) · *ft*
-- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](b1942536-bfe7-40e9-8070-55e8549bce0d.md) · *ft*
-- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](c0364c55-79eb-4f32-ac0e-e16fe2037359.md) · *ft*
-- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](c6a81fa6-b026-4e05-a68b-720c66208c48.md) · *ft*
-- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](c9547d09-326c-4fbb-b9e5-8605366b6a73.md) · *ft*
-- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](cb3c9b43-c93a-45b8-a9db-6657d5892a70.md) · *ft*
-- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](d9131c13-a6e9-42a2-8ca8-1b04e842ad52.md) · *ft*
-- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](ddc1d7fe-120d-43e2-8d4f-6d36b6a0b1f7.md) · *ft*
-- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](e13663a9-7005-4090-8224-678ab08935a9.md) · *ft*
-- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](e1b0f19e-5052-4a11-9033-7483f1579870.md) · *ft*
-- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](ed28d00c-31bf-4a59-bbfb-b2b0721426e2.md) · *ft*
-- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](f155f084-e240-4681-ad5d-001bbde02230.md) · *ft*
 - [News updates from August 15: US retail sales leap in July; Walmart raises guidance](f7b95535-f145-47c3-9fe0-f9b9cdfa2c83.md) · *ft*
-- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](f8ddcb48-d150-4e9f-83ad-6f2655a708a9.md) · *ft*
-- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](fa63f380-c825-4079-85b9-c29fdd1e7716.md) · *ft*
-- [News updates from August 15: US retail sales leap in July; Walmart raises guidance](fffd604a-9d29-4bfe-8585-af500d497fb7.md) · *ft*
 - [FT Crossword: Number 17,815](8c93bd15-c8f4-4cc2-9313-b355c0bd7ab5.md) · *ft*
 - [Athens suburbs evacuated as wildfires burn in Greece](d9354e25-2848-4b3f-bd32-865da0c01a2d.md) · *ft*

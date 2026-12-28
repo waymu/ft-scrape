@@ -1,6 +1,6 @@
 # 2023-05-11
 
-165 articles · [May 2023](../README.md)
+128 articles · [May 2023](../README.md)
 
 - [The true price of a Japanese cinema ticket](92695269-212f-4c7e-9eba-1629b5faa968.md) · *ft*
 - [Satellites reveal record amounts of methane venting from Turkmenistan](adf7059f-1939-46f0-b894-232ff80c52b0.md) · *ft*
@@ -122,44 +122,7 @@
 - [Italy’s authorities refrain from capping the price of pasta](871247c6-23cb-4583-b1fc-21a588a59486.md) · *markets*
 - [Elon Musk names Linda Yaccarino as new Twitter chief](edfead7f-27b5-441b-8971-8a161bad4830.md) · *technology*
 - [FirstFT: PwC flies top executives to Australia to contain spiralling leak scandal](f2edf4f4-ec24-4023-bae4-3a2ee647db27.md) · *ft*
-- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](00e2f97d-a44f-4d5a-a63c-01f286263015.md) · *ft*
-- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](02ac2e00-ea16-4eaa-9f28-5262d9dbfc01.md) · *ft*
-- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](09180e5a-58a5-4ea8-b4c0-7912cf3b2dc5.md) · *ft*
-- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](0d9c4e04-9ad0-4903-a87d-a4fa3138d6d6.md) · *ft*
-- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](0ef47680-3229-41ad-a67b-af4f08350e5e.md) · *ft*
-- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](21b3a232-9614-4161-a2ff-da865abaf13b.md) · *ft*
-- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](2351c742-fdbe-4d61-af13-fd9c3cf17657.md) · *ft*
-- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](282773d7-f872-4398-a5b7-e7eb5e2e07a7.md) · *ft*
-- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](299d470d-ef4a-4cf4-b341-5bd65fb6f2b4.md) · *ft*
-- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](2a0dd20c-dcaf-4716-902e-2c8171bbf130.md) · *ft*
-- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](2a89cc67-a4ab-4d35-8a33-8903c5b0ad32.md) · *ft*
-- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](38cb7c4a-26cf-4483-8147-091464f067c4.md) · *ft*
-- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](43c1c48c-ae73-47f8-a544-d71935f8ffd4.md) · *ft*
-- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](5b1aaa76-4c31-4a70-940c-e6c28db88e7e.md) · *ft*
-- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](635031bb-8744-4e4f-b0a8-cff11fa81ec1.md) · *ft*
-- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](64512981-66d5-4fef-8830-37228aec7a75.md) · *ft*
-- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](6453ec6b-c4bb-4c68-9f1d-7484cd3b58ad.md) · *ft*
-- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](6932cf9a-a114-4b04-b64c-b2dc420e5960.md) · *ft*
 - [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](69b41ee8-898c-444c-9d42-13f0f5b375c5.md) · *ft*
-- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](6d789075-4aa5-4169-bf1a-4b678bfd62dd.md) · *ft*
-- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](7505573d-ee49-449a-a8a0-28558b4ceef3.md) · *ft*
-- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](7ee84460-b041-422b-9e8c-f9b4cf59ef47.md) · *ft*
-- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](89408c45-5aec-4b87-ac94-e89ca12e759d.md) · *ft*
-- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](98de90bb-bfc4-47bd-b9c8-015d002220a1.md) · *ft*
-- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](9cef38c9-9b21-4a13-8535-3f1bd3e9dd16.md) · *ft*
-- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](a2b41afe-b850-4b90-8f78-8c427b1e8e6c.md) · *ft*
-- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](af19ec4f-fb62-40ee-a097-d27cd5ab6c69.md) · *ft*
-- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](b34a796b-5cce-4f4d-9d4d-25d694b108c0.md) · *ft*
-- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](b4a14fde-21fb-4ff7-b281-a784d6c779b8.md) · *ft*
-- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](b5d90405-0d6b-465f-b4af-67e19b21dab3.md) · *ft*
-- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](b6617686-2b7d-4d57-a3d0-6808dafb31f4.md) · *ft*
-- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](bd769cb1-d75e-403a-8420-ac1b88483b1e.md) · *ft*
-- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](c1f28cef-66ff-4b27-9a37-3126070d29bc.md) · *ft*
-- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](d1237861-e397-44c9-91c5-e2767f07dce0.md) · *ft*
-- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](df5212fb-aec8-4a3d-9a55-d43833425e2d.md) · *ft*
-- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](e3c59716-e250-4287-ba9f-0c2d94558a62.md) · *ft*
-- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](ecef4df2-5712-4dd2-b2c8-b804824fa816.md) · *ft*
-- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](f8999557-24cc-467f-ae93-28f72b2d51c7.md) · *ft*
 - [Letter: Default will happen, only if Biden and Yellen let it](ae19248e-e63d-4845-9522-23c40a1c37fc.md) · *ft*
 - [FT Crossword: Number 17,413](34df90e8-0845-4282-a76b-201a19af996a.md) · *ft*
 - [Letter: Making sense of migrant statistics needs context](d6fb78b1-9286-4881-9e20-2942ebeb7902.md) · *ft*

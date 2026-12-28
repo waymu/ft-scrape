@@ -1,6 +1,6 @@
 # 2022-08-04
 
-139 articles · [August 2022](../README.md)
+107 articles · [August 2022](../README.md)
 
 - [Letter: West may have interest in Ukraine’s globalisation too](a90fea98-3829-480a-a3bd-d3499007ef2c.md) · *ft*
 - [Letter: Rolls-Royce sends signal on achieving ESG goals](6ad2163d-f571-45fd-a535-65539aa23b90.md) · *ft*
@@ -97,39 +97,7 @@
 - [The resilience myth: fatal flaws in the push to secure chip supply chains](f76534bf-b501-4cbf-9a46-80be9feb670c.md) · *markets* (technology)
 - [InfoWars’ Alex Jones ordered to pay $4.1mn to parents of Sandy Hook victim](139f790b-fd56-40da-9d76-750a2da186b9.md) · *ft*
 - [Warner Bros Discovery calls time on ‘spend, spend, spend’ streaming model](3a360d69-4ea4-4177-9f3c-265c253230d1.md) · *technology*
-- [Live news updates from August 5: Russia and Turkey close to trade deal US reports surprise job gain](04f4fbe7-60fe-48f1-a629-2f00333de85c.md) · *ft*
-- [Live news updates from August 5: Russia and Turkey close to trade deal US reports surprise job gain](09c3d85f-858b-4726-9929-1d45db8bebc4.md) · *ft*
-- [Live news updates from August 5: Russia and Turkey close to trade deal US reports surprise job gain](13572243-d590-4a42-93d2-d3d9c8c57921.md) · *ft*
-- [Live news updates from August 5: Russia and Turkey close to trade deal US reports surprise job gain](17255fe3-4855-49f9-ad63-991890b83671.md) · *ft*
-- [Live news updates from August 5: Russia and Turkey close to trade deal US reports surprise job gain](180fa717-09ba-4c7a-9d43-48a6a5a63bc6.md) · *ft*
-- [Live news updates from August 5: Russia and Turkey close to trade deal US reports surprise job gain](195f4766-17b8-4f26-b392-68d4d1ad0b5e.md) · *ft*
-- [Live news updates from August 5: Russia and Turkey close to trade deal US reports surprise job gain](1db36e8f-3bc7-4dde-9943-b56c6cde1cbe.md) · *ft*
-- [Live news updates from August 5: Russia and Turkey close to trade deal US reports surprise job gain](28a74ec9-6283-4484-a30b-44fe163367bb.md) · *ft*
-- [Live news updates from August 5: Russia and Turkey close to trade deal US reports surprise job gain](3c1451ad-b1ae-465f-ad58-701974c23697.md) · *ft*
-- [Live news updates from August 5: Russia and Turkey close to trade deal US reports surprise job gain](4034e779-c1e8-4bb1-8129-9ecbf022dc3b.md) · *ft*
-- [Live news updates from August 5: Russia and Turkey close to trade deal US reports surprise job gain](4a54f372-2b94-4ae6-ac4f-54f78a8e299b.md) · *ft*
-- [Live news updates from August 5: Russia and Turkey close to trade deal US reports surprise job gain](4b38e123-fd05-4d6d-ad5f-f8460723c608.md) · *ft*
-- [Live news updates from August 5: Russia and Turkey close to trade deal US reports surprise job gain](4e84c3dd-9933-4a49-9dad-1e78619a86ab.md) · *ft*
-- [Live news updates from August 5: Russia and Turkey close to trade deal US reports surprise job gain](6241a553-e419-4e63-87af-50ffde21a6ca.md) · *ft*
-- [Live news updates from August 5: Russia and Turkey close to trade deal US reports surprise job gain](68a44426-17be-48aa-8760-b021de75e5ab.md) · *ft*
-- [Live news updates from August 5: Russia and Turkey close to trade deal US reports surprise job gain](6c387916-50ac-4c90-bfe3-52a93d7da000.md) · *ft*
-- [Live news updates from August 5: Russia and Turkey close to trade deal US reports surprise job gain](84b4f7b0-4ece-4d9f-9a55-55ddfd676caa.md) · *ft*
-- [Live news updates from August 5: Russia and Turkey close to trade deal US reports surprise job gain](86737208-551c-45a4-9a3b-e11ab57a372a.md) · *ft*
-- [Live news updates from August 5: Russia and Turkey close to trade deal US reports surprise job gain](8d120235-549b-4f32-8043-32c9cb1d4068.md) · *ft*
-- [Live news updates from August 5: Russia and Turkey close to trade deal US reports surprise job gain](8d770069-77cb-49bb-8cd3-17103ad0a65b.md) · *ft*
-- [Live news updates from August 5: Russia and Turkey close to trade deal US reports surprise job gain](8e05f2bf-4cbf-46d1-b3b3-38661327530a.md) · *ft*
-- [Live news updates from August 5: Russia and Turkey close to trade deal US reports surprise job gain](9b592443-09b4-43ff-a307-8e1f0cffd802.md) · *ft*
-- [Live news updates from August 5: Russia and Turkey close to trade deal US reports surprise job gain](9d9c70b5-5804-4a44-a6a7-98e64c1263a0.md) · *ft*
-- [Live news updates from August 5: Russia and Turkey close to trade deal US reports surprise job gain](a1379085-b4f5-4884-a017-709598669b92.md) · *ft*
-- [Live news updates from August 5: Russia and Turkey close to trade deal US reports surprise job gain](a56d545a-a670-4844-8bd3-f70d39eb46b0.md) · *ft*
 - [Live news updates from August 5: Russia and Turkey close to trade deal US reports surprise job gain](afcb2732-c015-4b1e-a837-8e34e412e4b4.md) · *ft*
-- [Live news updates from August 5: Russia and Turkey close to trade deal US reports surprise job gain](b22a76d3-fd4f-423a-856b-b81f7c7ada2b.md) · *ft*
-- [Live news updates from August 5: Russia and Turkey close to trade deal US reports surprise job gain](b71262e1-708f-40b4-879e-bd860861a8e9.md) · *ft*
-- [Live news updates from August 5: Russia and Turkey close to trade deal US reports surprise job gain](dc4b07e2-11f7-4589-8bd5-6578906fdb93.md) · *ft*
-- [Live news updates from August 5: Russia and Turkey close to trade deal US reports surprise job gain](e06d9f09-87b2-48ab-b018-ae41ac398dd9.md) · *ft*
-- [Live news updates from August 5: Russia and Turkey close to trade deal US reports surprise job gain](edc07358-8b8e-4e83-8090-b55938de04f3.md) · *ft*
-- [Live news updates from August 5: Russia and Turkey close to trade deal US reports surprise job gain](f1449f4e-6816-4784-bcd6-2e3231e28af5.md) · *ft*
-- [Live news updates from August 5: Russia and Turkey close to trade deal US reports surprise job gain](fa563dd6-d68a-4edd-b696-3e45dbcaf012.md) · *ft*
 - [Letter: Ins and outs of a U-turn](91a31c51-0253-45f9-881a-ff216d854c54.md) · *ft*
 - [FT Crossword: Number 17,165](30f93084-1055-46b1-ab31-4ea6a0f328d9.md) · *ft*
 - [Letter: Governance, not code, makes business better](35fa41f5-b537-4be5-b1f8-8791687fc93b.md) · *ft*

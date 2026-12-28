@@ -1,6 +1,6 @@
 # 2022-07-19
 
-157 articles · [July 2022](../README.md)
+113 articles · [July 2022](../README.md)
 
 - [South-east Asian currencies weather market storm better than international peers](762311a7-a2b4-45a6-9fca-7fc0d955cd4b.md) · *markets*
 - [Labour shortage threatens Australia’s post-pandemic resurgence](a39bea1f-ed87-45c4-a762-b59121115e9f.md) · *ft*
@@ -107,51 +107,7 @@
 - [Sport’s leadership lessons: Machismo or real skills?](1a359aa8-0cc7-476c-86a2-fc787501cc5a.md) · *ft*
 - [FirstFT: EY boss targets $10bn boost from Silicon Valley tie-ups](0f414ba8-5dcb-49e5-8c29-88f871d51c69.md) · *ft*
 - [Sport’s leadership lessons: Machismo or real skills?](d3f101b2-ad7d-4029-a15b-464c17d5bb18.md) · *ft*
-- [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](02063bac-afb6-4450-a524-b3e7d790f6c4.md) · *ft*
-- [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](032c1959-0e0d-4575-83ab-2b3443fc2d5f.md) · *ft*
-- [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](0b46f523-d58c-43de-b96a-84e683e97278.md) · *ft*
-- [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](0d8b5e50-8d0b-453b-a82b-d157f254da5f.md) · *ft*
-- [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](1004c70a-6bd5-476a-bbe8-ff38d7598ae6.md) · *ft*
-- [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](126e62c7-5b8c-4a56-87bc-370862e082e2.md) · *ft*
-- [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](148377eb-694c-4679-b21d-686326434d3c.md) · *ft*
-- [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](246d16d3-bc23-4cdd-906e-b8a3108f7b89.md) · *ft*
-- [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](29949c8c-7968-4abb-ba81-75d2824f2b20.md) · *ft*
-- [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](31ff9b0f-6ee2-4d4a-9d47-84a7d295023b.md) · *ft*
-- [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](3358f1c2-788c-4630-86c3-5cde56e75fc0.md) · *ft*
-- [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](3dcfe0d7-d44f-42af-bdc6-c6f0acac5404.md) · *ft*
-- [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](4c993db1-07bc-4759-8ed0-4927376e6c54.md) · *ft*
-- [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](572dfb25-61ab-484b-9195-af7b6577b0ab.md) · *ft*
-- [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](5760ce95-b829-484a-b1be-0696708e6808.md) · *ft*
-- [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](58f767be-058f-4f76-b6db-393d4976c594.md) · *ft*
-- [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](59b1a20e-30c8-48dc-9b73-32579fc0d36d.md) · *ft*
-- [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](5a1b7f3b-7340-471f-886b-b3eacff0a243.md) · *ft*
-- [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](7409f4e7-ccf1-42fb-96d5-f8e0f1bd74ee.md) · *ft*
-- [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](76db829c-e210-492f-add7-9e703262d501.md) · *ft*
-- [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](7acaa701-152d-4462-a2ba-09a3c0c32b82.md) · *ft*
-- [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](85fe561b-2f07-463a-87ce-028bb1b53e70.md) · *ft*
-- [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](87052295-d29c-440b-b7cd-6df11a15d837.md) · *ft*
-- [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](8b8cc34b-ee1e-4634-8cd5-6b1fb88c95ec.md) · *ft*
-- [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](9c31c608-78d0-433c-b3e3-5f807926182f.md) · *ft*
-- [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](a176c0d3-0fe3-4526-b2ae-a2bbb4248fed.md) · *ft*
-- [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](b02fb548-988c-4086-8d6f-3ca101afc3a6.md) · *ft*
-- [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](b14d2b2b-c91b-4201-95b8-9800a4d19a35.md) · *ft*
-- [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](b4954734-11ad-4609-9ede-315a33d1c2b5.md) · *ft*
-- [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](b7dc9964-7fa7-4024-bfc0-9ee3bedcced1.md) · *ft*
-- [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](bb0e2930-0953-4dec-944f-0aedbc1da314.md) · *ft*
-- [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](bc908527-ba9b-46d0-9b5c-3bbb085ec72f.md) · *ft*
-- [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](bcd16b99-fcd8-4d59-aef5-e17cbc92fed7.md) · *ft*
 - [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](bf4d3f1b-97dc-4d11-8bf8-e0f6fcb57c96.md) · *ft*
-- [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](ca39b4ee-8215-435c-b40d-627a2365fdbf.md) · *ft*
-- [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](cb502a63-a417-435c-ac94-7018cb211e56.md) · *ft*
-- [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](ce0e491c-70e8-4884-87e9-ac49d5e7acd8.md) · *ft*
-- [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](d4dbd6f7-d57a-4afa-b1ac-d66a220dd6f2.md) · *ft*
-- [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](dc3cab9f-1341-4459-9be1-46eecd71659a.md) · *ft*
-- [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](e1aee62f-c484-434d-8c76-293b03269fc8.md) · *ft*
-- [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](e25144de-5af3-4747-9201-da01c2dd95d1.md) · *ft*
-- [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](e38516fe-936e-451c-88d3-2b3fdbd6c5e0.md) · *ft*
-- [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](ea3ddb21-46da-4137-93bf-e565c6b3e596.md) · *ft*
-- [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](f077aa20-0d91-4c8e-a3bb-a12aa2da681b.md) · *ft*
-- [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](f59eba3d-fc26-462e-8460-79162f60b106.md) · *ft*
 - [Letter: Better information trumps auditor independence](381ee7ba-ac65-4747-b03b-35a89f730cc3.md) · *ft*
 - [Letter: How lower productivity helps cope with a heatwave](e65e834e-f516-4329-aaef-eed66b4c2123.md) · *ft*
 - [Letter: Unleashing FE colleges is how UK will hit net zero](f72f416e-a911-40ad-b701-29bd54e6c0a7.md) · *ft*

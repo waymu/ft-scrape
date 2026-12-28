@@ -1,6 +1,6 @@
 # 2022-12-01
 
-163 articles · [December 2022](../README.md)
+130 articles · [December 2022](../README.md)
 
 - [FT Crossword: Number 17,266](d10a94c9-c783-47e2-b2b5-aa8b94928a6c.md) · *ft*
 - [Letter: Don’t deny us the pleasure of pointing out your errors](03b2467b-0475-4d8e-a02a-0f441b8c3b89.md) · *ft*
@@ -130,38 +130,5 @@
 - [Netanyahu strikes deal with far-right Religious Zionism party in push to seal power](87a852ed-5705-4387-99a9-ccbadff00f89.md) · *ft*
 - [FirstFT: Blackstone’s gated community](19e78fa3-c887-4502-90a9-5a27c7ccd766.md) · *ft*
 - [Kanye West won’t buy Parler after all following ‘mutual’ agreement](6bc831fe-fd9a-4906-943e-2c3243c71284.md) · *technology*
-- [Live news updates from December 2: EU reaches price cap deal on Russian oil, US adds more jobs than expected](14575aca-05c5-4156-8a4b-40773301f05b.md) · *ft*
-- [Live news updates from December 2: EU reaches price cap deal on Russian oil, US adds more jobs than expected](1c180a89-f9da-43e1-a8b6-1330c6972012.md) · *ft*
-- [Live news updates from December 2: EU reaches price cap deal on Russian oil, US adds more jobs than expected](1e3767e6-3e3b-4a6b-b5de-56578ec4acb3.md) · *ft*
-- [Live news updates from December 2: EU reaches price cap deal on Russian oil, US adds more jobs than expected](29c26b93-3515-44ff-ae43-5fd9c36654e7.md) · *ft*
-- [Live news updates from December 2: EU reaches price cap deal on Russian oil, US adds more jobs than expected](3461449a-a255-43af-98ea-0ce9091813ac.md) · *ft*
-- [Live news updates from December 2: EU reaches price cap deal on Russian oil, US adds more jobs than expected](3b76f6bc-e29d-43db-9345-addb4bf3fcb0.md) · *ft*
-- [Live news updates from December 2: EU reaches price cap deal on Russian oil, US adds more jobs than expected](3eed41e9-b374-4073-a35a-e0e28de74713.md) · *ft*
-- [Live news updates from December 2: EU reaches price cap deal on Russian oil, US adds more jobs than expected](3fe3fe44-47b4-42b6-aa4d-fe804132361a.md) · *ft*
-- [Live news updates from December 2: EU reaches price cap deal on Russian oil, US adds more jobs than expected](42010689-eebe-4d11-aefb-701cf31b1018.md) · *ft*
-- [Live news updates from December 2: EU reaches price cap deal on Russian oil, US adds more jobs than expected](43c666f9-892c-4ac9-a19b-178c7a686129.md) · *ft*
-- [Live news updates from December 2: EU reaches price cap deal on Russian oil, US adds more jobs than expected](57e877e6-cd8d-4469-bd29-10f83508c25a.md) · *ft*
-- [Live news updates from December 2: EU reaches price cap deal on Russian oil, US adds more jobs than expected](6251d30f-b4a4-4703-b182-4b00372a3815.md) · *ft*
-- [Live news updates from December 2: EU reaches price cap deal on Russian oil, US adds more jobs than expected](62d659a0-ab56-40fa-8c2d-50a09f7fdefd.md) · *ft*
-- [Live news updates from December 2: EU reaches price cap deal on Russian oil, US adds more jobs than expected](6818cc40-4f91-4d7b-8b22-89e2b1625c4e.md) · *ft*
-- [Live news updates from December 2: EU reaches price cap deal on Russian oil, US adds more jobs than expected](691a42d8-f952-498e-9fa9-09c8d78212a2.md) · *ft*
-- [Live news updates from December 2: EU reaches price cap deal on Russian oil, US adds more jobs than expected](7077bcb1-b4db-4557-973d-003493ce9b83.md) · *ft*
 - [Live news updates from December 2: EU reaches price cap deal on Russian oil, US adds more jobs than expected](756e6214-04ae-47d8-a406-deaad5b401ac.md) · *ft*
-- [Live news updates from December 2: EU reaches price cap deal on Russian oil, US adds more jobs than expected](7619d303-be1c-4d89-873b-418800b09a2e.md) · *ft*
-- [Live news updates from December 2: EU reaches price cap deal on Russian oil, US adds more jobs than expected](7a181929-990b-4298-b103-60aeec16cf76.md) · *ft*
-- [Live news updates from December 2: EU reaches price cap deal on Russian oil, US adds more jobs than expected](8bb1624f-c36a-4cc4-a256-d9973e2189f0.md) · *ft*
-- [Live news updates from December 2: EU reaches price cap deal on Russian oil, US adds more jobs than expected](958ab1b4-affb-4d1c-9957-850ca1b179a0.md) · *ft*
-- [Live news updates from December 2: EU reaches price cap deal on Russian oil, US adds more jobs than expected](9eb66d9d-e5eb-4d90-ba72-6d63c06946d1.md) · *ft*
-- [Live news updates from December 2: EU reaches price cap deal on Russian oil, US adds more jobs than expected](b40757ad-46d9-4bc0-beb7-6c4b87775b87.md) · *ft*
-- [Live news updates from December 2: EU reaches price cap deal on Russian oil, US adds more jobs than expected](ba504f84-5f91-49e3-b5a8-288414429dbc.md) · *ft*
-- [Live news updates from December 2: EU reaches price cap deal on Russian oil, US adds more jobs than expected](c62b0658-e531-4078-92d1-04236530dc46.md) · *ft*
-- [Live news updates from December 2: EU reaches price cap deal on Russian oil, US adds more jobs than expected](ca7cac74-7c49-4b48-ae39-1ece5da5c6da.md) · *ft*
-- [Live news updates from December 2: EU reaches price cap deal on Russian oil, US adds more jobs than expected](cc2c458d-2dd1-4404-a194-d422e9510bc5.md) · *ft*
-- [Live news updates from December 2: EU reaches price cap deal on Russian oil, US adds more jobs than expected](d2a7fe75-8819-4b83-9326-7a43bdde993f.md) · *ft*
-- [Live news updates from December 2: EU reaches price cap deal on Russian oil, US adds more jobs than expected](e696b8f5-f094-47e0-b692-a1f460a1c1ef.md) · *ft*
-- [Live news updates from December 2: EU reaches price cap deal on Russian oil, US adds more jobs than expected](e85e6c1c-e055-42c1-a292-084b20a14467.md) · *ft*
-- [Live news updates from December 2: EU reaches price cap deal on Russian oil, US adds more jobs than expected](f3717616-7da6-4a55-be44-9cda46df21c9.md) · *ft*
-- [Live news updates from December 2: EU reaches price cap deal on Russian oil, US adds more jobs than expected](f5ec8c20-f755-482c-b03a-8dac3cd3d3ec.md) · *ft*
-- [Live news updates from December 2: EU reaches price cap deal on Russian oil, US adds more jobs than expected](f668d8de-7446-4704-9815-a3379a3ae6ea.md) · *ft*
-- [Live news updates from December 2: EU reaches price cap deal on Russian oil, US adds more jobs than expected](f69ec706-9c23-4c88-b94b-c00d0a97b457.md) · *ft*
 - [Donald Trump suffers legal defeat over probe into seized Mar-a-Lago documents](7aa29b77-9e85-45cd-9ebc-fa03e11b4187.md) · *ft*

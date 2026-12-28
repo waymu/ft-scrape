@@ -1,6 +1,6 @@
 # 2026-05-06
 
-157 articles · [May 2026](../README.md)
+122 articles · [May 2026](../README.md)
 
 - [Letter: Invidious comparisons with the cult of FDR](7f570542-c860-40f3-97b4-8bb2bcff24c4.md) · *ft*
 - [Letter: The 4Ps marketing mix](ca1ec5f8-a57e-4778-af26-05e2d1cd31f5.md) · *ft*
@@ -14,42 +14,7 @@
 - [Iran unleashes new wave of drone and missile strikes across Gulf](5bf3646b-f3c2-4783-ab61-35bc56554ccf.md) · *ft*
 - [Toyota switches on to electric vehicles to counter Chinese threat](5c321fb2-ae4c-46fa-a762-ec0bd0a2f516.md) · *ft*
 - [US pauses ‘Project Freedom’ as Trump seeks way out of Hormuz impasse](5f7ba94e-8a42-4f36-8c4c-19be932c8f66.md) · *ft*
-- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](0522d3f6-d1f4-4072-8737-9aff1817a0b0.md) · *ft*
-- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](1387ac22-8a48-49ba-871b-ea7ffadfbc10.md) · *ft*
-- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](15ac5aa7-b201-47c6-b340-d21a5aaf3306.md) · *ft*
-- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](1e1125e2-8861-40d9-baa4-2fc08b57eaf6.md) · *ft*
-- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](2289d9e8-da88-43f8-b9a5-14b4d3543552.md) · *ft*
-- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](2646f0f6-2054-4fe0-bfab-a7960bd57b35.md) · *ft*
-- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](27fb1cee-8a38-4024-a056-4fd77ba3b1e2.md) · *ft*
-- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](36ab8773-3a1e-4360-9957-476073f21670.md) · *ft*
-- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](3ff0f7f6-1808-46ce-a963-51ce627259c1.md) · *ft*
-- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](4123c7fe-f58b-450b-af7f-526a33ab64e5.md) · *ft*
-- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](460be1d9-f85a-420e-a44a-763b1170dede.md) · *ft*
-- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](48232bbc-6801-416e-a719-cc615bddb239.md) · *ft*
-- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](49ff2b63-69b5-453d-92d3-67d949242f2f.md) · *ft*
-- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](4f2e0c19-9865-4911-a0a4-0a6b8c713fe4.md) · *ft*
-- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](54ea7dc3-b15a-48d3-a013-ce948a0143f3.md) · *ft*
-- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](62107e4e-c324-4c15-9825-0484b50b13fd.md) · *ft*
-- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](6e199ae6-ea97-44e0-b151-411890baa92f.md) · *ft*
-- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](73744f3d-ee19-4299-af0c-a8989ec1ead2.md) · *ft*
-- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](770b3a31-04ba-47b2-802b-ff97e279d35a.md) · *ft*
-- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](7781bb10-51fd-48b9-b1c2-832695c5823b.md) · *ft*
-- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](822c1bad-3ef5-4af8-8dc7-1791a39308c5.md) · *ft*
-- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](8448f2dc-6139-4251-af6b-b972269e37a4.md) · *ft*
-- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](892efdbe-286a-4dd9-9c40-dc7fcd3a91be.md) · *ft*
 - [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](8dd8d23a-2c5d-42c5-aedb-bbc1f49fcbea.md) · *markets*
-- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](902cb542-e0bc-4ebf-b0c6-ccccde313e8e.md) · *ft*
-- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](9c33073b-b6c0-4a97-8de1-dad064571ec3.md) · *ft*
-- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](a2e39952-671f-4f32-9a77-96313ea23bcb.md) · *ft*
-- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](d88a4571-027f-48e3-9004-4b329407bee5.md) · *ft*
-- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](dd5cd97a-52c8-450e-acc5-154fb56cd4a0.md) · *ft*
-- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](e1003662-ad96-4938-ac22-96da0e37f76f.md) · *ft*
-- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](e7ee37cf-3635-4e20-bf9b-eea5f52e66e5.md) · *ft*
-- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](ec782fa9-395a-47d5-8b55-8e692b8cfd70.md) · *ft*
-- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](f17e1573-a1cd-45a8-a2e4-2eaed2447f63.md) · *ft*
-- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](f739cdab-6cbd-4b49-b8d2-9f8bc39ffaeb.md) · *ft*
-- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](fe1c82af-d7f4-47df-832a-b77e907b5b96.md) · *ft*
-- [Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal](ff4b946c-957a-4102-94d8-7a6c98253b01.md) · *ft*
 - [Could the US scrap quarterly reporting?](a164ec5c-b874-45cc-84cf-237b5e9997aa.md) · *ft*
 - [AI Labs: Are Anthropic really the good guys?](beaacb93-3a70-4ae0-a4e0-ae31359702c9.md) · *technology*
 - [Start-ups complain they are helping British military modernise on the cheap](9209a903-d33a-4c6d-9a90-32a3e05cd964.md) · *technology*

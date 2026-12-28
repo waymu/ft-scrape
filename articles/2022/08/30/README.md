@@ -1,6 +1,6 @@
 # 2022-08-30
 
-127 articles · [August 2022](../README.md)
+92 articles · [August 2022](../README.md)
 
 - [Rakuten founder embroiled in scandal as investors pile on pressure](19e6d153-799e-4099-ac9f-ff182dde5583.md) · *markets* (technology)
 - [Water companies award themselves large bonuses while discharging sewage into UK seas and rivers](be419037-9ea0-4485-9a12-a7dd5569a97b.md) · *ft*
@@ -86,42 +86,7 @@
 - [Snap to cut 20% of staff as it scales back ambitions](59134aaa-6ae2-4940-86ab-bf6e2fdc41bd.md) · *technology*
 - [Mikhail Gorbachev, last Soviet leader, 1931-2022](6493bdf9-bdd7-4e73-a8e3-484c00f068fa.md) · *ft*
 - [Saudi woman sentenced to 45 years’ jail over tweets, advocacy group says](72c9ae96-239c-465e-af95-3ffe4f933f4e.md) · *ft*
-- [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](03a6b515-4e08-4685-9e7f-7f029164ec5f.md) · *ft*
-- [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](04e12ea4-bab6-4bc6-9f16-d7ddb00db325.md) · *ft*
-- [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](0be6880f-3798-4217-beca-9bc8153eeda6.md) · *ft*
-- [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](12570677-3fe7-4bc6-b19a-cf4b36a27f25.md) · *ft*
-- [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](13331f8e-d608-4be9-80f6-a371a8d5ad5e.md) · *ft*
-- [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](1aee025f-4eb7-4075-badc-c33161032d07.md) · *ft*
-- [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](1b824369-5b90-4323-a246-64e82d47d1ed.md) · *ft*
-- [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](25456622-69f3-419d-a354-d161b7b1a377.md) · *ft*
-- [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](2ef5285b-6406-4b4d-9969-02d4bee066b9.md) · *ft*
-- [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](3d775c58-c8f5-492b-972f-e6d9f55c9459.md) · *ft*
-- [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](403f663c-8219-4a7e-9eb2-dc74806e39fa.md) · *ft*
-- [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](44accc13-faa5-4386-81e3-ddfef9848012.md) · *ft*
-- [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](5dd48a74-6639-4808-8f54-ab53a8e4e038.md) · *ft*
-- [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](651c0f00-76ab-48c1-82f2-cfda09dcf7dc.md) · *ft*
-- [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](7154d646-9b58-490b-9c38-6be142a2979e.md) · *ft*
-- [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](77b3eb15-7efb-4556-aca9-4621c1c7fc91.md) · *ft*
-- [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](7c14884a-f401-496e-a0d2-751c03713dfb.md) · *ft*
-- [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](7e9bfe6d-176e-4067-a553-ef6bd0ad3a17.md) · *ft*
-- [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](810fd812-cebc-404a-bcb7-74d155e82a44.md) · *ft*
-- [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](86839adb-614b-4860-adb0-fefe9c1ea24f.md) · *ft*
-- [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](87f79602-5b43-40a1-9ed2-e613cec6490d.md) · *ft*
-- [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](8ee13502-f95e-4d62-b2f1-166ab36b9b25.md) · *ft*
 - [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](94bf5271-56be-447a-b362-320ba0cb305d.md) · *ft*
-- [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](95cbd951-3699-496f-922f-501d7df19a5a.md) · *ft*
-- [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](b3c1fe8a-59b7-4445-b2b5-954acfc2d4f5.md) · *ft*
-- [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](b8daabcc-cece-47ca-b768-fbbe02498ad9.md) · *ft*
-- [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](b95aee05-5387-42de-8c63-f63a3b42bb7a.md) · *ft*
-- [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](b9df3b5e-9def-49ae-be32-dca7126607c8.md) · *ft*
-- [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](c6cfea67-247c-480d-a1e2-d4622d31e77b.md) · *ft*
-- [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](c80f23a5-f5e0-4162-909f-033e2e87f383.md) · *ft*
-- [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](c8a8a793-487c-41e2-a364-85da05add0c0.md) · *ft*
-- [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](c96f5a24-bf7b-4793-9d9e-009ecf30d340.md) · *ft*
-- [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](cd7ba348-f4b3-4dbd-9f08-afeaae590a6d.md) · *ft*
-- [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](d892e5b6-d2c6-4fcc-8d16-d8127a595752.md) · *ft*
-- [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](ddbfbc9c-a616-4c6d-806e-1b4f3268da8d.md) · *ft*
-- [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](f4f28581-facf-407d-9a59-1bac2029ce24.md) · *ft*
 - [Letter: Britain has chance to forge new set of net zero policies](a313dba5-71b2-41e2-9e33-38e9cf7f2dfa.md) · *ft*
 - [FT Crossword: Number 17,187](b4251c06-46bf-4f02-a1dc-f8498b30d1ef.md) · *ft*
 - [Letter: It’s time for less froideur and more realpolitik](70f9a673-06ba-4706-8afc-cd2b67351ead.md) · *ft*

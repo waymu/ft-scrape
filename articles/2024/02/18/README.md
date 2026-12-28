@@ -1,6 +1,6 @@
 # 2024-02-18
 
-79 articles · [February 2024](../README.md)
+48 articles · [February 2024](../README.md)
 
 - [Sunday Number 32: US Puzzle](b075fe26-a8bb-401f-8488-2975d2c1b4e8.md) · *ft*
 - [China’s EV suppliers look to leverage superior tech to recouple with west and drive expansion](9805c539-a71e-446e-9f0c-f2f57ebaa2ae.md) · *technology*
@@ -48,36 +48,5 @@
 - [US High School Economics class: A dating app with credit scores: what’s not to love?](76f76c02-b023-484c-8612-501fae0b13cb.md) · *ft*
 - [US High School Economics class: Ursula von der Leyen calls on EU to subsidise defence production](6c5c71d2-611e-474d-a5e2-f694b79cb01c.md) · *ft*
 - [US High School Economics class: How hardware is (still) eating the world](a9eec745-ed5f-43eb-8565-1f46694c5322.md) · *ft*
-- [News updates from February 19: Navalny’s widow calls on Russians to ‘share her fury’; Houthis claim attack on British ship](05d9f68f-ef92-47b2-8dd9-3c9f4099b25e.md) · *ft*
-- [News updates from February 19: Navalny’s widow calls on Russians to ‘share her fury’; Houthis claim attack on British ship](160a6e8a-70f9-46b1-a8af-71115274584a.md) · *ft*
-- [News updates from February 19: Navalny’s widow calls on Russians to ‘share her fury’; Houthis claim attack on British ship](22e4c6fa-fb6e-4554-afc6-21988a1390ea.md) · *ft*
-- [News updates from February 19: Navalny’s widow calls on Russians to ‘share her fury’; Houthis claim attack on British ship](2369b054-1f88-40cd-baa2-32f1846ba5a9.md) · *ft*
-- [News updates from February 19: Navalny’s widow calls on Russians to ‘share her fury’; Houthis claim attack on British ship](32bc5c9c-8900-4092-8511-4f96abe54c54.md) · *ft*
-- [News updates from February 19: Navalny’s widow calls on Russians to ‘share her fury’; Houthis claim attack on British ship](392de0c1-eeb4-495a-8613-6b8e98bce138.md) · *ft*
-- [News updates from February 19: Navalny’s widow calls on Russians to ‘share her fury’; Houthis claim attack on British ship](393c390a-621b-4b0e-a53f-d0654482e744.md) · *ft*
-- [News updates from February 19: Navalny’s widow calls on Russians to ‘share her fury’; Houthis claim attack on British ship](47c7bfaa-7f3c-4527-a888-956b465d8d97.md) · *ft*
-- [News updates from February 19: Navalny’s widow calls on Russians to ‘share her fury’; Houthis claim attack on British ship](50704bc8-6d08-4ba0-a461-c10c59dec04a.md) · *ft*
-- [News updates from February 19: Navalny’s widow calls on Russians to ‘share her fury’; Houthis claim attack on British ship](568fa252-f198-4711-8d61-f33acb56822b.md) · *ft*
-- [News updates from February 19: Navalny’s widow calls on Russians to ‘share her fury’; Houthis claim attack on British ship](57b75cf1-0f45-4e89-a770-2631bcc98abc.md) · *ft*
-- [News updates from February 19: Navalny’s widow calls on Russians to ‘share her fury’; Houthis claim attack on British ship](5c70077c-f20d-4c89-8f56-d2f052d0fd76.md) · *ft*
-- [News updates from February 19: Navalny’s widow calls on Russians to ‘share her fury’; Houthis claim attack on British ship](68558727-f273-469a-9377-e916ca70690e.md) · *ft*
-- [News updates from February 19: Navalny’s widow calls on Russians to ‘share her fury’; Houthis claim attack on British ship](7bbf26bd-7354-4c30-b9ef-62f0fa494190.md) · *ft*
 - [News updates from February 19: Navalny’s widow calls on Russians to ‘share her fury’; Houthis claim attack on British ship](845e8646-d4e3-403d-a5c5-b06f63e225d9.md) · *equities*
-- [News updates from February 19: Navalny’s widow calls on Russians to ‘share her fury’; Houthis claim attack on British ship](84d4c1f7-a3a8-469f-8877-f15c9107c894.md) · *ft*
-- [News updates from February 19: Navalny’s widow calls on Russians to ‘share her fury’; Houthis claim attack on British ship](9460b07e-53d1-4b97-b2cd-439c75b1a67e.md) · *ft*
-- [News updates from February 19: Navalny’s widow calls on Russians to ‘share her fury’; Houthis claim attack on British ship](b4071fcb-c0b3-43c6-8fbc-d305fe0d70ef.md) · *ft*
-- [News updates from February 19: Navalny’s widow calls on Russians to ‘share her fury’; Houthis claim attack on British ship](c8773808-7698-4748-864e-c84ed1dc1951.md) · *ft*
-- [News updates from February 19: Navalny’s widow calls on Russians to ‘share her fury’; Houthis claim attack on British ship](cd972c99-c1be-44df-9421-a9bc0947fa17.md) · *ft*
-- [News updates from February 19: Navalny’s widow calls on Russians to ‘share her fury’; Houthis claim attack on British ship](d7b29612-6d43-42ad-a818-596e13708972.md) · *ft*
-- [News updates from February 19: Navalny’s widow calls on Russians to ‘share her fury’; Houthis claim attack on British ship](de336346-b2f0-4289-bd42-c4140c1acf2a.md) · *ft*
-- [News updates from February 19: Navalny’s widow calls on Russians to ‘share her fury’; Houthis claim attack on British ship](e0b4352a-15f0-49b5-9bb1-8f62dd3b1ffc.md) · *ft*
-- [News updates from February 19: Navalny’s widow calls on Russians to ‘share her fury’; Houthis claim attack on British ship](e2d65a94-96b4-4edf-97f9-f9a81f03f048.md) · *ft*
-- [News updates from February 19: Navalny’s widow calls on Russians to ‘share her fury’; Houthis claim attack on British ship](ef6364a0-ede2-48c3-afc8-ae500ef96de5.md) · *ft*
-- [News updates from February 19: Navalny’s widow calls on Russians to ‘share her fury’; Houthis claim attack on British ship](f2b39410-51c6-4132-a046-126ce2075139.md) · *ft*
-- [News updates from February 19: Navalny’s widow calls on Russians to ‘share her fury’; Houthis claim attack on British ship](f4ea1001-2bd1-4eb6-8101-4963a74ef885.md) · *ft*
-- [News updates from February 19: Navalny’s widow calls on Russians to ‘share her fury’; Houthis claim attack on British ship](f5931d20-97f5-43d2-a689-c1e5a2069000.md) · *ft*
-- [News updates from February 19: Navalny’s widow calls on Russians to ‘share her fury’; Houthis claim attack on British ship](f6fc00ef-0237-4660-b092-7ea4d6bacbd9.md) · *ft*
-- [News updates from February 19: Navalny’s widow calls on Russians to ‘share her fury’; Houthis claim attack on British ship](faf9e354-b0d6-48c1-89f2-f25e76fbdccf.md) · *ft*
-- [News updates from February 19: Navalny’s widow calls on Russians to ‘share her fury’; Houthis claim attack on British ship](ff2d62e7-3c77-4031-8c97-e020623142d4.md) · *ft*
-- [News updates from February 19: Navalny’s widow calls on Russians to ‘share her fury’; Houthis claim attack on British ship](ff642836-6b40-4e1b-9b3a-cdaa2e3053ec.md) · *ft*
 - [US High School Economics class: UK economy slipped into recession in 2023](9a6d9f28-832c-4be3-ac66-53fe4e598e16.md) · *ft*

@@ -1,6 +1,6 @@
 # 2024-09-18
 
-148 articles · [September 2024](../README.md)
+105 articles · [September 2024](../README.md)
 
 - [Letter: Where good data is the investor’s best defence](84b31076-fc7d-41b0-9f7f-ab21437cd7a2.md) · *ft*
 - [Letter: Forget industry experience — cyber skills are the key](200d9565-1a0d-48f2-ab7b-3f11e600be0a.md) · *ft*
@@ -104,49 +104,6 @@
 - [FirstFT: Fed easing cycle begins as focus moves to protecting jobs](8e17f9c4-77cf-4ebd-b484-3d2cc9158e88.md) · *ft*
 - [Federal Reserve’s big rate cut leaves little changed in stock and bond markets](3547485e-f94f-4c2a-a9c9-8085fd8e6924.md) · *equities*
 - [Donald Trump says Fed’s half-point rate cut shows US economy is ‘very bad’](da9347a5-b4db-4987-94c9-2aeb20624726.md) · *ft*
-- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](0031303f-b9d2-4a1c-a49f-233bd337f35c.md) · *ft*
-- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](069cc7ef-4da4-4731-9639-a9bd36cc3449.md) · *ft*
-- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](127c3824-e746-43a8-b924-ce91b9aa4e0a.md) · *ft*
-- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](18a60ce1-496f-47fc-a75c-70d9119b9aeb.md) · *ft*
-- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](1a75d18f-ef3f-407a-8d49-10cfcb250cf0.md) · *ft*
-- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](2b407439-9107-4954-a4bb-8401d0242360.md) · *ft*
-- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](2cca7045-fd24-4d65-8d71-876b4a1222c0.md) · *ft*
-- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](33f21081-20b2-4ff1-9877-70614ce618ce.md) · *ft*
-- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](352f6339-269a-4894-b1ad-d3df40d5c8d7.md) · *ft*
-- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](440d46c2-e104-40f3-9e6b-159e3c753769.md) · *ft*
-- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](445430d3-ddcb-4579-95ca-a0c67421845e.md) · *ft*
-- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](4ab8cace-7963-4953-ad38-86d3d3f7fffb.md) · *ft*
-- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](4d251be7-7cb3-4660-9b1f-6de1184fee51.md) · *ft*
-- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](50103a89-c46a-4f15-bf79-e610d95afb03.md) · *ft*
-- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](51cff8b9-a9de-4d29-9d67-0392897100af.md) · *ft*
-- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](5998e94d-31c6-45cb-8a39-147576d9cc53.md) · *ft*
-- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](61acd6ed-5197-4c5c-b11a-00da5367f41c.md) · *ft*
-- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](6d311f65-87df-4f3c-b68f-805a345223eb.md) · *ft*
-- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](74dbef3a-174e-45c4-a278-9558d0f94f7d.md) · *ft*
-- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](83218844-6c05-4174-a858-a41cbaa8266f.md) · *ft*
-- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](843f28f4-366b-4cb6-afbe-65794a3e55e8.md) · *ft*
-- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](8629d038-89fc-4131-9eb9-063b36043db2.md) · *ft*
-- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](8a9cca3c-e8f0-4fc0-bca0-729f2437ab27.md) · *ft*
-- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](90ae1a71-6fba-4632-a854-6ad2086f5666.md) · *ft*
-- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](99a5fe53-3181-4628-bea7-ff4ddc72ec41.md) · *ft*
-- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](9bb426a9-a416-40a1-82af-ff0c287cfdff.md) · *ft*
-- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](a741d632-2f13-40be-aa59-2e997abe5ecc.md) · *ft*
-- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](ad6c9c0f-e464-4231-b412-3b85842d425c.md) · *ft*
-- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](aea41ba4-d392-4a62-a6ef-16ec2720d0a7.md) · *ft*
-- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](b412588e-c4b3-450f-b3d6-5c0ecabd7a98.md) · *ft*
-- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](b5818aca-514f-474e-92f7-e844a05af2eb.md) · *ft*
-- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](baa007c9-58f0-449b-81d6-8fa24f0ad223.md) · *ft*
-- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](c1308390-2243-4e74-b224-a66735d45323.md) · *ft*
-- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](c3a75f61-63b1-4504-8079-11665faaa33e.md) · *ft*
-- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](d3e9ed36-6ed2-46ea-899a-e9c84d985b1f.md) · *ft*
-- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](d94c1e06-caa3-44d1-86e7-164a22dc9bc9.md) · *ft*
-- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](dbe34c10-fcba-4dd6-8520-c67bdd34192c.md) · *ft*
-- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](de650e9e-fea8-4a2f-83e7-326a9908fb80.md) · *ft*
 - [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](dfcfd8ac-fdd4-4b16-95c2-688a7a816a69.md) · *ft*
-- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](e7fac22b-d14a-478f-8f9d-fdfea0d4a04e.md) · *ft*
-- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](eea3098d-7c0b-4729-93ad-0c02a4434116.md) · *ft*
-- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](f01696a6-ebaf-4b0a-ace5-5cdbe80e052f.md) · *ft*
-- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](f971c1cb-b728-44cd-973b-721c9b4791ac.md) · *ft*
-- [News updates from September 19: S&P 500 closes at record high; Nike CEO John Donahoe to retire](f99422a7-75c8-4a17-91ca-cc94ce217749.md) · *ft*
 - [FT Crossword: Number 17,846](1fdad51c-5d80-4991-a771-343769abf824.md) · *ft*
 - [UK’s health-related benefits bill rose to £48bn in 2023-24, research finds](f83d210d-b144-4769-83b3-9f5def82ddba.md) · *ft*

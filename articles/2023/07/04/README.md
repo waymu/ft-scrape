@@ -1,6 +1,6 @@
 # 2023-07-04
 
-138 articles · [July 2023](../README.md)
+100 articles · [July 2023](../README.md)
 
 - [Trump Media merger partner reveals $18mn preliminary settlement with SEC](84ff4069-623d-41e2-99d2-08f3c0724c8d.md) · *markets* (technology)
 - [What equity markets got wrong about China](ad08c5d0-3842-4593-b2d5-c300efec86b7.md) · *markets* (equities)
@@ -91,45 +91,7 @@
 - [Men, are you lonely? How your workplace could help](ef0612d0-8cbd-470b-824a-a4738b0619a2.md) · *ft*
 - [Men, are you lonely? How your workplace could help](affc3e55-d9d9-47dd-bd35-41df2eb7d804.md) · *ft*
 - [Judge curbs US officials’ liaisons with social media groups](59d197c8-5a5b-43d0-a7ac-10f9f7307e23.md) · *technology*
-- [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](0933f166-445b-4f11-a250-294b637a58a6.md) · *ft*
-- [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](115d9617-8db5-4b49-a970-9f780af29ae3.md) · *ft*
-- [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](18c1bc9c-5671-4d83-8460-cb9f2d192afd.md) · *ft*
-- [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](2d24d6dc-a4cb-4bd4-836b-28d577044a89.md) · *ft*
-- [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](30758f24-f70c-487e-a723-3c36f271c763.md) · *ft*
-- [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](3250171e-cc73-43a3-a783-445f1cf0674a.md) · *ft*
-- [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](38a3936a-a97f-4fdb-b7c4-c61aff9fb231.md) · *ft*
-- [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](3f3cb49c-ef8c-470c-8469-960ac6305712.md) · *ft*
-- [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](4324d326-1a23-4721-80a7-4d230ffb2023.md) · *ft*
 - [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](47290a5b-a23a-444e-ba06-d35bff9998b9.md) · *ft*
-- [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](47d6453d-920b-4eb0-8437-02eb85bec82c.md) · *ft*
-- [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](481eb768-fd10-4edd-a69d-1c8041e56f9c.md) · *ft*
-- [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](4894542c-aec6-4332-9c56-4820cf63006b.md) · *ft*
-- [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](5b95986e-a93e-45c8-99ea-b619d7d4156a.md) · *ft*
-- [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](639d0574-365f-4fef-8680-0574341c8fd8.md) · *ft*
-- [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](6cc31678-a14d-4ea2-a9db-6347fcfe9c4b.md) · *ft*
-- [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](71aafe98-be4c-4d49-b88a-f982816a893b.md) · *ft*
-- [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](758e589a-3c07-4be3-8ebe-90f55da56396.md) · *ft*
-- [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](764f45fe-3ec0-4c91-8d26-db6abb9054e3.md) · *ft*
-- [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](77f4a279-90eb-44db-a630-3b4f2054beeb.md) · *ft*
-- [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](7858dbd3-435a-48d4-8710-5322570d75f8.md) · *ft*
-- [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](79b04df6-566f-4b4f-9229-a7a735c1387b.md) · *ft*
-- [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](80194028-0caa-4f03-83cc-a611ac63dd4b.md) · *ft*
-- [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](80ca18b0-a89a-476e-8d02-c16d29b10195.md) · *ft*
-- [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](94fcbe75-82be-4a9b-8d7a-ceeff6efffca.md) · *ft*
-- [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](a2d84bc3-23a1-4886-8f15-4d3855e1f1b1.md) · *ft*
-- [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](a75550f3-c945-4f3c-b6a9-66001e478bb3.md) · *ft*
-- [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](a88e845b-8dd0-42d4-973a-1d718ec11786.md) · *ft*
-- [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](abfa1b9d-547c-45c6-8937-4086ebd7d8f8.md) · *ft*
-- [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](afc07aa5-dc3c-4e42-9d4f-455f0cf2481e.md) · *ft*
-- [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](b9f504ce-67c6-4ead-8eda-22eea85caf72.md) · *ft*
-- [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](c9ce3755-4e70-4067-abfd-102534222600.md) · *ft*
-- [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](cec3f284-0f5e-4793-b48e-102783dc2a4c.md) · *ft*
-- [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](d39cf4b8-71f2-478f-b8a0-1fc4882b171b.md) · *ft*
-- [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](d9a9519b-2ac6-4706-a116-0b1c92f0f1e0.md) · *ft*
-- [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](e7b20d0c-736b-4890-8ba1-10082aea01d7.md) · *ft*
-- [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](ec3feea9-ccaf-4a8b-a851-660a183104b4.md) · *ft*
-- [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](f551f443-f057-4bd0-a240-fbaff04fec8f.md) · *ft*
-- [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](fa7583ab-1d96-4001-bfc1-c66edd8da926.md) · *ft*
 - [Letter: Our view of climate crisis gets in the way of fixing it](438869b1-6e08-4c1a-8c61-8b2ff4413663.md) · *ft*
 - [Letter: Banks must use data to help vulnerable customers](1edaaa9d-ce3e-4fc8-91f6-a6db16b9b26d.md) · *ft*
 - [Letter: True historic shifts achieve more than Bidenomics](738de31d-6fcb-4ecf-809c-28954903f20b.md) · *gillian-tett*

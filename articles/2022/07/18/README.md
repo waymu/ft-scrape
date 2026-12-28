@@ -1,6 +1,6 @@
 # 2022-07-18
 
-155 articles · [July 2022](../README.md)
+113 articles · [July 2022](../README.md)
 
 - [Mongolia says Russia-China gas pipeline will break ground in 2024](f0080bf6-5e7d-44be-871f-a5d44dccf5c5.md) · *markets*
 - [Japan struggles with self-regulation during crypto meltdown](75a05077-6ac8-4365-a8c5-28fc8928b505.md) · *markets*
@@ -107,49 +107,7 @@
 - [Chuck Schumer aims for Tuesday vote on scaled-back chipmakers’ bill](2a5c33e9-16bf-4436-a4b9-ea5c1eda18a9.md) · *technology*
 - [FirstFT: Goldman Sachs warns of job cuts](7ee7edb3-1f1e-4f86-a76d-756144569c95.md) · *ft*
 - [UK chancellor sets out commitment to tackling inflation](88057939-af8a-4484-a4b4-8208ba873c9c.md) · *markets*
-- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](0387bd5d-198f-45ea-8f9c-44996d4a7d1c.md) · *ft*
-- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](0adf423b-cd70-4efd-b6f0-0b89276d30a2.md) · *ft*
-- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](1556ef55-20ff-4624-8ea9-5f6b5542ede9.md) · *ft*
-- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](160d79d4-b170-4d95-93db-456de166bfa2.md) · *ft*
-- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](169048d1-8775-4787-bd71-487620485c91.md) · *ft*
-- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](16df68a2-5762-43f0-ab68-316dbd417421.md) · *ft*
-- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](1cd58db3-c75f-44da-8446-be8ccb151d65.md) · *ft*
 - [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](20c8b5e7-e98a-494e-bcad-fc5dd2b35899.md) · *ft*
-- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](2fea4048-5e0c-41aa-995f-c7e4ef86e2e8.md) · *ft*
-- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](34860216-2cb3-41e4-8e6b-bd51927e8495.md) · *ft*
-- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](3c3400c8-3041-40f0-bd63-b612a1352210.md) · *ft*
-- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](47bef494-277a-4813-9dc5-1b1081b18f7e.md) · *ft*
-- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](487abf19-60b9-4874-ae3f-2200b1a05e53.md) · *ft*
-- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](4f49a9f4-6f4f-4c17-ac23-513b2c2d9a2a.md) · *ft*
-- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](50d3fba7-7512-4be5-968a-9da6185c2598.md) · *ft*
-- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](51ac8bdd-8c4a-4638-84f0-659516232174.md) · *ft*
-- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](527ad9b5-60e3-4012-b745-5e9c08584ed3.md) · *ft*
-- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](5d8aa1f2-a91f-4868-92a4-c4f706b9bb2e.md) · *ft*
-- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](5ddd6d89-b52d-4680-ae40-4c483ecbf1e7.md) · *ft*
-- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](605006a3-0e2c-4aeb-9f2c-7faf0dbc61d1.md) · *ft*
-- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](6237cb2f-6ee8-465c-b438-743d707367a1.md) · *ft*
-- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](64996c3a-01cb-49b2-9e0b-c2d33c7ee9c6.md) · *ft*
-- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](6c6b2c25-d145-4d46-b747-23b600ce47d2.md) · *ft*
-- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](77d624d0-59c6-4c08-8875-064944fdb405.md) · *ft*
-- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](881bffe9-e5f8-484e-9e87-32d0f12ade75.md) · *ft*
-- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](8bf4b064-3ad1-4264-8bfe-7f9ad84c9ded.md) · *ft*
-- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](8e4d4d5c-f064-4234-807a-891f0846a177.md) · *ft*
-- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](8f3d6472-f6c1-4c71-8109-f17efb81c49b.md) · *ft*
-- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](945d38a9-6895-4804-99b1-16870c1dd17a.md) · *ft*
-- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](9ccddf82-7b47-4388-b046-25f0c928896f.md) · *ft*
-- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](a687a2c4-d9e9-4a9a-a374-6c872dd44ae9.md) · *ft*
-- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](b5d8d065-e65c-4dbc-9440-e79bd0cd01e9.md) · *ft*
-- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](b6e96842-eea2-429b-a2d9-f312dac7ce8e.md) · *ft*
-- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](bc3669a0-ebed-42a4-b9c8-915e6373fd3a.md) · *ft*
-- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](bea30735-e809-4879-b317-0171712cc8bc.md) · *ft*
-- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](c2f663ab-ec7a-4ded-a3a8-77aba6f02516.md) · *ft*
-- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](d89b2333-de1d-4666-b5d9-66270804505f.md) · *ft*
-- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](dd0ee8e9-3e94-4f72-80b0-b027877d6f20.md) · *ft*
-- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](e671f268-8a86-4726-b856-e97e433a5414.md) · *ft*
-- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](e7b7104b-f043-4316-9c62-46abbe64dcab.md) · *ft*
-- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](eaedd070-bb8a-4db8-adae-9ca8450f63d0.md) · *ft*
-- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](fb08ee80-8916-4a54-a7ac-869b3eacf22c.md) · *ft*
-- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](fcb1fe2e-5d2d-4352-af25-e2771bd7a9c8.md) · *ft*
 - [Letter: Tennis elbow cure presents good match for inflation](21ad319f-1dab-470e-9e06-7a114a0f5c25.md) · *ft*
 - [Letter: Why legroom is also part of airlines’ falling emissions](3d233b43-a52c-4d4f-a803-8610f5eff2be.md) · *ft*
 - [FT Crossword: Number 17,150](caab8630-ef3f-45e9-8fdc-0d6f7bd2722d.md) · *ft*

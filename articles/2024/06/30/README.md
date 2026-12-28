@@ -1,6 +1,6 @@
 # 2024-06-30
 
-84 articles · [June 2024](../README.md)
+55 articles · [June 2024](../README.md)
 
 - [Martin Wolf on democracy’s year of peril](acfe91e1-e769-44db-af5c-16a5d7e19701.md) · *martin-wolf*
 - [Philippines courts investors for ‘China-free’ nickel supply chain](1e68b64d-c80e-44b0-86be-7310869fc001.md) · *markets*
@@ -43,36 +43,7 @@
 - [Joe Biden’s debate performance jolts Europe’s anxiety over Donald Trump](a881d29c-99cc-43a8-bda8-ecd9a665f7d4.md) · *ft*
 - [Britain needs a fresh start](2290c1f7-a4cb-4fe1-9b69-b0c8ca17f070.md) · *ft-view*
 - [Democrats line up to defend Biden as poll shows rising unease over fitness](8d19f50c-5da2-4091-a086-37b75a172931.md) · *ft*
-- [French election as it happened: Far-right dominates first round of voting](01af6e79-c94f-4c22-a7a3-f1148e9755a0.md) · *ft*
-- [French election as it happened: Far-right dominates first round of voting](03258a4c-ebf6-49d5-ab69-257f49adc167.md) · *ft*
-- [French election as it happened: Far-right dominates first round of voting](0d5ab188-c693-4f35-b0b3-116e1932fe93.md) · *ft*
-- [French election as it happened: Far-right dominates first round of voting](0e5c91c5-6892-4cda-9cf4-5f1db1f6b992.md) · *ft*
-- [French election as it happened: Far-right dominates first round of voting](111326d5-e918-4276-8161-12e3866bbf08.md) · *ft*
-- [French election as it happened: Far-right dominates first round of voting](1e49360c-d4e2-4378-97e9-1761e615af73.md) · *ft*
-- [French election as it happened: Far-right dominates first round of voting](1e57d50c-26ad-4491-b043-502d4962e080.md) · *ft*
-- [French election as it happened: Far-right dominates first round of voting](1f19a179-051c-4eea-adeb-465aa1decdca.md) · *ft*
-- [French election as it happened: Far-right dominates first round of voting](249b151b-b7f1-4af2-aa83-3077996daad1.md) · *ft*
-- [French election as it happened: Far-right dominates first round of voting](5f60300f-7d3e-4f7f-843a-39ead91c1cda.md) · *ft*
-- [French election as it happened: Far-right dominates first round of voting](616eb7af-d397-4c19-8e83-6427e1b628c7.md) · *ft*
-- [French election as it happened: Far-right dominates first round of voting](6894a796-3f23-4f85-be6d-d020f2cf51ee.md) · *ft*
-- [French election as it happened: Far-right dominates first round of voting](697acb60-d3a0-4ff6-9b9d-a4ee9a3febf3.md) · *ft*
-- [French election as it happened: Far-right dominates first round of voting](71355222-d44b-49b3-918c-4e6d32648e57.md) · *ft*
-- [French election as it happened: Far-right dominates first round of voting](771f0ccd-fb87-4221-9034-88c684d580f0.md) · *ft*
-- [French election as it happened: Far-right dominates first round of voting](77a9df88-5ca1-4677-ad43-943614a2988c.md) · *ft*
-- [French election as it happened: Far-right dominates first round of voting](7bb2f0b8-c7fb-4050-9469-f624c64c362c.md) · *ft*
-- [French election as it happened: Far-right dominates first round of voting](82b60feb-b486-4173-ba00-6f64d42a015b.md) · *ft*
-- [French election as it happened: Far-right dominates first round of voting](8d081c2d-3d43-4e22-8f8f-3381295c689c.md) · *ft*
-- [French election as it happened: Far-right dominates first round of voting](8e352f56-8081-4634-af71-1e5ee14fa8b9.md) · *ft*
-- [French election as it happened: Far-right dominates first round of voting](941ea72c-1e8e-4cdf-87ad-6158145aa0bd.md) · *ft*
-- [French election as it happened: Far-right dominates first round of voting](947df11d-dc1e-4c59-b887-9f64fbb25e93.md) · *ft*
-- [French election as it happened: Far-right dominates first round of voting](a36f27f0-fc78-40ca-9c04-bed3dda5c76a.md) · *ft*
-- [French election as it happened: Far-right dominates first round of voting](c19be5dd-576f-4e16-a6f3-d371052353cb.md) · *ft*
-- [French election as it happened: Far-right dominates first round of voting](c9c1d87d-2e48-4666-a15c-027287496ac2.md) · *ft*
-- [French election as it happened: Far-right dominates first round of voting](ca526b0c-5e4e-4f0e-a29e-47f2cce0f7df.md) · *ft*
-- [French election as it happened: Far-right dominates first round of voting](d1d87c7b-666d-4102-a344-53a7591b1c37.md) · *ft*
-- [French election as it happened: Far-right dominates first round of voting](d86be038-9ae7-4905-a147-0e75f6faa043.md) · *ft*
 - [French election as it happened: Far-right dominates first round of voting](e72eeffb-a5bf-4896-9e60-34f539eca37c.md) · *ft*
-- [French election as it happened: Far-right dominates first round of voting](f033d524-91e0-4d7e-a62f-a7f7c670c563.md) · *ft*
 - [UK voters go to polls and EY’s new boss starts](ec3f63e5-8b79-4506-9225-075a91e94ba7.md) · *ft*
 - [Far right wins first round of France’s snap election](581cde6f-fc6d-4618-a505-8070c699edc0.md) · *ft*
 - [BlackRock to acquire UK data group Preqin for £2.55bn](2a05d54b-8ac5-471c-88ed-c941e5199e99.md) · *markets*

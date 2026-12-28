@@ -1,6 +1,6 @@
 # 2024-01-18
 
-154 articles · [January 2024](../README.md)
+116 articles · [January 2024](../README.md)
 
 - [FT Crossword: Number 17,632](1dde92f2-4aab-48aa-9c60-03a8265fff22.md) · *ft*
 - [Letter: US may rule the waves, but who’s really bene­fit­ing?](a9c21d41-920f-49ea-a95b-02c49b0a8983.md) · *ft*
@@ -117,42 +117,4 @@
 - [Endeavour to strip former CEO of remuneration worth $29.1mn](08d73637-1b94-4735-83a2-e977a42c646c.md) · *ft*
 - [JPMorgan paid chief Jamie Dimon $36mn in 2023](3648e5e2-b114-4687-99f6-38e1f40072f6.md) · *ft*
 - [UK faces post-Brexit border disruption at end of January, Labour says](3188a79b-9252-4ad3-99c8-21b24d6ba654.md) · *ft*
-- [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](045ca77f-ed4f-476b-9208-183fc411615a.md) · *ft*
-- [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](06a9fdd5-47cb-42da-86b8-0c09422a7dda.md) · *ft*
-- [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](28166f60-bd61-476f-a8a6-04f6f4dfc551.md) · *ft*
-- [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](2b05ed23-cdfd-4f4a-86bd-d51ef4f2a23b.md) · *ft*
-- [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](33a4b1d4-6036-4871-98c9-7d5ca822d7fc.md) · *ft*
-- [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](3755b30f-9a04-4e08-ac8a-32583f4067e7.md) · *ft*
-- [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](39e1f80b-1b03-4408-b362-1b5bd79e395d.md) · *ft*
-- [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](47bdb1f3-bbe9-4ac5-bf8f-db50c57788be.md) · *ft*
-- [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](4bd13bf6-3e71-4ae0-9b02-090caf4da329.md) · *ft*
-- [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](56e49d0b-f563-412a-8a05-7dd18b187ed6.md) · *ft*
-- [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](634b4c58-1c5a-42fb-ae2f-3aae2a639c2e.md) · *ft*
-- [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](66d6d803-f2b3-4819-b7fa-a75cd52ee0e7.md) · *ft*
-- [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](77d89ccd-9049-48b0-94ac-d525d92ba57d.md) · *ft*
-- [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](7f091959-6150-462c-97cf-80352b04e4ea.md) · *ft*
-- [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](81198451-d020-452d-a904-b97d3ced4896.md) · *ft*
-- [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](81feffb8-1e83-4698-91cb-2a73d7ac868b.md) · *ft*
-- [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](8545206f-8bbd-4b61-9438-58bed1b277f9.md) · *ft*
-- [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](858ad957-8b53-4a9a-8f70-a3cc98368b19.md) · *ft*
-- [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](8802a985-0924-48e9-a41f-bda2f1655ff3.md) · *ft*
-- [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](8bc191a5-f826-4f24-92d7-067eb2937fd7.md) · *ft*
-- [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](8c2b4665-4471-4b03-8dcb-9ab7666d1404.md) · *ft*
-- [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](968a1a52-0663-473d-a3fb-c465bbdf0112.md) · *ft*
-- [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](a10cac78-9099-41c5-a97f-83eaabad0ae7.md) · *ft*
-- [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](a454b829-870e-4bf8-ab82-e5851348c808.md) · *ft*
-- [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](a677983c-9948-42b1-b8a1-a26cc12d8807.md) · *ft*
-- [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](a8095330-52e5-4c62-a441-7d33200a3a0b.md) · *ft*
-- [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](ab690766-cfdb-4849-8fcd-bba7cb36bf25.md) · *ft*
-- [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](ad6e8408-91ce-4163-bd4e-b834246cf5f3.md) · *ft*
-- [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](b2e30123-6189-49d2-8cb2-425733bfee96.md) · *ft*
-- [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](c90af7f8-ee5e-461e-a952-257742ab4ebd.md) · *ft*
-- [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](ca32c835-8961-44bc-a8fa-960c232e53fd.md) · *ft*
-- [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](d0404f72-fa78-4675-bc25-d192ab379227.md) · *ft*
-- [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](d8d6f591-ba4a-4824-94da-d6f276691d0c.md) · *ft*
-- [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](dac99822-7a83-4903-b2d4-24d594cab1d0.md) · *ft*
-- [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](db96eadd-45df-4467-81f3-49f47fe3dfc9.md) · *equities*
-- [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](de9642be-bebe-4ac4-b7eb-2932cee2fe42.md) · *ft*
-- [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](f4954473-aa57-430f-ac41-0183f5d1a68d.md) · *ft*
-- [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](f6816f59-8d65-4d88-8466-509f8c5f0cb8.md) · *ft*
-- [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](f8e6cee4-1f1c-4e76-8f7c-5a3da8ebe52c.md) · *ft*
+- [News updates from January 19: S&P 500 closes at record high, Ford cuts production of electric truck](db96eadd-45df-4467-81f3-49f47fe3dfc9.md) · *ft*

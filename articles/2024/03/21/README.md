@@ -1,6 +1,6 @@
 # 2024-03-21
 
-175 articles · [March 2024](../README.md)
+139 articles · [March 2024](../README.md)
 
 - [Letter: When ‘Minnesota nice’ can cause workplace confusion](e6bdcb76-8655-4b35-bc6b-5b48788b5c15.md) · *ft*
 - [Letter: Plea for mutual respect](b7acb686-b657-4f47-a3cd-b914d7ff43a9.md) · *ft*
@@ -140,40 +140,4 @@
 - [‘Is monetary policy even working?’](78aecb9f-a2bb-48bb-b868-0e11ef68eddf.md) · *alphaville*
 - [FirstFT: Vote on Spac deal holds up potential $3.5bn windfall for Donald Trump](a4d5150c-3d52-44d2-a024-e5589b410554.md) · *gillian-tett*
 - [Potential $3.5bn windfall for Donald Trump hangs on fight over Spac deal](d02af103-fd76-4798-8f3c-0cee90dbad12.md) · *markets* (technology)
-- [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](0072f455-24f9-475d-9c9d-2f3e768d82bf.md) · *ft*
-- [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](039dc6f8-3719-4aa8-b2f7-11733bd580c4.md) · *ft*
-- [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](049a4909-d0ec-426a-80ec-3a92c89c2914.md) · *ft*
-- [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](06ac16b0-450e-4431-9c6d-190f963ef076.md) · *ft*
-- [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](14ec03cb-ef96-4acb-b5ee-b8fb6e1decfe.md) · *ft*
-- [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](18374c47-c97b-459d-93f3-0c7a084b37a3.md) · *ft*
-- [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](27748c01-8fbd-4469-916e-c69ef2f31faf.md) · *ft*
-- [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](284806b4-3108-458e-bf23-fae179ac2af3.md) · *ft*
-- [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](3586cdb5-4dd6-4c90-acea-31f320e9cb0d.md) · *ft*
-- [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](3db27b9e-15b2-41ac-a800-73b5581e549f.md) · *ft*
-- [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](419bd64d-2d2f-4e20-b600-978eec9c2e04.md) · *ft*
-- [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](4951c9ff-ad6c-4b9c-aa56-3006a20e1709.md) · *ft*
-- [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](5bcc1b9e-7d2a-4509-8148-a60d68fd19d6.md) · *ft*
-- [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](62cc5eb7-feef-40b0-b9c7-3d5c3b806c6f.md) · *ft*
-- [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](69f5f7dd-a3fc-4397-ad5d-46bc958bf01e.md) · *ft*
-- [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](6f414dce-ff9e-4c14-a866-dbd46284d695.md) · *ft*
-- [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](778bc90a-4388-4b9b-bc3f-255adab515a9.md) · *ft*
-- [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](78c18149-cc06-41ee-ade0-ac8ef15c2d4d.md) · *ft*
-- [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](7fee53a9-2e4e-44fd-8c49-09ad5a7860e5.md) · *ft*
-- [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](804e92fd-6b5c-427d-9ee7-248289be95d1.md) · *ft*
-- [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](8b4194e6-8a0c-429b-b1aa-325d4a38a742.md) · *ft*
-- [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](8f01899c-9eb8-4a41-8e5f-c38b6fda6051.md) · *ft*
-- [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](96cea12a-00ff-4849-9adf-09ee8cb206df.md) · *ft*
-- [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](987b9e02-f227-4b7f-959e-3eb9584a1759.md) · *ft*
-- [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](a42f55ec-6490-4107-b427-d74dd36126f0.md) · *ft*
-- [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](a709772b-9d7d-4929-95e3-76d95d75402e.md) · *ft*
-- [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](ad5be800-2d38-43ac-9d37-24da684fdd81.md) · *ft*
 - [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](b1bf8de1-e4a0-42dd-a97f-4dd1f10852b5.md) · *ft*
-- [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](b7922ab0-779a-484d-9f3b-fc58f57313df.md) · *ft*
-- [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](b799f460-150b-4f19-8a6e-ae6b18cda2bd.md) · *ft*
-- [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](bfd55b88-b4f2-425c-8099-592213adfedf.md) · *ft*
-- [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](c6422b22-4e2a-428a-903f-cfd51c0d945b.md) · *ft*
-- [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](c94fe2f0-087d-497e-bff8-cc27666b0cfa.md) · *ft*
-- [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](cd4db94c-e871-49d8-90fd-1af83bfcd691.md) · *ft*
-- [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](cd8c84ca-e61f-436c-9f37-ab11ccbb8994.md) · *ft*
-- [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](d75ea9d8-e135-4fa0-8efd-7bb4cdded1b4.md) · *ft*
-- [News updates from March 22: Dozens dead in Moscow attack; Princess of Wales undergoing cancer treatment](ee921cff-fcf4-4806-8ba9-873c67500847.md) · *ft*

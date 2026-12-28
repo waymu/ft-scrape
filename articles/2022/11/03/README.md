@@ -1,6 +1,6 @@
 # 2022-11-03
 
-159 articles · [November 2022](../README.md)
+126 articles · [November 2022](../README.md)
 
 - [Letter: How this name has been the butt of many jokes](ed1bc299-903c-4a12-ba79-5dbec3c582ca.md) · *ft*
 - [Letter: ‘Desk-bombing’ can help let off steam in the office](bade73bc-5dd1-4a82-9906-ce35f978f47e.md) · *ft*
@@ -127,37 +127,4 @@
 - [Warner Bros Discovery warns of more cost-cutting as revenues slide](8402e874-05bd-4ff5-baa5-47c85c2e250e.md) · *ft*
 - [Coinbase blames sagging crypto volumes as revenue plummets](b1afe9ad-9a8d-44cc-9419-a06b464ed9ba.md) · *markets* (technology)
 - [FirstFT: Chinese stocks rise on hopes for reopening](40c07464-58df-46f2-9345-a9ca8c3b4c89.md) · *gillian-tett*
-- [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](01d51c61-084e-4084-8d09-281817162b00.md) · *ft*
-- [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](107c4e14-617b-4057-9b14-fbe6ef872313.md) · *ft*
-- [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](1295e230-dc1d-4fd1-948e-406b13fb8a43.md) · *ft*
-- [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](180fda3a-ce63-4a00-999f-f6afd3a83690.md) · *ft*
-- [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](1e8e6a34-5e8e-46b1-a661-b765eec86d0f.md) · *ft*
-- [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](20285eaf-92d1-4576-9061-3800ca47448f.md) · *ft*
-- [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](2286df00-112d-4d7e-b244-7d59e891c455.md) · *ft*
-- [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](3b4af01f-2b38-4424-991f-055e6705c0e7.md) · *ft*
-- [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](3d488e7f-971a-4e0a-8ec3-0ed0ebbf1426.md) · *ft*
-- [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](4270a253-0778-4823-ad7b-36990215de96.md) · *ft*
-- [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](44c8070f-b3b4-435e-8471-6f92bce07d22.md) · *ft*
-- [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](4e6325ec-99b6-4da9-a8e0-a0d81da8160a.md) · *ft*
-- [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](4f474adb-b9ba-427c-90ce-7715950fff7b.md) · *ft*
-- [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](53a30092-16e5-40be-b28c-94a6843e7857.md) · *ft*
-- [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](53e60cf9-d306-4e29-a18f-7d1853bc981e.md) · *ft*
-- [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](64ad9bbb-59c4-4cd3-aae6-da29e3c53511.md) · *ft*
 - [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](666fc67d-8502-4d1e-9eee-64d7b194dd42.md) · *ft*
-- [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](6f24ca20-9218-4a5c-b5f7-b7fef175a8ed.md) · *ft*
-- [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](7048d868-ccab-481b-adb6-08dc6e20b914.md) · *ft*
-- [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](88eb5d2e-b942-4442-8ec1-eff3caac8f71.md) · *ft*
-- [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](8e7aedff-109e-47da-9a33-5d0bc9462789.md) · *ft*
-- [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](9a5db479-cfb9-4c2f-963b-806d9264680e.md) · *ft*
-- [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](9de24ea1-0287-4830-bebf-5112054e20ea.md) · *ft*
-- [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](a92a3a24-9353-477d-8b99-5acd3f735675.md) · *ft*
-- [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](aa51cb08-52ab-4c05-82e1-07331a165d5f.md) · *ft*
-- [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](b5912b6a-780a-42ce-99a8-70057856cac5.md) · *ft*
-- [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](c0a8a982-d162-4684-91ad-a1f1356a49f7.md) · *ft*
-- [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](cabf425f-6420-4c2e-80cd-68ef14d95e41.md) · *ft*
-- [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](cfd434e6-360a-467b-b5cc-c5b10ec190a7.md) · *ft*
-- [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](d5623de1-9b60-4f38-84d6-3721904c7ee5.md) · *ft*
-- [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](dabc41f2-a7a9-475c-b07a-a127abb7e7e3.md) · *ft*
-- [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](df42660e-56be-4d5f-b92d-0e3d67649b36.md) · *ft*
-- [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](efbbfc2a-3e76-4667-a756-8d1de71eb4a4.md) · *ft*
-- [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](fae4fc1e-7095-4543-b182-5a586ccf5162.md) · *ft*

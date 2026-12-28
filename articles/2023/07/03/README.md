@@ -1,6 +1,6 @@
 # 2023-07-03
 
-142 articles · [July 2023](../README.md)
+112 articles · [July 2023](../README.md)
 
 - [Janet Yellen to visit China in new US push to ease tensions](c35346dc-985b-42bf-bab3-363d7f880783.md) · *ft*
 - [Correction: Global liquidity](685f8f94-7adb-44e0-91f7-2100670dca2e.md) · *ft*
@@ -105,37 +105,7 @@
 - [Stress test discrepancy prompts Bank of America to delay dividend announcement](afeb5570-89a5-4c0d-b522-bc7337a732d8.md) · *ft*
 - [FirstFT: Zuckerberg vs Musk](6b521576-3179-4bed-b4eb-89a67d61d776.md) · *ft*
 - [Macky Sall says he will not run for third term as Senegal president](d4b04f7d-d0ee-4dc7-ad0a-910d7c82abe7.md) · *ft*
-- [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](05baf4c2-8fa5-48f2-8ffa-be1636f2b00b.md) · *ft*
-- [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](0a2b4026-530e-4d96-9424-226db8209ded.md) · *ft*
-- [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](0e03b4ba-803b-496b-9ff8-460566010ffd.md) · *ft*
-- [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](1c87a525-84e0-4a0f-a4c0-0c444d391022.md) · *ft*
-- [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](2d62b2f0-b670-49f9-bde5-74cacef58d3a.md) · *ft*
-- [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](3bb35e93-894a-4eda-be3e-101180d390f1.md) · *ft*
-- [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](417e533e-3e81-476b-a6ad-40e76e380c93.md) · *ft*
-- [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](49010b24-0fb9-42d6-b16a-2ba971cc6c32.md) · *ft*
-- [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](504b0df5-22f9-4484-8703-d462932565bc.md) · *ft*
 - [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](573a8996-327c-4c9d-adc9-429c3e37fc37.md) · *ft*
-- [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](6096ae05-677e-4dcc-96aa-ff740c7ad2f4.md) · *ft*
-- [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](6302d838-f436-4811-9d38-80a6cf86c387.md) · *ft*
-- [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](68c160d9-1cc0-47a8-bbef-82783d7e651d.md) · *ft*
-- [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](6b00b3be-3aa9-49e5-ba13-51ef05ddbed5.md) · *ft*
-- [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](6cc9d365-0258-41d5-bdd8-8382315cd182.md) · *ft*
-- [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](89f56801-b226-400d-a2e2-0afc30a56e89.md) · *ft*
-- [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](a025a7a3-804c-4864-a081-a095c5355586.md) · *ft*
-- [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](a6b2d117-2ded-46a5-9a8f-7a697edd9819.md) · *ft*
-- [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](a7eecdb0-9309-492d-a691-0bbd34421241.md) · *ft*
-- [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](b3f1658b-5801-478a-9fe3-dbe7ac299b3f.md) · *ft*
-- [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](b6cb506c-42d7-4f94-bdda-aa8543f5f0af.md) · *ft*
-- [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](c028efeb-c95a-4a7a-85a4-d5692dbd4904.md) · *ft*
-- [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](c1a6c104-bfa0-44a3-99d1-5b54c642e803.md) · *ft*
-- [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](c1bfb304-ab9b-455c-8c05-0a362171ed9c.md) · *ft*
-- [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](dc4c3b5b-018c-43eb-83b6-d56f71718184.md) · *ft*
-- [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](eb6d0399-fe4f-4eaa-87cb-e1b9ad80d4db.md) · *ft*
-- [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](efd2c8f9-5cd6-4d63-a372-9e5ced0d8e07.md) · *ft*
-- [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](f0685ab5-d0c0-4af4-8ed3-49be81499806.md) · *ft*
-- [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](f2285d33-d039-4d57-b01a-e6275fcc7821.md) · *ft*
-- [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](f595dfaf-46ce-4760-92b3-dcdc4227a370.md) · *ft*
-- [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](ff678b8e-2eb9-4fba-bbf0-fc09e102bb89.md) · *ft*
 - [FT Crossword: Number 17,459](aaed32fb-0714-40b1-90f1-bc282d001737.md) · *ft*
 - [Ofgem tells energy suppliers to put financial stability before dividends](b374063d-5775-4f9c-9781-54adde29100a.md) · *ft*
 - [Backlash over labour reforms tests India’s manufacturing ambitions](6c78d1d4-9120-4335-a0f6-0950ba3920a0.md) · *ft*

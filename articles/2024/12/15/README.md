@@ -1,6 +1,6 @@
 # 2024-12-15
 
-90 articles · [December 2024](../README.md)
+50 articles · [December 2024](../README.md)
 
 - [Sunday Number 71: World Puzzle](907c2217-5897-4e2e-a399-6e6e63126688.md) · *ft*
 - [ABC News to pay $15mn to settle defamation suit with Donald Trump](e4c53b2c-a06e-4b62-81b2-e422c2efcb66.md) · *ft*
@@ -51,44 +51,4 @@
 - [FirstFT: Economists expect a more cautious approach from Fed](46f5b8bb-cfa8-42d8-b130-8bbce0b42888.md) · *ft*
 - [Economics class: Britain becomes first European nation to join Pacific trade bloc](c7c4aea8-f6f7-4288-9bb5-76d9884f4dcc.md) · *ft*
 - [FT Crossword: Number 17,921](91265202-03ed-4f7a-9a59-ae3ddbbecdc4.md) · *ft*
-- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](02de0828-0c15-4d63-b14f-95805c8eff7f.md) · *ft*
-- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](088986b6-234e-4516-9090-5fe917629322.md) · *ft*
-- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](09708113-4132-4cfa-a6fe-808c8cb3e6ec.md) · *ft*
-- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](1216a50c-639f-446b-96de-55dcfdb66a14.md) · *ft*
-- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](12fb939d-a2d0-4996-9ac9-d22ec7950ee2.md) · *ft*
-- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](154d5ece-5764-498c-ba16-7653ca153b37.md) · *ft*
-- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](285d667e-03fd-42c2-803e-8fc06735e288.md) · *ft*
-- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](2a8b91a7-e39b-434a-b988-b80234987ddc.md) · *ft*
-- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](2b33f1ae-1f9f-4ae0-a38a-5a88f4041905.md) · *ft*
-- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](2cf8477b-ad76-422e-a0f9-929c2a6f5614.md) · *ft*
-- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](2ff90b1e-7c4d-486b-89ef-803dfa29e05b.md) · *ft*
-- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](3594fca6-28a8-4004-b31f-b0fe1f268a47.md) · *ft*
-- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](37254786-46fc-4f5e-a489-f3941eaf16d5.md) · *ft*
-- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](3a227bcc-eb63-455a-8bd7-087d691e18e7.md) · *ft*
-- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](3a4470b8-97bc-4731-b75d-1ad72782e1a1.md) · *ft*
-- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](3ba03628-18d9-4f9b-b5a2-cd6cdaeac0b7.md) · *ft*
-- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](54a62072-9192-43d5-86fc-077bd617b794.md) · *ft*
-- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](55a06728-2f5e-4d47-aff7-580d00244cf8.md) · *ft*
-- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](59bb718e-9e11-4df3-a3de-2c0a3c90893e.md) · *ft*
-- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](5dcc46f4-48e8-44df-9acc-f9ea735fd819.md) · *ft*
-- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](6978e705-24ca-4868-bbe6-9687057aa574.md) · *ft*
-- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](6e1ea18e-17df-490b-8c65-aeec4cf85b4a.md) · *ft*
-- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](71623eec-d7a6-49b8-90dd-e3a6f6f7eed5.md) · *ft*
-- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](761d5162-32a0-4749-b94d-be83063c19e6.md) · *ft*
-- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](7d2bbd97-fad1-4aea-9b59-514aa499b720.md) · *ft*
-- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](8caaa20b-033a-4081-8a99-d8f20d1d94b4.md) · *ft*
-- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](9b6d823e-e2bf-4192-ae42-d3aba000d210.md) · *ft*
-- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](a9ebd4da-653c-4bc7-8e83-056e7256ac86.md) · *ft*
-- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](b2d6d64d-00dc-4eb3-8932-182fc93033e4.md) · *ft*
-- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](b4657c29-e523-4c84-82a8-f1e1ba6668d4.md) · *ft*
-- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](b6a6b8d5-5d1b-4700-9a63-2dab900ede5b.md) · *ft*
-- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](b9dda90d-1f01-4eb7-8422-a6a2e9450534.md) · *ft*
-- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](bdc4cd2c-6502-4383-bc49-919de1535151.md) · *ft*
-- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](bfcd0b84-e2b9-46dd-b042-a60e7b296e43.md) · *ft*
 - [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](cdd9f143-f9f2-44ec-b9a3-f06ffff06eba.md) · *ft*
-- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](d7585545-99c9-446f-9047-e530784b609f.md) · *ft*
-- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](d7e7ee57-b833-48dc-8d02-98bd4813b265.md) · *ft*
-- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](d891c03a-22ff-46a5-880b-36a8996ee43a.md) · *ft*
-- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](e8e9f7ec-8cfd-414d-a844-3d4a87396977.md) · *ft*
-- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](f27895c5-b5d4-437b-ba45-af73570879cf.md) · *ft*
-- [News updates from December 16: Germany set for snap election; Canada’s finance minister resigns in blow to Trudeau](fd1dcc1a-ee94-4737-ab16-27fa9f888992.md) · *ft*

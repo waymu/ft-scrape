@@ -1,6 +1,6 @@
 # 2022-06-20
 
-160 articles · [June 2022](../README.md)
+121 articles · [June 2022](../README.md)
 
 - [Letter: Iran computer salesmen cock a snook at sanctions](b2e37024-c406-4ca1-bc18-8b77fceed0ef.md) · *ft*
 - [Letter: Statement sums up Hong Kong boss’s tragic tenure](0221472e-7459-49e7-8492-6974d5d4e77a.md) · *ft*
@@ -115,46 +115,7 @@
 - [Bitcoin close to wipeout territory](f8c88ead-edfe-4f8d-9874-a3afd0674b5b.md) · *technology*
 - [FirstFT: Banks undergo stress tests as recession looms](cafed9bc-e532-4afd-ab4d-ac5e326fa2b6.md) · *ft*
 - [Rolls-Royce offers workers £2,000 to help ease cost of living crisis](39f73e60-e591-435a-a8e6-554d47616c19.md) · *ft*
-- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](035c1097-0be5-4f63-a197-eddbb9380933.md) · *ft*
-- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](048f7480-37d9-4ccd-9f95-43e7feacc859.md) · *ft*
-- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](07352260-da09-4596-9b0c-e6f5579ad60d.md) · *ft*
-- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](0feafec4-761b-4955-99a7-cf9c14144c5f.md) · *ft*
-- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](11487df7-49f7-4d26-90a2-98758b4df017.md) · *ft*
-- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](17253fae-3b85-4f47-82ad-d8372a322838.md) · *ft*
-- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](17b21391-0b03-4241-8ecb-81f82d61bc4e.md) · *ft*
-- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](184a18bf-ca27-43a7-ac04-d523e8190951.md) · *ft*
-- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](1b477aa1-68c1-4997-8b9d-66136ae8595a.md) · *ft*
-- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](2c82286c-4b92-4be4-b5f9-508e694de57c.md) · *ft*
-- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](41723923-b475-4957-ae85-b79586fa5004.md) · *ft*
-- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](421aa2d9-a22b-4548-85db-74e8c97f2a29.md) · *ft*
-- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](45efc072-fb0f-495f-9f02-7e1f3a2c0542.md) · *ft*
-- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](473556c7-3b9a-4a01-bbd6-8ffaf00d3242.md) · *ft*
 - [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](5771d89f-a9e7-48b0-8eea-39d526d41df5.md) · *ft*
-- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](59d56350-04f0-47ce-b1a0-9241e7767cc8.md) · *ft*
-- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](5a753ce7-92ed-47e9-81f4-947a44880304.md) · *ft*
-- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](6385540a-f227-4231-b891-8a8d50568dd3.md) · *ft*
-- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](6a09b676-85fd-4261-b59f-2912b93d5ff4.md) · *ft*
-- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](6d678b52-9c32-41f0-a9b0-70148dd06f08.md) · *ft*
-- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](7860afa0-172d-4d81-9147-15f0a65b3791.md) · *ft*
-- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](7949ac3d-431e-4d30-a589-e201c4ba7aab.md) · *ft*
-- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](7a57191b-2bca-41a0-a69f-10d7a43001a7.md) · *ft*
-- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](84e07a88-0e45-4e19-9501-8e6ad956abba.md) · *ft*
-- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](94ca5e35-9271-4b4f-9889-806eebd407e1.md) · *ft*
-- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](9c9ecb55-d0a9-4a98-ae82-0b9e36d85432.md) · *ft*
-- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](a56fca2d-8b4a-4b18-a76f-e965a15c99be.md) · *ft*
-- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](a575020b-e8b3-49e1-a8f9-ffc67a07fda8.md) · *ft*
-- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](aa3ed1e8-41d3-4141-aa3c-e48c86e7b968.md) · *ft*
-- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](b32f147e-1792-4e48-90e1-eaaac9fb67b4.md) · *ft*
-- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](b682f57f-1294-4fda-a08b-9e288cbe70ea.md) · *ft*
-- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](c358e798-ddc3-45ca-9d68-e41a6b96f800.md) · *ft*
-- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](c7495d05-a9ea-4d26-b376-569283cce977.md) · *ft*
-- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](c7c93109-c965-41b2-8cc0-9316ccbb3440.md) · *ft*
-- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](d3127a8c-4a53-44d3-8e75-11ec22168796.md) · *ft*
-- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](d4873396-77c0-4b53-86b7-2d25b13c1772.md) · *ft*
-- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](df91d1bc-390c-4d55-8e31-63760c58a841.md) · *ft*
-- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](eacc3001-e8a2-4be4-9669-3f1a448a03c0.md) · *ft*
-- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](f6a6f248-97a6-4142-8952-04c6246294c5.md) · *ft*
-- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](fbcc9e8c-372d-4bec-bd71-2d0c7be3dd40.md) · *ft*
 - [Letter: Where are the Churchills and Roosevelts for today?](2ec8a608-81fc-4fbb-aefe-aa4ecdfb9c76.md) · *ft*
 - [Letter: Protecting the euro is as critical as fighting inflation](b7b6da87-87cb-4fd4-b961-9573a7f9211d.md) · *martin-wolf*
 - [Letter: Courts must manage data better to ensure justice](bdc2057c-c21c-4f1a-845c-0e311e1098cc.md) · *ft*

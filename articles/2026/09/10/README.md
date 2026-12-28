@@ -1,6 +1,6 @@
 # 2026-09-10
 
-142 articles · [September 2026](../README.md)
+109 articles · [September 2026](../README.md)
 
 - [Harry and Meghan return to UK as private citizens](0ff77c77-7e10-4d15-8fb4-12f10ba569d1.md) · *ft*
 - [China warns bankers not to flood IPO market with ‘low-quality’ companies](012b9a34-445d-483c-a6c6-1fbd52e60731.md) · *markets*
@@ -59,39 +59,6 @@
 - [Diana, Princess of Wales’s ‘revenge dress’ comes up for auction](d6fd67ec-ca4f-42c5-a437-c457c42ce0cb.md) · *ft*
 - [HSBC finance chief Pam Kaur to step down in latest reshuffle](63e733d1-2c0f-46c5-ae6b-de1a72d4e9df.md) · *ft*
 - [Bond rout as it happened: US Treasury yields rise to session highs after Scott Bessent’s buyback operation undershoots target; ECB raises interest rates](083a9c4b-3913-496d-be13-22c96053624b.md) · *ft*
-- [Bond rout as it happened: US Treasury yields rise to session highs after Scott Bessent’s buyback operation undershoots target; ECB raises interest rates](125777ad-20fe-42fd-ac37-1c1fd4679cbc.md) · *ft*
-- [Bond rout as it happened: US Treasury yields rise to session highs after Scott Bessent’s buyback operation undershoots target; ECB raises interest rates](188c1391-b944-4c9d-abc3-2ed7192635f2.md) · *ft*
-- [Bond rout as it happened: US Treasury yields rise to session highs after Scott Bessent’s buyback operation undershoots target; ECB raises interest rates](1891ce2a-7a9d-429b-a5c9-1d1cc2462514.md) · *ft*
-- [Bond rout as it happened: US Treasury yields rise to session highs after Scott Bessent’s buyback operation undershoots target; ECB raises interest rates](1a6b20b8-35d0-4565-9e20-31a3e72fd1ef.md) · *ft*
-- [Bond rout as it happened: US Treasury yields rise to session highs after Scott Bessent’s buyback operation undershoots target; ECB raises interest rates](2020f0c0-d34d-48f9-83cd-431c0891a7e8.md) · *ft*
-- [Bond rout as it happened: US Treasury yields rise to session highs after Scott Bessent’s buyback operation undershoots target; ECB raises interest rates](25729f7d-ddb0-40aa-bdf2-36b5d711b514.md) · *ft*
-- [Bond rout as it happened: US Treasury yields rise to session highs after Scott Bessent’s buyback operation undershoots target; ECB raises interest rates](2904d69d-0c45-4bdf-81f2-40585645b5c9.md) · *ft*
-- [Bond rout as it happened: US Treasury yields rise to session highs after Scott Bessent’s buyback operation undershoots target; ECB raises interest rates](35a1ef4d-ddd7-449f-b7d8-5f392c4a2443.md) · *ft*
-- [Bond rout as it happened: US Treasury yields rise to session highs after Scott Bessent’s buyback operation undershoots target; ECB raises interest rates](38f7d627-6a20-4c12-bc34-b41951c34ee0.md) · *ft*
-- [Bond rout as it happened: US Treasury yields rise to session highs after Scott Bessent’s buyback operation undershoots target; ECB raises interest rates](3fb814e7-4110-4eff-9115-99ad0711217c.md) · *ft*
-- [Bond rout as it happened: US Treasury yields rise to session highs after Scott Bessent’s buyback operation undershoots target; ECB raises interest rates](49be3ea3-258f-4cf4-8171-ec02bc42c209.md) · *ft*
-- [Bond rout as it happened: US Treasury yields rise to session highs after Scott Bessent’s buyback operation undershoots target; ECB raises interest rates](6d92dd5f-16c8-4ce2-a315-c2002811b5ac.md) · *ft*
-- [Bond rout as it happened: US Treasury yields rise to session highs after Scott Bessent’s buyback operation undershoots target; ECB raises interest rates](7b53cbc3-b726-4d12-a4de-6c458f253fe8.md) · *ft*
-- [Bond rout as it happened: US Treasury yields rise to session highs after Scott Bessent’s buyback operation undershoots target; ECB raises interest rates](7fb8c0fd-62e3-4798-b767-7bd6528e351b.md) · *ft*
-- [Bond rout as it happened: US Treasury yields rise to session highs after Scott Bessent’s buyback operation undershoots target; ECB raises interest rates](88631feb-66f6-43ee-8347-547efb4c335c.md) · *ft*
-- [Bond rout as it happened: US Treasury yields rise to session highs after Scott Bessent’s buyback operation undershoots target; ECB raises interest rates](8d8d316c-dbc9-4ee5-9936-8f3382513958.md) · *ft*
-- [Bond rout as it happened: US Treasury yields rise to session highs after Scott Bessent’s buyback operation undershoots target; ECB raises interest rates](95ad6503-9cf5-4f54-a6bb-7f6814d2cdee.md) · *ft*
-- [Bond rout as it happened: US Treasury yields rise to session highs after Scott Bessent’s buyback operation undershoots target; ECB raises interest rates](95af7203-417e-4b2f-aa7a-74402613962b.md) · *ft*
-- [Bond rout as it happened: US Treasury yields rise to session highs after Scott Bessent’s buyback operation undershoots target; ECB raises interest rates](9b875f77-35e8-48e1-b87a-f523fa5c7bfe.md) · *ft*
-- [Bond rout as it happened: US Treasury yields rise to session highs after Scott Bessent’s buyback operation undershoots target; ECB raises interest rates](9e2caf92-3153-496f-b9a3-c081cdd4991f.md) · *ft*
-- [Bond rout as it happened: US Treasury yields rise to session highs after Scott Bessent’s buyback operation undershoots target; ECB raises interest rates](a19ce908-82c9-4da6-9299-accb0979f610.md) · *ft*
-- [Bond rout as it happened: US Treasury yields rise to session highs after Scott Bessent’s buyback operation undershoots target; ECB raises interest rates](abf30dcf-64a2-463a-9af6-f397b6f1592b.md) · *ft*
-- [Bond rout as it happened: US Treasury yields rise to session highs after Scott Bessent’s buyback operation undershoots target; ECB raises interest rates](c033be01-0931-4e44-a21c-8e521f9aeb26.md) · *ft*
-- [Bond rout as it happened: US Treasury yields rise to session highs after Scott Bessent’s buyback operation undershoots target; ECB raises interest rates](c90fdd27-a5be-4ddc-a4dd-96a7794b77f2.md) · *ft*
-- [Bond rout as it happened: US Treasury yields rise to session highs after Scott Bessent’s buyback operation undershoots target; ECB raises interest rates](cee95589-3689-4967-ba52-d6e5f6c11ea3.md) · *ft*
-- [Bond rout as it happened: US Treasury yields rise to session highs after Scott Bessent’s buyback operation undershoots target; ECB raises interest rates](d729f422-f318-4f53-9f76-f755439f135a.md) · *ft*
-- [Bond rout as it happened: US Treasury yields rise to session highs after Scott Bessent’s buyback operation undershoots target; ECB raises interest rates](d93d9f47-c113-4d83-8575-e983213b08f0.md) · *ft*
-- [Bond rout as it happened: US Treasury yields rise to session highs after Scott Bessent’s buyback operation undershoots target; ECB raises interest rates](d9a2b97a-fdbe-442a-9272-858c417630c9.md) · *ft*
-- [Bond rout as it happened: US Treasury yields rise to session highs after Scott Bessent’s buyback operation undershoots target; ECB raises interest rates](dc03b45d-ee0d-4092-af23-97bd839787fc.md) · *ft*
-- [Bond rout as it happened: US Treasury yields rise to session highs after Scott Bessent’s buyback operation undershoots target; ECB raises interest rates](e2a69df6-5250-477d-87da-e71cde2ed66a.md) · *ft*
-- [Bond rout as it happened: US Treasury yields rise to session highs after Scott Bessent’s buyback operation undershoots target; ECB raises interest rates](e959f892-7366-4741-871b-d1aabc1843b1.md) · *ft*
-- [Bond rout as it happened: US Treasury yields rise to session highs after Scott Bessent’s buyback operation undershoots target; ECB raises interest rates](eca79572-33a3-4498-ab24-dc9c0b1151a9.md) · *ft*
-- [Bond rout as it happened: US Treasury yields rise to session highs after Scott Bessent’s buyback operation undershoots target; ECB raises interest rates](fe1e8328-fb17-49c0-b09f-ede4f3a382f7.md) · *ft*
 - [Hard left holds key to Germany’s first far-right state premiership](890dc1c8-f5f1-46d2-a4fa-1a9df3667f37.md) · *ft*
 - [Franklin Templeton turns the tide as Western Asset crisis recedes](3382efba-83fe-41b2-aaab-c3c50d5f7df4.md) · *markets*
 - [Donald Trump’s US coal revival push fails to reverse fuel’s long decline](8a0bc64f-44c7-4811-8e68-fb17c0a6ae28.md) · *ft*

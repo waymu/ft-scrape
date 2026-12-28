@@ -1,6 +1,6 @@
 # 2024-05-16
 
-167 articles · [May 2024](../README.md)
+127 articles · [May 2024](../README.md)
 
 - [Public rushing to weight loss drugs](d465e953-ed0f-49cd-9547-aec52674e2c4.md) · *ft*
 - [Letter: Every pound on private health is vote for the NHS](e529a41e-c049-4e8d-a827-1d7c550384f5.md) · *ft*
@@ -124,47 +124,7 @@
 - [Big rise in diseases linked to ageing and lifestyle increases healthcare burden](256d69f3-adcf-4740-aae7-9afa9ee59026.md) · *ft*
 - [Correction: Saudi Arabia](f05ed900-847f-44dc-88bb-5259b408ad99.md) · *ft*
 - [Correction: Raspberry Pi](892a58f0-f3b3-455c-938f-c681cb5118af.md) · *ft*
-- [News updates from May 17: Russian court seizes €463mn of UniCredit assets; IDF retrieves three hostage bodies](0782fe97-7521-4129-bc79-438bd7dca30d.md) · *ft*
-- [News updates from May 17: Russian court seizes €463mn of UniCredit assets; IDF retrieves three hostage bodies](08005dd6-4f28-46a7-b676-c6365934bd1e.md) · *ft*
-- [News updates from May 17: Russian court seizes €463mn of UniCredit assets; IDF retrieves three hostage bodies](0a4a564a-3452-495b-b6c6-083798a70497.md) · *ft*
-- [News updates from May 17: Russian court seizes €463mn of UniCredit assets; IDF retrieves three hostage bodies](18b1bcd0-d21c-4cdc-8f4b-29b2e04199c7.md) · *ft*
-- [News updates from May 17: Russian court seizes €463mn of UniCredit assets; IDF retrieves three hostage bodies](196cb1f0-ba20-4413-8984-5b99970a8343.md) · *ft*
-- [News updates from May 17: Russian court seizes €463mn of UniCredit assets; IDF retrieves three hostage bodies](1adce347-3253-4369-9202-13fdde73b705.md) · *ft*
-- [News updates from May 17: Russian court seizes €463mn of UniCredit assets; IDF retrieves three hostage bodies](25062ab8-388a-4bb1-a156-e87e5d4411d2.md) · *ft*
-- [News updates from May 17: Russian court seizes €463mn of UniCredit assets; IDF retrieves three hostage bodies](26dbadcc-b1ad-4f1b-b83a-dc2c1d77b636.md) · *ft*
-- [News updates from May 17: Russian court seizes €463mn of UniCredit assets; IDF retrieves three hostage bodies](317fe98c-fecf-4922-b2bb-dffe1659330c.md) · *ft*
-- [News updates from May 17: Russian court seizes €463mn of UniCredit assets; IDF retrieves three hostage bodies](3d9ba114-f2e4-4182-aad0-44c37daaee6c.md) · *ft*
-- [News updates from May 17: Russian court seizes €463mn of UniCredit assets; IDF retrieves three hostage bodies](3fbfe703-c9af-45b9-9ac9-b00031649c0c.md) · *ft*
-- [News updates from May 17: Russian court seizes €463mn of UniCredit assets; IDF retrieves three hostage bodies](477b3623-ef99-42b2-bce5-ee55db705d10.md) · *ft*
-- [News updates from May 17: Russian court seizes €463mn of UniCredit assets; IDF retrieves three hostage bodies](486a4914-c44e-434e-a07e-f835b271fca8.md) · *ft*
-- [News updates from May 17: Russian court seizes €463mn of UniCredit assets; IDF retrieves three hostage bodies](4a073b14-75c0-4f50-96c0-b1ed068d33c4.md) · *ft*
-- [News updates from May 17: Russian court seizes €463mn of UniCredit assets; IDF retrieves three hostage bodies](4aaded02-5b03-4f61-afbf-1b9bde94e528.md) · *ft*
-- [News updates from May 17: Russian court seizes €463mn of UniCredit assets; IDF retrieves three hostage bodies](55db78b9-2b99-414b-a69f-8995e368525a.md) · *ft*
-- [News updates from May 17: Russian court seizes €463mn of UniCredit assets; IDF retrieves three hostage bodies](5a98b010-534e-48e9-9e68-8141da8caa0c.md) · *ft*
-- [News updates from May 17: Russian court seizes €463mn of UniCredit assets; IDF retrieves three hostage bodies](6322e999-d989-4eb7-b91f-dffb8593aef8.md) · *ft*
-- [News updates from May 17: Russian court seizes €463mn of UniCredit assets; IDF retrieves three hostage bodies](6781dd6f-fbc7-4bb6-bbab-856eaa9b1556.md) · *ft*
-- [News updates from May 17: Russian court seizes €463mn of UniCredit assets; IDF retrieves three hostage bodies](67c7f2e4-ea29-4c43-b83d-55776db1a0f9.md) · *ft*
-- [News updates from May 17: Russian court seizes €463mn of UniCredit assets; IDF retrieves three hostage bodies](6ffbf08c-4a66-4357-afe2-160b72a7f230.md) · *ft*
-- [News updates from May 17: Russian court seizes €463mn of UniCredit assets; IDF retrieves three hostage bodies](7a6eb99e-98c5-42b8-9732-4f182997d036.md) · *ft*
-- [News updates from May 17: Russian court seizes €463mn of UniCredit assets; IDF retrieves three hostage bodies](7bbc989e-010c-46c8-beba-431a29186f3a.md) · *ft*
-- [News updates from May 17: Russian court seizes €463mn of UniCredit assets; IDF retrieves three hostage bodies](820c2b4a-f18f-454e-8fa6-460c2a6f18dc.md) · *ft*
-- [News updates from May 17: Russian court seizes €463mn of UniCredit assets; IDF retrieves three hostage bodies](8291078b-2869-4206-92e7-794908b36390.md) · *ft*
-- [News updates from May 17: Russian court seizes €463mn of UniCredit assets; IDF retrieves three hostage bodies](8365fa3e-ac93-4215-beb6-ebcd236f0864.md) · *ft*
-- [News updates from May 17: Russian court seizes €463mn of UniCredit assets; IDF retrieves three hostage bodies](84af7eca-5796-4a34-8780-48b91e9f11ca.md) · *ft*
-- [News updates from May 17: Russian court seizes €463mn of UniCredit assets; IDF retrieves three hostage bodies](8b6a4459-e761-4370-9e1b-53b4f70d6785.md) · *ft*
 - [News updates from May 17: Russian court seizes €463mn of UniCredit assets; IDF retrieves three hostage bodies](9b0999b5-6e35-447d-914f-e4f291a46fbc.md) · *ft*
-- [News updates from May 17: Russian court seizes €463mn of UniCredit assets; IDF retrieves three hostage bodies](9bba154a-3cff-4aa6-aef4-ea2c7177e4a1.md) · *ft*
-- [News updates from May 17: Russian court seizes €463mn of UniCredit assets; IDF retrieves three hostage bodies](a253fbeb-1be8-4e43-87d4-da45829e89f8.md) · *ft*
-- [News updates from May 17: Russian court seizes €463mn of UniCredit assets; IDF retrieves three hostage bodies](bfc20717-cb80-4574-b78b-680b53c359f8.md) · *ft*
-- [News updates from May 17: Russian court seizes €463mn of UniCredit assets; IDF retrieves three hostage bodies](c5a5644a-a6d0-48cb-80fd-deeabbc615c3.md) · *ft*
-- [News updates from May 17: Russian court seizes €463mn of UniCredit assets; IDF retrieves three hostage bodies](ccab4b40-fc5e-4bee-9cf4-753c5ee12bb0.md) · *ft*
-- [News updates from May 17: Russian court seizes €463mn of UniCredit assets; IDF retrieves three hostage bodies](d10def52-1e8f-4aa6-a9fc-a1b568f7a1b2.md) · *ft*
-- [News updates from May 17: Russian court seizes €463mn of UniCredit assets; IDF retrieves three hostage bodies](ddc48b92-07c8-4e2a-84c2-71218abd4a93.md) · *ft*
-- [News updates from May 17: Russian court seizes €463mn of UniCredit assets; IDF retrieves three hostage bodies](f517eda7-0ad4-48c6-90a4-3fbac1247da6.md) · *ft*
-- [News updates from May 17: Russian court seizes €463mn of UniCredit assets; IDF retrieves three hostage bodies](f5e75910-ff46-4a08-9b93-92e4309924bc.md) · *ft*
-- [News updates from May 17: Russian court seizes €463mn of UniCredit assets; IDF retrieves three hostage bodies](f9285e33-e322-4de1-8853-205e1cbee13f.md) · *ft*
-- [News updates from May 17: Russian court seizes €463mn of UniCredit assets; IDF retrieves three hostage bodies](fbe3295b-0d29-44dd-92cf-29119dc875cd.md) · *ft*
-- [News updates from May 17: Russian court seizes €463mn of UniCredit assets; IDF retrieves three hostage bodies](ffa6ede6-85b5-4263-ac6a-9237ffc75ec2.md) · *ft*
 - [Correction: Harland & Wolff](419322fb-d74d-4e4f-9d40-e6bb1f20f87e.md) · *ft*
 - [FT Crossword: Number 17,737](7ae7bb6d-6603-487d-b259-6cc46eb911f2.md) · *ft*
 - [Arup lost $25mn in Hong Kong deepfake video conference scam](b977e8d4-664c-4ae4-8a8e-eb93bdf785ea.md) · *technology*

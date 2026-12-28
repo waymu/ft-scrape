@@ -1,6 +1,6 @@
 # 2022-10-18
 
-160 articles · [October 2022](../README.md)
+118 articles · [October 2022](../README.md)
 
 - [Investment Masterclass: the cheapest way to invest](4df5a6c8-9c4e-45bf-a2da-77ed1fb46123.md) · *ft*
 - [Masters of rap could help bridge the financial literacy gap](85febcea-8519-47bd-96e0-71cd89bc1f98.md) · *ft*
@@ -110,49 +110,7 @@
 - [Why we love to hate the middle manager](4f7d7676-eabb-48bf-8014-4a742e3b5c7a.md) · *ft*
 - [Why we love to hate the middle manager](cd294a10-15b5-45d2-abbc-92e115104dba.md) · *ft*
 - [TSMC gets 1-year US licence for China chip expansion](2e38805c-d446-45ec-94eb-40b229d4cc97.md) · *technology*
-- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](01ee5f16-6fe2-4570-b0b8-577bf3663a91.md) · *ft*
-- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](1758df7d-102f-404d-86cb-518ccfcb8c2c.md) · *ft*
-- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](20fa4975-0f03-429a-b035-4b8e9c389735.md) · *ft*
-- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](22c329eb-dbf7-46d1-8df9-1f2e91454c04.md) · *ft*
-- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](2cf8969d-764e-4e38-89db-9a6c5ed6c837.md) · *ft*
-- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](334df16e-7d6b-436c-8241-b7106ea34400.md) · *ft*
-- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](3cf8e3ce-a7ce-4794-944e-82f6e4a27ee2.md) · *ft*
-- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](49e2bca8-23cc-4575-8075-353904bac3ce.md) · *ft*
-- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](5578e973-7049-47f3-85bc-659db6bba296.md) · *ft*
-- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](587ac7de-c8a2-48d4-8a82-b63d34b72486.md) · *ft*
-- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](5ae02f3b-df09-4ec0-ab65-7000ca27fad7.md) · *ft*
-- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](5b24bf63-efc9-43bb-ada0-4c519cdc2b0d.md) · *ft*
-- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](5ddafa4c-dc48-436b-9d36-eff11ed43d4f.md) · *ft*
-- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](5e693f80-0506-4125-b24c-cd4478b4bd22.md) · *ft*
-- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](638265bd-dc6d-4617-b673-c22e52ed3f44.md) · *ft*
-- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](641c9cb2-5f2a-4efb-801a-f5a0004d1634.md) · *ft*
-- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](6438aa43-37fb-4460-bdaf-1c98563ee3f4.md) · *ft*
-- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](64ec22b9-a3c3-42c0-9231-c764850caf76.md) · *ft*
-- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](66a34a3d-6b64-4371-8fdd-51c6c15d77fa.md) · *ft*
-- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](6c3d0cae-d6ea-4fbe-8f8c-7329659a9def.md) · *ft*
-- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](6d4ca4a1-cf08-4087-86de-9a84bc79764d.md) · *ft*
-- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](7933aefc-e152-4b3f-a057-3f7179e2f6bf.md) · *ft*
-- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](86c36f27-b459-45eb-8684-3c484dfeaf9b.md) · *ft*
-- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](8ab2b0bd-dae9-45d1-8588-7bd6ca3eeb9d.md) · *ft*
-- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](8f7a71e7-e452-4793-95f1-5284ac9cb45d.md) · *ft*
-- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](8f837f03-6db3-42a8-b808-042a5f2de94a.md) · *ft*
-- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](93372b79-6b3b-4d4d-a146-ddb2fe0cc548.md) · *ft*
-- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](96508132-8ee0-4484-b43b-0c0643c55ee0.md) · *ft*
-- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](9b1fed3d-2dc0-4e9b-84b9-e7ac5a028e9e.md) · *ft*
-- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](a0e668d4-4bc9-46c7-9e2a-9a4b61b9aa4d.md) · *ft*
-- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](a4f0b59c-9ddf-47f1-910a-a393291c98e1.md) · *ft*
-- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](a526296e-fed4-4466-b6f1-68fe50eafef7.md) · *ft*
-- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](a96161ae-8038-42fb-a4ac-77622500c2ce.md) · *ft*
-- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](aa059068-33a6-4405-a8ca-ac5f8ccc9469.md) · *ft*
-- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](aac90895-98f2-4cc2-a0cf-c60dba09807c.md) · *ft*
-- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](b5801a6e-3038-4f4d-b76a-bcdde2f50a0a.md) · *ft*
-- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](d1a7cadc-14d6-4363-9774-185f5a04b66e.md) · *ft*
-- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](d9ccfb23-0a5d-4484-b18f-9588c51db8c2.md) · *ft*
-- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](db73e000-de10-455b-9c70-f0c1876fa5f5.md) · *ft*
 - [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](e5e3f15a-8099-45cc-a5d6-a7fa685917c3.md) · *ft*
-- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](e7038af2-a292-40a4-ac67-c9961468b418.md) · *ft*
-- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](ed4fe73c-4fd8-4887-ae61-c7de4e962c1e.md) · *ft*
-- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](f7d81c33-f510-45d6-ae4b-88a33991f9e5.md) · *ft*
 - [Joe Biden orders officials to prepare for more emergency oil releases](0600d0d8-4f66-4f88-bda5-af21b1966b0d.md) · *markets*
 - [Letter: Truss is a Marxist — a Groucho Marxist](377b3ce7-d731-4998-b097-6706bc2741c2.md) · *ft*
 - [FT Crossword: Number 17,229](20a6146c-fd52-49db-98ea-b8c5f0097d9d.md) · *ft*

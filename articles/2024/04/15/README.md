@@ -1,6 +1,6 @@
 # 2024-04-15
 
-140 articles · [April 2024](../README.md)
+99 articles · [April 2024](../README.md)
 
 - [Letter: Financial literacy is key to fighting the ‘finfluencers’](da63783d-d520-48d3-8287-ad5bf6e32bb4.md) · *ft*
 - [Letter: Fiscal politics a big divide in advanced economies](8b85b3d2-7ce6-47fa-a391-138c41f1b64a.md) · *martin-wolf*
@@ -98,47 +98,6 @@
 - [Only 1% of UK primary schoolteachers think pupils have ‘adequate’ financial literacy](3034e44e-9e70-4175-8bd6-0274f76ef4aa.md) · *ft*
 - [FirstFT: House to vote on Ukraine aid](a7be4c68-575d-4d7a-9a78-c1eb36a32c68.md) · *markets*
 - [Boeing rejects whistleblower claim of 787 safety risks](40ec8d46-4245-4029-bb55-40581bc8df27.md) · *ft*
-- [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](06bd4f58-d6ac-45b0-82b0-f073874e387d.md) · *ft*
-- [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](07276bfa-e653-4796-b663-831f156e1be9.md) · *ft*
-- [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](0ab9daf2-b993-4ef1-b6f5-a1fa2fc1c1ba.md) · *ft*
-- [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](1595b20e-732e-466e-a11d-30c7359ac05a.md) · *ft*
-- [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](1ce5db87-8d6d-448c-a834-f596ad305007.md) · *ft*
-- [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](20c47af8-dac2-494d-8b51-d59f79240873.md) · *ft*
-- [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](2e23b57a-d037-4c7e-b20f-f0e1ab4be1ae.md) · *ft*
-- [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](36a09f84-1f98-46d2-95b3-5ce433cbe497.md) · *ft*
-- [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](3ab2e5dc-e2ce-4e2d-bfa1-9cc4b1feaeda.md) · *ft*
-- [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](476e737c-44e0-4bed-b525-2cfe835f816f.md) · *ft*
-- [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](4b4a4331-a106-4b1b-b477-3b8d0675c74d.md) · *ft*
-- [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](4dc2b3dd-21fb-449c-9d47-3c27ba519e53.md) · *ft*
-- [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](592fab85-ac90-4e31-9670-f234e96d9e8d.md) · *ft*
-- [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](5a326f45-4f36-4576-9512-887d086d8eb4.md) · *ft*
-- [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](6165c85e-ca70-485e-bf6b-30cac6338c7e.md) · *ft*
-- [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](6463178f-4780-4da5-8173-453b28693a25.md) · *ft*
-- [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](6c8843fc-559d-4c09-873a-65eea19b2246.md) · *ft*
-- [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](6cbc9653-f596-4d40-9b32-2bbb45caf40c.md) · *ft*
-- [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](73cd3376-5598-480a-b96b-d4c232e13f1f.md) · *ft*
-- [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](78bad750-0911-4397-87e8-03dff51e0a63.md) · *ft*
-- [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](854a70b3-99c5-4956-a45f-81096dd04fe6.md) · *ft*
-- [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](89d2a0e1-a70b-4346-957d-106ab5961c66.md) · *ft*
-- [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](8bc6b0e7-0e3a-4363-9bbe-6f12ad248556.md) · *ft*
-- [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](8fa28df1-c5e3-4ca8-9392-1b0604ac9378.md) · *ft*
-- [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](920c5a19-bfbf-4294-bb53-453a8b75f97f.md) · *ft*
-- [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](93e8e60f-9dc1-49ce-beaf-ae1ba7f73f29.md) · *ft*
-- [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](97ca177d-b935-4435-86a5-e4061f10fc89.md) · *ft*
-- [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](99ade870-5169-47a0-8294-a3bcc98240e1.md) · *ft*
-- [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](9da7a377-6643-4015-8649-47b7c38643fb.md) · *ft*
-- [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](a0c768db-a6ce-42a0-bc18-0a93e71cba0b.md) · *ft*
-- [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](ab561f99-ed5a-4140-bd79-2424d90e69d6.md) · *ft*
-- [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](ad494758-40f3-4ac3-98e6-abc095d815c2.md) · *ft*
-- [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](c20c19ba-09fd-4182-8ad9-94aee39d7317.md) · *ft*
-- [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](c7267363-a36b-495b-a21f-252c286cd908.md) · *ft*
-- [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](cb5af298-ec65-42c9-82f4-3cfdeab16b48.md) · *ft*
-- [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](cc4397c7-eaa3-4fdf-b573-7e7ba61efcf7.md) · *ft*
-- [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](d5b0c54c-2d76-473e-8116-09e8e44f6a4f.md) · *ft*
-- [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](d88d6dd4-4ad9-4937-9a91-6b1a281cc43e.md) · *ft*
 - [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](d8ffcb85-2e0e-4a07-9b20-82b7bd86fceb.md) · *ft*
-- [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](e21b140f-ce77-4485-97bc-746e891cce41.md) · *ft*
-- [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](e21f2cb0-881c-4849-8055-4404b3bbf264.md) · *ft*
-- [News updates from April 16: Powell says inflation fight will take ‘longer than expected’; China GDP jumps 5.3%](e859eb7c-08c9-47ad-8ae9-2343249713a5.md) · *ft*
 - [FT Crossword: Number 17,709](711a90a3-78e5-417d-a6ec-2425087f5a1e.md) · *ft*
 - [Liz Truss considered sacking Andrew Bailey as BoE governor after mini-Budget](cf64f93d-91da-4ff6-9c58-c0c3ad404d99.md) · *ft*

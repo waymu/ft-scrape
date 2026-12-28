@@ -1,6 +1,6 @@
 # 2024-01-25
 
-164 articles · [January 2024](../README.md)
+126 articles · [January 2024](../README.md)
 
 - [UK car industry ‘back in the game’ after £24bn investment pledged in single year](7279badf-29d1-42b1-ab5c-727b82ad56f3.md) · *ft*
 - [Letter: Labour peers are naive to think Tories will play ball](986c3cc3-97ae-4e5d-b9b8-72d7bb4e8530.md) · *ft*
@@ -126,43 +126,5 @@
 - [GM’s driverless car unit Cruise probed over dragging incident](78fac08f-5747-428e-845f-138c6d7900e6.md) · *ft*
 - [JPMorgan’s leadership shuffle positions potential Dimon successors](345a19f3-9670-4638-bdbe-fba9ad306538.md) · *ft*
 - [BHP and Vale ordered to pay $9.7bn over Brazilian dam collapse](1bdeb623-5942-4058-a25d-88aa89f82927.md) · *ft*
-- [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](01017ed3-d0ee-4963-9678-f06c741fde8e.md) · *ft*
-- [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](0f02ca61-ce24-4a0b-a719-f6ec01ec426e.md) · *ft*
-- [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](141df9cc-17fc-420e-a84c-e1dbf7981f8c.md) · *ft*
-- [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](1639605a-aad7-4bd4-9c69-54a8af1033e8.md) · *ft*
-- [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](168ca07f-5c92-4b5f-8785-a72cc1e0f5ca.md) · *ft*
-- [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](17c7c7d4-cc51-4d64-8265-c45a2c9be1fe.md) · *ft*
-- [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](2104da93-1fbf-4677-8c51-b012b2bdda90.md) · *ft*
-- [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](33e5cc7d-02ed-43a4-a278-29f1120e2a22.md) · *ft*
-- [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](3804abd9-8ded-40e4-89a1-6658f270a717.md) · *ft*
-- [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](3cac0516-e58c-423d-87a9-9d627120841f.md) · *ft*
-- [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](3d53a290-c6a8-4183-97c5-0889806fbd06.md) · *ft*
-- [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](4642bc19-0336-4ace-a477-6232e6f7a403.md) · *ft*
-- [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](4732eaf9-fc0d-41ca-920e-7f62e4a16687.md) · *ft*
-- [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](597118c3-32cb-401c-8da3-ce89ce30e6d5.md) · *ft*
-- [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](5dee806a-175e-4553-bfca-d8cb717c3579.md) · *ft*
-- [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](6060dd48-64e1-4d7c-8f83-317257714176.md) · *ft*
-- [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](63706527-1686-4f66-acff-da7ca4dc4625.md) · *ft*
-- [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](668edb10-c64a-4263-949c-c9226a66fbee.md) · *ft*
-- [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](7a7ff648-8326-4672-a862-0c61b2c93bfd.md) · *ft*
-- [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](7b21a645-0545-47cf-87c0-30b4805cef1a.md) · *ft*
-- [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](8797e7a2-108d-4afa-b154-a71b6b8acc69.md) · *ft*
-- [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](989308e7-0409-46f7-a6be-16b7664cbc6d.md) · *ft*
-- [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](9a45a7ba-d381-460c-9b20-124cdc359328.md) · *ft*
-- [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](9c4faca5-7c1f-4f29-b1d8-d0451688a99b.md) · *ft*
-- [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](9c66ce42-ea88-4cb7-b5b4-d05bf949023f.md) · *ft*
-- [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](a85a0ffd-d4f1-40d1-b359-ca77f303b9cc.md) · *ft*
-- [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](ab7d4cfa-ec9b-4f3f-9bca-01b4325f4190.md) · *ft*
-- [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](ae84682d-28d1-48bd-997b-f7271fa5c488.md) · *ft*
 - [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](b1aed758-1b99-45e7-b83b-26eefa616ffa.md) · *equities*
-- [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](b7ca6cd9-27a2-487b-9e50-1f2c11e5846e.md) · *ft*
-- [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](c954b9ca-6e87-417d-bbd7-f2201bef21df.md) · *ft*
-- [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](cc50633e-b036-4ddd-b9b1-9327e8ecee3f.md) · *ft*
-- [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](d2ed6ec6-e787-4ebd-b6f7-956cb23a29ec.md) · *ft*
-- [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](e62f6f4b-a980-49d9-94b5-afdf5dc55b27.md) · *ft*
-- [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](f684449d-3a94-4f48-b6af-ba48f128124b.md) · *ft*
-- [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](f6a6479d-ea26-4c3a-9f94-e10894d37b94.md) · *ft*
-- [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](f9b346bd-33de-40ff-8c06-8a58156e37c8.md) · *ft*
-- [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](fbf33a2a-761a-4108-802e-48aac58ac8fc.md) · *ft*
-- [News updates from January 26: ICJ grants South Africa’s request for emergency measures in Gaza, US core PCE dips below 3%](fd5bbd8c-8616-4412-a0a4-d2c3d229f9a5.md) · *ft*
 - [Rwanda policy would breach international law, claims ECHR](728c5817-5d31-459f-a27f-639f53582d3b.md) · *ft*

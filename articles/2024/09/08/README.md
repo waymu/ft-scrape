@@ -1,6 +1,6 @@
 # 2024-09-08
 
-97 articles · [September 2024](../README.md)
+67 articles · [September 2024](../README.md)
 
 - [US High School Economics class: How national security has transformed economic policy](70602f0e-7fd8-4406-a654-bfa3d9162312.md) · *ft*
 - [US High School Economics class: Ireland’s luxury problem: what to do with its €8.6bn surplus](1304a213-c058-4814-808f-e6560912b71e.md) · *ft*
@@ -65,37 +65,7 @@
 - [Business class: Fans look back in anger on dynamic pricing](535ddb59-025d-4443-9cdb-0c1a7900e277.md) · *ft*
 - [Geography class: Ukraine’s Kursk offensive has triggered doubts among Russian elite, spy chiefs say](37dba8aa-f271-4f6c-b45f-47e7b15d2b1e.md) · *ft*
 - [FirstFT: Conservative activist’s $1bn crusade to ‘crush’ liberal America](0f0cfefe-6816-4933-8b7a-495a50b7e2a9.md) · *ft*
-- [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](0450e8ce-d318-4a72-b19e-944d0c2d0287.md) · *ft*
-- [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](1772822e-5e67-49e3-b2c1-35ed32c94bd0.md) · *ft*
-- [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](19970daa-c70e-4a74-b212-6b5c282d7a96.md) · *ft*
-- [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](297e302f-5306-4df1-bf94-9f61de557959.md) · *ft*
-- [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](2e9f36e6-8e5c-4452-89fb-9d118c5f9d65.md) · *ft*
-- [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](2eb47651-5a8e-466a-ba64-aa3d1446f55a.md) · *ft*
-- [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](52b53c83-b3cf-4ae6-bc82-f53a208c8d1f.md) · *ft*
-- [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](5b7f171f-5687-4b3a-a999-e18ed2075c46.md) · *ft*
-- [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](5f228617-d4e3-4f24-a8ef-68eacb2df47e.md) · *ft*
-- [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](6c90bfb2-1a4c-4461-8e60-7397daf58641.md) · *ft*
-- [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](6e0e39b5-cfa4-4d21-aa11-628756f9c00a.md) · *ft*
-- [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](6fa2e912-277d-45a2-be4e-ce04a05f8300.md) · *ft*
-- [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](712b83fe-5e64-4d38-8d8c-0aa1a85da94b.md) · *ft*
-- [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](7ab00d41-ac16-4ec6-a054-e019fa04f072.md) · *ft*
-- [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](7b9195e2-e88e-486c-ba5f-23946a74346c.md) · *ft*
-- [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](8fc1b56d-eb99-4e58-86e2-59dbcfb71f61.md) · *ft*
 - [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](971fb1f4-b94d-4a94-81ed-7ae66b067da2.md) · *ft*
-- [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](9dec3585-94f1-402b-a02a-7e05b4e97927.md) · *ft*
-- [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](a6b98360-eb12-46f5-98b1-6f4a7e517e38.md) · *ft*
-- [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](cab6f27e-c630-4df6-8dcf-6c38ba804ecb.md) · *ft*
-- [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](d27e380d-89ae-4772-80c2-166690e9d38b.md) · *ft*
-- [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](d61c770d-961b-4e21-af67-53b2e689e560.md) · *ft*
-- [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](d82813fd-e667-4ca1-a78c-c2a6cde592eb.md) · *ft*
-- [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](e552bcf9-e5d5-4e09-95b8-7e3c7da8570e.md) · *ft*
-- [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](e803e6fa-c068-46ec-b992-f4471b993651.md) · *ft*
-- [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](ecaeec42-1317-4ea8-bbf9-a6219e281b8c.md) · *ft*
-- [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](eeadebee-a80f-4665-87d2-85550775b1fd.md) · *ft*
-- [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](f720b08b-d75b-4a0c-9d6c-a36abd6088a4.md) · *ft*
-- [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](f8b896d5-63b0-412d-99cb-bce72bbb10bc.md) · *ft*
-- [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](f9a66404-3b97-4db9-8623-ae995616a25b.md) · *ft*
-- [News updates from September 9: US-Google antitrust trial begins; Princess of Wales says she is ‘cancer free’](fd010afc-83ce-42a4-ba21-42b50a289b2c.md) · *ft*
 - [FT Crossword: Number 17,837](e00b27f6-2645-4a6a-8a47-cfb4085544c8.md) · *ft*
 - [UK councils face £4.3bn ‘black hole’ in financing next year, data shows](76c5fd20-04da-4651-8740-e52d21d04541.md) · *ft*
 - [Small businesses dodge £4.4bn of UK tax each year](37323ee9-16d9-4caf-9eda-120ed39adf89.md) · *ft*

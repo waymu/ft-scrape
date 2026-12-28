@@ -1,6 +1,6 @@
 # 2023-05-16
 
-148 articles · [May 2023](../README.md)
+118 articles · [May 2023](../README.md)
 
 - [G7 host Japan seeks unity on threat from China](0998ac9a-58eb-44e2-b362-42cf5a0d468b.md) · *ft*
 - [Tech start-ups: valuations are even lower than data suggests](bd147bf8-9e82-459b-a47d-fdb731e2777b.md) · *markets* (equities, lex, technology)
@@ -108,37 +108,7 @@
 - [Emmanuel Macron condemns attack on relative after pensions reform protest](d5e94567-4c44-46b5-96c3-8001cd0abcfe.md) · *ft*
 - [Keir Starmer strives to paint Labour as party of housebuilding](4ac18db4-2016-4543-9b3f-b708e9724246.md) · *ft*
 - [Stellantis warns of factory closure if Brexit deal is not renegotiated](8c80eee7-74be-460b-b53a-3bd53caaef11.md) · *ft*
-- [Live news updates from May 17: Biden ‘confident’ in avoiding default, Russia extends grain export deal](020f5859-150a-4bb9-a7e1-ad9808a73344.md) · *ft*
-- [Live news updates from May 17: Biden ‘confident’ in avoiding default, Russia extends grain export deal](0bda44ba-d0d4-47df-9e00-3574b32972ac.md) · *ft*
-- [Live news updates from May 17: Biden ‘confident’ in avoiding default, Russia extends grain export deal](1451defd-c06c-4c4a-973e-41377a7cd7b9.md) · *ft*
-- [Live news updates from May 17: Biden ‘confident’ in avoiding default, Russia extends grain export deal](150cc189-3ac1-4e2b-966f-5bcfd47bfee4.md) · *ft*
-- [Live news updates from May 17: Biden ‘confident’ in avoiding default, Russia extends grain export deal](1fa25560-3346-492e-86b8-e5ba68f17d47.md) · *ft*
-- [Live news updates from May 17: Biden ‘confident’ in avoiding default, Russia extends grain export deal](2013a560-a8b8-4c57-97ff-179e9c9d64a2.md) · *ft*
 - [Live news updates from May 17: Biden ‘confident’ in avoiding default, Russia extends grain export deal](26249ac8-1180-4eb2-bdff-aa9ff638a965.md) · *ft*
-- [Live news updates from May 17: Biden ‘confident’ in avoiding default, Russia extends grain export deal](2f02d247-efbe-4ee7-981a-528fdf56d28f.md) · *ft*
-- [Live news updates from May 17: Biden ‘confident’ in avoiding default, Russia extends grain export deal](3d0d82b5-c992-494c-9f31-6316c3725b10.md) · *ft*
-- [Live news updates from May 17: Biden ‘confident’ in avoiding default, Russia extends grain export deal](3ec27076-2cde-44c6-b8f5-db1d9d623209.md) · *ft*
-- [Live news updates from May 17: Biden ‘confident’ in avoiding default, Russia extends grain export deal](3ed63112-7925-493a-ab8c-40d9f82c6cb0.md) · *ft*
-- [Live news updates from May 17: Biden ‘confident’ in avoiding default, Russia extends grain export deal](47a91db2-e196-44f2-927d-fc41588a7162.md) · *ft*
-- [Live news updates from May 17: Biden ‘confident’ in avoiding default, Russia extends grain export deal](5b871e87-e9ea-4dec-9cd6-6d8b758aea48.md) · *ft*
-- [Live news updates from May 17: Biden ‘confident’ in avoiding default, Russia extends grain export deal](635ef8ab-4912-4fed-a598-353ff283b135.md) · *ft*
-- [Live news updates from May 17: Biden ‘confident’ in avoiding default, Russia extends grain export deal](6a58a2a2-9f32-4866-95b1-ba07276a95fe.md) · *ft*
-- [Live news updates from May 17: Biden ‘confident’ in avoiding default, Russia extends grain export deal](6a9a89bd-e742-4126-bedf-4d0408d295b6.md) · *ft*
-- [Live news updates from May 17: Biden ‘confident’ in avoiding default, Russia extends grain export deal](710aa5ea-d4c4-4e65-b5bb-e04f9cf2b169.md) · *ft*
-- [Live news updates from May 17: Biden ‘confident’ in avoiding default, Russia extends grain export deal](713bc0cb-69dc-4db4-8e87-8aa5fed5066b.md) · *ft*
-- [Live news updates from May 17: Biden ‘confident’ in avoiding default, Russia extends grain export deal](7b03324a-908c-40dd-a6fa-11e03eebf0eb.md) · *ft*
-- [Live news updates from May 17: Biden ‘confident’ in avoiding default, Russia extends grain export deal](908fa1a4-e695-41e6-913d-49bae7604f92.md) · *ft*
-- [Live news updates from May 17: Biden ‘confident’ in avoiding default, Russia extends grain export deal](96b4f2e6-d0e5-4a55-a655-f91fc5b86d02.md) · *ft*
-- [Live news updates from May 17: Biden ‘confident’ in avoiding default, Russia extends grain export deal](a11ed74a-b1f9-4af1-a9c4-088157b75b0d.md) · *ft*
-- [Live news updates from May 17: Biden ‘confident’ in avoiding default, Russia extends grain export deal](ad0e9ba4-1fee-4b46-8170-c3a6cd44b52b.md) · *ft*
-- [Live news updates from May 17: Biden ‘confident’ in avoiding default, Russia extends grain export deal](aee0a240-6bdf-4fc7-8926-b41eef17a384.md) · *ft*
-- [Live news updates from May 17: Biden ‘confident’ in avoiding default, Russia extends grain export deal](b31f19ed-acd6-4e76-8e9c-2aeced75326c.md) · *ft*
-- [Live news updates from May 17: Biden ‘confident’ in avoiding default, Russia extends grain export deal](b48a57dc-e9ea-4927-b132-a49926a35f8e.md) · *ft*
-- [Live news updates from May 17: Biden ‘confident’ in avoiding default, Russia extends grain export deal](b6854657-d9cd-44d7-a0aa-882937ffaf49.md) · *ft*
-- [Live news updates from May 17: Biden ‘confident’ in avoiding default, Russia extends grain export deal](b6a1d256-ffa8-41c7-8ed0-84756c2011e3.md) · *ft*
-- [Live news updates from May 17: Biden ‘confident’ in avoiding default, Russia extends grain export deal](b9788d81-ba4e-484e-b78d-c6d4effc1796.md) · *ft*
-- [Live news updates from May 17: Biden ‘confident’ in avoiding default, Russia extends grain export deal](db21b7d7-fadf-4609-ba30-800c6e963f4d.md) · *ft*
-- [Live news updates from May 17: Biden ‘confident’ in avoiding default, Russia extends grain export deal](fd3eb8ae-63e1-437e-b420-d5db5c873145.md) · *ft*
 - [Letter: OECD’s polluter pays principle is 50 years old](ec868f82-0ac2-44f3-b7b7-377a93223e4e.md) · *ft*
 - [Letter: A bit less prediction and a bit more common sense](e6b9d9b6-30d2-414f-8bb6-72c21847bcea.md) · *ft*
 - [FT Crossword: Number 17,417](0619303d-d89a-4217-9103-c16791feab28.md) · *ft*

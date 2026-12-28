@@ -1,6 +1,6 @@
 # 2022-08-23
 
-114 articles · [August 2022](../README.md)
+83 articles · [August 2022](../README.md)
 
 - [Water companies criticised as beaches pumped with sewage](9830ec21-309d-45c9-be0e-516819b4970d.md) · *ft*
 - [Business will need energy support this winter](db001d57-5129-43d6-985a-80e69bb79660.md) · *ft*
@@ -81,38 +81,7 @@
 - [Managing introverts in your team: quiet voices in a loud world](a49297d3-35db-48a5-b7a6-19048c2c75ca.md) · *ft*
 - [Managing introverts in your team: quiet voices in a loud world](e46b982f-b921-4e5e-a7b9-fd460d92a8fa.md) · *ft*
 - [BeReal/social media: photo sharing app is not the next Facebook](7e559c39-2063-45ca-af2c-4ce013ba6382.md) · *lex* (technology)
-- [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](031f4aed-ec5a-4c52-a170-7cab0391897b.md) · *ft*
-- [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](150731b4-0f64-4968-b0a1-195c16b9139e.md) · *ft*
-- [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](1fb48895-ab2b-4567-a898-c2305c2b8a38.md) · *ft*
-- [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](2077c356-e176-4379-9b21-24839034ff37.md) · *ft*
-- [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](2719d585-b054-480a-818a-ceb624b4f2fc.md) · *ft*
-- [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](275ab22b-f3c5-4e3b-bcb4-2e451c619beb.md) · *ft*
-- [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](2b4faf1b-d01c-4a3b-9027-bb5e6164360b.md) · *ft*
-- [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](421d5ccb-baaa-4261-a199-8a532ffc0a80.md) · *ft*
-- [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](441bbfc1-067e-48a1-9355-b71e78e7913f.md) · *ft*
-- [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](54064aea-8ccf-48b2-bc39-738068304cb6.md) · *ft*
-- [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](549e884d-e4c8-4f3a-abc9-fdb59095b1e6.md) · *ft*
-- [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](6ef800aa-aa4e-4080-8755-0908817ed4db.md) · *ft*
-- [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](80e975d6-be43-48a5-b336-d39be7df295b.md) · *ft*
-- [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](850f9bea-90ae-4ac5-8ef4-46e2470e34dc.md) · *ft*
-- [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](860d5720-e40f-458a-9a93-885cf2e58c31.md) · *ft*
-- [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](8a343651-4387-40dd-82a0-9fd1296a2b4e.md) · *ft*
-- [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](90e6a21b-74d1-4621-9a1a-40e578de4fa7.md) · *ft*
-- [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](931ccb7e-cfad-499d-a1df-cac9f384737c.md) · *ft*
-- [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](97312e3e-3b10-4723-b809-47aafbd05f73.md) · *ft*
-- [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](980f5fbc-e9ae-42ab-a85e-73477b28b374.md) · *ft*
-- [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](98c84a60-6f2f-461a-a81e-839023dce34b.md) · *ft*
-- [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](a2d988cf-d075-41b4-9044-dc84e8e4d175.md) · *ft*
-- [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](a695ea7b-3ac0-4177-ab1f-f317c4e87fdd.md) · *ft*
-- [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](bee96c74-f777-4c63-9069-ee681a6bfd9d.md) · *ft*
-- [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](d3e0e763-8b63-43c1-bb9a-e29490fff832.md) · *ft*
-- [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](d72d4196-1f94-44e6-9de0-40e8058ef9a5.md) · *ft*
-- [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](dfb98e23-d2ce-4e50-ab25-0f327c466bf0.md) · *ft*
-- [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](e24e8c33-a2ba-48a8-98c0-1bd6a8d5e618.md) · *ft*
-- [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](e591d946-6474-474b-b143-83891d30b93b.md) · *ft*
 - [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](f170d777-22af-4d7d-b92d-56d78f4b6346.md) · *ft*
-- [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](f7862ad9-fbcb-4d20-aca0-a0836bee0057.md) · *ft*
-- [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](fb63118e-0a12-4f85-b6bd-5c74a66e2930.md) · *ft*
 - [FT Crossword: Number 17,181](c5fd49f0-70ba-4627-ba2b-8d587e85af0d.md) · *ft*
 - [UK charities urge Sunak and Truss to act over homelessness ‘precipice’](960d8b1e-25de-4075-8228-faa88d6feef9.md) · *ft*
 - [IRS looks to beef up protection after receiving threats over $80bn funding](4d8248b1-ca49-495b-b5c4-40c5b31436d5.md) · *ft*

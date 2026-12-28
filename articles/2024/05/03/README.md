@@ -1,6 +1,6 @@
 # 2024-05-03
 
-147 articles · [May 2024](../README.md)
+130 articles · [May 2024](../README.md)
 
 - [GIP and CPP near $5bn deal for utility group Allete](f5bcc266-8ee4-4b21-842c-6cc0d2c678e0.md) · *ft*
 - [Swimmers warned not to swim in UK rivers due to sewage discharges](0366ab00-aa5d-4faa-9df2-5197ac5c4af4.md) · *ft*
@@ -64,24 +64,7 @@
 - [How Aram changed our taste in furniture](50327477-6f7c-4b52-be2e-ef97ecde4661.md) · *ft*
 - [Craft comes out of the shadows](5e006d67-809b-49f8-8126-f9ed02a02c53.md) · *ft*
 - [City of London’s best kept secret needs serious work to shine](89649c83-28c6-48cc-b94b-495773d667ec.md) · *markets* (lex)
-- [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](0841ef44-1de3-44a6-a65e-e80d292a6f9e.md) · *ft*
-- [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](1841ef3a-37f1-4d80-9f88-b149d871ba5f.md) · *ft*
-- [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](33597643-f752-48b1-8519-22fe492c7fc7.md) · *ft*
-- [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](33662650-1867-4a83-9c6e-f227e7363008.md) · *ft*
 - [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](35d5d995-fdab-493c-8201-3aa35fbd76b2.md) · *ft*
-- [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](363e70ff-e0e4-4a3a-b985-c5d5026f7ac1.md) · *ft*
-- [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](3d3a6d94-0072-4ebf-8c6a-84cbf67a86de.md) · *ft*
-- [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](43b3f83f-1bea-43e5-be45-35e6399541fb.md) · *ft*
-- [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](5145dabd-780f-4d1a-9109-01cf69391c4d.md) · *ft*
-- [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](5c122044-9281-4aa7-a27c-ea9f936be205.md) · *ft*
-- [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](7179c556-28aa-4931-8a42-317e691086ec.md) · *ft*
-- [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](971cd4cf-d169-4758-a748-fffb873139ee.md) · *ft*
-- [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](c0ee9fa7-3aef-48b2-af3d-f4f2620e9cb4.md) · *ft*
-- [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](c7af4df0-4928-4655-a43d-9312fa5859a9.md) · *ft*
-- [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](d57b21e2-bb61-4ff6-a38b-040390dc347e.md) · *ft*
-- [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](e1da90df-ec14-4d9e-86e5-70de3731405d.md) · *ft*
-- [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](e208bb3c-bd05-44fe-aafa-d8aa835b96e3.md) · *ft*
-- [News updates from May 3: US adds 175,000 jobs in April; Trump Media auditor barred](f4bb5e90-6031-49d1-8dda-7b112e916281.md) · *ft*
 - [UK government’s climate action plan is unlawful, High Court rules](f57e608b-f230-44c9-97f8-44c5c60f3ccb.md) · *ft*
 - [Biting class satire in the films of Lindsay Anderson](b96b5df1-e44b-4db9-8ed9-3ef98ca0c60b.md) · *ft*
 - [The Great Divide by Cristina Henríquez — alienated in Panama](5e518480-cca2-4bb2-90af-7dec443cf65d.md) · *ft*

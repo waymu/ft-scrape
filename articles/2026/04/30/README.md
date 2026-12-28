@@ -1,6 +1,6 @@
 # 2026-04-30
 
-141 articles · [April 2026](../README.md)
+112 articles · [April 2026](../README.md)
 
 - [Letter: Let’s look at aid as shared investment in stability](0cb4be81-e129-48f5-b0be-6dc2f2ea5d41.md) · *ft*
 - [Letter: Science and the liberal elite](151c497f-a7c0-4d59-8c4c-e35fe8f6a82b.md) · *ft*
@@ -47,36 +47,7 @@
 - [Whitbread to sell £1.5bn of Premier Inn properties after activist pressure](aeb07e02-fb5a-4583-afcc-d14a73b8d82e.md) · *ft*
 - [Volkswagen targets European production cut as profits fall](1fa8484e-cd9c-434b-82bb-40bbcd20efcd.md) · *ft*
 - [Lazard to buy private capital advisory group Campbell Lutyens in $575mn deal](f2754c96-d837-4113-9cb3-e94e02c318b9.md) · *ft*
-- [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](127a9dd8-38e6-40a9-a3f8-966b025c7aaf.md) · *ft*
-- [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](17d95e1c-1458-491d-b610-4d4ddf5c5d3b.md) · *ft*
-- [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](17ed4685-d831-4372-b739-c8150bedaf7e.md) · *ft*
 - [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](281962eb-d32d-4733-ad25-c4c026bcbf6e.md) · *markets*
-- [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](2d9c4bd9-2df4-447a-bc6e-d90a325275c0.md) · *ft*
-- [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](3321b1d6-846d-481f-bef9-b911a8734eee.md) · *ft*
-- [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](38d43ceb-a9fe-4aec-97fb-23d8bda6a051.md) · *ft*
-- [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](39333765-6e6c-4642-b81e-f7764319e913.md) · *ft*
-- [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](39cfdce7-6730-4419-a272-a578da6e282d.md) · *ft*
-- [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](4d7978f6-4c8c-43b1-ab18-b34a0767a35f.md) · *ft*
-- [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](4e384c3f-509c-4d72-8afe-a457c9bb25e7.md) · *ft*
-- [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](576dcb2c-f299-4b79-b200-68f6da438c98.md) · *ft*
-- [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](5c3458ec-93cd-487c-a5c4-b4a0176e43d6.md) · *ft*
-- [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](63c0654c-9c81-4cf2-a64d-ed587d74dbc4.md) · *ft*
-- [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](64ea201b-6ea9-477a-8b0e-0fb3708331c6.md) · *ft*
-- [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](6e028ac5-1fa7-4ade-9e0c-f709c70b0968.md) · *ft*
-- [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](82096c4d-34f2-40e3-8d50-fa591d345dc4.md) · *ft*
-- [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](91598a79-2ed4-4778-bd50-96b80f5af77a.md) · *ft*
-- [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](96adc066-28bc-4090-be48-6b5228a9ff7e.md) · *ft*
-- [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](98d281b0-d598-4690-9e85-22e6ab67d7da.md) · *ft*
-- [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](af08ce16-3356-40f0-9a17-c68efecd9604.md) · *ft*
-- [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](bec2a598-c142-4522-963b-48518d600fdb.md) · *ft*
-- [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](c920a1a0-a6ac-47e4-b826-72a1c6cc2f69.md) · *ft*
-- [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](e3cd34af-a906-44c9-afec-3a16d25059df.md) · *ft*
-- [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](e444f9ba-c776-473f-b109-326d5c713007.md) · *ft*
-- [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](ee4c4c81-6903-4413-bd90-4f57602c4597.md) · *ft*
-- [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](ee6ec1e6-4f6a-4474-8f0e-f9033203321f.md) · *ft*
-- [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](f6fe3021-db34-4d84-ac24-3ad33b91633d.md) · *ft*
-- [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](fa05f427-0685-49a4-a7e2-3087ed8cea58.md) · *ft*
-- [Central bank decisions as they happened: ECB keeps interest rates as inflation rises, Bank of England holds but says ‘ready to act’](fe421b99-6aad-4e65-ad62-31060d8f1495.md) · *ft*
 - [Apple’s new chief and China’s chilling move on Manus](7a3ff7d2-0cf5-469e-8aba-d971cf311774.md) · *technology*
 - [Bondi shooting inquiry warns Iran conflict raises risk of antisemitic attacks](ae83f4f1-277c-47b2-8214-606c938b8920.md) · *ft*
 - [Air France owner increases prices as fuel costs surge by $2.4bn](630c5761-613e-41b9-8abf-7fb2ef59536d.md) · *ft*

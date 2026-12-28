@@ -1,6 +1,6 @@
 # 2024-09-16
 
-151 articles · [September 2024](../README.md)
+111 articles · [September 2024](../README.md)
 
 - [Letter: Like an umbrella when it rains, cash is a safety net](0c815d0e-c008-4f26-8944-f5f2db561483.md) · *ft*
 - [Letter: PDD should remember vendors are its lifeblood](51693698-81c0-4b56-b23c-fa4c5f880abe.md) · *ft*
@@ -99,47 +99,7 @@
 - [Wall Street predictions grow for aggressive half-point Fed rate cut](cd1f1392-db86-4d87-88db-2e28c39d62fd.md) · *ft*
 - [Intel outlines plans to cut costs and boost chip business in turnaround push](91925f08-0e05-4dbc-93e6-ada61af8c8ee.md) · *technology*
 - [FirstFT: EU plans €40bn in loans for Ukraine without US](4cc6cc0d-5e72-48aa-8175-4137b938c45f.md) · *ft*
-- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](0877ad74-3acc-4372-b787-31d78317f64f.md) · *ft*
-- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](101cc232-b808-4b05-ae85-6247f5388b93.md) · *ft*
-- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](197819a1-d148-4999-9c26-e9c90e04699a.md) · *ft*
-- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](343cf5ce-d98d-44f5-b21a-32ec9bbd4be5.md) · *ft*
-- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](383944a6-17db-4da4-9ad5-070462c6dd40.md) · *ft*
-- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](3b3b836d-8f0e-4be4-b1f6-3c22440a85e8.md) · *ft*
-- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](40563fa2-bf0f-403a-a255-5c6f7a12f3c7.md) · *ft*
-- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](41d50e34-1a4b-416a-9082-09311e151fc6.md) · *ft*
-- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](469220c6-5b6c-4478-987a-532051e42454.md) · *ft*
-- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](4df5a268-7d75-45d7-8d9d-867428a94613.md) · *ft*
-- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](51404ce2-5c9f-4026-ad4a-cf9171ae8b3d.md) · *ft*
-- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](55b49a85-01ff-4afa-be6f-64071ed19b65.md) · *ft*
-- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](590c9a1c-3b14-4f47-932a-dcde84f79e9b.md) · *ft*
-- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](6a081d00-d343-424f-9db0-f519224efe4e.md) · *ft*
-- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](7d2a5220-2088-4667-8d30-0c877fa44df4.md) · *ft*
-- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](7f8eaa21-d2ac-4b4c-a62b-348fee92fcf0.md) · *ft*
-- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](81ed6422-b203-4c76-a415-5a57ccf80fe7.md) · *ft*
-- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](83d480a6-4845-4024-90c1-8a810d2d9cf5.md) · *ft*
-- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](84522165-7ef6-4dc1-8673-f55469be57c8.md) · *ft*
-- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](856229ff-185c-4c39-acc9-e9078cbbe9c4.md) · *ft*
-- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](89948637-71ae-46b2-a61b-63cd99517484.md) · *ft*
-- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](8af6fc20-d284-4743-85fb-91a497e0cc85.md) · *ft*
-- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](9a0e88fe-cfd4-45b8-af8e-c4ab9cf4b5c9.md) · *ft*
-- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](a7564ce9-a17b-41fc-af0f-409266898b55.md) · *ft*
-- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](a981be91-4fa7-4721-939a-a11a033a9ec4.md) · *ft*
-- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](b478d9be-70e4-4003-9107-37d22f1d74f2.md) · *ft*
-- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](bd889ebe-dd7a-4bc6-95f9-87c082054374.md) · *ft*
-- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](bdb872d9-6b1c-4869-b94b-e73919aebf59.md) · *ft*
-- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](bdf926e6-e5c5-4d0b-9a37-d5d501afc0dd.md) · *ft*
 - [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](c787d73f-0a6f-4259-98a7-2d3ded35d848.md) · *ft*
-- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](c82456b5-943a-4b0f-b339-917213b3bf37.md) · *ft*
-- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](cbe25c09-6a0d-439b-b4c3-ac61d6c4c73d.md) · *ft*
-- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](cc024d86-14b3-4c8e-a8e9-a281079d6f54.md) · *ft*
-- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](ced98471-287a-4de8-8670-0b1a89c106bb.md) · *ft*
-- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](d29633a7-057f-43a8-a4da-324514db1221.md) · *ft*
-- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](ec682192-8725-4950-8b05-38c7cca93938.md) · *ft*
-- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](ee3ab43f-e0a0-4b4c-9b87-7710e34c2f36.md) · *ft*
-- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](f2fe40cb-12ea-44f6-9f60-83b6b5be2114.md) · *ft*
-- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](fd1c27ba-a803-4c5a-a8eb-68c203eb0182.md) · *ft*
-- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](fe7180df-71fe-4ca0-8c6b-0e287b5f1f44.md) · *ft*
-- [News updates from September 17: BlackRock and Microsoft plan $30bn AI fund; Hizbollah members’ pagers explode in Lebanon](feec4362-86cd-4c86-85cd-2f0ac21ea180.md) · *ft*
 - [London’s mayor announces plan to pedestrianise Oxford Street](d4324f4f-3c39-480e-b300-6f7f06977699.md) · *ft*
 - [Letter: The importance and, yes, the beauty of mathematics](57df0028-1aac-481b-81b1-15d3553ae90f.md) · *ft*
 - [FT Crossword: Number 17,844](65d0d0c2-ef6c-44ce-a835-c1e88bc15e43.md) · *ft*

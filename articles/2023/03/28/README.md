@@ -1,6 +1,6 @@
 # 2023-03-28
 
-150 articles · [March 2023](../README.md)
+106 articles · [March 2023](../README.md)
 
 - [Rishi Sunak vows to crack down on nitrous oxide](df7c5b4a-2625-434a-9110-23ba1ff00e44.md) · *ft*
 - [Activist investors smoke out South Korea’s undervalued companies](9c58c90d-9a9d-46d5-8e57-5d2fffd8acf0.md) · *ft*
@@ -98,51 +98,7 @@
 - [Amazon and Google told to let UK radio stations stream on smart speakers](389c6213-a748-46b7-b7ea-1b9ef96cfd36.md) · *technology*
 - [Neurodiversity at work: ‘I had to kick doors down to be heard’](de9c5db0-e673-40e0-975e-489e75ede234.md) · *ft*
 - [Mike Pence must testify before grand jury in Donald Trump probe, judge rules](830c067f-0a88-4c6a-9e2e-09d5c0e55aa5.md) · *ft*
-- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](033e7887-d02f-40cd-b9f0-d8b1bdaf64e5.md) · *ft*
-- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](05d25459-1ba2-44e8-abba-e5e96520722f.md) · *ft*
-- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](0a0a3a26-24b4-4809-9d0a-f24ce284a3ba.md) · *ft*
-- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](0c78f512-cc14-42c3-bf37-7d939ccd5a8c.md) · *ft*
-- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](0ef1bffd-2ed8-45de-8548-fc370ec181dc.md) · *ft*
-- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](1127f96e-7b76-47d8-9f60-52c3b13d33c6.md) · *ft*
-- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](1ab349ef-e449-4072-9641-0bd185387e2a.md) · *ft*
-- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](1e2a125d-501e-4939-924a-9be2952e415b.md) · *ft*
-- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](1f80910e-62b9-4c51-9ccb-8f12eae0b854.md) · *ft*
-- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](206d8835-21e7-4fa5-a1bb-f05a3ceaf0b6.md) · *ft*
-- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](22d532fa-a4ee-4008-bc17-7d92ee533671.md) · *ft*
-- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](292dbde7-3ae2-46f8-a943-b758ef477209.md) · *ft*
-- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](42ed85ed-0662-42cd-bba2-a674e54d3c76.md) · *ft*
-- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](4b9bd524-2ffd-4f2f-8a36-4d830f67f983.md) · *ft*
-- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](52160cb4-6135-462e-ac87-763d82e4cceb.md) · *ft*
-- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](531ded29-713d-4266-ae4d-e8d47d5129dd.md) · *ft*
-- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](5ecac9cc-ff04-4070-b8e2-b7c3100d5603.md) · *ft*
-- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](6222c314-23ab-4b34-8e51-697fbf822f64.md) · *ft*
-- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](66fc9d4c-fa68-4b96-bfef-0c2ee2f7a7f8.md) · *ft*
-- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](6f3995d9-69cd-4deb-88e5-840306825943.md) · *ft*
-- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](73655308-f27b-4ad9-9c82-b10cf0c14bc8.md) · *ft*
-- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](7a02ab58-9798-4d11-aa08-a69d3e7b4133.md) · *ft*
-- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](7f028849-04eb-4b6d-8545-aba36b515d00.md) · *ft*
-- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](80b66b29-9e31-4dbf-b206-a3defd22c158.md) · *ft*
-- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](84340e66-0218-4eef-a774-b322fdaf3b5a.md) · *ft*
-- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](8fe79846-559d-4fa9-92a6-a823ea4bbfab.md) · *ft*
-- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](95c92801-d382-4996-8650-66c9e0412647.md) · *ft*
-- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](9a3e6572-5fa4-4ac9-b491-da7a98e0ffff.md) · *ft*
-- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](a014d9c7-1bd7-4bcd-a978-1485f94f5ac8.md) · *ft*
-- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](a0f38e88-0af7-4f85-975f-eccc49667505.md) · *ft*
-- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](a567b796-e836-4c2f-a509-385a3301c7c5.md) · *ft*
-- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](a6f71d03-db3b-4a9b-8b9c-cffe82db6309.md) · *ft*
-- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](a73aa1dc-e530-4cc6-8e3f-a023954bdb68.md) · *ft*
-- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](a8a3b555-e8ba-4dbf-8938-2c1c550e4efc.md) · *ft*
-- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](b9003a87-f6e2-4e7c-ae57-7579d0063a40.md) · *ft*
-- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](cd9bc5d7-198c-4b64-b651-d7fd99349f3d.md) · *ft*
-- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](d1f06f46-4a2e-4104-b7c5-12b401b2ed88.md) · *ft*
-- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](d39c59a1-b340-4cf7-b8da-6e2d0653f95f.md) · *ft*
-- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](d46ddaef-1ee2-4b5c-a692-9f83affd3755.md) · *ft*
-- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](d7c5939c-d975-4b93-8065-4ae0ba0eac2b.md) · *ft*
-- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](e20a19b7-ab80-432d-af4d-fd59cf441f39.md) · *ft*
 - [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](e8f4c42b-0dbc-41dd-a088-467ccaba51ec.md) · *ft*
-- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](ea130bc2-be6d-4976-96c9-b403eff2354e.md) · *ft*
-- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](ee2736fe-18f9-426d-8449-cc312927ba9f.md) · *ft*
-- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](f4a2cc95-e48e-4537-91b3-cd42473ab336.md) · *ft*
 - [Letter: As a TikTok-watching 54-year-old white male . . .](47584055-bf5a-4486-8f7a-715a159e2bcd.md) · *ft*
 - [Letter: Why luxury watches will not take chocolate route](21d21d9d-6645-4781-b5b7-2ff4cc9cff4a.md) · *ft*
 - [FT Crossword: Number 17,371](eee3352e-e423-40b5-8bb3-7758636d349a.md) · *ft*

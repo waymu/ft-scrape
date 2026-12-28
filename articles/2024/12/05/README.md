@@ -1,6 +1,6 @@
 # 2024-12-05
 
-160 articles · [December 2024](../README.md)
+116 articles · [December 2024](../README.md)
 
 - [FT Crossword: Number 17,912](d4415c5a-7588-4ffc-b118-821051cf86cc.md) · *ft*
 - [Letter: Britain must overcome its siloed thinking on China](ad4fafd9-64cd-4426-83d7-2336f64b96bd.md) · *ft*
@@ -115,50 +115,6 @@
 - [‘Could this happen to us?’: UnitedHealth shooting prompts corporate security rethink](a0308c37-f722-449d-a517-684fff131d93.md) · *ft*
 - [Transcript: Will Starmer’s new milestones become millstones?](a3fc9023-c508-41cf-9188-67f87044325c.md) · *ft*
 - [FirstFT: US equity funds record $140bn of inflows after Trump’s election win](d520275e-0612-446b-9cd1-0a904def78af.md) · *ft*
-- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](00e99923-5b10-47e2-9739-ebf1a8a78517.md) · *ft*
-- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](072ee379-0876-417e-8ae8-179c6aab130e.md) · *ft*
-- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](0bd87630-bd12-42aa-806f-4f738f498141.md) · *ft*
-- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](108ca2ee-5e92-461b-972f-c0d09893c0a0.md) · *ft*
-- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](109206c3-414f-4d96-bce0-45c965f6bdb2.md) · *ft*
-- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](17d5eebc-4877-4c5b-b2f9-0020a8f657c4.md) · *ft*
-- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](1d9bc8e0-bd29-451a-b0f6-ed442c240753.md) · *ft*
-- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](1f2e2330-8570-44ee-a24c-0d8ee8228197.md) · *ft*
-- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](223984b8-dc06-4fbf-a14f-608cc5fd1507.md) · *ft*
-- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](29885ff8-043a-454f-aa76-387cd912a3b5.md) · *ft*
-- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](30c7b898-5af1-4f2c-808a-be9cf623dc53.md) · *ft*
-- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](30e0c4b4-7612-4e2e-b044-9de802d23dc8.md) · *ft*
-- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](38ac3c32-f165-4416-9bf9-a854ba0988f7.md) · *ft*
-- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](3cec8ee1-4ebd-4a0c-9247-b22f24f388f7.md) · *ft*
-- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](44c7689b-b73b-4ff0-bc08-e4c6f3a75465.md) · *ft*
-- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](4b5e3a60-b15a-4487-a085-1be29028d07c.md) · *ft*
 - [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](50a94606-8a22-4c4d-907a-7a86ed00d7b9.md) · *ft*
-- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](5a8f3042-9ae6-4029-8fcd-4b2f97a6a4e7.md) · *ft*
-- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](684c1d71-cac2-4650-ab64-98ba3abe3da3.md) · *ft*
-- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](696b25dd-88ae-4de2-9f67-e09a0c6468e3.md) · *ft*
-- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](69c49927-901d-4f7f-9739-bd51c557609c.md) · *ft*
-- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](6c0d894f-d35b-4f49-a9f8-a91fb118f88d.md) · *ft*
-- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](70aeb6e1-4785-4f18-9fb0-ac778ba888c5.md) · *ft*
-- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](8a83bdc4-97d7-49f5-9a50-6cfd98213f2f.md) · *ft*
-- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](8db24e85-70da-44ee-95ce-30875d55df56.md) · *ft*
-- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](90d39f50-1246-4394-9323-5d4a43c5dc5b.md) · *ft*
-- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](9361d3d2-a863-4f94-8e24-32cb10b4dab4.md) · *ft*
-- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](a2d1d01f-ba25-4197-8f8a-d38a19a681f1.md) · *ft*
-- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](a75d86a2-d50b-4880-8af2-76088a96a1c5.md) · *ft*
-- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](a8d22d73-c52f-4686-9615-5ed86a013035.md) · *ft*
-- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](a9b65b8b-3c27-41b4-85d6-01a863c95a82.md) · *ft*
-- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](afb3570d-a220-43b1-bebd-97a6c260fe04.md) · *ft*
-- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](b0798bc1-6df5-4846-ac2d-5b1c76e0e535.md) · *ft*
-- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](b3552a00-4772-4985-bcbf-204f4a101add.md) · *ft*
-- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](b41d83f3-b762-4e99-a467-7b5ded221466.md) · *ft*
-- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](b5d89987-ff8a-4857-946e-3c51628534b0.md) · *ft*
-- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](bacff321-28f9-43b0-9915-732a82a63cd8.md) · *ft*
-- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](bc97c72a-d373-47ef-b8a7-b77d57c5e100.md) · *ft*
-- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](c510e6c9-b433-4773-bc1c-92cdcb13a9ae.md) · *ft*
-- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](c916c25b-4d23-4d2a-bbb0-bb0e90cad75d.md) · *ft*
-- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](cc3a307f-f416-4143-bd31-f5ca0b39ecfd.md) · *ft*
-- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](e8269a48-e949-42ae-bdde-40952a12a876.md) · *ft*
-- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](eb6b68e1-7af6-4b8d-b2a3-5e343d5b8a31.md) · *ft*
-- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](ede795ce-25ff-44a7-a206-84a4486a669f.md) · *ft*
-- [News updates from December 6: US court upholds law that could ban TikTok; Israeli president calls Musk to revive Gaza hostage talks](fe48f9ba-b2f2-48fe-93ad-ee853ff02c58.md) · *ft*
 - [Transcript: What can Trump do about the price of oil?](797adfca-e121-409a-9c3a-cb48bd3d1336.md) · *ft*
 - [Qatar looks to buy another 12 Typhoon jets from UK](fd730e6e-de47-4aa6-8330-d64e505a77f3.md) · *ft*

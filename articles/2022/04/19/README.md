@@ -1,6 +1,6 @@
 # 2022-04-19
 
-145 articles · [April 2022](../README.md)
+104 articles · [April 2022](../README.md)
 
 - [Letter: If Musk has a moment to spare from Twitter bid . . .](d1c16ca1-d70f-4c90-bb8f-e4a3a0db2edc.md) · *ft*
 - [Letter: Sweden’s no-blame culture curbs healthcare accidents](3561e17a-8889-41e4-b6bd-3bf64e8ba662.md) · *ft*
@@ -105,45 +105,4 @@
 - [Letter: Honda India story shows why it resists EVs’ siren call](716252e2-8519-481d-9135-7f3687f69021.md) · *ft*
 - [Letter: End abusive executive pay with 90% top rate of tax](02764d73-30db-4245-a54e-7608cc199a76.md) · *ft*
 - [Investors wary of Australia’s green hydrogen hype](6bdfba87-2ea2-4e47-abdf-ed853a22c15d.md) · *ft*
-- [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](01e01d65-f590-4863-96c8-53cbf3e020fd.md) · *ft*
-- [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](062c4e91-43b2-4519-ac6b-0c2e00cd1b91.md) · *ft*
-- [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](06ae5cf8-79fb-461f-965b-144e24846e04.md) · *ft*
-- [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](06e14935-c426-4699-8d98-d0b9443c7e1b.md) · *ft*
-- [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](0aaa65ce-3974-48c9-b780-800c930271be.md) · *ft*
-- [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](0ffc1cff-e799-462d-8223-aa3ac68a8e97.md) · *ft*
-- [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](195bcb87-eecf-4a33-b262-77fa6d13b5fb.md) · *ft*
-- [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](196e5d06-3e2f-4aa8-82c1-de5f2eb05c91.md) · *ft*
-- [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](254cc857-ff4c-4c42-aa67-1142fdd50689.md) · *ft*
-- [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](302d10aa-1d46-4d1f-a320-98d15e97686b.md) · *ft*
-- [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](31e3e210-a925-4165-aef0-f0c5ca042fe9.md) · *ft*
-- [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](365ffb4b-c50a-4803-bef7-4297ffde4860.md) · *ft*
-- [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](44884cb0-a860-4430-9005-2fd88c234a6f.md) · *ft*
-- [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](575cfef9-15e3-419b-b993-74fd533274f1.md) · *ft*
-- [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](5c3eaecb-63bf-497a-9ef1-69806aa1a0b0.md) · *ft*
-- [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](66b0720a-a1ca-4bbc-843d-6439ec9a3a28.md) · *ft*
-- [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](719a3ffa-46a3-436f-89ef-1dfd02d932fe.md) · *ft*
-- [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](72ee29c1-232d-4493-99f0-d43c6affe023.md) · *ft*
-- [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](754e80ae-3b11-46bc-9cfd-6f0e5cc75d83.md) · *ft*
-- [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](7fb0fe84-f2da-45c9-82c4-612e9c65d63b.md) · *ft*
-- [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](859d2dd3-da5f-4724-b7f3-b9f91ca43952.md) · *ft*
-- [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](87185e9f-c518-497c-96d3-3e9d4a5c0387.md) · *ft*
-- [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](8e2512d5-2b5e-45ae-923c-6f9a36d0c3c0.md) · *ft*
-- [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](9558af33-c9c7-4fd8-8d3e-adf59a6a6ea3.md) · *ft*
-- [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](9cee8527-060e-4394-881c-863100f82891.md) · *ft*
-- [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](9d548142-e30e-45fc-95c2-c1b5afcc59b5.md) · *ft*
-- [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](ac596dcb-9f1a-4399-9395-f540b6bf351a.md) · *ft*
-- [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](ae66223a-cc24-4d39-a3c5-608909b026f0.md) · *ft*
-- [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](bbfd4597-ebd5-439f-8cf8-8179e7c86ac1.md) · *ft*
-- [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](bef047f0-8c5f-4105-9135-2e6454bd8119.md) · *ft*
-- [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](c1540b27-6f92-4425-bdfa-173f0f22c258.md) · *ft*
-- [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](cc1ff57a-1abd-4c9a-9239-a904c7a25898.md) · *ft*
-- [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](d423affb-cc9c-4337-9d15-02091c04d0c5.md) · *ft*
-- [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](ec191409-1fe7-4929-be90-fb24f756cdbd.md) · *ft*
-- [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](ee16756e-a18b-49a9-b6de-b6cc52cab640.md) · *ft*
-- [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](ee970c33-b034-4812-8ff2-844b6ab7bd2f.md) · *ft*
-- [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](f3111bb9-7af2-483b-9137-e7a6c67b5e6f.md) · *ft*
-- [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](f3e626bb-3378-41c4-a26c-a51893b990fd.md) · *ft*
-- [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](f3ff55e3-8a43-449f-bf5c-27cb1f69638d.md) · *ft*
-- [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](f4046359-c054-46e4-b135-1f379e51e567.md) · *ft*
-- [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](fbd2d083-65c3-43ec-9dcc-00a2d3753b00.md) · *ft*
 - [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](feddc32b-99e2-4af1-ab86-e65516710a3a.md) · *ft*

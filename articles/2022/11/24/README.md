@@ -1,6 +1,6 @@
 # 2022-11-24
 
-140 articles · [November 2022](../README.md)
+114 articles · [November 2022](../README.md)
 
 - [Letter: Even diplomats’ letters can seem a PR own goal](d1fed3a6-f610-4937-b7e9-51c30581ab67.md) · *ft*
 - [Letter: Bankman-Fried’s new world record](0e05c657-8141-44b1-b90d-4bcd95642a63.md) · *ft*
@@ -115,30 +115,4 @@
 - [Argentina’s ‘final’ comes early as Messi and Co prepare to save World Cup campaign](5ce6517d-2558-4cd5-a505-9a4379501970.md) · *ft*
 - [Boris Johnson and Liz Truss join Tory rebellion over onshore wind farms](5c3ac6e2-177b-4e92-960c-7fc387a09ea5.md) · *ft*
 - [FirstFT: Zelenskyy vows ‘war of strength and resilience’](6d4ea170-0aec-4f6d-a595-d2fbcbc08241.md) · *gillian-tett*
-- [Live news updates from November 25: Russia dismisses Ukraine hopes of retaking Crimea, Covid infections falling in most parts of the UK](00bcfad7-66be-40c0-b4ea-c6fb565c5a00.md) · *ft*
-- [Live news updates from November 25: Russia dismisses Ukraine hopes of retaking Crimea, Covid infections falling in most parts of the UK](0201aba1-e277-40f4-9b4e-edfd96fffa4c.md) · *ft*
-- [Live news updates from November 25: Russia dismisses Ukraine hopes of retaking Crimea, Covid infections falling in most parts of the UK](03584e9e-f5f0-470a-85ac-a5f062718ea9.md) · *ft*
-- [Live news updates from November 25: Russia dismisses Ukraine hopes of retaking Crimea, Covid infections falling in most parts of the UK](0d5c3dd1-5e0f-4ba7-bf1c-4f6ac901e3a5.md) · *ft*
-- [Live news updates from November 25: Russia dismisses Ukraine hopes of retaking Crimea, Covid infections falling in most parts of the UK](0ed9ac71-2727-47f6-a93a-5796852f6122.md) · *ft*
-- [Live news updates from November 25: Russia dismisses Ukraine hopes of retaking Crimea, Covid infections falling in most parts of the UK](20d509d7-87c3-4ba2-8104-072c058718d7.md) · *ft*
-- [Live news updates from November 25: Russia dismisses Ukraine hopes of retaking Crimea, Covid infections falling in most parts of the UK](236e566d-19c7-4144-99df-2d493dcc57c6.md) · *ft*
-- [Live news updates from November 25: Russia dismisses Ukraine hopes of retaking Crimea, Covid infections falling in most parts of the UK](33eccccb-f462-4333-9d1f-2f9c69bdd324.md) · *ft*
 - [Live news updates from November 25: Russia dismisses Ukraine hopes of retaking Crimea, Covid infections falling in most parts of the UK](37896693-b01e-4047-9b9a-826d5b8f73d9.md) · *ft*
-- [Live news updates from November 25: Russia dismisses Ukraine hopes of retaking Crimea, Covid infections falling in most parts of the UK](3ad6766a-b620-4cd9-9cda-25b950848fb3.md) · *ft*
-- [Live news updates from November 25: Russia dismisses Ukraine hopes of retaking Crimea, Covid infections falling in most parts of the UK](45b00a07-3897-4927-a4fe-410f79159e05.md) · *ft*
-- [Live news updates from November 25: Russia dismisses Ukraine hopes of retaking Crimea, Covid infections falling in most parts of the UK](48c70b47-3155-4458-a74c-50cc5de1ba51.md) · *ft*
-- [Live news updates from November 25: Russia dismisses Ukraine hopes of retaking Crimea, Covid infections falling in most parts of the UK](49d4af40-e225-4ff5-a108-1c7c736c62e5.md) · *ft*
-- [Live news updates from November 25: Russia dismisses Ukraine hopes of retaking Crimea, Covid infections falling in most parts of the UK](7902238a-87d2-4a61-ac72-1a1c0c3b765d.md) · *ft*
-- [Live news updates from November 25: Russia dismisses Ukraine hopes of retaking Crimea, Covid infections falling in most parts of the UK](7f963bf7-468c-487a-bb0b-c0239d50603f.md) · *ft*
-- [Live news updates from November 25: Russia dismisses Ukraine hopes of retaking Crimea, Covid infections falling in most parts of the UK](833c56e0-83b3-4156-9f2e-d97156d1e903.md) · *ft*
-- [Live news updates from November 25: Russia dismisses Ukraine hopes of retaking Crimea, Covid infections falling in most parts of the UK](8b58322e-7bf9-4c32-b387-8885e8540400.md) · *ft*
-- [Live news updates from November 25: Russia dismisses Ukraine hopes of retaking Crimea, Covid infections falling in most parts of the UK](9fc8573c-eeb3-4b74-a3ad-419c64ae5a80.md) · *ft*
-- [Live news updates from November 25: Russia dismisses Ukraine hopes of retaking Crimea, Covid infections falling in most parts of the UK](a1142730-c1ff-4f6a-bc92-84906c9caca2.md) · *ft*
-- [Live news updates from November 25: Russia dismisses Ukraine hopes of retaking Crimea, Covid infections falling in most parts of the UK](a6eb9cff-35b8-42f6-99a5-255fe5814e0a.md) · *ft*
-- [Live news updates from November 25: Russia dismisses Ukraine hopes of retaking Crimea, Covid infections falling in most parts of the UK](b478d4f6-b7e9-4402-bba5-723f1be902d5.md) · *ft*
-- [Live news updates from November 25: Russia dismisses Ukraine hopes of retaking Crimea, Covid infections falling in most parts of the UK](bcbf7b1d-00f7-4ee7-a706-7dd6770d23e0.md) · *ft*
-- [Live news updates from November 25: Russia dismisses Ukraine hopes of retaking Crimea, Covid infections falling in most parts of the UK](cbc9b2ef-8f1b-46b6-a022-717f41f9f527.md) · *ft*
-- [Live news updates from November 25: Russia dismisses Ukraine hopes of retaking Crimea, Covid infections falling in most parts of the UK](d202c6ec-fdec-44b3-b0ad-b6f524bcfd61.md) · *ft*
-- [Live news updates from November 25: Russia dismisses Ukraine hopes of retaking Crimea, Covid infections falling in most parts of the UK](db1aad95-6370-45bb-b046-19f200892fa4.md) · *ft*
-- [Live news updates from November 25: Russia dismisses Ukraine hopes of retaking Crimea, Covid infections falling in most parts of the UK](deca7940-03bf-44bf-888e-8d6680f9f24a.md) · *ft*
-- [Live news updates from November 25: Russia dismisses Ukraine hopes of retaking Crimea, Covid infections falling in most parts of the UK](ed801233-820d-468e-98d8-3b0a799c345a.md) · *ft*

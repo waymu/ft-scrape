@@ -1,6 +1,6 @@
 # 2023-08-01
 
-141 articles · [August 2023](../README.md)
+100 articles · [August 2023](../README.md)
 
 - [The factories on the front line of China’s economic slowdown](e9f5cdd9-7fb2-4425-bd32-30739e5819cb.md) · *ft*
 - [Booming markets neutralise impact of Fed's interest rate rises](a0b09091-5551-48d3-afce-de2287775e56.md) · *ft*
@@ -92,48 +92,7 @@
 - [Fitch strips US of triple A rating after borrowing stand-off](63e410d0-9e4e-4b28-b0dd-f4d1f093dc6a.md) · *markets*
 - [Best of: Why we love to hate the middle manager](46942920-4cf1-4bff-a62f-88a3a5365dd1.md) · *ft*
 - [Correction: Adri­ana fish­ing ves­sel](0801dcdb-e6a5-406e-81a0-7637e12e15fb.md) · *ft*
-- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](010fdef5-cdca-4784-986b-b5d122bb1233.md) · *ft*
-- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](03027f8e-e67e-4f44-a6b9-4608a89dfb05.md) · *ft*
-- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](0333e473-c646-46c0-a6d8-d91886d6fcfa.md) · *ft*
-- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](0aa2ad1b-9a0e-4d0a-b1de-c3c87668f795.md) · *ft*
-- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](12feb7b2-f303-40f1-a548-ada1620fefcb.md) · *ft*
-- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](13ecb303-a8cf-4727-bc51-5bcf51ebeaa2.md) · *ft*
-- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](1687ce7d-19ed-4628-80cb-d2f95a397b7c.md) · *ft*
-- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](1ddd1396-bd68-4c51-98f0-f0cef52983c5.md) · *ft*
-- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](27b7a4cf-639f-4830-a385-c3382e3e521e.md) · *ft*
-- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](514b19b2-c951-4cb4-b45f-9dde6b16db7d.md) · *ft*
-- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](51dd1827-f5a7-41f9-b397-ab468d43a634.md) · *ft*
-- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](58dd1b12-42f7-46a5-babb-85acbc5a0cbf.md) · *ft*
-- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](5bcac55e-678e-4665-abcd-a242497252b6.md) · *ft*
-- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](6170a464-718d-4364-a7ae-c6b5bbe5d0a3.md) · *ft*
-- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](62eb4e8e-0454-47b4-b6ec-563f57eb2599.md) · *ft*
-- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](6f66de51-0d9a-4893-8144-d5fd6fa9c049.md) · *ft*
-- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](714e054e-c86a-43f5-af35-2d2c851b28bb.md) · *ft*
-- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](7bfb7119-5d59-4623-b4c5-e02574a68c21.md) · *ft*
-- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](7d198e87-5c00-458c-ab2c-f240ef54d78a.md) · *ft*
-- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](829b4458-e2a0-4cfd-a501-16295827814b.md) · *ft*
-- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](8316b668-2a94-4ebc-b0e3-3ac9aa0b5974.md) · *ft*
-- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](8600873e-4d4d-422a-84b1-30ecb2725821.md) · *ft*
-- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](87ed2763-a930-4866-8eec-987a3b8fbc99.md) · *ft*
-- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](8d0b4fa7-4635-41f6-8d37-bfc6260e0f65.md) · *ft*
-- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](8d6c2df4-9379-458e-8708-fcc19a92a255.md) · *ft*
-- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](8ef0a170-0855-4048-b581-bd0a8fe14f05.md) · *ft*
-- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](930c653c-8729-4336-b534-084c5ccd93e1.md) · *ft*
-- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](9915ceaa-0732-41e6-9b21-535989be57fc.md) · *ft*
-- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](9a652a1a-3e1f-4cd9-b25b-87e66a8f9ffd.md) · *ft*
-- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](9b3bfc2d-45cb-4cf4-9e8f-a6a94e90dd3c.md) · *ft*
-- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](a4c039c9-cdfa-4280-9df8-76a7000fff3d.md) · *ft*
-- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](a99ca62d-658a-4a06-ba81-f1d0a062de33.md) · *ft*
 - [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](b0e815ed-28d3-45cb-89e9-3460d9b91ce1.md) · *ft*
-- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](b2b4fda6-02d2-4432-906e-fb9c68d1982b.md) · *ft*
-- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](bb20bdc8-569b-4547-b63d-ce750a278f74.md) · *ft*
-- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](d4ee9f5f-ad64-4b1d-ae08-a80abec57a61.md) · *ft*
-- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](db03def5-b6d8-483b-9603-2e1cdae2c508.md) · *ft*
-- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](dc10a1e2-7f12-4a30-bf4e-1fb72ca74f09.md) · *ft*
-- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](e9cc0468-235e-4e95-bca2-79f29fd91647.md) · *ft*
-- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](ea98691e-2740-4632-a3f3-36f09a27c215.md) · *ft*
-- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](f54b7f05-5ee7-4484-b916-8fdc5c681b7c.md) · *ft*
-- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](f8817ca0-b0c8-4ff3-a91a-27c6c19ef76f.md) · *ft*
 - [Letter: Poland’s economic miracle may lead to a Polexit](348c6724-9b73-4019-b76b-a9b57fa14eba.md) · *ft*
 - [Letter: AI speak is chilling](2f9a6a49-9269-4769-b812-2881c00d4227.md) · *ft*
 - [Letter: Centrist approach won’t solve world’s problems](fe05e4b1-f488-445d-b44c-0651c40a156d.md) · *ft*

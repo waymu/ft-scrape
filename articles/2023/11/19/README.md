@@ -1,6 +1,6 @@
 # 2023-11-19
 
-88 articles · [November 2023](../README.md)
+49 articles · [November 2023](../README.md)
 
 - [Hunt to offer residents near new power projects money off their bills](619ea2a9-a6d7-40f3-a478-bff3ab7befe4.md) · *ft*
 - [Sam Altman appears at OpenAI offices as pressure grows to reinstate him](466bf00a-1e76-4255-be2b-3c1d37508031.md) · *technology*
@@ -50,43 +50,4 @@
 - [Economics class: UK government to increase offshore wind subsidies by 66%](5635dad9-ce2b-4b1d-a14b-2c6bc927a187.md) · *ft*
 - [Radical libertarian Javier Milei seizes victory in Argentina presidential election](38f718d3-0289-4b12-8faf-245c19d65cb0.md) · *ft*
 - [Geography class: Britain’s migrant policy is in disarray](a2b58eb3-a2d0-4616-a62c-f51b278351f5.md) · *ft*
-- [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](06696027-260d-46d4-8055-0b185d7b5816.md) · *ft*
-- [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](144ca756-8f2b-4da7-85f2-e0b34b3fdcc3.md) · *ft*
-- [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](17b7537a-5c5b-4e9f-ba80-7771543cfab0.md) · *ft*
-- [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](19e24fae-3193-4f92-8484-0f6d25aa2060.md) · *ft*
-- [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](1a78a49d-d621-476e-94bf-adfa7e14cfab.md) · *ft*
-- [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](1b70b95d-946f-43ce-96e4-2c7e1723e04b.md) · *ft*
-- [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](20d5b3e8-3984-4a92-873b-45aeea10284b.md) · *ft*
-- [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](233b9047-40fe-4edc-8972-fb4048e3165a.md) · *ft*
-- [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](44aace89-121e-4d24-944f-fb872e559559.md) · *ft*
-- [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](48dc221a-ba0c-440e-8df4-ee9dca5356ba.md) · *ft*
-- [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](54c4fbc0-43ba-4c52-a9c8-e07e6a4c5aff.md) · *ft*
-- [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](55d5693f-5d1c-496e-ac66-c213bcf3e801.md) · *ft*
-- [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](5a3a9480-a8fa-415f-8130-d1cc46395d63.md) · *ft*
-- [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](5aeb3a01-9fa0-48b4-842e-b79a6974c5ab.md) · *ft*
-- [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](5eb6f1e7-83d3-4ef5-80b9-f333c3ea5535.md) · *ft*
-- [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](653a31bc-7e23-4b31-a832-0d1827c4dc06.md) · *ft*
-- [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](669f09fd-15da-49ca-869e-e4cb668345f6.md) · *ft*
-- [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](6bc86feb-745b-4ae8-98b0-714c555db589.md) · *ft*
-- [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](733ae2f2-404f-49e5-b5d6-dc3d48836b04.md) · *ft*
-- [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](73d93e5d-1e2c-484f-9f46-59928f1f01dd.md) · *ft*
-- [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](8458f20b-a143-408f-9093-9262a88a628b.md) · *ft*
-- [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](8476404d-c455-4b93-aa82-83eae5b31282.md) · *ft*
-- [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](84c3f63c-7d25-40ff-b604-28e6c0ce62d2.md) · *ft*
-- [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](9dd678ae-4f9b-4787-a03b-0eeb1785d494.md) · *ft*
-- [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](a2561a71-7242-4ac5-a5b2-4706f4b8571c.md) · *ft*
-- [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](aa3d737d-b13b-4068-958f-76ead998eca2.md) · *ft*
-- [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](b363736f-8072-493e-8bfb-f0e32d58dff3.md) · *ft*
-- [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](becd90ea-5a52-4f5d-8d1a-375009f615a7.md) · *ft*
-- [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](c0063beb-5bf3-4ffc-8ff5-8fbd43aacec5.md) · *ft*
-- [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](c8ff6c2d-d066-4d81-9b40-e50f61744d5d.md) · *ft*
-- [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](cd347bb8-7706-4e43-87d6-99bb8d83f6de.md) · *ft*
-- [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](cf3a02ed-3e16-4a02-8a0d-79bdd1bf9575.md) · *ft*
-- [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](d742318f-63fe-471d-a46b-156ba3afd6f0.md) · *ft*
-- [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](ee61a7d5-f598-4373-810e-fff85940363b.md) · *ft*
 - [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](ef21f45a-4eea-4eb6-9257-956f5b0d966c.md) · *ft*
-- [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](f116def6-2908-490c-976b-eb803138fb45.md) · *ft*
-- [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](f3f0c261-6573-4da7-ab9b-82372f9e4b15.md) · *ft*
-- [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](f76f9453-3c53-4475-bc87-1ab6c546f189.md) · *ft*
-- [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](fbc6e303-2eca-46b0-a185-9a88ac954389.md) · *ft*
-- [News updates from November 20: OpenAI staff threaten to quit unless directors resign, Argentine stocks rally over election of Milei](fc3eefbb-b0db-4345-8c04-b4eb6385a180.md) · *ft*

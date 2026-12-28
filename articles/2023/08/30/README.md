@@ -1,6 +1,6 @@
 # 2023-08-30
 
-151 articles · [August 2023](../README.md)
+113 articles · [August 2023](../README.md)
 
 - [Letter: Luxembourg leprechauns and the US tooth fairy](2a949236-d229-4264-b8a1-2d3f4b1d50fd.md) · *ft*
 - [Letter: Does Nietzsche also help explain concept of woke?](bc0c834a-04d9-4be5-83d7-29970a0935f7.md) · *ft*
@@ -108,45 +108,7 @@
 - [Rishi Sunak poised to name defence secretary to replace Ben Wallace](31af6c13-9301-4da1-a383-47c1b5c4d8bd.md) · *ft*
 - [FirstFT: UBS reports record results](71f6a631-86c8-4505-85c1-c56287a20586.md) · *ft*
 - [India’s rice export ban brings chaos to Thai market](0536bc19-f655-4f8f-b625-8b002167e337.md) · *markets*
-- [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](2abc90fb-1eee-4092-b4af-a4288af52d44.md) · *ft*
-- [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](2d34cbf4-c075-46a0-a415-37d626c895e5.md) · *ft*
-- [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](2e671a44-613c-49f0-a267-d950301f269e.md) · *ft*
-- [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](3875163a-efa1-43c6-8270-4bb33e64c5f2.md) · *ft*
-- [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](5182051d-9719-497e-a409-c6193b4df8ce.md) · *ft*
-- [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](5b776584-38a3-4874-bb42-04a3abf7b336.md) · *ft*
-- [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](5f3948e6-efdf-4feb-a209-1efcf188dcb8.md) · *ft*
-- [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](5fd968f8-5e82-4364-8288-0018a45eb758.md) · *ft*
-- [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](67b01183-89b7-4066-b070-f0363e0d0b19.md) · *ft*
-- [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](6d0b88f6-bbb3-4554-9314-95194fa6943d.md) · *ft*
-- [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](6d9ba886-1543-4d31-b343-c9a262f82a96.md) · *ft*
-- [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](7aa41d78-26a8-47a1-9d08-8f8e0473d754.md) · *ft*
-- [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](7d8fda9b-f139-468a-8f1c-3e051eab1f7c.md) · *ft*
-- [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](80a58b19-e17a-416f-b8f7-e86719ef1ae2.md) · *ft*
-- [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](82b905c2-4206-4485-8e12-3ccd3e999fc9.md) · *ft*
-- [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](852076eb-cce0-4070-b6fc-1b57c705077c.md) · *ft*
-- [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](8b974062-5163-4e2c-9425-041a94bc3b66.md) · *ft*
-- [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](8c3006f2-f415-4534-94fb-f3bdd7c9a580.md) · *ft*
-- [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](911bfbd9-7587-463a-9e1a-b6ba80ffc960.md) · *ft*
-- [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](9647ca3c-366f-4cd3-9dff-2d1fe69fd578.md) · *ft*
-- [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](9b86974d-c79e-4b71-a8ec-7a5bfce83284.md) · *ft*
-- [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](9f0fbfdb-8777-4a2f-bea4-aec768081a66.md) · *ft*
-- [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](a29ae2ae-101e-4e1e-b375-aa8e08cab79d.md) · *ft*
-- [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](a3651768-7643-4f9d-8942-48deafdeafd2.md) · *ft*
-- [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](a3717f0d-a1c8-4596-9925-9cf38b8f6bdc.md) · *ft*
-- [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](b646ab68-e679-44c0-b537-9bb7251caff2.md) · *ft*
-- [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](bc27be2d-98b8-47ba-9e3d-35320278cff4.md) · *ft*
-- [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](c72969c2-6122-41fa-869a-b06c4907b49d.md) · *ft*
-- [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](c8715553-4daa-4ca8-9123-f103090d3071.md) · *ft*
-- [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](d130d285-a17d-4b4e-a4c3-bf588d2eebc3.md) · *ft*
-- [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](d6a52588-8b2d-486c-a75a-c28c9c3899b5.md) · *ft*
-- [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](d82cc929-ae4b-41ce-9b0c-671c770b6be3.md) · *ft*
-- [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](e61fdb75-b3a6-4d01-b272-7a22a2d24484.md) · *ft*
-- [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](e914f04b-6c5d-4177-9133-57fe43015603.md) · *ft*
 - [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](ed3f2593-3ee6-4fe8-8052-a8ed3e9481d0.md) · *ft*
-- [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](ee874b4f-cca9-41a5-9810-df8d06928c04.md) · *ft*
-- [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](f0afdb56-538a-4441-9828-ec03a2be45c6.md) · *ft*
-- [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](ffe2c79b-aece-41ee-9d87-836ba47336e1.md) · *ft*
-- [News updates from August 31: UBS breaks record with $29bn profit after Credit Suisse deal, Eurozone inflation stickier than forecast in August](ffecbb24-6b8d-4ed3-85a3-eb7b799a2451.md) · *ft*
 - [Letter: World in 2023 depends on behavioural science](ac558d03-8750-4a91-b970-0e84ec1c811b.md) · *ft*
 - [FT Crossword: Number 17,510](8c7d24b3-86a1-41c9-aa2c-a1291b6b3e6e.md) · *ft*
 - [Secret paper trail reveals hidden Adani investors](8d46b435-9725-46d4-80be-2cb3e276c4c9.md) · *ft*

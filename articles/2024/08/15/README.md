@@ -1,6 +1,6 @@
 # 2024-08-15
 
-134 articles · [August 2024](../README.md)
+102 articles · [August 2024](../README.md)
 
 - [Letter: PE chiefs earn income and must be taxed accordingly](8877ea5a-364d-40a6-a0b6-a4fc586e6cd6.md) · *ft*
 - [Letter: A damaging strategy that ignores 120 years of history](cdd4b417-20b8-48fb-85b8-e46f349a35fb.md) · *ft*
@@ -95,39 +95,7 @@
 - [US eases tech curbs to boost Aukus security pact with UK and Australia](2dfddc7a-7602-464a-a640-b7bf7f320d00.md) · *technology*
 - [Transcript: The world’s greatest stocks](55ffcbab-3f6a-4521-82e2-8015db0b8380.md) · *ft*
 - [FirstFT: Texas-based oil services group SLB expands operations in Russia](369379ff-2779-49fe-a5f1-b52fd856c587.md) · *ft*
-- [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](116b57e8-431a-44f2-9f2b-acb173a09bfc.md) · *ft*
-- [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](1546e339-0bd7-43f5-b4d9-5d7958f7e9f8.md) · *ft*
-- [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](1768ee8b-3696-46f3-bab0-be4a84651811.md) · *ft*
-- [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](1f33de3f-1dfb-417b-964f-e5dfea4dde38.md) · *ft*
 - [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](284e6815-6e2a-47fc-b2ed-db67cedfd37d.md) · *ft*
-- [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](305758ce-9e90-457d-bc78-740502efb7c4.md) · *ft*
-- [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](380cf6bb-1f65-4273-8311-ddd06aa1ffd7.md) · *ft*
-- [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](3b9fe7a9-ecb6-4037-ad4a-e6450de401fc.md) · *ft*
-- [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](43ceb733-7642-486f-8354-33d2fcde27ca.md) · *ft*
-- [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](4b08a957-98e3-486c-9101-12588e4d6c4b.md) · *ft*
-- [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](4b99142a-3ab9-4f36-b65d-5f0f0cd0b87c.md) · *ft*
-- [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](4ffc7eed-7880-4d02-bc51-141774af2122.md) · *ft*
-- [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](54a47b71-39be-41bb-803c-0c21fabf2bc5.md) · *ft*
-- [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](54b00308-97e1-4708-8a09-0b9f623724a9.md) · *ft*
-- [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](67cbfc77-850e-4c1e-a750-370846d85879.md) · *ft*
-- [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](72d8a4ee-39db-479a-91d1-12f7968fdb4c.md) · *ft*
-- [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](85e83d23-c9a7-4e01-9322-0b75e72344bd.md) · *ft*
-- [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](885e976e-d0e6-4e06-9370-cb0cad552fcf.md) · *ft*
-- [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](938bb627-a421-4c7b-943f-5d86a1aa5cf0.md) · *ft*
-- [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](9de88976-12f4-44cc-a44b-1e5d872e4319.md) · *ft*
-- [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](a2353f86-a071-4eb1-9e17-b95acc4d6956.md) · *ft*
-- [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](a6d67c60-55f6-4ccf-99f9-d51e5e4b46af.md) · *ft*
-- [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](a992e9f3-063d-4e5c-ac9c-72794bf09e3f.md) · *ft*
-- [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](aed254d7-133f-4bb7-9c1b-abbfc131c883.md) · *ft*
-- [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](b6eeb337-9e15-4bc6-8538-70a9ed96268d.md) · *ft*
-- [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](c065556d-5ff9-4291-a13c-b7c8dabaf626.md) · *ft*
-- [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](c0d8efac-c728-4913-9207-ae5b80b935de.md) · *ft*
-- [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](c26ed0a4-b128-4897-9a1a-30484a23b418.md) · *ft*
-- [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](c6fad315-0043-4cbf-a29c-962f1067c849.md) · *ft*
-- [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](ca71d80f-54ed-456e-b655-99d95da341e7.md) · *ft*
-- [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](ddcbde0b-51f1-48b5-9378-e5bbcaaae898.md) · *ft*
-- [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](f12ae956-4388-448a-9304-2f2302d384a5.md) · *ft*
-- [News updates from August 16: Gold breaks through $2,500 for the first time; Mediators aim to finalise ceasefire deal next week](faeb1b72-a999-4f77-b59f-873af7dc0618.md) · *ft*
 - [Donald Trump rejects allies’ calls to tone down personal attacks on Kamala Harris](2ffacba9-d8b6-4adc-9d29-cb0b71b28a13.md) · *ft*
 - [FT Crossword: Number 17,816](2277be59-5601-441b-a201-0f53e2d5a705.md) · *ft*
 - [Letter: Brussels stance on UK relationship is perverse](3d90cd19-58bc-41a9-8bf6-c835ee5536df.md) · *ft*

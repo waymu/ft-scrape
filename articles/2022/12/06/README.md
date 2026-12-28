@@ -1,6 +1,6 @@
 # 2022-12-06
 
-171 articles · [December 2022](../README.md)
+133 articles · [December 2022](../README.md)
 
 - [Investors need to adapt to the new multipolar world](eb438152-c9bd-467b-b468-6a103aa4216c.md) · *markets* (equities)
 - [FT Crossword: Number 17,270](3ddc7149-efa3-4023-a128-5172ead54514.md) · *ft*
@@ -134,42 +134,4 @@
 - [Credit Suisse agrees deal to use First Boston brand on spun-off arm](34f635c0-db7e-4838-832a-7b986cbd6082.md) · *ft*
 - [BlackRock chief Larry Fink pressured to resign over ESG ‘hypocrisy’](3bc02801-732d-46a2-b640-ad91c5b5dc24.md) · *markets*
 - [Petrobras CEO to leave as Lula prepares to take office in Brazil](485793f2-19d7-49d8-a00d-24f18df157cc.md) · *markets*
-- [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](0420fc54-f5e0-41d3-abf6-49fb980f78c5.md) · *ft*
-- [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](05b2d06a-5d82-485e-8a09-e12cb8c4908f.md) · *ft*
-- [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](27783ab5-a564-4128-91da-675fdeb83421.md) · *ft*
-- [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](39dd5fbe-175c-480f-a1d9-e6ee003ca900.md) · *ft*
-- [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](3b6c8dea-bf4b-4b29-a8bb-0fbe720e2ed2.md) · *ft*
-- [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](45322c0f-d2af-44dc-a735-3fb20f113ff2.md) · *ft*
-- [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](4a597ab0-d6ef-4d07-a39e-079b0facf5cc.md) · *ft*
-- [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](4e0e748a-f5c7-41a1-a03f-6e46e15abe29.md) · *ft*
-- [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](55f4564b-ce71-4c7f-902d-ba5965da4b6d.md) · *ft*
-- [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](58a18776-7da8-4bba-93ff-383284a8db56.md) · *ft*
-- [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](69843563-63a7-4fb9-9611-8bb82bfa3a33.md) · *ft*
-- [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](6b566f00-72f7-4084-a492-a870439ffaa0.md) · *ft*
-- [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](741412e7-2f26-482f-b760-9591d54e324b.md) · *ft*
-- [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](75b0cc1c-3842-4ffe-b3f3-deedc71a9e70.md) · *ft*
-- [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](7b9a8fa0-16e7-4bfa-b800-017fe057461b.md) · *ft*
-- [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](7e6d09df-6d71-469b-804e-c22f1d492253.md) · *ft*
-- [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](80383bd9-3802-4068-835c-00a14ef88d44.md) · *ft*
-- [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](8069ef2a-2996-4264-af58-ca98302b3697.md) · *ft*
-- [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](85f76e3e-32bd-4b44-b350-e989364d1c2a.md) · *ft*
-- [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](88b3d047-51f1-49e7-a43c-17ef3e54945b.md) · *ft*
-- [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](8b3ef793-9f4f-4f90-8765-4bd358700a54.md) · *ft*
-- [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](94572ddc-9eb7-45ba-bc3b-482605c0c4ee.md) · *ft*
-- [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](a5ddeb40-07ad-4f10-87fe-2fc8a4890813.md) · *ft*
-- [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](aff1019c-323d-411a-a806-b151ff9b8ad5.md) · *ft*
-- [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](b49430d3-0e02-4c9e-bad3-962fd8feea76.md) · *ft*
-- [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](bcb54445-7689-4d59-a681-929d04c4f629.md) · *ft*
 - [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](c0f2fcc1-00e9-4368-9316-7c0ff66e53dc.md) · *ft*
-- [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](c3787b92-b37b-4f18-9644-208e4c5b4e6e.md) · *ft*
-- [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](ca25cae1-fe74-4b83-86cf-fba5f508a65b.md) · *ft*
-- [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](d72fd52d-e066-4f2a-8153-2db8f320bfca.md) · *ft*
-- [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](d83b0586-a4f8-4f57-a75a-d57eaef99e03.md) · *ft*
-- [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](e0d716ca-c7a3-45aa-beff-336d2cade94a.md) · *ft*
-- [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](e2268d36-078d-4fea-ab61-faaa9227e2c9.md) · *ft*
-- [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](e2cefecc-e677-46f8-9d69-975203a7a555.md) · *ft*
-- [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](e3c00fb4-ff1a-4688-9fa0-11c80e9afe92.md) · *ft*
-- [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](ec6936f4-427d-4192-b291-9e8909a4c48b.md) · *ft*
-- [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](f3e4e0e7-4015-4073-9a13-69bbf1c40623.md) · *ft*
-- [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](fcf74a87-6c0a-4831-8592-ef90e24b2b16.md) · *ft*
-- [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](fed87fc0-b2e8-40b6-b8ed-074c337afc51.md) · *ft*

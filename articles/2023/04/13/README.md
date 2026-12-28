@@ -1,6 +1,6 @@
 # 2023-04-13
 
-145 articles · [April 2023](../README.md)
+109 articles · [April 2023](../README.md)
 
 - [China’s war games in Taiwan hone military strengths but reveal restraint](c3f4a4dd-7df3-4299-a5f4-d875b69eb574.md) · *ft*
 - [Hydrogen and heat pump info wars risk reinforcing status quo](b9706a0c-46cb-41b0-8b6b-cb4361b74a9d.md) · *markets*
@@ -104,43 +104,7 @@
 - [Slowing UK jobs market lifts hopes that inflationary pressures are easing](7885faeb-0707-4b7d-accd-b1753e30a66e.md) · *ft*
 - [FirstFT: US debt ceiling impasse pushes price of insuring against default to 11-year high](1138cda7-d825-47af-87a5-16109127ca56.md) · *markets* (gillian-tett)
 - [Indonesia’s GoTo far from profitability one year after listing](98315d97-7981-4d99-aba7-bf758db0b470.md) · *ft*
-- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](023c62a9-e7fa-423c-b3c5-b1c405d805cb.md) · *ft*
-- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](081b8374-fd8a-431d-a300-a7ecbf84b31d.md) · *ft*
-- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](0ef2fc6a-5fc3-409d-9a2c-9ab565b61aa3.md) · *ft*
-- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](0efd9b19-f28e-404d-9db4-9c1cf73b8e3b.md) · *ft*
-- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](1801a1cb-1705-400d-b400-21b5cd73eb5a.md) · *ft*
-- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](1949b282-e87a-4fc7-a32f-9ce1df45bd5e.md) · *ft*
-- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](27c52b35-8b8a-480c-827e-b4058d1fdee5.md) · *ft*
-- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](29411f45-1aa8-4d66-ae16-ceab18ff5570.md) · *ft*
-- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](2a9b1d1d-2f4d-45f8-b51d-604b16703b50.md) · *ft*
-- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](2c07ad3d-486c-422a-8b4a-637550c49a00.md) · *ft*
-- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](2d307bfb-2b74-467b-aff9-4d5c08b4c289.md) · *ft*
-- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](5546bba2-9d3c-4227-8cc1-7d45ab25c114.md) · *ft*
-- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](562dc47f-aa1e-4c8d-b92c-396c12f043d8.md) · *ft*
-- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](5bf489e5-947a-42b6-9c36-46b14d6bff5f.md) · *ft*
-- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](5c27aa7d-6d15-494d-8a37-d1644043a294.md) · *ft*
-- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](72745e60-93b4-4bad-9474-f7fc3dc059ca.md) · *ft*
-- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](76269a56-b64e-4597-b2d9-57a292f5999a.md) · *ft*
-- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](7825ec58-c7ff-4fb3-a692-032da2c7ab25.md) · *ft*
-- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](7b95c01e-d2f2-40d5-abf3-1d25d2008dde.md) · *ft*
-- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](9664d426-3932-4d47-a7ed-09d1cd4e84bf.md) · *ft*
-- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](9843ab88-1e28-47dd-8302-2891777d3df1.md) · *ft*
-- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](9be8898a-370f-45be-803b-23a981397f63.md) · *ft*
-- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](9e1b470c-94f1-4d9f-8fd8-d3efdfbfa3f9.md) · *ft*
-- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](a2fa784f-c840-45f6-a6bc-7a86fb1a250a.md) · *ft*
-- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](b30b6270-520b-42cb-b26c-f7cae132f234.md) · *ft*
-- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](bef2586c-000d-4dc0-8403-afe237a21593.md) · *ft*
-- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](c0d051c0-ba8d-453c-b3cb-7ef73d3aff0d.md) · *ft*
-- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](c8a6eeec-8e19-43bc-ab03-f6642e9faa14.md) · *ft*
-- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](cd96cd21-d3cf-4f98-bd9f-8f49923d60ac.md) · *ft*
-- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](d236fe00-1b0a-4894-9286-ce70e1afa168.md) · *ft*
-- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](d4ac6147-b1e8-41af-8f94-44e6b0c201e2.md) · *ft*
-- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](d7ae7ed9-1ded-43ab-929f-6120d8c0bbe9.md) · *ft*
-- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](e7dc46f3-8f88-4bbb-833a-f357e7650b01.md) · *ft*
 - [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](eb6de78b-16e8-46dc-beae-ed29e542857a.md) · *ft*
-- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](ec55e567-e049-4b02-a817-001497bc8cbe.md) · *ft*
-- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](ef8d89cb-a2ec-46e3-8e8c-304dc87ede5e.md) · *ft*
-- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](fc3e79c9-5bde-4bfd-9384-c7ef5ed33363.md) · *ft*
 - [FT Crossword: Number 17,387](1ce56b4b-7bbe-4854-8dcd-2a2ffb5ec7a8.md) · *ft*
 - [Letter: Peculiarity of the diesel price slump explained](54101999-6cf9-4152-810f-991eb51354ba.md) · *ft*
 - [Letter: When it’s hard to see the wood for the trees](5429e0a9-90fc-4b10-baac-bd2aa4bb3367.md) · *ft*

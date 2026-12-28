@@ -1,6 +1,6 @@
 # 2024-09-15
 
-82 articles · [September 2024](../README.md)
+45 articles · [September 2024](../README.md)
 
 - [More Chinese women graduate but jobs and equal pay still elude them](724b13cb-2b9c-4742-932c-29389767e21f.md) · *ft*
 - [South Korea’s stock exchange chief defends slow start to corporate reform drive](d2c24ffc-aaee-4364-9e49-effd82a18766.md) · *equities*
@@ -43,44 +43,7 @@
 - [Letter: UK national renewal requires step change in public investment](a8fcf263-8506-4b1c-aace-3d3d1743dc55.md) · *ft*
 - [UK spending cuts would damage ‘foundations of the economy’, Reeves told](b0df3109-07e9-4fec-86ba-9285c2b4a1c2.md) · *ft*
 - [Keir Starmer to meet Giorgia Meloni for advice on tackling small-boat migration](1039dc9f-8566-400a-a386-eeb37244ae11.md) · *ft*
-- [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](0503745a-440d-4be5-8f15-5d6b40ec45bb.md) · *ft*
-- [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](140a5bc0-3b12-47af-adc7-a0493f272dbf.md) · *ft*
-- [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](17c087e9-6887-4e83-bf80-a622ed55356f.md) · *ft*
-- [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](26cc1718-f3d5-4331-b2f0-ecb2a63c75c3.md) · *ft*
-- [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](2f31203e-f545-4564-a356-38ba374554c9.md) · *ft*
-- [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](304c3744-abcd-42f3-9347-359425b9fc60.md) · *ft*
-- [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](3ef04b63-c85c-4292-b880-a1c6a558a99f.md) · *ft*
-- [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](45a68892-0032-4d1e-8fe1-a14d3535f663.md) · *ft*
-- [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](472ab0ad-88bc-443d-acc3-476468292882.md) · *ft*
-- [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](4aed40a4-676c-4c35-8223-fc6b9b40104f.md) · *ft*
-- [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](55d21e08-e4f9-454a-9eea-86ccf43bfd42.md) · *ft*
-- [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](55f78215-da25-4592-b4fd-274e7196e309.md) · *ft*
-- [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](5e38efc2-98f5-461d-a607-39ac3472f0fc.md) · *ft*
-- [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](69ddc393-b733-445e-a5bc-45e8e529a2c4.md) · *ft*
-- [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](730abd4f-5e83-457a-a0ea-99f49410483b.md) · *ft*
-- [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](7b94a862-ab1e-49c2-af87-b3b8005a4e82.md) · *ft*
-- [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](8397c7af-8e6e-44f1-a4cd-71a6f9017150.md) · *ft*
-- [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](863bb188-9bb5-4707-be0b-7d8eb8cf97c3.md) · *ft*
-- [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](8dfcecc3-565d-439d-beaf-02da008a5a0a.md) · *ft*
-- [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](9085509d-77e4-45c7-a2c5-5de1522d9433.md) · *ft*
-- [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](91498119-f2cf-46fe-8781-33bd5fcd2988.md) · *ft*
-- [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](9e644c1c-979b-45a5-97b4-743584dd8d61.md) · *ft*
-- [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](a9fe85fe-34f4-4488-a3de-da5d6e5f0080.md) · *ft*
 - [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](aa332d27-8e7d-4123-9d64-c3b428704141.md) · *ft*
-- [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](b1cfb944-a313-4c76-b355-25413ac1619c.md) · *ft*
-- [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](c3153ebe-94ec-47d9-ab3e-f3a69afdb553.md) · *ft*
-- [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](c4d48261-b7ba-4abe-b0e7-95a36ab9854b.md) · *ft*
-- [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](ca52ea09-aa81-4dcc-a2ac-8435cb21e573.md) · *ft*
-- [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](d8742156-c5b5-425b-93eb-459bb6ecd656.md) · *ft*
-- [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](da2d2bb9-8abd-4639-bf8f-3defe6694e7d.md) · *ft*
-- [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](e936201f-8bf4-4ae2-86de-89084baf4fa6.md) · *ft*
-- [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](ead3c2e2-016a-409a-978f-e9a3db6a422d.md) · *ft*
-- [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](efbd961f-ca10-4519-94f0-01ffb1cddce3.md) · *ft*
-- [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](f16ef7df-d188-4d3c-b43f-0edc6cb32b1f.md) · *ft*
-- [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](f407d950-ee18-48c7-85ca-cbdaac5d0c40.md) · *ft*
-- [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](f9bc5865-19d2-42c5-9ca1-05e1e578a829.md) · *ft*
-- [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](fa3f82b7-7c6b-43d9-b7a6-fb51d741280d.md) · *ft*
-- [News updates from September 16: Boeing considers furloughs; Yen breaches 140 per dollar](fac54558-a5a2-4f6a-993b-25dbbe872c75.md) · *ft*
 - [FirstFT: Donald Trump safe after suspected assassination attempt at golf club](815ae83b-b6c3-4cf2-bf1e-4e785453575a.md) · *ft*
 - [FT Crossword: Number 17,843](06e4b7c1-601f-4173-9c18-a4b711bbde53.md) · *ft*
 - [UK home asking prices rise sharply in September](11251af2-d670-42de-926d-04fefefa6f5c.md) · *ft*

@@ -1,6 +1,6 @@
 # 2023-01-05
 
-151 articles · [January 2023](../README.md)
+117 articles · [January 2023](../README.md)
 
 - [NHS in terminal crisis](f15af642-b604-4783-a276-ddd01be3733a.md) · *ft*
 - [Letter: I trust they didn’t think I was watching daytime TV](86c8d659-fb70-447f-aea2-3ebf7cd95108.md) · *ft*
@@ -117,39 +117,5 @@
 - [SEC says ex-BlackRock manager did not disclose conflict of interest with film studio](8cb4a05b-2fc2-4b51-a492-ae7ae34e6a1e.md) · *markets*
 - [FirstFT quiz: the week in news](ad543083-1bc6-43f6-8f23-2992fb702033.md) · *ft*
 - [FirstFT: Historic deadlock](f615f418-d00a-4dd2-89b2-96ba65e2362a.md) · *ft*
-- [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](10e18f30-fab4-4300-8ec4-f289a26cf089.md) · *ft*
-- [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](1b8cabdd-60e4-4629-95e3-2089adabf28b.md) · *ft*
-- [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](1c790ee0-dd39-4de1-bd5a-68c5de9a4e0d.md) · *ft*
 - [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](23ec44b1-62fa-4e1c-aee7-94ec0ed728dd.md) · *ft*
-- [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](2a5e40f1-3d45-4fe8-b118-b1964bd6630d.md) · *ft*
-- [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](30e9f386-c204-4651-9a8a-fb684a5000d8.md) · *ft*
-- [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](329fe54b-044b-4ed6-8db9-53616e1b10b3.md) · *ft*
-- [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](3894e464-59a3-43f3-aa66-f6bc219f5d2d.md) · *ft*
-- [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](38e48fd4-f760-4dc5-af61-220f3cb4ec0e.md) · *ft*
-- [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](43f5f9f5-0b0f-47b8-a34e-6a58e6f466a6.md) · *ft*
-- [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](461a5fea-b2ab-4611-a09b-04862d33bcae.md) · *ft*
-- [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](4b652f4a-3f69-4a70-bc21-ee2c126a1e62.md) · *ft*
-- [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](4f3279ea-91ef-4890-a3f3-b74ef944fc15.md) · *ft*
-- [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](5487aee2-9c2d-4a51-8eca-0919e99dd2d4.md) · *ft*
-- [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](6194d4cb-1359-40d8-9645-15369969fcf5.md) · *ft*
-- [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](6b74166a-5416-45d3-93c8-40409da86180.md) · *ft*
-- [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](7b98b6ef-ed12-4a5d-8779-003446b261c7.md) · *ft*
-- [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](7eb15a96-7435-467a-a421-f417d1794bce.md) · *ft*
-- [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](80e5a3ef-324c-48aa-b2fc-0acae1ae5900.md) · *ft*
-- [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](89dbcbb4-149e-4088-823a-1bd5d38c3a11.md) · *ft*
-- [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](8b48e68f-5fff-4175-863a-433e5e490998.md) · *ft*
-- [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](91384a23-e5a9-48a4-abf6-6ede95827118.md) · *ft*
-- [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](9efb65c2-39ab-43a7-baca-bba93a36aaf2.md) · *ft*
-- [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](9f0b908c-6d57-42fc-bb90-e43bc4d9f5a1.md) · *ft*
-- [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](a8b20d43-0e80-47d3-8229-ddc22a2b824b.md) · *ft*
-- [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](aa178467-9ee3-4d9d-890b-796049ad51da.md) · *ft*
-- [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](d084ade0-0be3-4bfd-930e-21a0d6a77ecc.md) · *ft*
-- [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](dd182b3d-a08e-43de-95b9-0568e1b7321d.md) · *ft*
-- [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](e096a253-9f98-4653-9d58-4aded15a9fa0.md) · *ft*
-- [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](e949c74b-6fdf-4185-9504-b66caae93b10.md) · *ft*
-- [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](f1520625-f70b-4cfa-8780-e8331a7392d2.md) · *ft*
-- [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](f35bd89b-0259-4fb7-b852-22bf519dfbb0.md) · *ft*
-- [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](f87b5142-84ca-45e3-8939-c4dedbae5d77.md) · *ft*
-- [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](fcf79142-9f27-4884-8105-296d71124129.md) · *ft*
-- [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](fdc1db6c-a6b7-4c9a-b13d-510ce925078c.md) · *ft*
 - [ChatGPT developer OpenAI in talks to raise capital at almost $30bn valuation](10aadb2b-bd02-417d-ae34-8f162ad31dff.md) · *technology*

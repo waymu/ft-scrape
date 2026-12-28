@@ -1,6 +1,6 @@
 # 2023-09-27
 
-144 articles · [September 2023](../README.md)
+108 articles · [September 2023](../README.md)
 
 - [Hollywood writers reach deal to end strike](43416f88-c508-4466-b7f9-c5263f99025a.md) · *ft*
 - [What ‘peak oil’ will mean for China](6acfcbb4-0a29-4f4a-bf13-d0242072fdae.md) · *markets*
@@ -95,43 +95,7 @@
 - [Wells Fargo to pay $550mn for Neiman Marcus’s empty space at Hudson Yards](f516a70e-89d8-4b44-99e8-a59b6a4617ad.md) · *ft*
 - [FirstFT: Stocks and bonds on course for the worst month of 2023](c40863f5-ce0c-4106-9c23-c01c12b77e5b.md) · *ft*
 - [Correction: TSMC](31f41215-b8a7-46a3-b9c4-b9091913ba8d.md) · *ft*
-- [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](06efc092-be59-4909-8958-cccf45fde798.md) · *ft*
-- [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](1129d641-9a4d-4a84-901e-e347a8431c1a.md) · *ft*
-- [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](16c14dee-3100-4b92-aef8-c7b168dbdc2f.md) · *ft*
-- [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](16d46c28-c708-4732-b065-11399c84b5d1.md) · *ft*
-- [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](24d2efa1-dc69-49cd-9e0c-55c42e74dc5a.md) · *ft*
-- [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](25af5963-ef36-4e5d-999c-84651997cea5.md) · *ft*
-- [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](4aa42347-78a9-4af7-920f-7cd1d44484cd.md) · *ft*
-- [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](578bc894-18ce-4a7d-89d0-7996b3f1c0f0.md) · *ft*
-- [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](5c75ee06-dd6d-40e5-bef8-5479bcd7cbe5.md) · *ft*
-- [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](5dffdfd9-7e88-44d0-8921-2589511b8856.md) · *ft*
-- [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](610f31af-7f24-428c-a8d1-6d7a5a881213.md) · *ft*
-- [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](64ff3ca2-b98c-400b-8966-64161af4b813.md) · *ft*
-- [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](6c676493-582b-44cb-82e9-a62e21760275.md) · *ft*
-- [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](7252d9d2-626a-43e6-a2e2-4b397e3fdca0.md) · *ft*
-- [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](73f58ea6-a9f3-4695-8a7b-508bcbda1800.md) · *ft*
-- [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](751ffcf3-3deb-4cb7-9ad3-06ab287f0b20.md) · *ft*
-- [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](755b18bb-c785-4045-a9df-d422f55019ed.md) · *ft*
 - [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](9153d235-b28c-43a7-9ffe-08d0c14546ce.md) · *ft*
-- [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](95026aff-1b74-4a3c-b2b6-e5f99ddd204e.md) · *ft*
-- [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](9c67f805-7873-4775-921f-09c33bff0ecc.md) · *ft*
-- [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](9d05ff74-859c-4ac4-a692-19493ac71ece.md) · *ft*
-- [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](9ed4f540-5356-4486-883e-b9dd981dd249.md) · *ft*
-- [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](b683fa0d-7ca8-40c1-9216-9df7bb496350.md) · *ft*
-- [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](ba78f8b2-6ae0-42ce-bc94-3505af970f7a.md) · *ft*
-- [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](bb2edc02-3254-4efc-8ad3-81a4e5fe84c2.md) · *ft*
-- [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](c31fede4-30ed-4fd8-8f2c-4b2606fdd286.md) · *ft*
-- [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](cc70f576-f0a9-45db-931a-90dffbed3939.md) · *ft*
-- [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](db088686-13e8-43c4-9253-d68c85040ca4.md) · *ft*
-- [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](db6e003e-f785-447d-8783-0e5457e0d0f1.md) · *ft*
-- [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](dd7fecbe-0958-45e8-b8d3-ee3ab2f3c620.md) · *ft*
-- [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](df11d258-7324-48e7-9d9d-6e3d1eb6477b.md) · *ft*
-- [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](e0891056-28e8-4c97-86cb-1f341c654332.md) · *ft*
-- [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](e1520870-8c56-4466-8f1b-b1028dba48d6.md) · *ft*
-- [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](e6ca6268-b1ec-4c36-98c1-a3ac58d488b3.md) · *ft*
-- [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](ecd9a5cf-853d-42e8-90f1-2b0dd6bf9f32.md) · *ft*
-- [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](f38e8840-aec6-483f-af8e-18925a9a5e42.md) · *ft*
-- [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](f545e7c2-450c-4d02-a1a7-8d6e423f775e.md) · *ft*
 - [FT Crossword: Number 17,534](530c7f1e-edd7-4460-960e-98716a0a057a.md) · *ft*
 - [Letter: AI is another piece in the cyber attacker’s armoury](2f9079dc-8138-4553-9a69-3676d4791202.md) · *ft*
 - [Malaysia to double palm oil exports to China in effort to dodge EU restrictions](bb65d85b-a649-4fee-be1a-475c5ad9cce8.md) · *markets*

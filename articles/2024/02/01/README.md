@@ -1,6 +1,6 @@
 # 2024-02-01
 
-162 articles · [February 2024](../README.md)
+124 articles · [February 2024](../README.md)
 
 - [Power-sharing restored in Northern Ireland](945c0f59-8e8c-4ab0-be58-ba6fae913bb6.md) · *ft*
 - [FT Crossword: Number 17,644](7eb23954-c910-4b86-a1ec-91007af45d1a.md) · *ft*
@@ -125,42 +125,4 @@
 - [Correction: Embraer](ec6b51d2-ed85-4f93-ba95-35c4a055188d.md) · *ft*
 - [McKinsey and BCG accused of withholding information on ties with Saudi Arabia](f2938a10-39bb-4040-a786-00bc98e03061.md) · *ft*
 - [IMF chief confident in ‘pragmatic’ Milei despite setbacks](79b4e7e2-9b1a-4b1b-8ff6-efc6f1bd960c.md) · *ft*
-- [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](003d086a-e7c2-44cd-abe4-730ec4cdec24.md) · *ft*
-- [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](0243c175-8088-4e82-b138-12aa8a0cecc5.md) · *ft*
-- [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](13d02d9b-19ce-48e9-827b-6c3683db45d7.md) · *ft*
-- [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](1642c523-61f4-4cb3-ae0b-ab5f65e5bcbf.md) · *ft*
-- [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](1eb7d81d-dd3e-427b-b759-161ab2a7d8a0.md) · *ft*
-- [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](2b124e8f-ffb9-43a6-9b91-a52ec629b106.md) · *ft*
-- [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](33676048-f83c-4f9b-a267-d232e2bc7a1d.md) · *ft*
-- [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](4a7b58e5-7a38-4cf2-a06e-743bae4e6ea5.md) · *ft*
-- [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](5077d831-a8d6-4225-9227-81c8c69b6f6a.md) · *ft*
-- [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](5101392e-a9b9-4f68-9d16-1f46f401a3fd.md) · *ft*
-- [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](51021a3a-8e3a-4767-a44a-b908a6f0567a.md) · *ft*
-- [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](543aa77b-8c8c-4610-b7e9-36468e737ce4.md) · *ft*
-- [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](5cb66616-8fd3-4a3b-a079-15f822caa83a.md) · *ft*
-- [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](61a62f44-63db-4464-9326-cb267dad33e7.md) · *ft*
-- [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](62d108eb-8c4a-4127-8957-08bcc6960071.md) · *ft*
-- [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](65613d67-14ec-436a-a34f-6a4ca29b1f04.md) · *ft*
-- [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](6cce4876-461f-4802-8a1d-fa789717a583.md) · *ft*
-- [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](70996853-b1aa-4bbb-9133-3015cf33f834.md) · *ft*
-- [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](74dc9613-481c-415d-935c-a67b0a1b1b41.md) · *ft*
-- [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](86d6b170-551f-4db3-8e32-5125308242d9.md) · *ft*
-- [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](8aa591e9-9fb3-45dc-89cc-38fb2f9b8cee.md) · *ft*
-- [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](8cf6c4cf-9a09-456f-9036-fdc0cb4e5c11.md) · *ft*
-- [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](90f7911d-2449-42e8-a8b4-75b4fe1a959b.md) · *ft*
-- [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](92ac4aea-640f-45aa-8f99-b6a5c1bf0d1b.md) · *ft*
-- [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](9db2d7f8-c72d-4553-a0ce-a1046082a9d9.md) · *ft*
-- [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](9ea7a6f4-659c-4c09-9119-d2e818ac2a6b.md) · *ft*
-- [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](a05954ed-d144-40b8-9ac7-eb331f018654.md) · *ft*
-- [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](a06e38cd-72ee-40a5-951c-35810f1522d8.md) · *ft*
-- [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](a25e5ac5-e76e-4350-87c6-520f0fbb7ede.md) · *ft*
-- [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](a8fa3d5d-be9e-4cee-aba4-a92f8d29b33c.md) · *ft*
-- [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](a936d2f1-7621-42c2-b077-0c2dc176650a.md) · *ft*
-- [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](b168b369-ce2f-4804-84cc-1b142cfd8251.md) · *ft*
-- [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](ba381d6f-e57c-4c1c-bbff-f342d5b0fc76.md) · *ft*
-- [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](bad6a1c5-6704-4120-96d1-16886daf102f.md) · *ft*
-- [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](c11e018b-62bc-4e64-b17e-afe145cf30ed.md) · *ft*
-- [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](c198fe5f-9ec2-4d8e-9904-63b22ae0d0a3.md) · *ft*
-- [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](cf77d5d7-fbf4-4783-be96-bb970fa9f906.md) · *ft*
-- [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](f2f50a75-8f14-459e-8667-14e665647a8e.md) · *ft*
 - [News updates from February 2: US adds 353,000 jobs in January, US hits Iraq and Syria after drone deaths](f9d0da8a-ac43-4f0d-8af5-d597d1f13bb8.md) · *ft*

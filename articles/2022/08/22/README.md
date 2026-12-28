@@ -1,6 +1,6 @@
 # 2022-08-22
 
-143 articles · [August 2022](../README.md)
+114 articles · [August 2022](../README.md)
 
 - [Letter: Is the real issue that male athletes are too well paid?](fae899c2-427f-4cbf-afb3-27ac4fbf10c3.md) · *ft*
 - [Letter: Truss channels Thatcher and Gilbert and Sullivan](84d6cd54-8991-4287-ad38-0b88620e65c4.md) · *ft*
@@ -110,36 +110,7 @@
 - [Meta: low-quality metaverse picture is needless own goal](1e89b414-ed45-4ddb-9188-e45e6ca49b07.md) · *lex* (technology)
 - [Correction: Alcoa](c92785bb-b968-4311-a036-a579e8894be8.md) · *ft*
 - [Donald Trump seeks independent review of documents from FBI search](edc67193-c1ad-4a2b-8a9e-427a15b2c792.md) · *ft*
-- [Live news updates from August 23: Euro hits 20-year low, Macy’s and Nordstrom trim guidance](07529716-ac35-43be-a957-dfa38780875f.md) · *ft*
-- [Live news updates from August 23: Euro hits 20-year low, Macy’s and Nordstrom trim guidance](1ea885ea-2eb5-48f6-8a63-f51ac6b0f321.md) · *ft*
-- [Live news updates from August 23: Euro hits 20-year low, Macy’s and Nordstrom trim guidance](2b8ec701-94ab-41f9-94e7-f80b4214ac83.md) · *ft*
 - [Live news updates from August 23: Euro hits 20-year low, Macy’s and Nordstrom trim guidance](36cbbecc-b8e0-4237-babe-c223b8e8542f.md) · *ft*
-- [Live news updates from August 23: Euro hits 20-year low, Macy’s and Nordstrom trim guidance](370905a4-076f-4243-b048-34c34a72ffd5.md) · *ft*
-- [Live news updates from August 23: Euro hits 20-year low, Macy’s and Nordstrom trim guidance](3c323e06-b7c7-449b-a00a-b7f313f09fb2.md) · *ft*
-- [Live news updates from August 23: Euro hits 20-year low, Macy’s and Nordstrom trim guidance](4728226c-c051-4683-b94a-d0f93ee01418.md) · *ft*
-- [Live news updates from August 23: Euro hits 20-year low, Macy’s and Nordstrom trim guidance](49e8aecf-e3da-4349-999a-c2ece8c150df.md) · *ft*
-- [Live news updates from August 23: Euro hits 20-year low, Macy’s and Nordstrom trim guidance](513ac3e3-fbf6-4931-86fe-ed860591cafc.md) · *ft*
-- [Live news updates from August 23: Euro hits 20-year low, Macy’s and Nordstrom trim guidance](59a41bf5-d540-4ae1-85a8-47ae65d18eb5.md) · *ft*
-- [Live news updates from August 23: Euro hits 20-year low, Macy’s and Nordstrom trim guidance](678c6f8c-4266-45b0-9140-12508a15f25d.md) · *ft*
-- [Live news updates from August 23: Euro hits 20-year low, Macy’s and Nordstrom trim guidance](750ba1a2-ab9b-4c6d-aa24-51c5b3b54af2.md) · *ft*
-- [Live news updates from August 23: Euro hits 20-year low, Macy’s and Nordstrom trim guidance](7b2720eb-898d-41fb-99f0-4747df3f2b2e.md) · *ft*
-- [Live news updates from August 23: Euro hits 20-year low, Macy’s and Nordstrom trim guidance](7c81b9a5-4949-44b6-b13f-07818d894b00.md) · *ft*
-- [Live news updates from August 23: Euro hits 20-year low, Macy’s and Nordstrom trim guidance](8116afb3-1db1-405e-9f54-727586673245.md) · *ft*
-- [Live news updates from August 23: Euro hits 20-year low, Macy’s and Nordstrom trim guidance](90ce59da-2c26-4869-9c19-52c25d4eb5b3.md) · *ft*
-- [Live news updates from August 23: Euro hits 20-year low, Macy’s and Nordstrom trim guidance](959db122-4755-4c1e-9973-c54e0b113b69.md) · *ft*
-- [Live news updates from August 23: Euro hits 20-year low, Macy’s and Nordstrom trim guidance](a6ad50b0-b5c6-4d59-ae8c-110b2da792b4.md) · *ft*
-- [Live news updates from August 23: Euro hits 20-year low, Macy’s and Nordstrom trim guidance](a7d7d186-9236-423e-a540-40156a605e5a.md) · *ft*
-- [Live news updates from August 23: Euro hits 20-year low, Macy’s and Nordstrom trim guidance](b074dbbd-7e56-4d75-bdae-5b21f9e0f461.md) · *ft*
-- [Live news updates from August 23: Euro hits 20-year low, Macy’s and Nordstrom trim guidance](b51403c6-2caf-45df-9f27-7cfe22faf829.md) · *ft*
-- [Live news updates from August 23: Euro hits 20-year low, Macy’s and Nordstrom trim guidance](c4494dcb-13e1-4cea-9a89-c9f9e0dce146.md) · *ft*
-- [Live news updates from August 23: Euro hits 20-year low, Macy’s and Nordstrom trim guidance](c515eef7-f218-4bf5-b95c-2fd60c47083f.md) · *ft*
-- [Live news updates from August 23: Euro hits 20-year low, Macy’s and Nordstrom trim guidance](cca4b13d-14e0-415c-bdf7-8f90b33e2edd.md) · *ft*
-- [Live news updates from August 23: Euro hits 20-year low, Macy’s and Nordstrom trim guidance](e3aca549-b78c-4af4-9373-1dec13fbc7af.md) · *ft*
-- [Live news updates from August 23: Euro hits 20-year low, Macy’s and Nordstrom trim guidance](e5875f6a-175e-410f-ab46-209cefbfaa90.md) · *ft*
-- [Live news updates from August 23: Euro hits 20-year low, Macy’s and Nordstrom trim guidance](e5cbab70-f11c-4f76-9014-7af7cb977bda.md) · *ft*
-- [Live news updates from August 23: Euro hits 20-year low, Macy’s and Nordstrom trim guidance](e77bda28-da69-4e44-bb75-4d4d19655c1b.md) · *ft*
-- [Live news updates from August 23: Euro hits 20-year low, Macy’s and Nordstrom trim guidance](efe73e04-f02a-4770-89ef-c0076bd946a0.md) · *ft*
-- [Live news updates from August 23: Euro hits 20-year low, Macy’s and Nordstrom trim guidance](fadb8ca5-d839-4e1c-aba6-24b880a7f7e1.md) · *ft*
 - [FT Crossword: Number 17,180](09935216-bd1b-49a5-8828-70de13bf9dae.md) · *ft*
 - [Letter: Why the Bank of England has a case of the hiccups](8a0a7607-6ac2-4be1-b983-41d9cda3c44f.md) · *ft*
 - [Letter: Mining Myanmar’s rare earths prompts EV rethink](3f03484d-be44-42dc-9895-cd22c57626e3.md) · *ft*

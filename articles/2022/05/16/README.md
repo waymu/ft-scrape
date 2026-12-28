@@ -1,6 +1,6 @@
 # 2022-05-16
 
-155 articles · [May 2022](../README.md)
+115 articles · [May 2022](../README.md)
 
 - [Letter: Nato must consider risks of Arctic expansion](d02c83a0-e50c-452f-9fb2-a1fc023e2036.md) · *ft*
 - [Harrow Beijing school loses its hallowed British branding](848bd279-0039-487c-9100-6ee47446df7d.md) · *ft*
@@ -113,46 +113,6 @@
 - [Donald Trump’s media venture warns of bankruptcy risk tied to ex-president](5c92c5e5-3bba-4f78-b8ca-2280a14c2bcf.md) · *technology*
 - [California’s gender diversity board mandate struck down in court](d89c0adc-52f5-4151-a344-fa25ab4b4178.md) · *ft*
 - [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](06f2d779-37da-488d-8d63-e069e3deaea6.md) · *ft*
-- [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](106f7f3b-8700-4196-ad14-0253e8c90a54.md) · *ft*
-- [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](11f83ea1-fced-44fc-bdf4-914e875724c0.md) · *ft*
-- [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](1769ce43-fdfa-48aa-9e80-40834d12a140.md) · *ft*
-- [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](1c65fdc4-4e20-4b73-9e2d-1c3fdae0d90d.md) · *ft*
-- [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](22ee7018-4604-44b4-9ff7-d150cd7cde8a.md) · *ft*
-- [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](2539ace9-38d1-4d9d-a068-49271520a234.md) · *ft*
-- [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](2fce1e55-c546-4ce2-bf21-676fb95ef52b.md) · *ft*
-- [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](30192ce5-03d5-4147-b747-02d06a6ee370.md) · *ft*
-- [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](3295aa25-8352-4fa3-a386-ac8971755e72.md) · *ft*
-- [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](33c0653e-4d95-4bf5-b832-0700dae0cd2a.md) · *ft*
-- [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](33dcebf4-38d1-4a48-ac24-6a1322a91c11.md) · *ft*
-- [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](398505e5-3192-4f02-89c8-fc66888842dc.md) · *ft*
-- [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](3d803b3c-3b43-4141-85b6-67f35ce5ce34.md) · *ft*
-- [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](40771799-db01-448c-9a91-3e9515e5b898.md) · *ft*
-- [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](4b02d508-8011-4e3b-baec-f65cdc031837.md) · *ft*
-- [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](59036388-7442-4514-bfea-d93c16b0caae.md) · *ft*
-- [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](597c9946-6252-4650-bf68-0c436ae9caa8.md) · *ft*
-- [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](5ce36ac5-f7b4-4158-a565-e7eff4122bec.md) · *ft*
-- [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](5e05538d-a77a-47ee-b9d1-60db1aa56543.md) · *ft*
-- [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](76ac9b01-f64f-4e64-955d-1ccbf10ab1a9.md) · *ft*
-- [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](77f24db0-84ab-469e-8ab9-01a689d28fae.md) · *ft*
-- [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](80ba0c39-dc72-47d8-9e00-f51d6b3cbba1.md) · *ft*
-- [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](8e9771ab-7892-4105-a69a-de945d96ce7c.md) · *ft*
-- [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](90729d7d-f380-4526-8606-80344c79b2ed.md) · *ft*
-- [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](9d57b5fb-9ea2-4e79-866d-c84580986485.md) · *ft*
-- [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](b4465750-1f8c-48dc-bcad-4b6e16d970e2.md) · *ft*
-- [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](b4630367-ae57-41a0-9356-e83eeca068b1.md) · *ft*
-- [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](b8b2bdea-2326-4e68-99a6-83f554cd1763.md) · *ft*
-- [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](bf006aa9-e7f1-45fe-b1f8-8b65b371721a.md) · *ft*
-- [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](c588e7ce-ca4e-488b-bef2-5a28aff41128.md) · *ft*
-- [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](c6973125-b11f-4718-a4be-b3246c4b079b.md) · *ft*
-- [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](caa4240e-6dfe-48aa-b5e2-fbffcc0663fb.md) · *ft*
-- [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](cf87b9ee-aad3-4d10-b577-df830c21a458.md) · *ft*
-- [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](d50b0aeb-7c65-460b-8e63-0ebc1cf8fe79.md) · *ft*
-- [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](dc6b570d-f838-4bce-a3b6-17ac53425124.md) · *ft*
-- [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](e57585a2-71e6-4ee0-aee3-57391f68131f.md) · *ft*
-- [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](e699a263-5795-44df-a0fd-321b862e929d.md) · *ft*
-- [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](e955deec-9e32-4339-beeb-167155da5e78.md) · *ft*
-- [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](ef4fd67b-7f40-4d6f-8757-35549c66de69.md) · *ft*
-- [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](fb63317b-831c-4a7b-b49a-6a091e7f37f0.md) · *ft*
 - [FT Crossword: Number 17,096](87ce5133-2825-49e0-9d3d-7cd60959f12a.md) · *ft*
 - [UK criminal justice creaking under ‘unacceptable’ levels of delay](5147c8a4-972a-4b45-8f81-3409425f0d16.md) · *ft*
 - [Residents and guards suffer on Beijing’s zero-Covid front line](8b6e3e38-49ed-4aa4-a712-6f48f56badcf.md) · *ft*

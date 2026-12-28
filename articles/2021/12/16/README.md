@@ -1,6 +1,6 @@
 # 2021-12-16
 
-155 articles · [December 2021](../README.md)
+116 articles · [December 2021](../README.md)
 
 - [Letter: Open-door immigration is at odds with welfare states](4dd1423b-7d36-4f83-b7ae-8ebff62d6d3a.md) · *ft*
 - [Letter: NatWest scandal prompts a high street nostalgia](5f7125c9-4d9e-4c5a-82c9-001a40e2d701.md) · *ft*
@@ -117,43 +117,4 @@
 - [EU leaders battle over carbon price as energy costs soar](eefea72d-0441-4edf-9d56-2e4d835cd4dc.md) · *markets*
 - [FirstFT: Americans rush to secure vaccine boosters](ba5debb1-8927-4045-b1e8-a190b51f9d53.md) · *ft*
 - [UK to drop key ECJ demand on Northern Ireland trading](a0517677-e6ca-44fe-846a-04e3e6388c7f.md) · *ft*
-- [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](03267950-2dc2-475f-8ce1-b9ed38e41e80.md) · *ft*
-- [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](28e69a49-49c8-44ff-b3a7-7ac3157b6d34.md) · *ft*
-- [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](2bcfc1e8-68ee-496d-81a7-3909fe637e3d.md) · *ft*
-- [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](345be68b-87c1-4258-9e4a-b993b068d669.md) · *ft*
-- [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](3aaf4b81-2562-4a7e-822f-e57c56810e1f.md) · *ft*
-- [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](40e0575b-08cd-4c40-9fb0-7540c35c71c7.md) · *ft*
-- [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](45edbad8-0608-4545-830b-2597389806c9.md) · *ft*
-- [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](47110194-1ef4-496f-8cfd-c292d77f38bb.md) · *ft*
 - [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](48931667-cbb5-481d-acef-b2263bb74f80.md) · *ft*
-- [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](49bda288-3044-4ba3-b597-9f80a3637b49.md) · *ft*
-- [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](4a4a105c-a272-4845-a89b-8748f1fdbfe0.md) · *ft*
-- [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](4aad882d-7b3c-421b-a242-7cbeadf38774.md) · *ft*
-- [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](4b39feff-71c1-4fe2-9eab-5b179f71aac1.md) · *ft*
-- [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](4bcec1b7-bb6e-489a-96db-9f5250c3b2de.md) · *ft*
-- [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](537e9a9f-6550-412a-91fb-0e665eb60375.md) · *ft*
-- [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](5c8516e4-9581-4606-90fb-394851f94629.md) · *ft*
-- [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](5e813077-d5e8-4766-af28-cab471918f67.md) · *ft*
-- [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](6f979200-23a8-42d3-a053-58c028aa14f0.md) · *ft*
-- [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](85677be3-27d2-4b2f-969d-9e63b278ce69.md) · *ft*
-- [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](856f0dcc-a2c8-4437-8aef-e4a95203ba92.md) · *ft*
-- [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](9502b861-4ac7-4420-a0b7-65a6c3b44199.md) · *ft*
-- [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](9edf18ad-fb67-4ea1-b59e-11aa65d4060e.md) · *ft*
-- [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](a297d1e0-afb5-4a94-a8ef-e15150a86546.md) · *ft*
-- [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](a49955ac-75ae-42d2-9899-5bc215caf5f3.md) · *ft*
-- [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](a8bfb347-5ad1-4eb2-8842-8846730154ee.md) · *ft*
-- [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](b1ffbba6-979a-4dd8-850c-d7e4b5c27cca.md) · *ft*
-- [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](bee25893-fddb-4a77-b84e-f2ba073f8203.md) · *ft*
-- [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](bf718224-39bb-4c33-bb9e-813ad0d46bea.md) · *ft*
-- [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](c00171c1-6b7a-4395-aae8-c848adb1e257.md) · *ft*
-- [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](c6be4bf8-ddee-4bc0-a5a4-24f547e52db9.md) · *ft*
-- [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](cc0786bd-2138-4f2f-9fc3-e3b31fcbdf0b.md) · *ft*
-- [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](ce5b5994-603b-48ce-88ed-30470bf60d80.md) · *ft*
-- [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](deb77811-370e-4e01-85e0-53e13a8e145f.md) · *ft*
-- [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](e34b574c-f1f7-43f6-8f62-04c6fe2e904c.md) · *ft*
-- [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](e7cedf41-a396-4f8e-9705-be6928b17636.md) · *ft*
-- [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](eaa2faf1-cd21-48d0-91a9-af368f97a121.md) · *ft*
-- [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](edcd9e8a-7e85-46c8-bd60-3054992093d0.md) · *ft*
-- [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](f916b9d1-a918-4421-b80f-c3d2236fec11.md) · *ft*
-- [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](fb6d64aa-db88-476e-ba5a-6e8ef3361be4.md) · *ft*
-- [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](fc442b0c-4da0-42cc-b065-bc711c4f8866.md) · *ft*

@@ -1,6 +1,6 @@
 # 2026-09-28
 
-121 articles · [September 2026](../README.md)
+98 articles · [September 2026](../README.md)
 
 - [Letter: One hospital’s attempts to harness the benefits of AI](f889b53a-2e43-4e36-a311-99ff1f016527.md) · *ft*
 - [Letter: California grafting](bdba396c-7c0c-4bee-a41e-dbe1bdc2ae67.md) · *ft*
@@ -52,30 +52,7 @@
 - [TotalEnergies boosts buybacks and dividends as oil prices surge](1cd3310e-da01-49da-9a3c-8029d59f5761.md) · *markets*
 - [And the FTAV chart quiz winner is . . .](b43739dc-eb98-4bf4-ae4e-a966139ce6f0.md) · *alphaville*
 - [Pick any colour watch – so long as it’s gold](77d453cb-f399-4c8e-b59f-bda9116db757.md) · *ft*
-- [Labour conference as it happened: Economic boom enjoyed by New Labour ‘simply not there now’, Healey says](00874004-9f32-4701-ac7d-783bf0f15315.md) · *ft*
-- [Labour conference as it happened: Economic boom enjoyed by New Labour ‘simply not there now’, Healey says](0afd69ba-de25-4e23-92dc-77291601f2c1.md) · *ft*
-- [Labour conference as it happened: Economic boom enjoyed by New Labour ‘simply not there now’, Healey says](2f8d26a1-0723-4244-8241-cd8eb8cf4cda.md) · *ft*
-- [Labour conference as it happened: Economic boom enjoyed by New Labour ‘simply not there now’, Healey says](39a023c4-cf42-4c6e-891e-595b204c5bb6.md) · *ft*
-- [Labour conference as it happened: Economic boom enjoyed by New Labour ‘simply not there now’, Healey says](483f5cc9-1262-4e9e-9daf-16bafa46d6a7.md) · *ft*
-- [Labour conference as it happened: Economic boom enjoyed by New Labour ‘simply not there now’, Healey says](50dc06ff-98f3-488c-90f9-c925d39e86d3.md) · *ft*
-- [Labour conference as it happened: Economic boom enjoyed by New Labour ‘simply not there now’, Healey says](525d8ce9-4474-4da8-a35a-35bb9fb4360a.md) · *ft*
-- [Labour conference as it happened: Economic boom enjoyed by New Labour ‘simply not there now’, Healey says](525f4e8d-6fed-46c8-8c10-468d3098cc18.md) · *ft*
-- [Labour conference as it happened: Economic boom enjoyed by New Labour ‘simply not there now’, Healey says](54c84708-5e06-4ab6-8a13-5ec1057f6acc.md) · *ft*
-- [Labour conference as it happened: Economic boom enjoyed by New Labour ‘simply not there now’, Healey says](5c75dd58-2e00-4a5d-8d46-df0b10060be8.md) · *ft*
-- [Labour conference as it happened: Economic boom enjoyed by New Labour ‘simply not there now’, Healey says](74704b98-4e49-44b7-8414-f1f9b79657af.md) · *ft*
 - [Labour conference as it happened: Economic boom enjoyed by New Labour ‘simply not there now’, Healey says](7761f1ee-0310-4f8d-bac1-f3e5f2354d45.md) · *ft*
-- [Labour conference as it happened: Economic boom enjoyed by New Labour ‘simply not there now’, Healey says](78b11811-6e8a-4604-92b2-5a4a6eb5c516.md) · *ft*
-- [Labour conference as it happened: Economic boom enjoyed by New Labour ‘simply not there now’, Healey says](79417bb5-c323-40ed-b828-674b01308f18.md) · *ft*
-- [Labour conference as it happened: Economic boom enjoyed by New Labour ‘simply not there now’, Healey says](79aa2dd7-fb29-496f-aaa3-aaf0ec59b7d0.md) · *ft*
-- [Labour conference as it happened: Economic boom enjoyed by New Labour ‘simply not there now’, Healey says](8a6a431a-e55b-4be4-9b5c-46b8bce57967.md) · *ft*
-- [Labour conference as it happened: Economic boom enjoyed by New Labour ‘simply not there now’, Healey says](8fd2f506-1628-42d5-9533-5e49675fbc1e.md) · *ft*
-- [Labour conference as it happened: Economic boom enjoyed by New Labour ‘simply not there now’, Healey says](a6cfaf75-d0e0-405d-b568-6eddfc13e80b.md) · *ft*
-- [Labour conference as it happened: Economic boom enjoyed by New Labour ‘simply not there now’, Healey says](aa562a27-bf88-4d84-a5a6-91e8c33dce99.md) · *ft*
-- [Labour conference as it happened: Economic boom enjoyed by New Labour ‘simply not there now’, Healey says](b623a9a7-d603-46cc-855c-fd17c71baf67.md) · *ft*
-- [Labour conference as it happened: Economic boom enjoyed by New Labour ‘simply not there now’, Healey says](badd115c-b3f7-4f35-b2d4-576303dd711f.md) · *ft*
-- [Labour conference as it happened: Economic boom enjoyed by New Labour ‘simply not there now’, Healey says](bd1ca571-b850-44a1-9a98-6ed408851b5d.md) · *ft*
-- [Labour conference as it happened: Economic boom enjoyed by New Labour ‘simply not there now’, Healey says](d084ef5b-2755-4b7d-853c-e75142414734.md) · *ft*
-- [Labour conference as it happened: Economic boom enjoyed by New Labour ‘simply not there now’, Healey says](e173dbb1-2fb2-4112-9374-3df48019d4d7.md) · *ft*
 - [Ukraine airlifts aid to Russian-occupied city](b6be8bb9-a0df-4e3d-ab93-57b1aa65aa95.md) · *ft*
 - [Burford Capital could gain up to $1.4bn from Apple patent defeat](13051aaf-3e1e-41ff-9e0d-b48ff9a0249e.md) · *technology*
 - [How much? The realities of rising home renovation costs](4cf7fc4e-0fc3-4a44-8710-4299c719cc6a.md) · *ft*

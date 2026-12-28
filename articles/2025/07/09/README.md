@@ -1,6 +1,6 @@
 # 2025-07-09
 
-143 articles · [July 2025](../README.md)
+113 articles · [July 2025](../README.md)
 
 - [Donald Trump’s ‘tariff wall’ takes shape around south-east Asia’s factories](bc6b1f7a-36a4-4b7b-b9c4-ed111fd7ddd9.md) · *ft*
 - [China is building 74% of all current solar and wind projects, report says](e51744d9-e585-4622-91f9-e1f57c0269d9.md) · *ft*
@@ -60,37 +60,7 @@
 - [Shein’s IPO risk factors farce](bb85ec7a-230f-4c70-9618-8ef0e2b61c3e.md) · *alphaville*
 - [Brain ageing is the best predictor of longevity, scientists find](06e6f310-ba2b-4e7b-a4ce-0a3d092450c4.md) · *ft*
 - [Bridge: Entry creation key to success on tricky deal](3e5eecb2-4c52-4d85-b528-d31da13c706d.md) · *ft*
-- [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](0e3ba4e6-2896-485e-9952-78bccd73ac11.md) · *ft*
-- [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](0ff0741d-d9ab-428b-ac6e-de1ca4dc78b3.md) · *ft*
-- [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](1860fb26-77e3-4b94-80d8-c35e9d2af9aa.md) · *ft*
-- [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](1c24b82f-5567-48f2-8231-64a58d44f4c3.md) · *ft*
-- [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](30582f76-9bca-4428-9293-54600b6af315.md) · *ft*
-- [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](35135c0b-7892-4ef3-98b5-9d473d80b1cc.md) · *ft*
-- [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](4d75e25a-646c-4525-8a2d-4d6004305035.md) · *ft*
-- [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](5af44eba-662a-49bb-909a-087facbbf5cd.md) · *ft*
-- [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](5e99e586-8dd7-45e2-abfe-9459f5747218.md) · *ft*
-- [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](5ed585da-3899-4625-8ab5-5d5a404c3127.md) · *ft*
-- [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](62d16a0e-0d7f-42e3-ad43-f6f35f5bbce8.md) · *ft*
-- [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](63000abc-0c44-4658-b66e-364471709285.md) · *ft*
-- [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](63282046-219e-4d30-8bbe-d92f1416a1dd.md) · *ft*
 - [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](6c97a3ac-f687-4b74-b124-7b2a8dcf790e.md) · *ft*
-- [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](700dfb9e-be6f-4b30-862e-38a0d7f5a0cb.md) · *ft*
-- [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](77e4fbb1-4643-4af1-b7fb-331bd6cc4149.md) · *ft*
-- [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](79487c87-e840-4fab-b727-d229b9e9fe31.md) · *ft*
-- [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](7adb65da-8b4c-4716-a532-265373cbf550.md) · *ft*
-- [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](8b1c56e2-a50c-4354-8cea-91f07d139af8.md) · *ft*
-- [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](910c24b3-038e-4a9f-8757-6d599e76a2d9.md) · *ft*
-- [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](a69bcf8c-a5db-4893-bec1-f15081e66b9c.md) · *ft*
-- [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](b3824a2f-1e26-4b4b-8c0e-b67773eb763f.md) · *ft*
-- [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](bf42b2d5-592d-4776-9ee1-ae0d5023269d.md) · *ft*
-- [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](cb78b5e7-571a-48fe-9dbe-7662a6c0b3b6.md) · *ft*
-- [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](ce49889d-f983-4650-a6c6-4ac6f5c857b3.md) · *ft*
-- [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](d9c2dd4f-8f6c-4140-a8a6-069cbd8fc10b.md) · *ft*
-- [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](e270dd87-3937-488a-b17e-ecb2b1d5926f.md) · *ft*
-- [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](e3103385-6109-4359-afc9-b56646d37f6d.md) · *ft*
-- [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](edc16c56-c16c-4b93-9480-251dae82322a.md) · *ft*
-- [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](f26d4af3-eaab-47b2-9729-259f48cac02a.md) · *ft*
-- [Trade war as it happened: Donald Trump sends trade letters to 8 more countries; President confirms 50% copper tariff will start August 1](f8f79481-55ce-4527-816c-9822a07d1b94.md) · *ft*
 - [French police raid offices of Marine Le Pen’s far-right Rassemblement National](82473ed3-553b-4c92-a373-0f23de9caf38.md) · *ft*
 - [Most UK companies would withstand sharply higher tariffs, Bank of England says](b51da670-f498-4984-a15d-e3641cd7503e.md) · *equities*
 - [F1 boss Christian Horner sacked from Red Bull Racing](c55aef31-a002-460b-a995-12ae2bc6c84d.md) · *ft*

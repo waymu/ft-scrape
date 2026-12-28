@@ -1,6 +1,6 @@
 # 2023-10-13
 
-180 articles · [October 2023](../README.md)
+141 articles · [October 2023](../README.md)
 
 - [US says it can deny Iran access to $6bn in funds held in Qatar](2f1f2716-0904-44c1-bbf9-e2331867e848.md) · *ft*
 - [AI forces a rethink on executive MBA teaching](c5877029-6463-4eba-92c1-8b5b3fd028e6.md) · *technology*
@@ -63,46 +63,7 @@
 - [FTAV’s further reading](37d07641-474e-423b-a986-0bbe84ad49db.md) · *alphaville*
 - [The best food writing is personal](19f5bf94-03e8-4032-b113-3717fd2e8756.md) · *ft*
 - [Microsoft closes $75bn Activision deal after UK regulator’s approval](e8b61fe4-335d-419e-a0de-02db53f42e69.md) · *technology*
-- [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](08286721-3391-49dc-bb4b-90809b202e96.md) · *ft*
-- [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](1bc6112d-602c-445a-bf94-02795495e0fd.md) · *ft*
-- [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](1f87fc11-360c-439c-af9f-3097af0fb90b.md) · *ft*
-- [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](245fbe71-d830-49d8-b062-0ba6b3a6c217.md) · *ft*
-- [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](26b01b87-789a-478a-89d7-db95050a17f6.md) · *ft*
-- [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](28cf927a-93ed-45c0-becb-6abe038e9731.md) · *ft*
 - [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](2bdbf4b1-6ac7-47de-a28c-e958ff97375f.md) · *ft*
-- [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](31bb9471-51d6-407b-b2cc-b59fb1a998b7.md) · *ft*
-- [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](322eb256-d4f5-4c43-b965-07700088b51c.md) · *ft*
-- [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](39d1ba55-b8fd-4377-aff2-1bd69f9b666f.md) · *ft*
-- [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](3a703b9b-b839-496f-994c-0e7c35a8d60b.md) · *ft*
-- [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](41d56b77-88bd-4328-9535-fd8a5477da53.md) · *ft*
-- [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](49bb7be9-d27e-43fa-9ce7-4fab87bc917a.md) · *ft*
-- [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](6771002d-873b-4caf-ac99-0b35fa7f5f6a.md) · *ft*
-- [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](6b61b32b-8e70-442e-8fc0-3eb47ebfe857.md) · *ft*
-- [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](6f3c8754-7b0e-40dd-a3a8-0ec696d86bcf.md) · *ft*
-- [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](754b8435-605a-40ae-8f1f-e673a411fb8f.md) · *ft*
-- [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](75528cf0-4661-4c32-ad04-dbddea31ef1c.md) · *ft*
-- [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](7a084087-e6d1-4953-9aaa-1822514b1ab3.md) · *ft*
-- [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](7fe609b3-d6c8-4dee-9853-d5ea6a94556b.md) · *ft*
-- [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](8996a727-e761-43ee-a128-820b2425fe4f.md) · *ft*
-- [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](8a97df79-c58a-45eb-b70e-79594ecb3028.md) · *ft*
-- [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](8f817820-581c-425c-a6be-676afc78498f.md) · *ft*
-- [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](912ee88c-d34c-46b9-a9bb-e5e80d7622ef.md) · *ft*
-- [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](932717bf-6fc5-4fb9-ac3f-8d9c50f25b2d.md) · *ft*
-- [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](a1c3dd4d-27c0-4ce9-aa72-c03739945377.md) · *ft*
-- [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](aca35cc0-a20b-4167-9439-14bc766dde5d.md) · *ft*
-- [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](ad667a74-42a0-4791-b44e-ce2fc72edc0d.md) · *ft*
-- [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](b014c579-533f-4b8c-a3c3-5f644f437fbd.md) · *ft*
-- [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](b1d7a7a9-ef8b-4dc6-b5b1-62374e3937a2.md) · *ft*
-- [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](b709824f-63e5-4ca1-a164-e33f63f3410d.md) · *ft*
-- [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](b73b3873-cd7d-44c9-986c-d6ae9b76ab18.md) · *ft*
-- [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](bbeb013f-c3ab-4115-adff-b0b01111cb91.md) · *ft*
-- [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](cdbc423f-2dce-430e-aa78-924b4849c45d.md) · *ft*
-- [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](d80e4d7a-1614-43cf-9bbf-91388a386c6f.md) · *ft*
-- [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](dabb06f9-8a92-44a1-ad3a-4feb1aa83545.md) · *ft*
-- [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](dfcbad63-c91f-4607-9e12-7c43d1816cf4.md) · *ft*
-- [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](e6568c5e-db5f-4bb7-b42e-cdcb43e0aa18.md) · *ft*
-- [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](ecc1b530-9013-4f68-b626-d5187830666e.md) · *ft*
-- [Day seven of Israel conflict as it happened: Israel calls for evacuation of 1mn people in northern Gaza](f47b3d97-c583-43e1-9833-3c8eaf8d73aa.md) · *ft*
 - [Axes of evil, probability tree-frog edition](073feaa4-d953-4685-b929-117acc82aa92.md) · *alphaville*
 - [Australia’s Voice campaigners make final push ahead of indigenous referendum](c229e0b5-2566-4d1e-bb8f-c72b54ddcc1d.md) · *ft*
 - [What Lisa Cameron’s defection means for Conservative party and SNP](61e57010-3b4b-48ae-83c1-a78711d4158e.md) · *ft*

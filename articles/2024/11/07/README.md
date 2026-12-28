@@ -1,6 +1,6 @@
 # 2024-11-07
 
-179 articles · [November 2024](../README.md)
+133 articles · [November 2024](../README.md)
 
 - [Letter: Here are the questions we should ask about pensions](1b0637de-25e8-4544-8dec-921ae3fe04c5.md) · *ft*
 - [FT Crossword: Number 17,888](0aa1b5e5-5e72-44a1-aefa-ebcf0ac335a6.md) · *ft*
@@ -133,51 +133,5 @@
 - [Putin says Trump’s Ukraine proposals merit attention](bfac800d-538d-4fac-a5ca-77b18c26f7aa.md) · *ft*
 - [FirstFT: Trump’s first appointment](2d0499f1-58fc-4e91-a6b8-0f43c9b66231.md) · *gillian-tett*
 - [Transcript: The Trump economy. How big? How beautiful?](86027f27-cc6a-4c82-bf92-5b92e48b78db.md) · *ft*
-- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](05d2bb2b-7bcf-4a91-8ae5-c47b55be4d79.md) · *ft*
-- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](119c7607-a651-4bcf-baeb-a62412d28a1d.md) · *ft*
-- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](1e807cf4-7ef9-48da-89d8-d17f2907c2f0.md) · *ft*
-- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](1ea980b5-c956-45d4-aa15-6e5c3e5fd98b.md) · *ft*
-- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](228ad65c-7b6f-4a64-b516-80074099236b.md) · *ft*
-- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](27bde0d4-1de8-4c37-8c84-1d45401833b7.md) · *ft*
-- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](2eca9104-33bd-45f9-97c8-fac7f8019d8c.md) · *ft*
-- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](39aa2d28-05ff-4f30-8251-2f2ef1e57ec4.md) · *ft*
-- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](3fa87c88-0133-4570-982d-902e91aca790.md) · *ft*
-- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](40895375-8fef-47ce-acf3-70a723e37a32.md) · *ft*
-- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](40c1ad35-2051-455b-957b-b23978d774d2.md) · *ft*
-- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](426239ab-99ea-4241-b730-76c8047d2222.md) · *ft*
-- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](44d778d6-e501-4dd8-8495-eeffa6d2f619.md) · *ft*
-- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](4a7b4c76-6053-4bfc-8200-9c17a15081bd.md) · *ft*
-- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](4d2c65f5-b6e6-4232-a3d0-462c67036c72.md) · *ft*
-- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](6062eb37-a31e-4b32-9429-9ce89ddba730.md) · *ft*
-- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](61150b19-d6ff-409e-8f24-534755a21bf9.md) · *ft*
-- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](66d1f444-047f-4db0-beee-071532394d54.md) · *ft*
-- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](6b8df245-b7d2-4291-8bd3-a4e89c94e3d7.md) · *ft*
-- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](7333d869-cdbd-4de3-873a-0ba09f404d48.md) · *ft*
-- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](737716f6-d8e4-476d-8818-8211c9c9a25d.md) · *ft*
-- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](746198aa-14ee-4701-a1fe-f43a38fe1e75.md) · *ft*
-- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](74d32235-07fe-4be7-aaec-7893b59e4b74.md) · *ft*
-- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](7fc98dcc-ccf0-4286-813f-cd349cb88233.md) · *ft*
-- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](8b538795-e910-4ea0-9499-b2a182908e72.md) · *ft*
-- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](8d380daa-9751-46ca-b8c7-707c11bf54aa.md) · *ft*
 - [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](97501755-4cbe-4ce8-8b05-b0e10cbbb866.md) · *ft*
-- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](9fc72873-c399-4c15-a5f2-dc4aaade5f78.md) · *ft*
-- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](a82b0b22-1bfd-4c5a-8f54-8fc9884284f7.md) · *ft*
-- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](b60b5e31-6aad-4be1-a574-f222d038d804.md) · *ft*
-- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](b62a9892-5652-4e12-8f7a-2bd65765ad50.md) · *ft*
-- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](be1a605c-4226-4f10-a1f2-95e9b5a8109f.md) · *ft*
-- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](bf62ac56-49ba-49c1-8d8c-29e434425740.md) · *ft*
-- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](bffc2634-6fcc-4b22-b776-dd537a51ac41.md) · *ft*
-- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](c28b70e7-470f-4380-b813-a304d8b2b8dc.md) · *ft*
-- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](ca468d1d-1d46-43ba-a38a-cfb7fe7ca75c.md) · *ft*
-- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](cbe78b52-8749-4662-9f2c-21c83bc6df65.md) · *ft*
-- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](cc4be505-9795-4080-aafb-fe3bb8452a12.md) · *ft*
-- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](cdde961c-5abf-4200-a024-5ffa33de7a55.md) · *ft*
-- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](d19923ec-6e99-4ee1-bd67-138b8fc0a979.md) · *ft*
-- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](d693604f-5b63-4b7c-9a99-3def970eae44.md) · *ft*
-- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](d7a6c7c2-5cb2-4cc2-ad78-348d2d8c0bdf.md) · *ft*
-- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](e54fde49-08c2-435d-b613-bda337aaca95.md) · *ft*
-- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](e6e5b1c3-cbce-42ce-92d6-8489b9b2f2bc.md) · *ft*
-- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](e7ac7311-d570-44e6-b66e-d0de954cb7f7.md) · *ft*
-- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](e86ab0af-04d9-4eda-a52e-f9f01dc85a32.md) · *ft*
-- [News updates from November 8: Trump asks Lightizer to run US trade policy; Israel sends aircraft to Amsterdam after violence](f75bd3f1-213f-4501-9005-58b42205ffff.md) · *ft*
 - [Donald Trump chooses Susie Wiles as White House chief of staff](b6e857b5-cea4-4c38-b166-37142d854786.md) · *ft*

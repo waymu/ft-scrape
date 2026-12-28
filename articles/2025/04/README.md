@@ -1,6 +1,6 @@
 # April 2025
 
-3399 articles · [2025](../README.md) · [manifest.jsonl](manifest.jsonl)
+2764 articles · [2025](../README.md) · [manifest.jsonl](manifest.jsonl)
 
 | Day | Articles |
 |---|---|
@@ -20,21 +20,21 @@
 | [2025-04-17](17/) | 107 |
 | [2025-04-16](16/) | 97 |
 | [2025-04-15](15/) | 97 |
-| [2025-04-14](14/) | 138 |
+| [2025-04-14](14/) | 103 |
 | [2025-04-13](13/) | 49 |
 | [2025-04-12](12/) | 53 |
-| [2025-04-11](11/) | 158 |
+| [2025-04-11](11/) | 114 |
 | [2025-04-10](10/) | 108 |
-| [2025-04-09](09/) | 180 |
-| [2025-04-08](08/) | 263 |
-| [2025-04-07](07/) | 198 |
+| [2025-04-09](09/) | 126 |
+| [2025-04-08](08/) | 113 |
+| [2025-04-07](07/) | 114 |
 | [2025-04-06](06/) | 50 |
 | [2025-04-05](05/) | 51 |
-| [2025-04-04](04/) | 175 |
-| [2025-04-03](03/) | 209 |
-| [2025-04-02](02/) | 230 |
+| [2025-04-04](04/) | 115 |
+| [2025-04-03](03/) | 123 |
+| [2025-04-02](02/) | 108 |
 | [2025-04-01](01/) | 117 |
 
-**By section** (an article can be in several): (none) 2593 · markets 297 · technology 195 · alphaville 96 · equities 86 · lex 59 · martin-wolf 29 · ft-view 24 · unhedged 21 · gillian-tett 18
+**By section** (an article can be in several): (none) 1958 · markets 297 · technology 195 · alphaville 96 · equities 86 · lex 59 · martin-wolf 29 · ft-view 24 · unhedged 21 · gillian-tett 18
 
-**By source**: sweep 3098 · listing 301
+**By source**: sweep 2463 · listing 301

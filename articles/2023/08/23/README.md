@@ -1,6 +1,6 @@
 # 2023-08-23
 
-149 articles · [August 2023](../README.md)
+105 articles · [August 2023](../README.md)
 
 - [Donald Trump ducks out of televised Republican Party presidential debate](31e1fd4b-ee7d-46df-a809-25f36f4494da.md) · *ft*
 - [Brazil’s congress approves looser spending rules in boost for Lula](2927921f-92bc-4975-bdbf-afda3f778966.md) · *ft*
@@ -97,51 +97,7 @@
 - [FirstFT: Wagner warlord Prigozhin in fatal plane crash, Russia says](71557c5c-6911-46cb-8b9a-c5479071bc9a.md) · *ft*
 - [How risky is Japan’s release of radioactive water from Fukushima?](6e9b8bd0-8506-483a-af49-5227ded364a1.md) · *ft*
 - [Yevgeny Prigozhin, Wagner warlord, 1961 — 2023](34995fb5-07a9-4491-b94b-69b42ecda523.md) · *ft*
-- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](022356e7-d804-4fdf-91f5-57855be6bb35.md) · *ft*
-- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](07a2f208-8c59-4205-b72d-36bd5e089c5c.md) · *ft*
-- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](102efa7d-79f7-4046-967a-44b580d93bd1.md) · *ft*
-- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](131142bd-6c5a-45b6-81f2-5e39c305d650.md) · *ft*
-- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](170fda8e-318b-4945-91e5-3e109e07ee30.md) · *ft*
-- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](1b2e226e-7ba4-4c0f-9bcb-4de5a72d2c7c.md) · *ft*
-- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](25f78999-c884-4906-84c1-2d4fb577fae4.md) · *ft*
-- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](2a2ffc76-bd58-4eb2-96ff-8d085bdf845a.md) · *ft*
-- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](2a51a8de-74b7-41bb-be6e-10ff79c606a9.md) · *ft*
-- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](2af34dc7-ed7f-4add-9743-5b653a8e3123.md) · *ft*
-- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](2b6339b2-29e5-4602-b7d6-c086ee646b7a.md) · *ft*
-- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](2cdc4840-a0cf-44ab-8b6e-223aec2155cb.md) · *ft*
-- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](2e07142f-2466-4e0c-ac02-8993ad52c797.md) · *ft*
-- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](2f2ca7b3-5490-45c4-80f9-ed9b8e47c812.md) · *ft*
-- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](3284e923-d8dd-424f-a68b-d019382413fc.md) · *ft*
-- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](347e80bb-3ef1-4a36-850e-0ebbce7b0bd3.md) · *ft*
-- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](34e52241-0f71-4b13-b254-ceb71465aff8.md) · *ft*
-- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](374107a3-193c-4083-a234-fd2ab83b22eb.md) · *ft*
-- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](430ad782-96f8-4834-a7fa-b335f9f6e37c.md) · *ft*
-- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](4d1e1d56-b4be-4c36-8034-5043653f6c82.md) · *ft*
-- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](5dcd426c-c50d-4f7e-9514-af78217797dc.md) · *ft*
-- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](684f891c-fb5e-4f4a-818d-c26adcf8e08f.md) · *ft*
-- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](6964f4ef-217c-4e23-ae71-94af8b77d3ef.md) · *ft*
-- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](6facc3a3-d1f9-4f12-8998-bc40b0df8b7e.md) · *ft*
-- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](7272fc6c-a48f-4713-b4c9-aa7073c2892a.md) · *ft*
-- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](737ad211-257d-4e55-8114-9ab0e15856df.md) · *ft*
-- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](7f3ec7fc-5931-42a8-a515-490fd1ed05da.md) · *ft*
-- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](8f26d807-acd3-44d2-a7f2-a69851bf5c15.md) · *ft*
-- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](9599933a-7d6c-4109-bfa8-9ee2af3448fe.md) · *ft*
-- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](a6bbf8f6-ad60-41b0-8c1b-a32fbeea5863.md) · *ft*
-- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](ad44a415-d4d7-4e50-8f23-3742703043c9.md) · *ft*
-- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](aff9c481-83e7-4ec8-b2fb-8678f25643ef.md) · *ft*
-- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](b1502ebc-f2e6-47ab-9750-6a57a2f82b50.md) · *ft*
-- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](b75d0540-89ad-459a-b6c1-681a635a8ea0.md) · *ft*
 - [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](c935ab4e-efeb-4015-ae69-ae933903846b.md) · *ft*
-- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](cff045ad-6c46-4869-9d9f-3ad2700bdcbf.md) · *ft*
-- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](d249c05f-e3ea-4341-9f16-2c4ffbc6a9d0.md) · *ft*
-- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](d7dbb302-699d-409f-9fa9-8135987c015c.md) · *ft*
-- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](db3b5399-5f44-4895-93a2-0d184176e754.md) · *ft*
-- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](e515d979-7e51-44af-bc0d-4525f9775960.md) · *ft*
-- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](e8e72564-add5-423f-b03a-80f9d8f55d51.md) · *ft*
-- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](ea7baa4d-0c76-44df-9b81-0bc876d522b6.md) · *ft*
-- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](efa6b346-0f5f-46ec-9535-2a63a923d796.md) · *ft*
-- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](f2b48319-e046-4c7d-abcd-dc83b05cca0b.md) · *ft*
-- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](f6947e38-f56a-45ed-a6d3-acd91fd3e771.md) · *ft*
 - [‘A signal for the whole elite’: the demise of Yevgeny Prigozhin](92ec0654-b426-438b-b8e2-390ebfb91671.md) · *ft*
 - [Letter: Time to flag up the merits of investing in Britain](b1261a7f-295f-4c88-bd5b-7581c97eb022.md) · *ft*
 - [FT Crossword: Number 17,503](9b28200c-fbb9-4aff-9141-5ba55d53a3e3.md) · *ft*

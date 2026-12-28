@@ -1,6 +1,6 @@
 # 2024-01-17
 
-160 articles · [January 2024](../README.md)
+115 articles · [January 2024](../README.md)
 
 - [Letter: Professional upskilling is challenge, not joblessness](1bc26d10-fb0b-4dae-9aeb-bb252b87b48c.md) · *ft*
 - [FT Crossword: Number 17,631](4eed0ba9-87b7-4e00-a723-f5d443d5a641.md) · *ft*
@@ -116,49 +116,4 @@
 - [Poland’s former deputy foreign minister arrested](ba4f6810-ead2-46ad-aaf3-40f3a40dca3d.md) · *ft*
 - [Don’t stop now on climate policy, scientists tell EU ahead of elections](dc39ae88-76e6-47a4-abf6-04278fed6eaf.md) · *ft*
 - [Correction: Neri Oxman](844bfe58-0165-4bf5-8138-fe3e0cbc5b06.md) · *ft*
-- [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](09869201-127d-45c8-b41e-3d27931614a7.md) · *ft*
-- [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](0feba942-8d8c-4d87-8358-190cc4d353c6.md) · *ft*
-- [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](12492d1f-97f0-44a5-9e66-52245d940238.md) · *ft*
-- [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](146aec5c-5f5b-4553-88e0-aecbf3297af0.md) · *ft*
-- [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](1d693e54-58a7-4fe6-96dd-1114997883b8.md) · *ft*
-- [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](230fdf90-f20b-441d-bb0e-dc725339199e.md) · *ft*
-- [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](27b700d0-6f65-4bb5-ba34-8ac2c8fe3ed7.md) · *ft*
 - [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](30269c71-97f5-4a28-990e-c953a35548f9.md) · *equities*
-- [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](372a3122-f9d1-453f-bc84-0e2a333a66ac.md) · *ft*
-- [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](3b58353a-634e-46d6-a1e7-75116f59377d.md) · *ft*
-- [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](3e258b26-0367-4b7e-be90-82532655d1aa.md) · *ft*
-- [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](528cac95-3996-433c-8d48-e189c384135b.md) · *ft*
-- [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](552373bc-29b4-4923-9f9b-687c3ff8c8a2.md) · *ft*
-- [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](64929a34-e5e4-409d-a9da-5e923dc0d424.md) · *ft*
-- [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](6e513c29-7216-4694-bd02-6dc974500d2d.md) · *ft*
-- [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](6f1b5054-8010-4edb-bfdf-c43d0d8a55c6.md) · *ft*
-- [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](72c11ffd-0a3b-4ee7-9e54-9835e229aae5.md) · *ft*
-- [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](77a18ee8-60aa-4d78-9f45-9764d42b6824.md) · *ft*
-- [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](7e0e8b1d-c038-481d-a17d-aef0bfb115b0.md) · *ft*
-- [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](8461984f-60c1-45b3-a6e6-5a091d822a5e.md) · *ft*
-- [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](8c522018-5ded-4100-82c2-ae5a32b514f7.md) · *ft*
-- [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](900cffff-df18-435a-8cd6-179bf2e08a72.md) · *ft*
-- [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](92c369f2-ff34-493d-bc52-109d4111ea2e.md) · *ft*
-- [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](96e61734-339b-43b3-a488-bff69254110c.md) · *ft*
-- [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](9bbfb06b-f4b9-405e-a2cf-3d2837bea0cc.md) · *ft*
-- [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](9c43a930-dcf7-4def-ae31-6d9e250c8434.md) · *ft*
-- [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](9c8b08c9-dc4b-430b-aee8-2649e9fce3dd.md) · *ft*
-- [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](9d9466c4-508a-4f4f-b9ba-ad67e5c93034.md) · *ft*
-- [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](a1a254d5-559b-48f6-873b-ba0cd6276e56.md) · *ft*
-- [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](a3062f44-aef9-4d00-bbd0-928ae9638a8a.md) · *ft*
-- [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](a3981c62-3c14-48bf-a2a2-d5f6d1704b13.md) · *ft*
-- [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](a95e144c-9d1d-4808-b113-536584b13597.md) · *ft*
-- [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](ac2dca79-1b54-41f3-b0c7-b9f4708d86a3.md) · *ft*
-- [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](afbf87fb-ee6f-4338-bf5d-8e31fff7d669.md) · *ft*
-- [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](b8162738-3aae-43a5-a0c1-87b0ef03568a.md) · *ft*
-- [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](bbf2c1e2-743c-4319-887e-a4919ca00421.md) · *ft*
-- [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](bf8e49d9-591e-4c4b-9c41-2aaaa74dde04.md) · *ft*
-- [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](cc7ad221-0c9a-4e8b-bae5-1fb5091b3eac.md) · *ft*
-- [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](cd718885-374a-49aa-a185-c8685c847986.md) · *ft*
-- [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](d8571c23-bc24-4ca0-a720-f36645b24366.md) · *ft*
-- [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](da81fd24-f66a-4fd7-a879-d2e3e5d63579.md) · *ft*
-- [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](e52ab69e-b0d3-4e7f-a5b9-4af77cfc863b.md) · *ft*
-- [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](ea3142f0-6578-44c5-b294-e1c9dd753251.md) · *ft*
-- [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](ec59fda7-db78-4bc9-9bc2-a42d2ed0a5da.md) · *ft*
-- [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](ec740794-fad5-4328-ac2b-ef4f384e6cfb.md) · *ft*
-- [News updates from January 18: US Congress passes bill to avert government shutdown, Pakistan strikes targets in Iran](fa763ab8-bf34-429b-a27b-6f9aabf30113.md) · *ft*

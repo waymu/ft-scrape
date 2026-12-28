@@ -1,6 +1,6 @@
 # 2023-05-18
 
-175 articles · [May 2023](../README.md)
+139 articles · [May 2023](../README.md)
 
 - [Xi Jinping courts Central Asia as Russian influence weakens](1221b64b-5513-4a1a-9590-6bf79b6ae7b4.md) · *ft*
 - [TikTok faces first US state ban in Montana](743bbea7-2668-47c6-b08a-9c0b6656caa4.md) · *technology*
@@ -127,43 +127,7 @@
 - [Rishi Sunak rules out coalition with Democratic Unionists after next election](e8f6351b-0cf1-40df-90b3-0ea03c99ff60.md) · *ft*
 - [FirstFT: Icahn’s bearish bet cost $9bn](077b429f-375b-4d42-b75a-192e73ed7410.md) · *gillian-tett*
 - [Ken Jacobs expected to stand down as CEO of Lazard](d8ee5569-d612-46ed-8afa-7e2b628ac568.md) · *ft*
-- [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](00d804be-31a5-40da-a41a-1b19f41ab710.md) · *ft*
-- [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](04119881-45db-45bb-a69e-52f41f2435e6.md) · *ft*
-- [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](0eb41843-31ca-4e9d-8043-b18634dbcc91.md) · *ft*
-- [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](16e33e39-aa5c-4475-a3ac-be48b4cfc506.md) · *ft*
-- [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](18944da0-653a-4120-ac5f-5905692f2e63.md) · *ft*
-- [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](20f017ef-aa7e-4419-8fd9-a3be947b4c7e.md) · *ft*
-- [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](2df9234b-7c67-4b6c-be41-ea72846b2cbc.md) · *ft*
 - [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](3e68d8e1-fcf9-4366-b810-9fe31af5a158.md) · *ft*
-- [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](55b28fb0-2acf-4708-8a6d-34c44b964593.md) · *ft*
-- [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](63ea3d0d-d14a-46af-bc34-ef13a5338956.md) · *ft*
-- [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](6c986eec-2a1c-4ef0-b29a-a22009c74f47.md) · *ft*
-- [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](71c91aff-a15d-4506-8218-4dcd27c35785.md) · *ft*
-- [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](76340534-3398-4842-b7ee-79b765764b58.md) · *ft*
-- [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](7f11278e-6663-4d35-86c4-fdb68b273421.md) · *ft*
-- [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](7f78ccb3-03ee-4dd3-9bc4-9fb4c6c428a4.md) · *ft*
-- [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](881b6d93-e36f-4ff2-9415-b648461db92e.md) · *ft*
-- [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](8fa0a5f9-fe13-442e-b74c-4873f01f7905.md) · *ft*
-- [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](99e1d176-e40f-4cf0-bb0e-3fd14bdb6013.md) · *ft*
-- [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](a34abf2f-2191-4acd-bbd6-e85a984ac733.md) · *ft*
-- [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](aa42aee1-29aa-4d00-adf6-266d35485a1e.md) · *ft*
-- [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](b574bd50-bcc5-4ea0-a7c0-132aaceb5ec9.md) · *ft*
-- [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](bf6d39cd-0d0e-48aa-b1fc-b06cedc382be.md) · *ft*
-- [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](bfabc42c-4e4c-4e7d-a222-fe27a169136d.md) · *ft*
-- [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](c26cbfde-6075-4785-906e-6bf0959dd774.md) · *ft*
-- [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](c765f991-73f6-451e-83e1-be96ecf0ba9b.md) · *ft*
-- [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](c81e0592-55fb-4efe-a174-b33c0d812e45.md) · *ft*
-- [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](c8a314e5-6458-45f1-9f8b-180fea8d0594.md) · *ft*
-- [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](d4197421-127e-4229-aa33-9f4bdf42f46c.md) · *ft*
-- [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](dc131bc6-b5c4-4f80-b4cf-479fd811944f.md) · *ft*
-- [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](dd6949b1-b492-4f61-9543-87b3bf48d2e1.md) · *ft*
-- [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](e4c25290-2780-4f8d-b932-3ea4626cdda4.md) · *ft*
-- [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](e92e7fff-616c-44ee-b772-ebec3a29a208.md) · *ft*
-- [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](f1564557-ee2d-4098-8254-a34264fb3ebd.md) · *ft*
-- [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](f2a2e7ca-026c-4b98-ac18-b12cec7805ca.md) · *ft*
-- [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](f2f2e358-d0d0-4724-9481-2dfb42c46e27.md) · *ft*
-- [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](f420f5c6-7edb-4f7d-b33a-afe6afddf8c6.md) · *ft*
-- [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](fa3b713d-244e-4533-a653-9ad5461807d6.md) · *ft*
 - [Letter: AI’s mobile integration is good news for creatives](083d2280-5a90-4368-a5b9-6cff53958e87.md) · *ft*
 - [Letter: What if you call Putin’s bluff and he’s not bluffing?](734e86bc-7d09-4df4-b262-e01391d440fa.md) · *ft*
 - [FT Crossword: Number 17,419](015855eb-59a9-4456-8efa-0598d79b940e.md) · *ft*

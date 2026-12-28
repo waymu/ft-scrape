@@ -1,6 +1,6 @@
 # 2023-08-22
 
-147 articles · [August 2023](../README.md)
+107 articles · [August 2023](../README.md)
 
 - [India’s wealth managers search out small-town millionaires](d8c8aabc-b778-453a-be94-e59d7c9713e0.md) · *ft*
 - [Treasures stolen from British Museum collection](b71da76c-5221-4665-a77a-c189d78c99dd.md) · *ft*
@@ -97,47 +97,7 @@
 - [Why we’re so f***ing angry at work — and how to stop](a6fe9533-973a-46b5-8678-094b6b19040b.md) · *ft*
 - [Why we’re so f***ing angry at work – and how to stop](5a53a7ac-f7f5-4041-b2ef-f0f92ac1011c.md) · *ft*
 - [FirstFT: Private equity firms hand over distressed companies to rivals](d5e04a54-3064-44b2-ab37-26d08b90e74a.md) · *ft*
-- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](0209e13b-5099-436b-99dd-88e3877340d6.md) · *ft*
-- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](08263bf2-c7b8-4856-8b03-a17b49164afe.md) · *ft*
-- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](0fa43e5d-0ca0-4df3-8539-984bc98275b9.md) · *ft*
-- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](154abe2e-4e45-42b4-840e-9903b21fc689.md) · *ft*
-- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](159cb16e-9600-427e-b26e-8ed38d7ddef7.md) · *ft*
-- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](1799084d-613e-4d17-8a05-bfbc2c7d1b84.md) · *ft*
-- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](23932f2e-9f40-42fa-bf96-29527c8bde9d.md) · *ft*
-- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](2d9d9f14-c22d-4dd4-8fd7-79a38cc4f217.md) · *ft*
-- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](2fd1cbae-ca8c-40e4-a457-9138c82e33b3.md) · *ft*
-- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](30e1ebf2-772c-456f-8e67-e81a4108c438.md) · *ft*
-- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](3b7a903f-5767-482c-8a64-044b43596a44.md) · *ft*
-- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](4886b3b0-6d8b-4639-94b6-915362bc33ac.md) · *ft*
-- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](56fc4c10-12cf-433c-98c9-f63f0b8c2c57.md) · *ft*
-- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](5dec16d2-5e9a-4f80-903b-7cab03174597.md) · *ft*
-- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](68f6bc18-f577-445b-9f1f-e76376cc38f0.md) · *ft*
-- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](6cdb98fc-3d80-43a1-b093-88abd2ddf887.md) · *ft*
-- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](6f15ebc0-1871-4d24-807d-238357453a4e.md) · *ft*
-- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](721c9970-5de7-474a-ace6-14fedfa5f6a7.md) · *ft*
-- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](7af5f5a6-a886-41f1-8ede-f9893bbdb4a7.md) · *ft*
-- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](7ec48ad7-e8b6-423d-b60b-860cea3e9a48.md) · *ft*
-- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](8fb17700-2e5a-4e4c-b2e6-48da9f8fdf2e.md) · *ft*
-- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](91527c7c-d5f8-4c39-b4e3-2c7c95d5a158.md) · *ft*
-- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](9a9a8f45-0c0c-4275-b2ee-7f8ee2e93ee8.md) · *ft*
-- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](9c2e9c1b-fdb9-4ad9-a92c-04525cea8196.md) · *ft*
-- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](9c98545f-a9ef-4583-b6a4-3d2d8d331d2d.md) · *ft*
-- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](9fc4419a-0ff9-47d2-8a41-0081da5136bd.md) · *ft*
-- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](a16fe617-9ad9-4c58-a2f2-b088ac984760.md) · *ft*
 - [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](a27351fb-82e0-4146-8bd3-17a409ecd66d.md) · *ft*
-- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](ac019c98-87be-4db7-8cec-25a91920d621.md) · *ft*
-- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](afae72b6-faf1-4dec-8ce8-db05b0a4074e.md) · *ft*
-- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](affb4553-3502-44b3-a27a-c663e6be2737.md) · *ft*
-- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](b4d478cb-4018-4b0d-a4a6-eb00ae9346a7.md) · *ft*
-- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](be8e60ab-1530-4d24-938a-b8341be6a653.md) · *ft*
-- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](c3d6c86e-69d8-4662-8cbb-06b1cbd536cc.md) · *ft*
-- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](c84ab439-6cd5-4040-b542-c34414205491.md) · *ft*
-- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](d4441a97-1835-46e9-9ca2-ff9c09019b04.md) · *ft*
-- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](db6c02c3-4f5e-4c7d-8f6c-2d0d9f971ea3.md) · *ft*
-- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](e10b1abd-1ab8-41e8-8a74-46af544c9644.md) · *ft*
-- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](e9c5bb4c-18cb-4b1e-92d9-49e6e4e46e60.md) · *ft*
-- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](fc0d124d-ed20-46bc-8682-2f9b0a830dff.md) · *ft*
-- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](fffe2d20-d3cb-4213-a726-9e43c87d9f12.md) · *ft*
 - [Prosecutor-turned-president looms over South Korean business](97109753-323a-40be-9336-d24be826a6d2.md) · *ft*
 - [Saudi Arabia consulting boom bolsters PwC’s UK partner pay](9a1edbb4-8982-4a07-86ab-b9e5e262fbf1.md) · *ft*
 - [Letter: Children will have little truck with AI babysitters](241cf7ee-6393-4553-87f1-477c48d07b93.md) · *ft*

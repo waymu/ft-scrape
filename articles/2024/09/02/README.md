@@ -1,32 +1,11 @@
 # 2024-09-02
 
-126 articles · [September 2024](../README.md)
+105 articles · [September 2024](../README.md)
 
 - [Letter: Havel’s Soviet-era black comedy prefigured AI](afc1f84e-8858-43aa-afef-d3dea76d7b47.md) · *ft*
 - [Letter: Imagine a world where demographers are CEOs](c6079446-f559-484f-99f9-502685f418ff.md) · *ft*
 - [Letter: Tax clawback is how to restore winter fuel fairness](560beb0e-35c9-4a1c-88bd-82c6c2e5ddad.md) · *ft*
-- [News updates from September 2: Kamala Harris to oppose foreign takeover of US Steel; Volkswagen considers shutting factories in Germany](11c35605-b085-41d8-9d88-eef659562642.md) · *ft*
-- [News updates from September 2: Kamala Harris to oppose foreign takeover of US Steel; Volkswagen considers shutting factories in Germany](194e2b69-7dae-403d-958c-003cc4f48483.md) · *ft*
-- [News updates from September 2: Kamala Harris to oppose foreign takeover of US Steel; Volkswagen considers shutting factories in Germany](1d6e6d80-208c-43a1-b45b-2faf43344f4b.md) · *ft*
-- [News updates from September 2: Kamala Harris to oppose foreign takeover of US Steel; Volkswagen considers shutting factories in Germany](1e1d1b1e-7b40-42f9-a124-89eb2814bc96.md) · *ft*
-- [News updates from September 2: Kamala Harris to oppose foreign takeover of US Steel; Volkswagen considers shutting factories in Germany](38b7c445-2019-4fca-a5ac-0182ccee7d92.md) · *ft*
-- [News updates from September 2: Kamala Harris to oppose foreign takeover of US Steel; Volkswagen considers shutting factories in Germany](4d36dac0-2fcd-486d-9c7c-1ede89670e0b.md) · *ft*
-- [News updates from September 2: Kamala Harris to oppose foreign takeover of US Steel; Volkswagen considers shutting factories in Germany](6dbdb0c4-6a3a-42be-ad9b-98b680377ac2.md) · *ft*
-- [News updates from September 2: Kamala Harris to oppose foreign takeover of US Steel; Volkswagen considers shutting factories in Germany](7d827156-f4c4-4b9b-97c9-a56523755df6.md) · *ft*
-- [News updates from September 2: Kamala Harris to oppose foreign takeover of US Steel; Volkswagen considers shutting factories in Germany](82317f6a-53ce-4b08-9001-0c15cb2b417d.md) · *ft*
-- [News updates from September 2: Kamala Harris to oppose foreign takeover of US Steel; Volkswagen considers shutting factories in Germany](852607aa-deb2-43e2-80c2-bae8295c4066.md) · *ft*
-- [News updates from September 2: Kamala Harris to oppose foreign takeover of US Steel; Volkswagen considers shutting factories in Germany](89a620fd-970c-43d2-a3fe-40f50adb1ec0.md) · *ft*
-- [News updates from September 2: Kamala Harris to oppose foreign takeover of US Steel; Volkswagen considers shutting factories in Germany](a07691db-debd-4d20-af0c-d1ea70c4c063.md) · *ft*
 - [News updates from September 2: Kamala Harris to oppose foreign takeover of US Steel; Volkswagen considers shutting factories in Germany](a4966361-e6d7-4c05-a6f3-840ad1300994.md) · *ft*
-- [News updates from September 2: Kamala Harris to oppose foreign takeover of US Steel; Volkswagen considers shutting factories in Germany](acb68ee7-a7f5-47c2-a20c-fd7da352ab1f.md) · *ft*
-- [News updates from September 2: Kamala Harris to oppose foreign takeover of US Steel; Volkswagen considers shutting factories in Germany](b62fe0eb-bb64-40cc-9282-a9ac16535938.md) · *ft*
-- [News updates from September 2: Kamala Harris to oppose foreign takeover of US Steel; Volkswagen considers shutting factories in Germany](c1649b32-a9d2-4fc2-bb8b-850c9cddd2f8.md) · *ft*
-- [News updates from September 2: Kamala Harris to oppose foreign takeover of US Steel; Volkswagen considers shutting factories in Germany](d1597cef-ffe7-4df0-983c-b05116aee8c8.md) · *ft*
-- [News updates from September 2: Kamala Harris to oppose foreign takeover of US Steel; Volkswagen considers shutting factories in Germany](d69c571f-17de-410a-9c73-c4547d1d01b3.md) · *ft*
-- [News updates from September 2: Kamala Harris to oppose foreign takeover of US Steel; Volkswagen considers shutting factories in Germany](e1e95adc-4ec9-4014-9fbe-cf771c9f6687.md) · *ft*
-- [News updates from September 2: Kamala Harris to oppose foreign takeover of US Steel; Volkswagen considers shutting factories in Germany](e526e6b5-2783-463e-9e91-3cad4b530b1c.md) · *ft*
-- [News updates from September 2: Kamala Harris to oppose foreign takeover of US Steel; Volkswagen considers shutting factories in Germany](eae79f61-cd99-4463-9328-b84f26529a80.md) · *ft*
-- [News updates from September 2: Kamala Harris to oppose foreign takeover of US Steel; Volkswagen considers shutting factories in Germany](fb129d5c-f284-4ccd-b946-8e20891b45cc.md) · *ft*
 - [Letter: Targeting land would be political suicide for Labour](108b7f7d-dd7a-4197-9f6f-c0a7ef7d7537.md) · *ft*
 - [Letter: UK is outlier in not having a levy on owner-occupiers](ec9a41a9-66e0-4429-873a-60cbb95284a0.md) · *ft*
 - [Green investors ‘positive’ about new UK government but doubts remain](778f7abf-256d-4bb3-a9d8-07b5819d14f0.md) · *ft*

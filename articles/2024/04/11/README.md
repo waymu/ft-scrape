@@ -1,6 +1,6 @@
 # 2024-04-11
 
-155 articles · [April 2024](../README.md)
+114 articles · [April 2024](../README.md)
 
 - [Letter: Graceful exits are rarely available to the autocrat](e0a82047-c69b-4b28-923c-b6f65ba02bab.md) · *martin-wolf*
 - [Letter: Time to double down on phasing out fossil fuels](bed1b757-94e9-4f2b-aa2b-78eadc5401c6.md) · *ft*
@@ -111,48 +111,7 @@
 - [US missing pieces of AI chip puzzle despite TSMC’s $65bn bet](10eadba6-f58d-4f88-8ac9-b5180550b7fc.md) · *technology*
 - [FirstFT: US backs funding Ukraine from Russian assets](991178bd-d71f-4803-ae04-cfa29ae12ecd.md) · *gillian-tett*
 - [OJ Simpson, NFL star known for ‘trial of the century’, dies aged 76](5d5ceb7e-ab35-4c52-b663-bd2ffdb834e5.md) · *ft*
-- [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](07d9976b-a5fc-4b41-9500-90d3d057aa39.md) · *ft*
-- [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](08d3b59b-9777-4a55-90b8-c03b123eebcf.md) · *ft*
-- [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](0e7cf537-ac40-44d1-abc5-46630fcd121a.md) · *ft*
-- [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](135cebdc-9b3f-47bf-9128-ce540a7071fe.md) · *ft*
-- [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](1676f547-aa0f-4d67-8f6c-01cdd2d0a94e.md) · *ft*
-- [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](1a95d069-e52e-4b71-a437-7d7f01003000.md) · *ft*
-- [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](1c50f89c-bf44-4d95-a29e-2f7f4f053cab.md) · *ft*
-- [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](1d6a32b5-3cc3-4587-9c59-f466aabcd4c8.md) · *ft*
-- [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](21b26e53-d77e-4a51-9d69-e2adc668ee5b.md) · *ft*
-- [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](254520ea-7e95-4025-a5fe-66fce64b13fb.md) · *ft*
-- [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](289a3946-261b-4c5a-9550-aafccdb1ee1a.md) · *ft*
-- [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](2bc01900-23d4-43f2-b385-0407ef780eb5.md) · *ft*
-- [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](42348646-74a5-456a-bacc-1f0a311047a9.md) · *ft*
-- [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](437bd4c2-6228-4697-b0e5-a00d9428340d.md) · *ft*
-- [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](444521d2-7987-46f7-bed6-a9f5561ca41f.md) · *ft*
-- [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](4703c811-4442-4003-9f3e-95f86ee934df.md) · *ft*
-- [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](50d3ddab-7ed2-4e6c-873a-86a5df8f8af5.md) · *ft*
-- [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](534565fc-b5ad-4c9e-872e-52c1a25491c7.md) · *ft*
-- [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](5b5eef92-cfd9-4e45-9273-616a54d670ee.md) · *ft*
-- [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](5fd6ce43-2ef7-4e88-94db-7df15fd99b6e.md) · *ft*
-- [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](68c2baef-072c-4eec-902a-5bf96389d37c.md) · *ft*
-- [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](696fd476-92ce-4472-a684-118d86d41170.md) · *ft*
-- [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](6ab1ec8f-f5cf-4871-a54f-075bc9e36976.md) · *ft*
-- [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](7339c35a-b029-422d-8ec3-25758b5f5c77.md) · *ft*
-- [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](741b6433-7b51-4b97-b346-bb6eccfe8bf1.md) · *ft*
-- [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](75753e66-c050-4a80-8a88-04bd69883d0f.md) · *ft*
-- [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](78f87cff-d443-4a0b-8094-b6e2fc6589c6.md) · *ft*
-- [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](7cef7367-7c89-4fd1-a6c0-d84337dcdae9.md) · *ft*
-- [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](825202f1-4421-44dc-b0a0-a6aa4549794d.md) · *ft*
-- [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](8ac21fb3-65f6-4816-ad09-ed66b6c7e766.md) · *ft*
-- [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](8ddc4c88-da2b-4db9-af70-184d7c56656b.md) · *ft*
-- [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](92ba2623-803c-4355-8064-fd5f7c9979cc.md) · *ft*
-- [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](92c8447b-8db9-4361-af1b-fc514da0bdde.md) · *ft*
-- [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](a14d6050-38a3-4cc7-af3d-16fee8571c15.md) · *ft*
 - [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](b9d11dfe-f74b-48cd-b455-c001a1b24d21.md) · *equities*
-- [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](c84ae50a-4fba-4550-8490-cce86786a7d6.md) · *ft*
-- [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](d0eedf79-5994-4294-a3c2-789af3855d66.md) · *ft*
-- [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](db59fd3c-aa6d-4b62-b00d-093903d6e550.md) · *ft*
-- [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](e7767eb7-6426-4a83-9fb0-3c985fd49e05.md) · *ft*
-- [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](ea03a41e-2043-45ab-9f60-fda9b62d0384.md) · *ft*
-- [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](f3900333-20c5-402b-bf43-0a567480304a.md) · *ft*
-- [News updates from April 12: ECB keeps interest rates on hold; OJ Simpson dies aged 76](f8f0b551-5c21-414a-8424-4fa4c7b3d330.md) · *ft*
 - [FT Crossword: Number 17,706](9fbedab8-ea75-4701-818b-002e554b4fb5.md) · *ft*
 - [US High School Economics class: America’s robust national economy hides its weak spots](c136a06c-55b2-49c2-ac09-02107f51d5aa.md) · *ft*
 - [US vows ‘ironclad’ defence of Philippines military in South China Sea](f345a02b-4d12-422d-8140-2dffe9689699.md) · *ft*

@@ -1,6 +1,6 @@
 # 2025-11-01
 
-56 articles · [November 2025](../README.md)
+55 articles · [November 2025](../README.md)
 
 - [Correction: Novo Nordisk](1fe95d72-38ca-41e0-b04e-70e3c77c0cae.md) · *ft*
 - [Letter: With an EV, driving is no longer a guilt trip](578494f4-060a-47d3-a84d-4e2bbdc61e71.md) · *ft*
@@ -52,7 +52,6 @@
 - [Surge in offshore bond sales as UK investors look to cut tax bills](28f8848c-1f65-4199-aca5-ab479671e2b4.md) · *ft*
 - [Berkshire Hathaway offloads $6.1bn of stock](bfaac196-fbc5-4c4e-bfe0-a78a63149cb4.md) · *equities*
 - [Testinus musrusmustus kavanagus](116dceff-cc91-4c0f-9d4a-e444c821b28a.md) · *ft*
-- [Testinus musrusmustus kavanagus](c1c9617e-5d3d-4731-95b5-e22b05bb1042.md) · *ft*
 - [Gulf states will invest in Lebanon if Hizbollah disarms, says top US diplomat](975b6182-3ad2-469d-ae18-ec82d64e19e0.md) · *ft*
 - [Canada’s Carney says he apologised to Trump over Reagan anti-tariff ad](3508b519-94f0-4ff9-a151-9d1a90dbdc08.md) · *ft*
 - [Donald Trump threatens Nigeria with military action over violence against Christians](d0c7c8e8-a7d4-48a6-b263-5006a2632159.md) · *ft*

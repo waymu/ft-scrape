@@ -1,6 +1,6 @@
 # 2022-07-31
 
-71 articles · [July 2022](../README.md)
+41 articles · [July 2022](../README.md)
 
 - [China’s ‘dim sum’ bond sales surge on demand from domestic investors](ac31d244-33b7-4375-8b0d-696140d1bda0.md) · *markets*
 - [Mitsubishi Heavy warns survival of Japan’s defence industry at stake](9f1edb02-2e71-4df9-9d67-7808013b7f52.md) · *ft*
@@ -38,37 +38,7 @@
 - [Rishi Sunak announces long-term plan to cut income tax](07c0be2f-af0c-4edc-9f37-7a2486820203.md) · *ft*
 - [FirstFT: China steps up warnings as Pelosi begins Asia trip](0d6d5bfa-8ac7-4bb0-98fd-752b76068f03.md) · *ft*
 - [FT Crossword: Number 17,161](8981d901-0d2e-4d6a-b492-edb4bd365af2.md) · *ft*
-- [Live news updates from August 1: Pelosi to meet Taiwanese president on Wednesday, Aramco to buy Valvoline division for $2.65bn](005acfc8-ddcc-460e-82f6-d36ed4b015c7.md) · *ft*
-- [Live news updates from August 1: Pelosi to meet Taiwanese president on Wednesday, Aramco to buy Valvoline division for $2.65bn](198ca15a-7463-4c4f-aa57-9365094b6d55.md) · *ft*
-- [Live news updates from August 1: Pelosi to meet Taiwanese president on Wednesday, Aramco to buy Valvoline division for $2.65bn](2d16ec60-266c-48c1-bdaa-dcb574161be2.md) · *ft*
-- [Live news updates from August 1: Pelosi to meet Taiwanese president on Wednesday, Aramco to buy Valvoline division for $2.65bn](2fff3318-46e7-46bd-940a-b6072f00fc7d.md) · *ft*
-- [Live news updates from August 1: Pelosi to meet Taiwanese president on Wednesday, Aramco to buy Valvoline division for $2.65bn](475ccd89-b0cb-4e0b-a429-e4b9dfc1ae8c.md) · *ft*
-- [Live news updates from August 1: Pelosi to meet Taiwanese president on Wednesday, Aramco to buy Valvoline division for $2.65bn](4a3a9377-5064-422a-bc98-b5a3f71b9a6e.md) · *ft*
-- [Live news updates from August 1: Pelosi to meet Taiwanese president on Wednesday, Aramco to buy Valvoline division for $2.65bn](4fadd7e2-ffae-4642-9101-e1a42980cf9b.md) · *ft*
-- [Live news updates from August 1: Pelosi to meet Taiwanese president on Wednesday, Aramco to buy Valvoline division for $2.65bn](525e589c-e28d-44c1-8809-7dad5059a0bb.md) · *ft*
-- [Live news updates from August 1: Pelosi to meet Taiwanese president on Wednesday, Aramco to buy Valvoline division for $2.65bn](558ada9b-ba23-4065-b664-76ff6de0e7d0.md) · *ft*
-- [Live news updates from August 1: Pelosi to meet Taiwanese president on Wednesday, Aramco to buy Valvoline division for $2.65bn](5c0173ec-1c9d-48b6-a52b-a78d5226a27e.md) · *ft*
-- [Live news updates from August 1: Pelosi to meet Taiwanese president on Wednesday, Aramco to buy Valvoline division for $2.65bn](5d76d9b3-2411-44d8-a8cb-ecebd0f77844.md) · *ft*
-- [Live news updates from August 1: Pelosi to meet Taiwanese president on Wednesday, Aramco to buy Valvoline division for $2.65bn](615603fd-57cd-46c1-8f7f-847081fcecf3.md) · *ft*
-- [Live news updates from August 1: Pelosi to meet Taiwanese president on Wednesday, Aramco to buy Valvoline division for $2.65bn](6752646c-0d54-451c-8ecc-4d02d64c7330.md) · *ft*
-- [Live news updates from August 1: Pelosi to meet Taiwanese president on Wednesday, Aramco to buy Valvoline division for $2.65bn](682e1061-351e-4bae-87ef-046447044315.md) · *ft*
 - [Live news updates from August 1: Pelosi to meet Taiwanese president on Wednesday, Aramco to buy Valvoline division for $2.65bn](708a7cdc-0b97-4fcf-ad02-7a929cd1abe5.md) · *ft*
-- [Live news updates from August 1: Pelosi to meet Taiwanese president on Wednesday, Aramco to buy Valvoline division for $2.65bn](73c58ebf-effa-45f6-b848-4d94c43556da.md) · *ft*
-- [Live news updates from August 1: Pelosi to meet Taiwanese president on Wednesday, Aramco to buy Valvoline division for $2.65bn](7a7d596a-6523-484e-8aaa-f867b73801bd.md) · *ft*
-- [Live news updates from August 1: Pelosi to meet Taiwanese president on Wednesday, Aramco to buy Valvoline division for $2.65bn](8164775f-9a08-4a06-a647-9d2f42ab4176.md) · *ft*
-- [Live news updates from August 1: Pelosi to meet Taiwanese president on Wednesday, Aramco to buy Valvoline division for $2.65bn](8542d631-c488-40d7-b39e-f7fa2c78d113.md) · *ft*
-- [Live news updates from August 1: Pelosi to meet Taiwanese president on Wednesday, Aramco to buy Valvoline division for $2.65bn](8dab55c0-3f2a-4e91-8047-673e1efe8ca0.md) · *ft*
-- [Live news updates from August 1: Pelosi to meet Taiwanese president on Wednesday, Aramco to buy Valvoline division for $2.65bn](96fc0d72-8a39-4335-aca2-fdce9dc42722.md) · *ft*
-- [Live news updates from August 1: Pelosi to meet Taiwanese president on Wednesday, Aramco to buy Valvoline division for $2.65bn](9ebf465b-4199-4da4-a35b-38d4f6ab97f7.md) · *ft*
-- [Live news updates from August 1: Pelosi to meet Taiwanese president on Wednesday, Aramco to buy Valvoline division for $2.65bn](a1a07a05-33d1-4758-9095-9e037cde924a.md) · *ft*
-- [Live news updates from August 1: Pelosi to meet Taiwanese president on Wednesday, Aramco to buy Valvoline division for $2.65bn](a54601fa-a813-47b1-8c60-b94d1750d91c.md) · *ft*
-- [Live news updates from August 1: Pelosi to meet Taiwanese president on Wednesday, Aramco to buy Valvoline division for $2.65bn](a6106514-016e-4ffa-abac-009cf56521e3.md) · *ft*
-- [Live news updates from August 1: Pelosi to meet Taiwanese president on Wednesday, Aramco to buy Valvoline division for $2.65bn](a61efc81-5658-499c-b2c4-a0b6dfd0f8a5.md) · *ft*
-- [Live news updates from August 1: Pelosi to meet Taiwanese president on Wednesday, Aramco to buy Valvoline division for $2.65bn](bd2a70d1-9f06-47a1-9eee-f5a5abe51ae8.md) · *ft*
-- [Live news updates from August 1: Pelosi to meet Taiwanese president on Wednesday, Aramco to buy Valvoline division for $2.65bn](cea601a2-0362-4944-850f-6f90c6fe5a90.md) · *ft*
-- [Live news updates from August 1: Pelosi to meet Taiwanese president on Wednesday, Aramco to buy Valvoline division for $2.65bn](e6e13200-20fa-4b3f-8e5b-c5ad84996e43.md) · *ft*
-- [Live news updates from August 1: Pelosi to meet Taiwanese president on Wednesday, Aramco to buy Valvoline division for $2.65bn](f00b1a7d-9ab6-4b73-8545-af888495080f.md) · *ft*
-- [Live news updates from August 1: Pelosi to meet Taiwanese president on Wednesday, Aramco to buy Valvoline division for $2.65bn](f22a9f35-ae90-41c0-82a5-6e84546cbc2e.md) · *ft*
 - [North Yorkshire to have directly elected mayor for first time](8bb5b30d-2223-4928-99ea-e234031bf380.md) · *ft*
 - [UK launches property register to curb flow of £100bn ‘dirty money’](6c35830c-875f-41a3-8173-83efaefa011c.md) · *ft*
 - [Letter: Support for care homes would ease NHS burden](1a7301e2-35e9-453f-a742-4542423b395d.md) · *ft*

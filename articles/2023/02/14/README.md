@@ -1,6 +1,6 @@
 # 2023-02-14
 
-154 articles · [February 2023](../README.md)
+107 articles · [February 2023](../README.md)
 
 - [FT Crossword: Number 17,332](ee935f7d-ffc3-434e-a7c6-c50a589af9a9.md) · *ft*
 - [Letter: Reimbursing victims may result in more bank scams](c0e75ffd-ddbe-482b-a37f-cc1955453809.md) · *ft*
@@ -108,51 +108,4 @@
 - [Airbnb earnings surge as foreign travel rebounds](dde65da6-7da2-45fb-935c-c13b339ce45e.md) · *technology*
 - [Should you know how much your colleagues earn?](083ef99e-b46c-4516-b04c-362121bedc84.md) · *ft*
 - [Correction: earthquake-damaged buildings in Turkey](a4c8d972-d61c-41ae-9dab-52bd28845885.md) · *ft*
-- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](08a56bc3-1e8a-4957-9e88-fe41a6d468f5.md) · *ft*
-- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](0a0803dd-825e-4519-8538-ec9e84d5fecc.md) · *ft*
-- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](0dcee863-c924-4379-a200-38cb64d97474.md) · *ft*
-- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](10d43356-f2f5-4533-b8ff-b7af73a8544c.md) · *ft*
-- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](1781f766-bf2a-427d-a75a-00210da35756.md) · *ft*
-- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](1bda3883-de20-49dc-bc3d-e051f88c7628.md) · *ft*
-- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](24d2e617-6862-47ee-af5b-5c254599cc07.md) · *ft*
-- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](258ffbcd-8b50-4bf2-9726-e57ba8873d09.md) · *ft*
-- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](36b3a111-51d6-43e7-85f7-98da77d0e7e5.md) · *ft*
-- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](37628bc9-97ac-4b63-8efe-5c81e933a562.md) · *ft*
-- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](3f8ca39b-3902-4873-a67c-07bfe7cc3728.md) · *ft*
-- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](58afaf46-9ee1-458f-9976-98b0dda47f9a.md) · *ft*
-- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](58bc0dba-6031-4950-a32f-725992f8f45d.md) · *ft*
-- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](5a9a05f9-2ef7-4fb7-97d6-aed3f6e849cb.md) · *ft*
-- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](5e81b2c6-3014-4a19-b820-2c60f3ffe23b.md) · *ft*
-- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](682eb8e6-8705-46ce-8811-4dc1a48a9bc4.md) · *ft*
-- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](691ab40b-91bd-458c-9b4a-f67b2c73cd3e.md) · *ft*
-- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](7708a167-2190-4490-b9a6-fe817a408f73.md) · *ft*
-- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](78ec37f2-edfb-4fa6-ace7-5b2e8448150b.md) · *ft*
-- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](7a33c506-eb6d-4afd-82e6-4a5e191211be.md) · *ft*
-- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](8151701b-292f-4df6-9ce1-dc5d611b6a15.md) · *ft*
-- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](84cf323b-a6f4-4edd-b1eb-eb8ce9699550.md) · *ft*
-- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](8ac5c8be-ace2-4c15-a024-1a108212af0d.md) · *ft*
-- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](8bc54df1-b282-4722-87e5-272fc0ba1524.md) · *ft*
-- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](90132b4b-f62f-4fa7-bd6e-5d8063ca386d.md) · *ft*
-- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](9b363ae0-f819-4b34-bed9-49e8322fee34.md) · *ft*
-- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](a1a1815c-5d6b-4e13-bd73-237837f14d39.md) · *ft*
-- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](a1a89183-aa13-4cb5-8c50-1acd96e45943.md) · *ft*
-- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](a31d9c6a-1824-42c2-bbd3-0a0ebaf6206d.md) · *ft*
-- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](a5631377-29a8-4688-a0a4-381d60b36a74.md) · *ft*
-- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](a62f5aa9-e99d-47a0-a343-4d8b204de66a.md) · *ft*
-- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](aedb58f8-11cf-42e0-b5aa-0f7e4d12612d.md) · *ft*
-- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](b9fcecda-d515-404d-9a93-50ab7b4049ea.md) · *ft*
-- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](bc5a9929-9c8c-4d1d-b6ce-87283be7286c.md) · *ft*
-- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](c19684f4-9456-4e0f-8f30-c2f498e458b8.md) · *ft*
-- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](c2cbe2b8-e268-4aa4-b36a-0835f919dd50.md) · *ft*
-- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](c4fc69e1-7223-43ec-b449-e5a55424b943.md) · *ft*
-- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](c5f17ceb-804e-4031-8322-53bd8febb580.md) · *ft*
-- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](c5f9cfb8-6426-4004-ad67-80a4a72b1cf5.md) · *ft*
-- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](c6cdc23f-4cf9-4147-bbc6-faaced6d62ce.md) · *ft*
 - [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](c81f5efa-a692-4628-81b1-468d5cd41432.md) · *ft*
-- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](cc29f3e8-9422-452b-999d-4f3f6a65efbd.md) · *ft*
-- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](d7f95b57-6fa0-4353-8f06-cdcef3998f6b.md) · *ft*
-- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](e21e1c47-8733-4083-a7dc-6cf0dc7dc7d1.md) · *ft*
-- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](e7f88502-e2a7-4eb9-8f2b-1115ad158162.md) · *ft*
-- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](eb7af85b-8937-4437-9c34-1ba79c7d5660.md) · *ft*
-- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](ef8038d5-8016-4516-a81b-8f93905da26b.md) · *ft*
-- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](f0050e16-ae13-4574-a57d-6dc02e6940e9.md) · *ft*

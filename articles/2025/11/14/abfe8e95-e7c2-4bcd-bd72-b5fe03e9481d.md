@@ -9,7 +9,7 @@ rss_pub_date: "2025-11-14T08:35:06.602Z"
 barrier: null
 word_count: null
 paragraphs: 18
-fetched_at: "2026-12-18T23:42:17.425Z"
+fetched_at: "2026-12-19T00:30:12.802Z"
 sections: []
 tags: []
 source: "sweep"
@@ -19,7 +19,7 @@ source: "sweep"
 
 *[ft.com](https://www.ft.com/content/abfe8e95-e7c2-4bcd-bd72-b5fe03e9481d?syn-25a6b1a6=1) · Published 2025-11-14T08:35:06.602Z*
 
-![Line chart of 10-year gilt yield (%) showing Gilt yields jump on income tax U-turn](https://images.ft.com/v3/image/raw/ftcms%3Ae7dfe515-9e7c-464e-aa30-b43668281095?source=next-article&fit=scale-down&quality=highest&width=700&dpr=1)
+![Line chart of 10-year gilt yield (%) showing Gilt yields jump on income tax U-turn](https://images.ft.com/v3/image/raw/https%3A%2F%2Fd6c748xw2pzm8.cloudfront.net%2Fprod%2F28aa4330-c165-11f0-a52a-5de416fe26b6-standard.png?source=next-article&fit=scale-down&quality=highest&width=700&dpr=1)
 
 UK government bonds fell sharply on Friday as Rachel Reeves ditched plans to raise income tax in this month’s Budget.
 

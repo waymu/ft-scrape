@@ -1,6 +1,6 @@
 # 2024-10-13
 
-96 articles · [October 2024](../README.md)
+67 articles · [October 2024](../README.md)
 
 - [China’s Instagram-like Xiaohongshu hits $1bn in quarterly sales](81d4324a-1137-4c32-935f-bfb3f2b84a1a.md) · *technology*
 - [In charts: Hong Kong’s economy is struggling to recover lost ground](b552f50c-b601-4443-833a-bba0f8d372dc.md) · *ft*
@@ -65,36 +65,7 @@
 - [‘China is not Cuba’s sugar daddy’: ties between communist nations weaken](9ca0a495-d5d9-4cc5-acf5-43f42a9128b4.md) · *ft*
 - [Inside Israel’s push into the undergrowth of southern Lebanon](18866249-ce92-4ba6-a446-50bfe55f10d3.md) · *ft*
 - [FirstFT: China launches large military exercises near Taiwan](56ece7e4-a22a-4365-a624-04a44b051d52.md) · *ft*
-- [News updates from October 14: Opec cuts growth forecasts; US academics win Nobel Prize for economics](0679db87-dfbe-4419-a46e-386edaf7ff9a.md) · *ft*
-- [News updates from October 14: Opec cuts growth forecasts; US academics win Nobel Prize for economics](1f13c464-f0b7-4206-964d-ca4ffc04a4d3.md) · *ft*
-- [News updates from October 14: Opec cuts growth forecasts; US academics win Nobel Prize for economics](34101def-68c3-477a-8d4f-10b09a0b6d4a.md) · *ft*
-- [News updates from October 14: Opec cuts growth forecasts; US academics win Nobel Prize for economics](4a1ca7dc-e9d7-47cf-9898-8215e6c2e308.md) · *ft*
-- [News updates from October 14: Opec cuts growth forecasts; US academics win Nobel Prize for economics](52e33be4-98c4-4ded-8993-9ccbbc57eff9.md) · *ft*
-- [News updates from October 14: Opec cuts growth forecasts; US academics win Nobel Prize for economics](54ee13cc-188a-44c7-aa85-25e3af1e27b3.md) · *ft*
-- [News updates from October 14: Opec cuts growth forecasts; US academics win Nobel Prize for economics](57784c0d-b82f-483a-9e29-e590df26defa.md) · *ft*
-- [News updates from October 14: Opec cuts growth forecasts; US academics win Nobel Prize for economics](5d607887-e65a-493b-98be-ee0409d1231d.md) · *ft*
-- [News updates from October 14: Opec cuts growth forecasts; US academics win Nobel Prize for economics](62ddffa7-849f-4b29-9b88-4c1771d2f2da.md) · *ft*
-- [News updates from October 14: Opec cuts growth forecasts; US academics win Nobel Prize for economics](75a59a07-c0c0-4a15-ac52-2d625523e1d1.md) · *ft*
-- [News updates from October 14: Opec cuts growth forecasts; US academics win Nobel Prize for economics](7b712658-9668-4eef-a188-8154bd28744b.md) · *ft*
-- [News updates from October 14: Opec cuts growth forecasts; US academics win Nobel Prize for economics](7f61a82a-4e05-46a6-bd10-74d95004889b.md) · *ft*
-- [News updates from October 14: Opec cuts growth forecasts; US academics win Nobel Prize for economics](860f36b1-c51f-45f9-9fdf-640beec308e5.md) · *ft*
-- [News updates from October 14: Opec cuts growth forecasts; US academics win Nobel Prize for economics](9056f92a-c50a-4934-8b96-338fe54b3081.md) · *ft*
-- [News updates from October 14: Opec cuts growth forecasts; US academics win Nobel Prize for economics](9a5fa674-5d74-4334-a660-82099a38c9b1.md) · *ft*
-- [News updates from October 14: Opec cuts growth forecasts; US academics win Nobel Prize for economics](9db01c1e-8bc5-42cf-8635-e264a3067484.md) · *ft*
-- [News updates from October 14: Opec cuts growth forecasts; US academics win Nobel Prize for economics](a2cef4a8-3784-41e2-baa9-acdfcea5651c.md) · *ft*
-- [News updates from October 14: Opec cuts growth forecasts; US academics win Nobel Prize for economics](a43c4585-17ec-4e77-a56f-75ea49b05f27.md) · *ft*
-- [News updates from October 14: Opec cuts growth forecasts; US academics win Nobel Prize for economics](aecdef91-ed72-42b6-bb3b-c800266fe1ed.md) · *ft*
-- [News updates from October 14: Opec cuts growth forecasts; US academics win Nobel Prize for economics](aef7ade0-f15b-491a-b1bc-e623c70d5443.md) · *ft*
-- [News updates from October 14: Opec cuts growth forecasts; US academics win Nobel Prize for economics](afcae40e-3810-43c9-86b5-76c1acb1b88c.md) · *ft*
-- [News updates from October 14: Opec cuts growth forecasts; US academics win Nobel Prize for economics](b00015eb-0fb6-4037-96f3-156d63bc6a3d.md) · *ft*
 - [News updates from October 14: Opec cuts growth forecasts; US academics win Nobel Prize for economics](bc902432-6aa0-4b77-97d4-385f74aaba4d.md) · *ft*
-- [News updates from October 14: Opec cuts growth forecasts; US academics win Nobel Prize for economics](ca6c651f-678c-4e27-b809-04799576504e.md) · *ft*
-- [News updates from October 14: Opec cuts growth forecasts; US academics win Nobel Prize for economics](ce505c27-fdbb-4d71-bc67-ced51a7a27e9.md) · *ft*
-- [News updates from October 14: Opec cuts growth forecasts; US academics win Nobel Prize for economics](d2855fb2-a959-4df0-b932-3540777d942d.md) · *ft*
-- [News updates from October 14: Opec cuts growth forecasts; US academics win Nobel Prize for economics](d4eecf69-43e4-4645-bf09-b0e2bbed51cd.md) · *ft*
-- [News updates from October 14: Opec cuts growth forecasts; US academics win Nobel Prize for economics](d5e8acf3-8abf-41cc-a4ce-55bd5f89b50e.md) · *ft*
-- [News updates from October 14: Opec cuts growth forecasts; US academics win Nobel Prize for economics](de534ef1-c199-4774-b916-1a3640354907.md) · *ft*
-- [News updates from October 14: Opec cuts growth forecasts; US academics win Nobel Prize for economics](f0151c5e-ad31-4053-9c0b-1483eea7c334.md) · *ft*
 - [FT Crossword: Number 17,867](8cbefa0d-b43e-4ba1-8122-40ed39ba24c9.md) · *ft*
 - [Keir Starmer vows to rip up bureaucracy to unleash ‘shock and awe’ of investment](3d8593a0-ce3b-4ce1-a039-f95c74362e0e.md) · *ft*
 - [Police arrest man with guns and fake passports outside Donald Trump rally](b2827b15-43ba-4164-bbf2-6fe421074f0d.md) · *ft*

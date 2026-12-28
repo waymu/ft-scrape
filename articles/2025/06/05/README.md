@@ -1,6 +1,6 @@
 # 2025-06-05
 
-136 articles · [June 2025](../README.md)
+115 articles · [June 2025](../README.md)
 
 - [Letter: We have gone for broke with our universities](4f615cf2-485f-4af3-a3f4-4ec6306865a9.md) · *ft*
 - [Letter: US still holds most of the cards on trade](b1d11728-cf4e-463e-9b0f-8d0b2712be44.md) · *martin-wolf*
@@ -70,28 +70,7 @@
 - [Have low oil prices killed M&A?](e28334c5-0979-4e14-9222-effec06f6eba.md) · *markets*
 - [Kimberly-Clark to spin off Kleenex and other tissue products outside US](a0a57d4e-b9fe-4bb1-8ca0-86704b166ea4.md) · *ft*
 - [Car finance mis-selling payouts must not put lenders out of business, says UK regulator](e12010f4-8af8-4443-9e21-6575438bf58a.md) · *markets*
-- [ECB decision as it happened: deposit rate cut to 2% as inflation falls below target; Lagarde surprises markets with hawkish comments](0e1e0948-0df0-4bfa-a7e5-e9a8d1ac1f21.md) · *ft*
-- [ECB decision as it happened: deposit rate cut to 2% as inflation falls below target; Lagarde surprises markets with hawkish comments](1217ae8a-b437-449d-999d-27e66a7fd52e.md) · *ft*
-- [ECB decision as it happened: deposit rate cut to 2% as inflation falls below target; Lagarde surprises markets with hawkish comments](21f03718-f135-4bd3-8222-96ee4d4fccab.md) · *ft*
-- [ECB decision as it happened: deposit rate cut to 2% as inflation falls below target; Lagarde surprises markets with hawkish comments](2d949437-01b9-4da6-987b-42cfbba53067.md) · *ft*
 - [ECB decision as it happened: deposit rate cut to 2% as inflation falls below target; Lagarde surprises markets with hawkish comments](4889a376-1336-4a4d-b0d2-a20db995e737.md) · *ft*
-- [ECB decision as it happened: deposit rate cut to 2% as inflation falls below target; Lagarde surprises markets with hawkish comments](4f432d35-4a2b-4a37-b4dd-a17fd17170b0.md) · *ft*
-- [ECB decision as it happened: deposit rate cut to 2% as inflation falls below target; Lagarde surprises markets with hawkish comments](5809a899-3732-4d5d-89a2-146fdad0c356.md) · *ft*
-- [ECB decision as it happened: deposit rate cut to 2% as inflation falls below target; Lagarde surprises markets with hawkish comments](60e54dcd-bdb5-409c-8e06-be82729302e9.md) · *ft*
-- [ECB decision as it happened: deposit rate cut to 2% as inflation falls below target; Lagarde surprises markets with hawkish comments](6c27d209-a4d3-4f72-a849-9a9fca72784a.md) · *ft*
-- [ECB decision as it happened: deposit rate cut to 2% as inflation falls below target; Lagarde surprises markets with hawkish comments](7b676f43-f181-4667-8a97-4446ed89004c.md) · *ft*
-- [ECB decision as it happened: deposit rate cut to 2% as inflation falls below target; Lagarde surprises markets with hawkish comments](8d6547aa-dbc8-4a18-a981-3d3d359ef0e2.md) · *ft*
-- [ECB decision as it happened: deposit rate cut to 2% as inflation falls below target; Lagarde surprises markets with hawkish comments](8e6c0bff-2f2d-4f62-a58e-3315bab5f796.md) · *ft*
-- [ECB decision as it happened: deposit rate cut to 2% as inflation falls below target; Lagarde surprises markets with hawkish comments](8ec02314-f641-4eef-bec2-21828896321c.md) · *ft*
-- [ECB decision as it happened: deposit rate cut to 2% as inflation falls below target; Lagarde surprises markets with hawkish comments](902a52b4-4cb3-48b0-a2d6-e29a7d76ea62.md) · *ft*
-- [ECB decision as it happened: deposit rate cut to 2% as inflation falls below target; Lagarde surprises markets with hawkish comments](9a2f567a-db9d-400f-8b70-ff54ade70e75.md) · *ft*
-- [ECB decision as it happened: deposit rate cut to 2% as inflation falls below target; Lagarde surprises markets with hawkish comments](ab5ba9cb-fbed-4347-b0b4-aa7aa20d83bb.md) · *ft*
-- [ECB decision as it happened: deposit rate cut to 2% as inflation falls below target; Lagarde surprises markets with hawkish comments](b0941aff-633f-4d8f-aab4-54f21b391b50.md) · *ft*
-- [ECB decision as it happened: deposit rate cut to 2% as inflation falls below target; Lagarde surprises markets with hawkish comments](b8a34172-2980-4644-ac20-b4c84c19bf5b.md) · *ft*
-- [ECB decision as it happened: deposit rate cut to 2% as inflation falls below target; Lagarde surprises markets with hawkish comments](cf36fc62-6e54-42b5-b0a6-483e8c1b5603.md) · *ft*
-- [ECB decision as it happened: deposit rate cut to 2% as inflation falls below target; Lagarde surprises markets with hawkish comments](f02f1126-0690-4fae-bc21-8ab19e24073a.md) · *ft*
-- [ECB decision as it happened: deposit rate cut to 2% as inflation falls below target; Lagarde surprises markets with hawkish comments](f64c9184-dd0c-4520-b868-c9f740c07e47.md) · *ft*
-- [ECB decision as it happened: deposit rate cut to 2% as inflation falls below target; Lagarde surprises markets with hawkish comments](f9f7ff92-3a3a-4416-ac64-e9a505189344.md) · *ft*
 - [The Remembered Soldier — an epic, extraordinary story of love, identity and war](7c5bafe4-f23d-4660-a33c-96bc0923a20a.md) · *ft*
 - [Putin’s insatiable appetite for war](2278e8c6-d8c9-4860-89e0-fc6c7d69b2e1.md) · *ft*
 - [Centrica strikes £20bn deal to import gas from Norway until 2035](8549854c-2bfa-4b17-a7d3-bcfe7480c021.md) · *markets*

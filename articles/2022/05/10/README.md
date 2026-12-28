@@ -1,6 +1,6 @@
 # 2022-05-10
 
-144 articles · [May 2022](../README.md)
+106 articles · [May 2022](../README.md)
 
 - [Putin takes the salute at Moscow’s Victory Day parade](7e6ca48f-2494-471b-b5a2-8ec110378f14.md) · *ft*
 - [Palantir: built for bad times (but maybe not these bad times)](e28a626b-303c-46ae-a0a1-b077b5ed6521.md) · *lex* (technology)
@@ -106,43 +106,5 @@
 - [Letter: The UK national resilience plan can be a role model](223bf84b-f168-4201-a967-92e60e72672d.md) · *ft*
 - [Letter: Son of an Allied airman dishes out some flak](b5c01bbe-0d3a-42ef-a5ab-aa568df320ff.md) · *ft*
 - [BoE must raise rates to 2.5% next year to curb inflation, says think-tank](c77310d3-54c9-4410-8dd0-d576f0131b9c.md) · *ft*
-- [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](0a3f7bf6-d32b-4542-9546-4f9a1c57f71b.md) · *ft*
-- [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](183037ac-3a50-48c3-aa30-981eb914cdee.md) · *ft*
-- [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](249f057a-837d-4217-9f60-1cb6021724dd.md) · *ft*
-- [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](2d6adf59-a1d4-46b7-b244-ddf3b5431a45.md) · *ft*
-- [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](38167ba7-585b-4f2a-9c7d-1f9d8907e158.md) · *ft*
-- [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](3a644794-172f-44aa-954d-d3b69ca342fb.md) · *ft*
 - [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](3bb2e77a-094e-4f51-9923-fda55f0af109.md) · *ft*
-- [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](4a14af46-edce-4654-b0a4-7a9d5c66a870.md) · *ft*
-- [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](4c60beb1-094c-4b33-87b3-bdc7750d709c.md) · *ft*
-- [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](52669965-438e-47d3-a13a-7d462aa3bd6c.md) · *ft*
-- [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](53885841-5b10-4e98-a621-c6dd768dd5cf.md) · *ft*
-- [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](5a1f9318-4569-483d-aa62-5be69d1f957a.md) · *ft*
-- [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](5ac5e592-7c76-4f47-b334-c06661e3d1df.md) · *ft*
-- [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](60002361-3f78-4861-ba28-f344dc2e0ccb.md) · *ft*
-- [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](6a482331-de0a-4743-9db4-5029376ff16c.md) · *ft*
-- [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](6aff660e-6fcf-4ee4-a1e5-f05a8715cf24.md) · *ft*
-- [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](70893222-43bf-4dba-8247-d439b5ff151f.md) · *ft*
-- [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](80df490b-3c15-4dd6-9adb-351f89aa5695.md) · *ft*
-- [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](86d92d25-8fe3-4c64-87f9-e4d12a357830.md) · *ft*
-- [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](91bbd523-e94f-4e62-a17c-a931cb741b4d.md) · *ft*
-- [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](98144f01-0fd2-45ea-97dc-90f8c44a23a7.md) · *ft*
-- [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](9c5c9c7a-b73b-4fac-ac11-bc72eb6e135f.md) · *ft*
-- [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](a19d0362-405a-4304-8bc2-75a072808f29.md) · *ft*
-- [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](a846400e-2ce4-49ef-930e-bd15e7df56c1.md) · *ft*
-- [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](b86a8a2a-9319-44c3-8f1f-37fa3ddca7dc.md) · *ft*
-- [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](c9276f0c-17f9-4386-9608-76c1612cbbbe.md) · *ft*
-- [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](dd45a738-9916-4949-9959-50acc530edd8.md) · *ft*
-- [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](df0f1991-dd86-4bb2-8e2b-d1e7b51448bc.md) · *ft*
-- [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](e4239d08-e87d-4986-8647-7bdb46b30ab2.md) · *ft*
-- [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](e64eb97e-e40b-4fc9-8415-31c94e70e984.md) · *ft*
-- [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](e87c0a33-dfdb-408a-8083-7f185211ca81.md) · *ft*
-- [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](e8acec2c-f3be-4707-95f9-d7cb68b767dd.md) · *ft*
-- [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](ebd23c38-8f5f-42b0-9b23-e5d2d62e7580.md) · *ft*
-- [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](eea35b5c-16bc-4733-8c24-b902dcd24e43.md) · *ft*
-- [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](f1595cce-295a-4b60-90c2-f1d7167ef773.md) · *ft*
-- [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](f1bdfa26-0499-40f1-8b7d-8c354769a239.md) · *ft*
-- [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](f2df3e5f-7385-4cbf-8fe0-909e601dafda.md) · *ft*
-- [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](f6ca80ea-822f-45d3-a6e2-f9516f8bf95d.md) · *ft*
-- [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](f9c22fc1-77e9-451c-aecd-07822fc20508.md) · *ft*
 - [Activist Bluebell Capital calls for shake-up at France’s Saint-Gobain](643e9450-94de-488f-a208-e2b3e59f2810.md) · *ft*

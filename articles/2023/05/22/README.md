@@ -1,6 +1,6 @@
 # 2023-05-22
 
-158 articles · [May 2023](../README.md)
+121 articles · [May 2023](../README.md)
 
 - [Correction: Irish neutrality](d3c80e6d-4ad8-4b42-9641-2876b3657251.md) · *ft*
 - [Correction: Executive Education methodology](6a878b1a-f2c6-4319-b2ec-0a1058fae4dd.md) · *ft*
@@ -113,44 +113,7 @@
 - [Joe Biden and Kevin McCarthy hold ‘productive’ debt ceiling talks but deal still elusive](f35c7eb3-0e51-4364-9f54-77ea68fe5556.md) · *ft*
 - [Hunt pushes for supermarkets to curb soaring prices](6c934fae-12b9-458b-a067-d5e510bdce35.md) · *ft*
 - [FirstFT: US debt deal remains elusive](b95f8db9-b30a-4b5e-abea-cf776ac4ecca.md) · *ft*
-- [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](0373ceb7-61a5-4d37-b684-f6a9cfc9371d.md) · *ft*
-- [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](0aff0262-b8b6-4e48-9c5c-ef1372a349ae.md) · *ft*
-- [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](0e3a0260-79c6-4ef9-a0b8-07cc8a32460b.md) · *ft*
-- [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](12e3f2bd-457d-4461-989c-445d97df7d96.md) · *ft*
-- [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](14aa1e2f-537c-4f60-9dc8-5863ed2ca786.md) · *ft*
-- [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](23162fd1-cc93-42b2-8766-537a4eee8c7a.md) · *ft*
-- [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](2670e13a-0c46-4bc7-8f34-f2f10d009bce.md) · *ft*
-- [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](2d65e366-248b-4895-b5f4-9b3c4e94bc4c.md) · *ft*
-- [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](3ce4f75a-3711-4bba-99a3-5ed5ea6d8e40.md) · *ft*
-- [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](40fd32c5-0113-4b4a-906d-4f0f88cbf43b.md) · *ft*
-- [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](44bf781f-16a2-4f46-b8a4-1664d577a6d2.md) · *ft*
-- [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](4a6e794c-d082-4846-b84c-8c8f6282fce3.md) · *ft*
-- [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](5ab09218-d189-45ae-a5ad-1acaf54d68ec.md) · *ft*
-- [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](5ee1a6d6-30cd-4b7f-8120-13208377f0fe.md) · *ft*
-- [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](5f5eee0d-8322-40e6-9b11-ebf542a35c42.md) · *ft*
-- [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](5fdaea86-07d8-4736-bb54-a00b9f3dbaf3.md) · *ft*
-- [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](60bee3f9-7f4c-4526-bf1f-fc1038250ff0.md) · *ft*
-- [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](683209d9-1f64-4518-ac94-32ce10e2c0dd.md) · *ft*
-- [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](6decbaf6-a856-43c7-a791-154ed465acc8.md) · *ft*
-- [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](80a1b874-697e-4e60-b00f-86250b9fe689.md) · *ft*
-- [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](80f6b2d7-1098-494c-b8e8-b439d0cc5151.md) · *ft*
-- [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](836e5ff8-0845-4ecb-b2b1-18bf34204844.md) · *ft*
-- [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](87cc09bb-d328-480e-aaeb-e3c34fa93fd8.md) · *ft*
-- [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](88e27b0b-db6c-4814-9785-72c4f8e64d97.md) · *ft*
-- [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](92d427f7-0deb-4691-beb1-ad1cebffc488.md) · *ft*
 - [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](92d97613-bb9a-4451-adf6-1c203c8fdbcc.md) · *ft*
-- [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](93e2f9fe-43a7-4fb7-a4f3-50e40e88c773.md) · *ft*
-- [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](9b861f30-fa81-4253-82f0-af121a39a5b3.md) · *ft*
-- [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](b362534f-b02a-4d87-bd45-6e4715d4cbd9.md) · *ft*
-- [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](b8d7d2bf-c5fd-43a3-8e2b-a033cda9aef2.md) · *ft*
-- [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](befc4a81-58f6-42d5-83d7-cc45f3d25644.md) · *ft*
-- [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](bf6ab223-cc10-4c62-bcf1-00eb46b87066.md) · *ft*
-- [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](c0335314-434f-4316-997f-040ef55f33d0.md) · *ft*
-- [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](c776c042-c361-427f-9942-180da7dc79ea.md) · *ft*
-- [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](c7993d3f-7ffe-4e24-ab7c-9595928418bb.md) · *ft*
-- [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](e3dd70a3-ab8a-406e-aad5-32c95894facb.md) · *ft*
-- [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](f3108a4a-4740-4028-aa9d-a636e7dc5fb2.md) · *ft*
-- [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](fe066658-5b12-4938-9eda-2fb786fc2aff.md) · *ft*
 - [Letter: A veritable acronym soup](4e6b27b4-d951-4c75-9fee-a002ac31d13d.md) · *ft*
 - [Letter: Russian oil shipments are accident waiting to happen](224773bd-2edd-4554-8ff9-7d3e285be394.md) · *ft*
 - [Letter: Fed and Treasury have the tools to avoid debt default](bdf9800e-edbe-4336-b568-35ec721d6b93.md) · *ft*

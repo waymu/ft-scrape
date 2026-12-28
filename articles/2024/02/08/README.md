@@ -1,6 +1,6 @@
 # 2024-02-08
 
-157 articles · [February 2024](../README.md)
+125 articles · [February 2024](../README.md)
 
 - [Letter: Defla­tion warn­ing](94f07a58-2227-4ef9-819f-05d90d9159f4.md) · *ft*
 - [FT Crossword: Number 17,650](e15f0804-eb42-4c9f-92b4-0144c492a137.md) · *ft*
@@ -125,37 +125,5 @@
 - [Ex-TikTok executive claims she was fired for lacking ‘docility and meekness’](eece548c-4d84-447c-89fb-6ec2a5146d3b.md) · *technology*
 - [Cyril Ramaphosa kicks off pivotal South Africa election campaign](cc950b43-fbb5-4e84-8506-210b1ffd6665.md) · *ft*
 - [Local authorities in England face deadline to publish overdue accounts](d9f59fe0-d782-4053-9a54-2f461293796a.md) · *ft*
-- [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](054c9507-fbd7-482a-a9db-45136a4456ca.md) · *ft*
-- [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](076fda3c-6d5b-4c1b-97eb-633a58384b3b.md) · *ft*
-- [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](0c12ee55-d202-4b28-a8b7-af954d991425.md) · *ft*
-- [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](0d9812ff-15e0-46fc-bf90-c8cd0d78ba7e.md) · *ft*
-- [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](0ddf01e6-4008-4395-8f80-2381385b73a1.md) · *ft*
-- [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](147173f1-9f20-409e-8c7e-193535509c1d.md) · *ft*
-- [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](2385d276-7d72-43ea-9921-93f1a97bc781.md) · *ft*
-- [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](2e4df757-d43b-432c-9af1-39c80eb67689.md) · *ft*
-- [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](30ac31e2-c895-46f2-b144-f6f5e674be92.md) · *ft*
-- [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](328eeb6b-f34f-4090-824c-b72e4b74a699.md) · *ft*
-- [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](37246864-31e2-4a1b-8470-f902141a34b9.md) · *ft*
-- [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](3e272c2c-ebcb-4b27-b63b-364b34c8fa7d.md) · *ft*
 - [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](40413894-3612-4228-8435-fb6af2659eb2.md) · *equities*
-- [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](43723137-674b-4977-a411-876bff2d45cd.md) · *ft*
-- [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](49a8346f-1ebc-4e10-93b5-99591ac7c84a.md) · *ft*
-- [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](4c3174ba-4fc8-4853-b281-669fd1809d1e.md) · *ft*
-- [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](5f519299-07ce-451e-ad3e-006a7e310f61.md) · *ft*
-- [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](6951dea7-12ad-4e5b-bdd0-fa48054c8bfc.md) · *ft*
-- [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](6997b8fc-3d83-4a8a-9b65-8c1f20b602de.md) · *ft*
-- [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](6b18bbfe-4a47-4bfc-8dbc-404b55fc8df8.md) · *ft*
-- [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](713125b8-dc4b-43c4-8bb7-83c6b5059757.md) · *ft*
-- [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](77013514-383a-41e1-b068-45a79109b220.md) · *ft*
-- [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](82922f13-2930-4f5e-8bfc-14d28a4c3c40.md) · *ft*
-- [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](9028218e-4b3a-4dde-8ea1-1bc0bdd53dbb.md) · *ft*
-- [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](a7379693-0b98-464c-85f2-0595db457ade.md) · *ft*
-- [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](b979becd-3e77-4d42-92e9-6f5bd6cffd1d.md) · *ft*
-- [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](bb176d4d-151f-40b4-beaf-ab52135460d5.md) · *ft*
-- [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](cd00b8c2-aac0-4aed-941d-af64a9853b55.md) · *ft*
-- [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](df730c7d-5763-4d07-9b43-2c59495ddc5c.md) · *ft*
-- [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](e248af79-dcae-4eac-8205-ee337c0106f4.md) · *ft*
-- [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](f1614a2e-1f03-47e3-b419-d0ea43759542.md) · *ft*
-- [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](f2178e6b-501d-4c7c-be32-4a70b03b0153.md) · *ft*
-- [News updates from February 9: S&P 500 finishes above 5,000, Sunak notches capital gains of £1.8mn in 2023](fd5a1cdf-7bf0-4307-a1cb-b0a0d04c7500.md) · *ft*
 - [Vladimir Putin hints at swapping US reporter Evan Gershkovich for Russian assassin](b2ad95d3-8754-4e36-a164-d6a7c28b51d3.md) · *ft*

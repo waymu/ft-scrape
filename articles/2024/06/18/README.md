@@ -1,6 +1,6 @@
 # 2024-06-18
 
-151 articles · [June 2024](../README.md)
+111 articles · [June 2024](../README.md)
 
 - [Tories face landslide election losses](b08e924c-5732-4c0c-8a25-95e6f2b8c65d.md) · *ft*
 - [Letter: Where’s the cost benefit analysis on desegregation?](3a6cfc21-bc81-43b9-973f-ebac2922c6c3.md) · *ft*
@@ -48,25 +48,6 @@
 - [The sellside obviously isn’t talking about a second US Civil War. Should it?](a1c839c8-cc0b-4c33-af4d-840544307d89.md) · *alphaville*
 - [Toyota shareholders re-elect chair amid governance concerns](9bde71f4-2183-423e-95db-6886d4c525aa.md) · *ft*
 - [Rich countries plan to buy more gold despite record price](578237db-be6e-4df7-a1bc-0e72e8837636.md) · *markets*
-- [UK election updates from June 18: Labour to win 453 seats, says Ipsos poll](2a087785-46a3-48aa-87e5-b1157e32b576.md) · *ft*
-- [UK election updates from June 18: Labour to win 453 seats, says Ipsos poll](34fee5b0-d089-4803-adbb-6431d4206b25.md) · *ft*
-- [UK election updates from June 18: Labour to win 453 seats, says Ipsos poll](3c5d0e8b-02b0-4558-b936-b2061e6c13dd.md) · *ft*
-- [UK election updates from June 18: Labour to win 453 seats, says Ipsos poll](409c10d3-7ed2-4eff-abdc-10c18fe0a690.md) · *ft*
-- [UK election updates from June 18: Labour to win 453 seats, says Ipsos poll](4ff4be5f-0de6-4494-a5aa-fcea6ac8a4d6.md) · *ft*
-- [UK election updates from June 18: Labour to win 453 seats, says Ipsos poll](5eaede90-f4f8-4ecd-8b34-070d8d0aed0e.md) · *ft*
-- [UK election updates from June 18: Labour to win 453 seats, says Ipsos poll](5f7a5421-1d5b-4bb8-b6a1-e0791fc9ac9a.md) · *ft*
-- [UK election updates from June 18: Labour to win 453 seats, says Ipsos poll](6a0481bc-064b-4f1e-b942-9b3b42695ece.md) · *ft*
-- [UK election updates from June 18: Labour to win 453 seats, says Ipsos poll](6f3434af-e9c1-4929-a3da-b7b144ff70d5.md) · *ft*
-- [UK election updates from June 18: Labour to win 453 seats, says Ipsos poll](80d688ba-72a1-42a6-9eca-56acfef2611b.md) · *ft*
-- [UK election updates from June 18: Labour to win 453 seats, says Ipsos poll](8a87acbb-016e-466d-b084-82957b2788aa.md) · *ft*
-- [UK election updates from June 18: Labour to win 453 seats, says Ipsos poll](8bda27bc-4359-43c4-a893-9c0d3c0c8a52.md) · *ft*
-- [UK election updates from June 18: Labour to win 453 seats, says Ipsos poll](8d47e81f-da4b-428f-9a41-df52768c993a.md) · *ft*
-- [UK election updates from June 18: Labour to win 453 seats, says Ipsos poll](98706334-79bc-4055-b324-a88fe5359751.md) · *ft*
-- [UK election updates from June 18: Labour to win 453 seats, says Ipsos poll](9c06ac05-7080-4a8d-9d4d-9808935bdec5.md) · *ft*
-- [UK election updates from June 18: Labour to win 453 seats, says Ipsos poll](a1c4ca49-0f24-4f6b-9d1d-2771729a64e6.md) · *ft*
-- [UK election updates from June 18: Labour to win 453 seats, says Ipsos poll](d589c913-5e6e-4bc7-9073-440d37efacff.md) · *ft*
-- [UK election updates from June 18: Labour to win 453 seats, says Ipsos poll](d739b3f5-33b6-491b-9f82-aff9890c1268.md) · *ft*
-- [UK election updates from June 18: Labour to win 453 seats, says Ipsos poll](e5e46a2c-6d00-4f18-af89-edd74af41209.md) · *ft*
 - [UK election updates from June 18: Labour to win 453 seats, says Ipsos poll](f5565db2-1d88-4dcf-be24-7c9dd3c12dcd.md) · *ft*
 - [Could the Lib Dems become the official opposition?](e9b9b4e5-b1d5-4128-9822-9c648ac19c8e.md) · *ft*
 - [Shell beats Saudi Aramco to Temasek’s LNG business](2a4ffd8f-2453-4f6c-b376-984ef4929f93.md) · *markets*
@@ -126,27 +107,6 @@
 - [TikTok child privacy complaint referred to US justice department](6b2cacc6-eda1-4957-a9ad-efa6e2c057ad.md) · *technology*
 - [FirstFT: Nvidia overtakes Apple and Microsoft to become the world’s most valuable company](d9a8ecc8-b170-4c3f-99c0-9070f0590d3c.md) · *martin-wolf*
 - [Can an ‘AI interviewer’ hire better than a human?](bac0115d-c97f-4521-bde0-aa834499de01.md) · *technology*
-- [News updates from June 19: Hizbollah warns of fight ‘without limits’; UK inflation returns to 2% target](051e3fcd-ea98-4594-8f9e-18805b48ab77.md) · *ft*
-- [News updates from June 19: Hizbollah warns of fight ‘without limits’; UK inflation returns to 2% target](08fa7362-3cbf-47e5-981b-d30c0b10ff7f.md) · *ft*
-- [News updates from June 19: Hizbollah warns of fight ‘without limits’; UK inflation returns to 2% target](1374063f-2d5a-4811-87f3-d7f4540eb13b.md) · *ft*
-- [News updates from June 19: Hizbollah warns of fight ‘without limits’; UK inflation returns to 2% target](17b1d73a-8d7c-4c64-a13a-6f32813eacd1.md) · *ft*
-- [News updates from June 19: Hizbollah warns of fight ‘without limits’; UK inflation returns to 2% target](1cfc31b3-0c1a-4ba5-8fc1-391f867168c6.md) · *ft*
-- [News updates from June 19: Hizbollah warns of fight ‘without limits’; UK inflation returns to 2% target](2df70de7-1eae-4d34-8e75-0d4d8c9bd818.md) · *ft*
-- [News updates from June 19: Hizbollah warns of fight ‘without limits’; UK inflation returns to 2% target](3b1ab3ec-fbf5-454c-ba6a-8ab08a3b0939.md) · *ft*
-- [News updates from June 19: Hizbollah warns of fight ‘without limits’; UK inflation returns to 2% target](4b196654-9eb9-4d37-b7d5-980c649eeec9.md) · *ft*
-- [News updates from June 19: Hizbollah warns of fight ‘without limits’; UK inflation returns to 2% target](4b2066ee-e497-4ab0-9c83-5e7208e2f393.md) · *ft*
-- [News updates from June 19: Hizbollah warns of fight ‘without limits’; UK inflation returns to 2% target](63a89521-cd7e-4b6c-aa97-385a030dfb68.md) · *ft*
-- [News updates from June 19: Hizbollah warns of fight ‘without limits’; UK inflation returns to 2% target](66343dd2-9b53-452b-acac-23c48d6725a7.md) · *ft*
-- [News updates from June 19: Hizbollah warns of fight ‘without limits’; UK inflation returns to 2% target](83b95d9d-2462-4d76-ac24-6850591bb96c.md) · *ft*
-- [News updates from June 19: Hizbollah warns of fight ‘without limits’; UK inflation returns to 2% target](b85c2cdf-1e56-4e99-bdc9-bf15fe9cf7a2.md) · *ft*
-- [News updates from June 19: Hizbollah warns of fight ‘without limits’; UK inflation returns to 2% target](c1b48cee-3488-495e-841e-9e97319986b2.md) · *ft*
-- [News updates from June 19: Hizbollah warns of fight ‘without limits’; UK inflation returns to 2% target](c3083a27-ea44-496a-b16c-89ea189462d5.md) · *ft*
-- [News updates from June 19: Hizbollah warns of fight ‘without limits’; UK inflation returns to 2% target](c331c66e-4338-4e8d-a282-620f297aa1e7.md) · *ft*
-- [News updates from June 19: Hizbollah warns of fight ‘without limits’; UK inflation returns to 2% target](cd3f2650-889f-4bd6-ad3f-830efbd380dc.md) · *ft*
-- [News updates from June 19: Hizbollah warns of fight ‘without limits’; UK inflation returns to 2% target](e1b04de9-623e-422f-a590-c97927e1ace9.md) · *ft*
-- [News updates from June 19: Hizbollah warns of fight ‘without limits’; UK inflation returns to 2% target](e5a0a1ce-1cf4-4509-a576-96b0babc4386.md) · *ft*
-- [News updates from June 19: Hizbollah warns of fight ‘without limits’; UK inflation returns to 2% target](ecb07cc7-c6f7-4d67-9115-4348a7d16a64.md) · *ft*
-- [News updates from June 19: Hizbollah warns of fight ‘without limits’; UK inflation returns to 2% target](f28eecbe-218c-4515-b024-dded09ec5f2a.md) · *ft*
 - [News updates from June 19: Hizbollah warns of fight ‘without limits’; UK inflation returns to 2% target](f620c03a-e1fc-411c-8309-9e9b1b8876e1.md) · *ft*
 - [Caution kills the Golden Goose IPO](257da692-7576-4913-9b5b-13f060fe4ea4.md) · *alphaville*
 - [FT Crossword: Number 17,766](84b3124c-3cee-4cc2-8c97-3aacdae5d0ac.md) · *ft*

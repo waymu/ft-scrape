@@ -1,6 +1,6 @@
 # 2022-05-17
 
-165 articles · [May 2022](../README.md)
+121 articles · [May 2022](../README.md)
 
 - [Johnson threatens unilateral action on NI protocol](592ee0c9-f22c-44ea-a33d-63125b78f121.md) · *ft*
 - [US eases Cuba policy to allow more travel and remittances](16142e35-0a50-4d06-810b-c962cf296533.md) · *ft*
@@ -112,51 +112,7 @@
 - [Japan’s chip industry faces old challenge: scaling up production](0a1287c6-d866-4c36-b3ba-81aa49883213.md) · *technology*
 - [How to ask for a pay rise – and when to give one](d28b95ee-0047-4941-8245-8cc645d2f84b.md) · *technology*
 - [How to ask for a pay rise – and when to give one](412c6b12-c9cb-4118-9573-143f0e3308f2.md) · *ft*
-- [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](074826c0-b6e5-4920-8b3a-543230232acc.md) · *ft*
-- [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](0cd45849-b81a-4230-ac62-9b98cd069f40.md) · *ft*
-- [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](0ed601a5-c544-47e2-8049-94caf298cbfa.md) · *ft*
-- [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](11eaf6c9-037f-4878-92c7-154b7dc35bb5.md) · *ft*
-- [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](14e1f598-df03-41df-b5b0-5c96312111d2.md) · *ft*
-- [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](2752158f-0385-47c5-8a23-a98358f621c0.md) · *ft*
-- [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](2766bc68-9a1b-4a75-8f41-ddb8b705a4dd.md) · *ft*
-- [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](2a0662cd-bc93-4465-85d5-b8e83dc3ec45.md) · *ft*
-- [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](2b394030-202d-4db3-b924-7837d3aea911.md) · *ft*
-- [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](30d81824-fd23-4bf8-b17e-c8ac603e4a3a.md) · *ft*
-- [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](3173a00d-7e27-46b7-90f2-b8c2bd669e1a.md) · *ft*
-- [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](386086f8-0dc3-4e78-94c7-63e9a2afb5b9.md) · *ft*
-- [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](389d76ff-9c36-4fa5-b674-d1d1ded597d6.md) · *ft*
-- [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](4743f16a-46ce-4b49-bef3-f2f7e14cd53b.md) · *ft*
-- [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](529c399e-eccf-4684-a9a5-1249a056f480.md) · *ft*
-- [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](5d3ee6e4-925e-4f48-aa41-ee2870a004c5.md) · *ft*
-- [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](62ffb2c8-7e88-4599-88d1-bb4f926e6d7b.md) · *ft*
-- [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](642be318-ee33-4d90-b93f-469d90dc12ef.md) · *ft*
-- [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](6bef8632-2bbe-4c5d-8f87-2feaec4967e7.md) · *ft*
-- [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](6cf0fb0c-caf8-4214-a7a8-b87872115251.md) · *ft*
-- [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](72289e31-e4af-4175-a4f1-43fca14a0d5b.md) · *ft*
-- [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](88d9f4e6-ef65-4d32-b052-0ee3bc55485e.md) · *ft*
-- [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](8a9b1132-45cd-4444-b6c8-cdbc9329ca8d.md) · *ft*
-- [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](91b255fb-68d3-4f0d-801b-f78dd4d1f03a.md) · *ft*
-- [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](91ba85aa-7a9c-483b-857a-f23461b9fcb8.md) · *ft*
 - [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](951f5ba2-0a0e-40ea-b7e7-ec5f6846ff0f.md) · *ft*
-- [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](96abd4c5-4d8b-4e3e-807b-39a28c5b8053.md) · *ft*
-- [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](a7663723-a490-451c-a17f-b6f60c41fff4.md) · *ft*
-- [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](a80c6efb-3aa7-4c5e-9cd3-12bd217fe0b9.md) · *ft*
-- [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](b5b026d5-e233-427f-9174-b5c6d890c92d.md) · *ft*
-- [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](bbcd51f1-5ab4-4e33-9c9a-974ba0f70e57.md) · *ft*
-- [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](be2790bf-69ed-452c-8e3b-158975517e64.md) · *ft*
-- [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](bef57040-0727-4c96-815c-8b73432b01e4.md) · *ft*
-- [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](c1f92cc3-871e-41f6-8ce3-0013e64c5536.md) · *ft*
-- [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](c21bfea0-efd9-4f47-91cf-335725a61078.md) · *ft*
-- [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](c7f11fb3-477a-4e3b-874d-6854395bae10.md) · *ft*
-- [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](d6cdcc5b-33a4-4629-8f51-67d8b1b9e615.md) · *ft*
-- [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](d9120475-0145-4bdd-8e1c-6723347496d7.md) · *ft*
-- [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](df51dada-660c-41cb-824e-79a572217b16.md) · *ft*
-- [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](e3ce01c1-9c71-425c-ae62-a1df7eaa9791.md) · *ft*
-- [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](e62bb9a7-c27e-4a7f-91e9-f41d17620ab7.md) · *ft*
-- [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](ea707973-9116-4b75-baae-8d7ce495805d.md) · *ft*
-- [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](eaec18b2-4e24-4efb-9374-bcf0d49293a4.md) · *ft*
-- [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](ebcfa8c3-5bc7-4708-a743-b4b29760783d.md) · *ft*
-- [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](f583dc72-98de-4f05-ba32-e1eede320907.md) · *ft*
 - [Letter: It’s possible Ukraine could retake all of its territories](cd503513-4dea-48d1-b1fb-25f9ad902c14.md) · *ft*
 - [FT Crossword: Number 17,097](8da98673-f85b-4eeb-a610-e55783649a68.md) · *ft*
 - [Letter: Invoking Pushkin’s words to make sense of conflict](61197586-87c6-468f-9bac-8dd05d97c597.md) · *ft*

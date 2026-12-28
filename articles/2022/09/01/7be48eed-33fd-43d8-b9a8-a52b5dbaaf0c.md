@@ -9,7 +9,7 @@ rss_pub_date: "2022-09-01T22:47:33.809Z"
 barrier: null
 word_count: null
 paragraphs: 6
-fetched_at: "2026-12-16T20:35:45.562Z"
+fetched_at: "2026-12-16T19:46:27.858Z"
 sections: []
 tags: []
 source: "sweep"
@@ -19,7 +19,7 @@ source: "sweep"
 
 *[ft.com](https://www.ft.com/content/7be48eed-33fd-43d8-b9a8-a52b5dbaaf0c) · Published 2022-09-01T22:47:33.809Z*
 
-![image](https://images.ft.com/v3/image/raw/ftcms%3A36a033c9-8311-46c0-872f-3404cb217dba?source=next-article&fit=scale-down&quality=highest&width=700&dpr=1)
+![image](https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F36a033c9-8311-46c0-872f-3404cb217dba.png?source=next-article&fit=scale-down&quality=highest&width=700&dpr=1)
 *© Reuters*
 
 Lossmaking yoghurt producer Chobani has withdrawn its plans to go public in the latest illustration of the severe weakness in the US listings market.

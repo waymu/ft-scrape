@@ -1,6 +1,6 @@
 # 2024-08-19
 
-127 articles · [August 2024](../README.md)
+101 articles · [August 2024](../README.md)
 
 - [Letter: Question for the professor](daf32fa6-8766-4337-8a5a-35ac01979cac.md) · *ft*
 - [Letter: Housebuilder ‘oligopsony’](61e75e4d-f8f0-4029-9cfa-faab32d26875.md) · *ft*
@@ -95,33 +95,7 @@
 - [What caused the fatal sinking of the superyacht Bayesian?](1db169f0-8040-4150-900e-68c9b0174b8d.md) · *ft*
 - [FirstFT: Harris’s economic plans under scrutiny against Democratic convention backdrop](dbb93786-fd63-4437-bc8b-3588e2ef8b65.md) · *ft*
 - [Kamala Harris backs plan to raise US corporate tax rate to 28%](77841ed0-f2d2-4fea-a957-dd0b78a371c1.md) · *ft*
-- [News updates from August 20: Edgar Bronfman Jr makes offer for Paramount; Canadian railway shutdown nears](03954569-3850-4372-98d0-4005e4e9dce3.md) · *ft*
-- [News updates from August 20: Edgar Bronfman Jr makes offer for Paramount; Canadian railway shutdown nears](0a5a4b79-96c1-47b1-bdbf-d5732e57fddb.md) · *ft*
-- [News updates from August 20: Edgar Bronfman Jr makes offer for Paramount; Canadian railway shutdown nears](278ebeef-96d4-40c4-850a-969f804b1db0.md) · *ft*
-- [News updates from August 20: Edgar Bronfman Jr makes offer for Paramount; Canadian railway shutdown nears](29733cc1-c426-4fd7-98f7-a2213c4ecf47.md) · *ft*
-- [News updates from August 20: Edgar Bronfman Jr makes offer for Paramount; Canadian railway shutdown nears](2f035cea-b396-4e22-9d7f-ef4ea942c6cd.md) · *ft*
-- [News updates from August 20: Edgar Bronfman Jr makes offer for Paramount; Canadian railway shutdown nears](568f7476-f9c1-47b0-81c1-e4c55adfb9a6.md) · *ft*
-- [News updates from August 20: Edgar Bronfman Jr makes offer for Paramount; Canadian railway shutdown nears](67051be2-a6a2-4898-92a6-be298be21155.md) · *ft*
 - [News updates from August 20: Edgar Bronfman Jr makes offer for Paramount; Canadian railway shutdown nears](7103c4c6-f1a2-4d53-a3e6-9e9ceb8da434.md) · *ft*
-- [News updates from August 20: Edgar Bronfman Jr makes offer for Paramount; Canadian railway shutdown nears](73c8ef88-b739-4033-b93c-d9967101925a.md) · *ft*
-- [News updates from August 20: Edgar Bronfman Jr makes offer for Paramount; Canadian railway shutdown nears](79cca052-84c0-4870-81d3-46c7ebd5a135.md) · *ft*
-- [News updates from August 20: Edgar Bronfman Jr makes offer for Paramount; Canadian railway shutdown nears](7d831265-4ef4-4c6e-b652-ede922c8e0a3.md) · *ft*
-- [News updates from August 20: Edgar Bronfman Jr makes offer for Paramount; Canadian railway shutdown nears](863ec020-8aa2-4d17-97ee-d65b1cbc024b.md) · *ft*
-- [News updates from August 20: Edgar Bronfman Jr makes offer for Paramount; Canadian railway shutdown nears](8716ae88-10da-4fa1-9ffd-148fe7a8fd58.md) · *ft*
-- [News updates from August 20: Edgar Bronfman Jr makes offer for Paramount; Canadian railway shutdown nears](94e315f5-4b7c-43bb-be38-2828957f5434.md) · *ft*
-- [News updates from August 20: Edgar Bronfman Jr makes offer for Paramount; Canadian railway shutdown nears](98d9640a-b58a-4996-963b-53ae6fcc0d43.md) · *ft*
-- [News updates from August 20: Edgar Bronfman Jr makes offer for Paramount; Canadian railway shutdown nears](a7013011-5e89-4fb3-a5f1-9d555c2d801a.md) · *ft*
-- [News updates from August 20: Edgar Bronfman Jr makes offer for Paramount; Canadian railway shutdown nears](a985e7e3-d056-4b30-8137-96235cfce863.md) · *ft*
-- [News updates from August 20: Edgar Bronfman Jr makes offer for Paramount; Canadian railway shutdown nears](aa4c3368-6529-4d35-a78f-3f8a0fec66e2.md) · *ft*
-- [News updates from August 20: Edgar Bronfman Jr makes offer for Paramount; Canadian railway shutdown nears](badc3b15-d021-4265-88d1-b829a264243c.md) · *ft*
-- [News updates from August 20: Edgar Bronfman Jr makes offer for Paramount; Canadian railway shutdown nears](ccea827e-25b6-48df-b994-1286c5cf79a8.md) · *ft*
-- [News updates from August 20: Edgar Bronfman Jr makes offer for Paramount; Canadian railway shutdown nears](ce3b3402-f840-4838-988b-4d81aafb1247.md) · *ft*
-- [News updates from August 20: Edgar Bronfman Jr makes offer for Paramount; Canadian railway shutdown nears](d7494650-5f93-44a2-9060-173ae95672de.md) · *ft*
-- [News updates from August 20: Edgar Bronfman Jr makes offer for Paramount; Canadian railway shutdown nears](de544dd8-af2a-4412-9b63-8e2d0a1f378e.md) · *ft*
-- [News updates from August 20: Edgar Bronfman Jr makes offer for Paramount; Canadian railway shutdown nears](e173b7d2-a13e-4e43-9126-5a83f7d30ae2.md) · *ft*
-- [News updates from August 20: Edgar Bronfman Jr makes offer for Paramount; Canadian railway shutdown nears](ee8917ab-e59a-479e-a592-36652d124b9e.md) · *ft*
-- [News updates from August 20: Edgar Bronfman Jr makes offer for Paramount; Canadian railway shutdown nears](f675fbae-84b4-439c-b50d-c32a6d22eca3.md) · *ft*
-- [News updates from August 20: Edgar Bronfman Jr makes offer for Paramount; Canadian railway shutdown nears](f8cfd536-3423-47e1-b601-33bcfcdebb81.md) · *ft*
 - [FT Crossword: Number 17,819](b549713d-eea4-4609-b5b5-ee252a58ae0a.md) · *ft*
 - [Letter: Struggling universities can top up with T-level pupils](dca40d50-d21a-4399-88d9-3795b33eceff.md) · *ft*
 - [Brew’s who: an insider guide to Melbourne’s craft beer scene](28674d94-6884-4e7b-8115-dd19bd302629.md) · *ft*

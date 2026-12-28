@@ -1,6 +1,6 @@
 # 2026-03-14
 
-107 articles · [March 2026](../README.md)
+67 articles · [March 2026](../README.md)
 
 - [FT Crossword: Number 18,318](931e2362-b084-4c4f-8616-c6e242dd5f66.md) · *ft*
 - [FT Crossword: Polymath number 1,378](8b670b67-7cdd-4039-b4ac-1859d00b3f47.md) · *ft*
@@ -68,44 +68,4 @@
 - [Where are the Houthis?](dbd87981-581b-4ede-93c8-853c252db025.md) · *ft*
 - [Donald Trump puts Japan’s Sanae Takaichi under pressure with call to send warships](f21ad35f-bfd2-4c48-929e-3bfc7e5a2d14.md) · *ft*
 - [US oil groups in line for $63bn windfall from Gulf war disruption](37d49e35-8d0e-4ea6-9db8-74183101f204.md) · *markets*
-- [Middle East war day 16 as it happened: Oil prices jump nearly 3% as markets open](0337dac2-274c-4cb8-8618-8f88cc847c09.md) · *ft*
-- [Middle East war day 16 as it happened: Oil prices jump nearly 3% as markets open](104d75da-ab32-44b4-987f-8bc5d31d196f.md) · *ft*
-- [Middle East war day 16 as it happened: Oil prices jump nearly 3% as markets open](1114b304-b161-44ba-b43b-564526cea176.md) · *ft*
-- [Middle East war day 16 as it happened: Oil prices jump nearly 3% as markets open](11fc02f6-5cce-47b5-a2ef-283153b246c3.md) · *ft*
-- [Middle East war day 16 as it happened: Oil prices jump nearly 3% as markets open](162d8ce3-2278-4b8a-9a72-4b1bdc33d74c.md) · *ft*
-- [Middle East war day 16 as it happened: Oil prices jump nearly 3% as markets open](2e5f60e1-8f60-4c83-bbcd-8f5754a501b6.md) · *ft*
-- [Middle East war day 16 as it happened: Oil prices jump nearly 3% as markets open](3d5d3a18-d175-44ea-8f3e-07afdde7fd72.md) · *ft*
-- [Middle East war day 16 as it happened: Oil prices jump nearly 3% as markets open](3f425c9d-7f1f-495f-b81a-6e15c9c4406e.md) · *ft*
-- [Middle East war day 16 as it happened: Oil prices jump nearly 3% as markets open](40a60262-a9cf-4584-af23-f38fed0bbb51.md) · *ft*
-- [Middle East war day 16 as it happened: Oil prices jump nearly 3% as markets open](476f9b01-1e34-4c19-969d-c124f1417122.md) · *ft*
-- [Middle East war day 16 as it happened: Oil prices jump nearly 3% as markets open](4b7051d5-0e1b-4d1d-aa26-8100711b4927.md) · *ft*
 - [Middle East war day 16 as it happened: Oil prices jump nearly 3% as markets open](4dd2173b-b283-41e4-8dee-4f04919dea68.md) · *ft*
-- [Middle East war day 16 as it happened: Oil prices jump nearly 3% as markets open](563775b0-af3d-494c-8a07-dd70ddaec02c.md) · *ft*
-- [Middle East war day 16 as it happened: Oil prices jump nearly 3% as markets open](5ac6e91f-5365-4895-9efc-07eaeb4837d6.md) · *ft*
-- [Middle East war day 16 as it happened: Oil prices jump nearly 3% as markets open](5ce2912d-382a-4559-9052-f3bc3faf45d3.md) · *ft*
-- [Middle East war day 16 as it happened: Oil prices jump nearly 3% as markets open](5d189d26-95d8-4dc0-be3b-4e41bc47f7f5.md) · *ft*
-- [Middle East war day 16 as it happened: Oil prices jump nearly 3% as markets open](5f053b6f-e07e-4834-ad08-d2c49580cb90.md) · *ft*
-- [Middle East war day 16 as it happened: Oil prices jump nearly 3% as markets open](61e10e41-14c1-4ff8-84d4-e5d4805bfbbc.md) · *ft*
-- [Middle East war day 16 as it happened: Oil prices jump nearly 3% as markets open](6674c50c-e3dc-4b26-b814-b66fdae26165.md) · *ft*
-- [Middle East war day 16 as it happened: Oil prices jump nearly 3% as markets open](6b16aa87-c584-4ecb-92eb-f415094ba3ec.md) · *ft*
-- [Middle East war day 16 as it happened: Oil prices jump nearly 3% as markets open](83a2569c-7c46-4042-8700-50bf8d759a01.md) · *ft*
-- [Middle East war day 16 as it happened: Oil prices jump nearly 3% as markets open](89be8e50-8efd-41e1-89b3-7c99b74db2d2.md) · *ft*
-- [Middle East war day 16 as it happened: Oil prices jump nearly 3% as markets open](8d955d65-96b1-4d7b-9721-b54a1cd248ac.md) · *ft*
-- [Middle East war day 16 as it happened: Oil prices jump nearly 3% as markets open](8faddb3d-a649-43b9-9b95-c92d888a7df3.md) · *ft*
-- [Middle East war day 16 as it happened: Oil prices jump nearly 3% as markets open](97d20ba4-957c-4266-8abc-1eb6f7bac7a3.md) · *ft*
-- [Middle East war day 16 as it happened: Oil prices jump nearly 3% as markets open](a178c259-4f0c-43b5-b220-f9819f7b5a25.md) · *ft*
-- [Middle East war day 16 as it happened: Oil prices jump nearly 3% as markets open](af68a62b-c247-4fe7-9571-f8c90b564879.md) · *ft*
-- [Middle East war day 16 as it happened: Oil prices jump nearly 3% as markets open](afc964a5-0c40-44e3-addd-527fd6232695.md) · *ft*
-- [Middle East war day 16 as it happened: Oil prices jump nearly 3% as markets open](afe8ecc2-ad78-4693-b388-f36d8dfc6021.md) · *ft*
-- [Middle East war day 16 as it happened: Oil prices jump nearly 3% as markets open](ca09c8c8-fe49-4fc3-9caa-99e1365bf3f7.md) · *ft*
-- [Middle East war day 16 as it happened: Oil prices jump nearly 3% as markets open](cd2399a7-a088-4142-a3a2-8437d80ddeb2.md) · *ft*
-- [Middle East war day 16 as it happened: Oil prices jump nearly 3% as markets open](e2219fa5-c212-4dcc-980c-7605225e28a9.md) · *ft*
-- [Middle East war day 16 as it happened: Oil prices jump nearly 3% as markets open](eb8ddccd-cc4c-4aef-b5e9-43d27c126a2d.md) · *ft*
-- [Middle East war day 16 as it happened: Oil prices jump nearly 3% as markets open](ed5c8fb8-3f09-4ac6-949c-6e6ec90cdfdf.md) · *ft*
-- [Middle East war day 16 as it happened: Oil prices jump nearly 3% as markets open](edc1bd1d-0567-4b1a-9512-73997b4b2079.md) · *ft*
-- [Middle East war day 16 as it happened: Oil prices jump nearly 3% as markets open](edda9d5e-6a9a-4eeb-950b-f4cc2907dafe.md) · *ft*
-- [Middle East war day 16 as it happened: Oil prices jump nearly 3% as markets open](ef501fde-717e-44da-a29d-61ce60fd425e.md) · *ft*
-- [Middle East war day 16 as it happened: Oil prices jump nearly 3% as markets open](f06039dc-8ea2-4290-8792-d4a42cb1f229.md) · *ft*
-- [Middle East war day 16 as it happened: Oil prices jump nearly 3% as markets open](f82990e0-664f-4212-b155-169bf2c84379.md) · *ft*
-- [Middle East war day 16 as it happened: Oil prices jump nearly 3% as markets open](f955052a-b021-4f5b-8653-f33b888cd6fc.md) · *ft*
-- [Middle East war day 16 as it happened: Oil prices jump nearly 3% as markets open](f97c5b35-c81d-47ab-86f3-219b1cb3913e.md) · *ft*

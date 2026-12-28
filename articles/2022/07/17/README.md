@@ -1,6 +1,6 @@
 # 2022-07-17
 
-85 articles · [July 2022](../README.md)
+44 articles · [July 2022](../README.md)
 
 - [China’s growth hopes rest on troubled local government financing vehicles](046ee12c-d15e-4f75-b66a-bc3a70cd4fc8.md) · *markets*
 - [The sultan, his family and a $15bn dispute over oil in Malaysia](0f4b655d-ef28-446a-8e3c-37090ef138da.md) · *ft*
@@ -37,48 +37,7 @@
 - [FirstFT: Half a trillion dollars wiped from fintech valuations](e79a9fc5-e081-4e56-8daa-25ce9a58e993.md) · *martin-wolf*
 - [Volodymyr Zelenskyy fires security chiefs over ‘treasonous’ officials](07399198-76d8-4b88-9650-92ae078bf321.md) · *ft*
 - [Samsung slips further behind TSMC in chipmaking race](bb13d912-773a-4c1a-bf33-358b3c40ca5a.md) · *technology*
-- [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](0b0f794d-19d8-43b9-8886-223dd2f02371.md) · *ft*
-- [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](117886db-8f7d-4248-beca-042b199503fa.md) · *ft*
-- [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](1c3b4a26-0cfa-415b-874c-5e9116980b89.md) · *ft*
-- [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](1e7e1acb-220b-4d6c-9d77-f5996f8502cc.md) · *ft*
-- [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](252f0810-33c0-47b4-a9d4-0178ee447c79.md) · *ft*
-- [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](2ddef8c1-e6da-40b2-8a45-7c08c39436a8.md) · *ft*
-- [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](2fcec95a-eb3f-45bf-8226-03b340e35d28.md) · *ft*
-- [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](3641cc2c-e36a-4d77-8dbe-14c2696919f1.md) · *ft*
-- [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](3bb3f7e6-3b70-4ba4-8208-49f0dfba8291.md) · *ft*
-- [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](453e3a8a-3cdd-411f-88b3-ca1f4e9e3403.md) · *ft*
-- [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](51409a89-0405-4d23-9872-c974fb57480f.md) · *ft*
-- [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](519767dc-0821-43f4-9622-0516abe0ad38.md) · *ft*
-- [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](52727f77-9839-46ac-873b-8ebc704c6d4b.md) · *ft*
-- [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](5553b82a-1221-4002-b2e2-520ec1408d00.md) · *ft*
-- [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](57b0a26d-61ef-49f6-9aa2-bf7033df210c.md) · *ft*
-- [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](5fba3519-e09e-4011-80f8-c28db2437ca7.md) · *ft*
 - [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](6821e7c9-9c81-41aa-a82c-3d818b1aaa6e.md) · *ft*
-- [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](68f881b2-26ca-40b6-9727-508121885470.md) · *ft*
-- [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](6e8afd5f-9c28-469c-92e7-f1fdd29fa770.md) · *ft*
-- [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](77c3c1f9-cac5-42e7-853e-4b94bf219a43.md) · *ft*
-- [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](7948b497-98b3-40c0-88af-1a2e83f42082.md) · *ft*
-- [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](79da38c6-ba9e-4dde-b2ca-79744dcbcae7.md) · *ft*
-- [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](7c9ada99-66a3-426f-8227-115e89b288c2.md) · *ft*
-- [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](7f77a57c-c244-476c-a688-f8598a8302fb.md) · *ft*
-- [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](865c6ea9-35b6-4032-b43a-a2a5623b61db.md) · *ft*
-- [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](885a9e07-3196-4e6b-8498-6cf0c371dec4.md) · *ft*
-- [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](8a3938f7-8392-4a83-958e-425e863b07d3.md) · *ft*
-- [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](8be07f32-624a-4cae-ab4a-71b80cdd1b79.md) · *ft*
-- [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](8fff715b-ba1f-4a10-8710-1dda49d7c510.md) · *ft*
-- [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](9132eb6e-2b86-41b8-a411-7b56f5eaec67.md) · *ft*
-- [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](913e1112-7822-44a7-b39c-1fc6fae65596.md) · *ft*
-- [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](aa4c1316-01dc-4f4f-aad6-eba7a2cf8b6b.md) · *ft*
-- [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](ac75f80e-d3bf-4c03-82ef-bec62b719b64.md) · *ft*
-- [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](aebc12ee-6ab2-42c0-968f-70876c824f7f.md) · *ft*
-- [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](b6e16ac7-a2ec-4dd3-99a9-9029e05a0a5c.md) · *ft*
-- [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](c70c7a96-4ec5-4cc3-87b5-9b08c8a9e999.md) · *ft*
-- [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](ccb75ba4-944c-44ca-afe9-b5b99f145ebc.md) · *ft*
-- [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](d2a17403-b616-45f6-a637-a0158a1e3450.md) · *ft*
-- [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](ea70aa2f-434c-4b38-97ff-9b72593c2025.md) · *ft*
-- [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](ecff1348-5864-411a-b18b-53927b588f57.md) · *ft*
-- [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](eee2244e-a81b-47f6-8675-246a9ecf767d.md) · *ft*
-- [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](faaf5250-6eb1-4733-a7ce-971aaa219fda.md) · *ft*
 - [Letter: Control energy prices or tax the war profiteers](41ccca46-8135-4dbc-8cdc-32a0581fe400.md) · *ft*
 - [Letter: A note from the west to Russia, with love](c491160a-a487-46fc-95a9-96b551a8e282.md) · *ft*
 - [Letter: The US isn’t laughing but making stupidity patriotic](e8fb1a75-3696-4fcb-adeb-24145bd6b38f.md) · *ft*

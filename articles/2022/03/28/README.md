@@ -1,6 +1,6 @@
 # 2022-03-28
 
-154 articles · [March 2022](../README.md)
+123 articles · [March 2022](../README.md)
 
 - [Letter: Saluting Ukraine and its legendary Cossack spirit](def82b45-334e-47aa-9400-52765e3f8bbb.md) · *ft*
 - [Letter: Zelensky’s digital soapbox sets dangerous precedent](10f707b8-a7f5-45b8-8fbd-409fde4ef8c6.md) · *ft*
@@ -124,35 +124,4 @@
 - [Correction: Mike Fulwood](eed6b9b7-faf2-4346-8eff-05e66ecbb4b2.md) · *ft*
 - [UK aerospace R&D receives fresh funding boost](9f8020bd-1690-43a1-b681-35aeec541f6b.md) · *ft*
 - [UK minister aims to triple solar power capacity by 2030](60a90c04-f7ea-4a20-ba07-00ca6abced86.md) · *ft*
-- [Live news from March 29: Russia says it will ease military activities in Kyiv, EU states expel Russian diplomats](051c6d3f-d7a2-4774-9094-a6a7a6bb12cf.md) · *ft*
-- [Live news from March 29: Russia says it will ease military activities in Kyiv, EU states expel Russian diplomats](061705b0-df1a-49c7-80ad-1dc8026c73d1.md) · *ft*
-- [Live news from March 29: Russia says it will ease military activities in Kyiv, EU states expel Russian diplomats](10a52373-e0ae-4fad-b354-d9f007e56683.md) · *ft*
-- [Live news from March 29: Russia says it will ease military activities in Kyiv, EU states expel Russian diplomats](13a373a6-559d-4407-8efa-0ac613485e19.md) · *ft*
-- [Live news from March 29: Russia says it will ease military activities in Kyiv, EU states expel Russian diplomats](1514684e-9783-4435-9157-1b7d5dcd48c4.md) · *ft*
-- [Live news from March 29: Russia says it will ease military activities in Kyiv, EU states expel Russian diplomats](27b62a2d-fc88-4466-89ac-1ffe1e74b736.md) · *ft*
-- [Live news from March 29: Russia says it will ease military activities in Kyiv, EU states expel Russian diplomats](2854d12a-d00e-4961-92de-e2a3684f0814.md) · *ft*
 - [Live news from March 29: Russia says it will ease military activities in Kyiv, EU states expel Russian diplomats](326062fb-5581-4dfa-bcba-32316ac8bbac.md) · *ft*
-- [Live news from March 29: Russia says it will ease military activities in Kyiv, EU states expel Russian diplomats](3892c408-7c93-4aff-a4d4-696243de3643.md) · *ft*
-- [Live news from March 29: Russia says it will ease military activities in Kyiv, EU states expel Russian diplomats](3936e160-915f-44cd-9163-7f5bab063377.md) · *ft*
-- [Live news from March 29: Russia says it will ease military activities in Kyiv, EU states expel Russian diplomats](3a29cda1-850e-4a50-aa55-b6f15df31a76.md) · *ft*
-- [Live news from March 29: Russia says it will ease military activities in Kyiv, EU states expel Russian diplomats](407bc8d2-482a-4a7d-ac5a-f476e1818aa7.md) · *ft*
-- [Live news from March 29: Russia says it will ease military activities in Kyiv, EU states expel Russian diplomats](425fe0f4-8cee-4588-86fb-d813514c1f36.md) · *ft*
-- [Live news from March 29: Russia says it will ease military activities in Kyiv, EU states expel Russian diplomats](4b5cd410-df22-4cf9-bb66-c3add3e4d221.md) · *ft*
-- [Live news from March 29: Russia says it will ease military activities in Kyiv, EU states expel Russian diplomats](521d67c7-a162-43de-a2fc-ee0a8907cb16.md) · *ft*
-- [Live news from March 29: Russia says it will ease military activities in Kyiv, EU states expel Russian diplomats](54b35c89-3aa6-4333-8502-c8bb302d27b5.md) · *ft*
-- [Live news from March 29: Russia says it will ease military activities in Kyiv, EU states expel Russian diplomats](5b988de9-71c2-4881-af25-34cea4e2a88c.md) · *ft*
-- [Live news from March 29: Russia says it will ease military activities in Kyiv, EU states expel Russian diplomats](5c7ecc79-3471-4d98-9e19-7a62abb258bf.md) · *ft*
-- [Live news from March 29: Russia says it will ease military activities in Kyiv, EU states expel Russian diplomats](60c63a03-6edf-4d57-a5b3-54676c346469.md) · *ft*
-- [Live news from March 29: Russia says it will ease military activities in Kyiv, EU states expel Russian diplomats](6d2dc53a-92a3-4bac-b4ae-5e731b86593b.md) · *ft*
-- [Live news from March 29: Russia says it will ease military activities in Kyiv, EU states expel Russian diplomats](74d305ad-367d-4eaa-8ecf-9d433d1b54d4.md) · *ft*
-- [Live news from March 29: Russia says it will ease military activities in Kyiv, EU states expel Russian diplomats](83ab12a5-33b0-4e23-85a1-b3cf87d085de.md) · *ft*
-- [Live news from March 29: Russia says it will ease military activities in Kyiv, EU states expel Russian diplomats](855e97ab-7208-47b7-83f6-5abeb4c8060a.md) · *ft*
-- [Live news from March 29: Russia says it will ease military activities in Kyiv, EU states expel Russian diplomats](917a21d9-418c-4d81-97bb-bddc5270da14.md) · *ft*
-- [Live news from March 29: Russia says it will ease military activities in Kyiv, EU states expel Russian diplomats](960a1d37-386b-4134-b568-8a62b7474500.md) · *ft*
-- [Live news from March 29: Russia says it will ease military activities in Kyiv, EU states expel Russian diplomats](9d025e28-72a2-40ef-9a1c-9deba65144ee.md) · *ft*
-- [Live news from March 29: Russia says it will ease military activities in Kyiv, EU states expel Russian diplomats](aff144e6-6060-4871-a449-a8a57c5b0b49.md) · *ft*
-- [Live news from March 29: Russia says it will ease military activities in Kyiv, EU states expel Russian diplomats](b3e97850-f308-4cc8-a6e1-4dcf16b9675b.md) · *ft*
-- [Live news from March 29: Russia says it will ease military activities in Kyiv, EU states expel Russian diplomats](cd59b5f3-6dc2-458d-9c3b-4020e372883e.md) · *ft*
-- [Live news from March 29: Russia says it will ease military activities in Kyiv, EU states expel Russian diplomats](e9c0cd6f-fe6b-4bd4-b697-07af1db2eab2.md) · *ft*
-- [Live news from March 29: Russia says it will ease military activities in Kyiv, EU states expel Russian diplomats](f49fee77-e25b-4bb6-ba9d-5384bdabffc5.md) · *ft*
-- [Live news from March 29: Russia says it will ease military activities in Kyiv, EU states expel Russian diplomats](f57d458f-0a03-457a-9fc6-bb0fbd974d49.md) · *ft*

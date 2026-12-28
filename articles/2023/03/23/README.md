@@ -1,6 +1,6 @@
 # 2023-03-23
 
-159 articles · [March 2023](../README.md)
+116 articles · [March 2023](../README.md)
 
 - [Letter: Credit Suisse, ‘cocos’ and administering the last rites](986f78ce-c16e-455e-8f15-38752ae8d7db.md) · *ft*
 - [Letter: England’s high-speed rail project has water solution](dc4d31d7-11c9-4455-8f72-106df4e49b85.md) · *ft*
@@ -117,47 +117,4 @@
 - [World Athletics upholds ban on Russian athletes ahead of Paris Olympics](5ba2e913-7fec-41f8-8376-ce0ba0e7d66a.md) · *ft*
 - [Benjamin Netanyahu vows to press on despite coalition splits over Israeli judicial reform](2b224755-1274-4deb-bb99-ecbcf8501144.md) · *ft*
 - [FirstFT: US chief executives return to China](4fdd6e3b-afe4-4ded-86f9-000218038b04.md) · *ft*
-- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](00010077-2b38-4824-81ed-befe3bd8978f.md) · *ft*
-- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](06822cc2-be15-46f8-93d1-7b2a195ae61c.md) · *ft*
-- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](0d77271c-df50-4bed-bc4f-1a3574fdc559.md) · *ft*
-- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](0f717ed2-3bed-4c07-99f2-be9b013abcaa.md) · *ft*
-- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](109e0eae-d9e1-4c57-89fa-cbd644bd3b33.md) · *ft*
-- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](127c021d-a257-4c17-a46e-3575914595ef.md) · *ft*
-- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](20896ca6-f5db-49ce-87ef-7e12a45ec7b9.md) · *ft*
-- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](21dc50e0-be08-4d01-b05e-8908e3edde7f.md) · *ft*
 - [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](299b95e2-eb19-4580-a18f-c4a700aaf774.md) · *ft*
-- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](38b7dd8a-4980-4d90-b480-859503fc9160.md) · *ft*
-- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](461216fc-eb42-431f-845f-197ad07f9ac5.md) · *ft*
-- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](4e35fd51-7be8-451b-b11f-6a2ec119a343.md) · *ft*
-- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](4fd5c394-a01a-43d4-bd6b-72aefb047739.md) · *ft*
-- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](517dceef-fa7a-4b3b-9e11-f07e7dfe0ca2.md) · *ft*
-- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](541c6ac4-a153-498f-8399-70e663094183.md) · *ft*
-- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](5423523a-22e2-4805-b949-ae5114fd3b72.md) · *ft*
-- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](55a0c3a1-2124-49e9-b111-10a44c02b4e1.md) · *ft*
-- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](5ab5a9e4-2e62-47d5-a196-242e9065c115.md) · *ft*
-- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](5c0d4270-729d-4c72-9656-18950bc6d430.md) · *ft*
-- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](5c46ba76-b78a-4fa3-bcba-7932b41c763c.md) · *ft*
-- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](691a7b51-ba1d-464e-b8dc-6a049e0b95ce.md) · *ft*
-- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](7ed638d5-338d-4069-9cc1-ee74f1dd66b3.md) · *ft*
-- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](89b0eb80-a726-47dc-bb85-758ca2008745.md) · *ft*
-- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](8bd3d353-a9a8-47fe-84ac-88ed7171e9f2.md) · *ft*
-- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](95e5ae88-d889-4d5f-8aec-a36efebc3868.md) · *ft*
-- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](9a0e272f-c569-42ba-9754-27a713044d8e.md) · *ft*
-- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](9acf3ed9-97aa-4255-95ba-122596f8254c.md) · *ft*
-- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](9c4975f2-8e0e-4b50-8d79-d0e95f07e309.md) · *ft*
-- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](b14efb92-b30f-4fc6-bf20-0cfaaecaca5c.md) · *ft*
-- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](b70f4e0e-2386-4355-bf23-f058099660f4.md) · *ft*
-- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](c1e1d713-3c2c-4ad5-b47e-feb1d3736296.md) · *ft*
-- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](c260afab-e145-4920-815d-1b7f756f7694.md) · *ft*
-- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](ceadade5-4c5e-438b-88e4-8d3bb3fc19e3.md) · *ft*
-- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](d2faf18e-1962-42fc-881b-01f4e905c19e.md) · *ft*
-- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](d52a5103-6d3a-4ac9-bbc9-247970b9da77.md) · *ft*
-- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](d7670787-daf6-4878-af9d-1e2644a4d846.md) · *ft*
-- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](dd9bd5a5-e6f3-4582-baa1-5736ad776fbf.md) · *ft*
-- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](e336ead0-3c9a-41cd-b316-70c139f3aa79.md) · *ft*
-- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](f5f93542-6e82-496a-86d7-6e711765df03.md) · *ft*
-- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](f69888cf-d3f2-4ff3-b542-e540ba3257e4.md) · *ft*
-- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](f6f32f7f-1d20-44e6-ae4b-7d2cddbc7911.md) · *ft*
-- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](f91a2bfe-4888-44e0-b85f-3304b1348a71.md) · *ft*
-- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](fa3cee69-9808-4a52-acbf-a2ddbeeb0d9a.md) · *ft*
-- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](fb731677-5980-4626-a80f-4e5b57745e24.md) · *ft*

@@ -1,6 +1,6 @@
 # 2024-10-15
 
-165 articles · [October 2024](../README.md)
+121 articles · [October 2024](../README.md)
 
 - [Letter: A few caveats about ‘new and rare company model’](d020e1ba-db5c-4a31-b918-5158ffb18387.md) · *ft*
 - [Letter: Google should take heart from break-up of AT&T](14d03c77-b0d1-43c8-9c9e-baf0d08e6a9d.md) · *ft*
@@ -112,51 +112,7 @@
 - [Why the pandemic couldn't kill the 100-hour week](f42571ea-d41c-4730-9ad6-b7919c351beb.md) · *ft*
 - [Has Boeing done enough to avoid the credit rating junk yard?](d39c8a8f-9f78-4b65-8344-3b4b7cc4fcb9.md) · *markets*
 - [Mexico’s Claudia Sheinbaum pitches certainty to wary US investors](8c65e3e9-19bf-4f57-bb4c-06721353e251.md) · *ft*
-- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](01781c04-9e88-4ddb-ab9d-9fbc05f7ef5d.md) · *ft*
-- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](02137f77-db52-456a-b928-71666920af12.md) · *ft*
-- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](0543fee2-a5c4-4632-8ff1-ffac07496536.md) · *ft*
-- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](18414d0f-5e54-4dfb-8c50-2a9e35873f91.md) · *ft*
-- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](1f793455-3a09-46bc-b532-810529c4ceee.md) · *ft*
-- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](272c617c-e774-4c30-8fcb-3a293e2e28b5.md) · *ft*
-- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](294bc6de-ff98-4b81-9f0b-c4f21f2c07b6.md) · *ft*
 - [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](2bd1b3fa-0bb4-4844-87e6-2e292b3cdb41.md) · *ft*
-- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](346149c0-3269-4f75-bc6d-ba5a67d5548f.md) · *ft*
-- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](391f085b-0f29-4f6e-9a23-07d3459e678e.md) · *ft*
-- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](3ab0fe8b-af48-46b7-8359-c201fa38ef26.md) · *ft*
-- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](3e69eb67-cd11-4f0f-8e99-d11fcd42033e.md) · *ft*
-- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](40d3dbbb-9ed1-4cba-b80d-b63847fd62ad.md) · *ft*
-- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](4831f757-e09d-4bc7-95d3-e08090d3971e.md) · *ft*
-- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](5a1474f4-0f87-432d-9682-7fa7b9d93876.md) · *ft*
-- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](5be25ebe-bb00-4425-949c-6422f8ac0e4b.md) · *ft*
-- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](6719df88-486d-4a4d-a84f-7709a76c4f49.md) · *ft*
-- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](6a6f7465-fd03-4cc2-9e79-4f638563383e.md) · *ft*
-- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](79c5383c-755e-41cf-b1f2-8637d3d34bb0.md) · *ft*
-- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](816023bb-c2d2-465b-896a-1e83a214308a.md) · *ft*
-- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](832824f8-68e4-434a-9b7a-e179ec67a1e1.md) · *ft*
-- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](86de4adf-7584-4f1f-b035-26edbdd183d2.md) · *ft*
-- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](877c9ee6-395e-4680-a673-99bf65451048.md) · *ft*
-- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](892c9aed-b641-4c97-85d0-4800a08fb362.md) · *ft*
-- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](8b19561d-9b93-4ee5-97ec-d4440908aa19.md) · *ft*
-- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](8c2aa377-e0a2-4b74-b659-8d3be3bebd11.md) · *ft*
-- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](8d493b20-5b5a-4707-b1c7-2c5558c22af4.md) · *ft*
-- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](91fcc0e0-6a21-41c5-b321-212f25df4f11.md) · *ft*
-- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](98636cd3-3f71-4ad5-a4ca-2bd45597216d.md) · *ft*
-- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](a726c6ee-9f9a-417e-943e-5132c5ed0cf9.md) · *ft*
-- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](aa69abc6-2c85-43e2-9ce1-0202ffd88f26.md) · *ft*
-- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](aac64a2a-5d1a-4bc7-8cb8-02874e19e0ba.md) · *ft*
-- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](b7e1d815-026d-418c-adbb-3470890064c8.md) · *ft*
-- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](be2e7df1-c614-4172-bb2a-4db54d82d4b3.md) · *ft*
-- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](c1d65349-e373-4b51-8b68-9233de4e779e.md) · *ft*
-- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](c31bcc7c-e09e-49a1-9282-1471fc39037b.md) · *ft*
-- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](c4fa71e3-f1fb-4fa9-94a6-2c79ce9a90fe.md) · *ft*
-- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](d278c326-54dc-4833-8f63-31d1a4cc75c1.md) · *ft*
-- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](e09cbd49-90ce-4fcb-909c-a69eabc4ee63.md) · *ft*
-- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](e2e4b699-97f0-4ddc-9ac7-15d7e8e9aea0.md) · *ft*
-- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](f739e486-f3d8-44cd-8912-2ca29e36fc5c.md) · *ft*
-- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](fa179bb5-b5ea-4c0d-b475-2e9df19ed782.md) · *ft*
-- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](fa61d743-3db8-4eb4-b13c-a288951da07b.md) · *ft*
-- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](fd16cbdb-63ef-4ec0-b136-e0c70b08160b.md) · *ft*
-- [News updates from October 16: UK inflation falls to 1.7%; Morgan Stanley Q3 profits rise 32%](fef6a437-c601-4f37-a2ba-b3fc4542b169.md) · *ft*
 - [FT Crossword: Number 17,869](b6053c85-b8f3-4ee7-86cc-a5f0040d42e8.md) · *ft*
 - [Letter: How Labour can rouse Britain’s entrepreneurs](7afe129a-3f47-46ba-bee3-96cb304405e8.md) · *martin-wolf*
 - [Letter: Growth of private credit — we’ve been here before](fd69bf3c-0726-4451-b1a3-3a385e87067f.md) · *ft*

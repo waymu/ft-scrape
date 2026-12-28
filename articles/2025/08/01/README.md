@@ -1,6 +1,6 @@
 # 2025-08-01
 
-146 articles · [August 2025](../README.md)
+117 articles · [August 2025](../README.md)
 
 - [Letter: The disturbing state of economics teaching](47a24543-4487-41c8-8415-88bb4fb32d7b.md) · *ft*
 - [Letter: In defence of rote learning](7968519c-8873-44de-89c0-eba8e1f731b4.md) · *ft*
@@ -34,36 +34,7 @@
 - [FTAV Q&A: Gregory Peters](bd8c1dd5-1c61-4904-9713-2e8b85d6692e.md) · *alphaville*
 - [Transcript: The little railroad merger that could](604887c5-c200-4282-b62d-bd605b53b26f.md) · *ft*
 - [Inflation is rising, and it’s not just the tariffs](5b3bee5f-90e3-456e-9983-0e58b4dbc4d8.md) · *unhedged*
-- [Trade war as it happened: US tariff rate rises to highest level since 1930s](0cf91bd7-5860-43cc-b5d3-de60b91c5628.md) · *ft*
-- [Trade war as it happened: US tariff rate rises to highest level since 1930s](114cc696-97aa-4358-9a7a-1f366268d109.md) · *ft*
-- [Trade war as it happened: US tariff rate rises to highest level since 1930s](12797f3b-2d64-41f4-bc5a-4b803972fdae.md) · *ft*
-- [Trade war as it happened: US tariff rate rises to highest level since 1930s](2c2523bb-cfdb-4eb6-9c6c-419090898009.md) · *ft*
-- [Trade war as it happened: US tariff rate rises to highest level since 1930s](35003f6f-c3fa-439c-a1b7-b6b443dd58a1.md) · *ft*
-- [Trade war as it happened: US tariff rate rises to highest level since 1930s](4cc4d79e-9e7e-4ef7-b9c9-852fbc88d7c8.md) · *ft*
-- [Trade war as it happened: US tariff rate rises to highest level since 1930s](50a01aa7-d63a-4860-9dde-0fff15762d91.md) · *ft*
-- [Trade war as it happened: US tariff rate rises to highest level since 1930s](510522c2-ff1f-4738-a907-1031a0bb8d0f.md) · *ft*
-- [Trade war as it happened: US tariff rate rises to highest level since 1930s](551aa1c4-55b4-4595-9c32-1b5cee2281eb.md) · *ft*
-- [Trade war as it happened: US tariff rate rises to highest level since 1930s](5c37fbbf-6899-4a2c-88a0-d7e0e45b3b51.md) · *ft*
-- [Trade war as it happened: US tariff rate rises to highest level since 1930s](616a76d9-45fe-4f79-b80d-1800920d8dda.md) · *ft*
-- [Trade war as it happened: US tariff rate rises to highest level since 1930s](63b349dd-94b4-41e6-9845-a4181e4fc0c9.md) · *ft*
-- [Trade war as it happened: US tariff rate rises to highest level since 1930s](94649a17-e9a9-4889-ab4f-c618db8bdbec.md) · *ft*
-- [Trade war as it happened: US tariff rate rises to highest level since 1930s](9529a000-af2e-43c9-a4fd-7f3d7f425e92.md) · *ft*
-- [Trade war as it happened: US tariff rate rises to highest level since 1930s](9b183572-8ec7-474b-b773-cdc95ecbb4ff.md) · *ft*
-- [Trade war as it happened: US tariff rate rises to highest level since 1930s](9be24883-1b7a-48fb-b075-6fa61bdc0b31.md) · *ft*
-- [Trade war as it happened: US tariff rate rises to highest level since 1930s](a02a082b-dae1-48e6-a785-c9da08be38b2.md) · *ft*
-- [Trade war as it happened: US tariff rate rises to highest level since 1930s](a89b3dfb-b0b6-4086-9fed-e6ff2ec16d0f.md) · *ft*
-- [Trade war as it happened: US tariff rate rises to highest level since 1930s](cfa2ed96-841c-4fc1-8f7c-965715eddc10.md) · *ft*
-- [Trade war as it happened: US tariff rate rises to highest level since 1930s](d25c4e3e-4782-445a-af5e-ecfcaf903946.md) · *ft*
-- [Trade war as it happened: US tariff rate rises to highest level since 1930s](d49695fe-3b37-429d-9722-2137869b7d63.md) · *ft*
-- [Trade war as it happened: US tariff rate rises to highest level since 1930s](e470d55b-92a2-4f85-af7f-110901a88a6c.md) · *ft*
-- [Trade war as it happened: US tariff rate rises to highest level since 1930s](e86f6d00-5f21-4b04-917b-7c68c0fac869.md) · *ft*
-- [Trade war as it happened: US tariff rate rises to highest level since 1930s](f3802829-9601-40bf-a479-274ce94f11c3.md) · *ft*
-- [Trade war as it happened: US tariff rate rises to highest level since 1930s](f83832bc-0144-48d6-9b55-159c89f7e5c8.md) · *ft*
-- [Trade war as it happened: US tariff rate rises to highest level since 1930s](f97b4f20-6e84-4348-b8da-b36bcbf2ca3a.md) · *ft*
-- [Trade war as it happened: US tariff rate rises to highest level since 1930s](fada81ca-155e-43e2-909d-db124481072a.md) · *ft*
 - [Trade war as it happened: US tariff rate rises to highest level since 1930s](fccde673-6ccd-4d12-9b84-b2f01888f1b1.md) · *ft*
-- [Trade war as it happened: US tariff rate rises to highest level since 1930s](fe78b061-aba5-43db-853a-3272dfca8804.md) · *ft*
-- [Trade war as it happened: US tariff rate rises to highest level since 1930s](feb70f56-d336-4284-a3c4-186bac8e262e.md) · *ft*
 - [UK house prices returned to growth in July, says Nationwide](bbe3816c-c5db-461e-8e55-3365f9e03a99.md) · *ft*
 - [Heathrow expansion plans risk driving airlines away, says BA owner’s chief](117cebbe-368c-455b-8e90-667f1151a798.md) · *ft*
 - [Big Tech’s AI spend is still a shot in the dark](7fea95f3-64dd-498d-bf6a-e01d0523b3d4.md) · *technology*

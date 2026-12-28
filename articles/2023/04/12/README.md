@@ -1,6 +1,6 @@
 # 2023-04-12
 
-153 articles · [April 2023](../README.md)
+114 articles · [April 2023](../README.md)
 
 - [Elliott and other activists shake corporate Japan into action on investor returns](fc3064ce-a1d3-4f92-91af-ca288f6a4401.md) · *ft*
 - [Renminbi’s share of trade finance doubles since start of Ukraine war](6d5bbdbc-9f5d-41b2-ba80-7d8ac3973cf3.md) · *markets*
@@ -106,46 +106,7 @@
 - [FirstFT: Fed warns of ‘mild’ recession this year](0c8f0856-c674-4d4e-8e6c-a06caef596fd.md) · *ft*
 - [Vietnam pledges to solve ‘pain points’ for tech start-ups and VCs](cd007935-fc62-475e-930b-d3771f557718.md) · *technology*
 - [JPMorgan knew about Epstein accusations by 2006, lawsuit claims](3954b408-00e0-444e-aa23-16c298e3935d.md) · *ft*
-- [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](01b6256c-2274-4916-8761-71895798dbe0.md) · *ft*
-- [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](13271db0-5fe9-45c7-9e70-2f802d7197f8.md) · *ft*
-- [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](16a4c166-aeeb-4727-b64c-d8e064060605.md) · *ft*
-- [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](16f3202a-1975-491a-9765-8c01ddc2990b.md) · *ft*
-- [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](1a8e830b-7702-47c2-9c26-41f0d15def85.md) · *ft*
-- [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](22d4a1dc-090b-447d-b3b5-8130da482558.md) · *ft*
-- [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](244fc2f0-a340-4fc0-b1b7-144b632db68b.md) · *ft*
-- [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](29a91594-0262-4b6e-9ba2-00377f148ad9.md) · *ft*
-- [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](2d327533-9606-4773-90e1-9d50d21c709e.md) · *ft*
-- [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](31262bce-63bd-4a11-bdb3-497e46249026.md) · *ft*
-- [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](382a0a39-4976-4cb4-9b5a-808cffead882.md) · *ft*
-- [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](3b7b2d17-f558-43b3-9790-ec7ceb3ecaea.md) · *ft*
-- [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](49efb9bb-a00f-4bbc-8174-0afbdde3b783.md) · *ft*
-- [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](4f76ab4b-0fcc-4ec9-a039-0332a18068e3.md) · *ft*
-- [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](51267073-fc38-48ff-a7ca-deaabd9456fa.md) · *ft*
-- [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](52043590-e8a0-4947-aa3d-213aa017d8e5.md) · *ft*
-- [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](57d512f5-b46d-4f84-893a-d7442bdd4abf.md) · *ft*
-- [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](60d7050f-c33f-44d5-8577-401b8d0166d2.md) · *ft*
-- [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](6b0d067c-649d-4f48-afd6-c15e7f8eafa8.md) · *ft*
-- [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](6f8962c5-a0bb-41e3-8e67-90cee994d1e6.md) · *ft*
-- [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](735f902c-c54f-4d81-a3a7-7b176ee1acb0.md) · *ft*
-- [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](7369709d-a2a1-4dd2-8bca-6c80c2dc396f.md) · *ft*
-- [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](769b70e1-ccf8-4f0e-bb04-603c8c64208b.md) · *ft*
-- [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](7a27db60-9090-4404-b4b8-e39ae8dec93c.md) · *ft*
-- [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](8dd552c3-77ec-4943-98b4-c94ac81b03c1.md) · *ft*
-- [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](97bb382f-8bc9-4ed6-b075-c5831cd79da1.md) · *ft*
-- [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](a3c2230e-8f03-402e-8139-d98ac7e72472.md) · *ft*
-- [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](a5960abf-0272-49f6-b468-78064c33e6c4.md) · *ft*
-- [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](ac2bff9c-4dcc-4508-b183-da1234e9302e.md) · *ft*
-- [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](b031c100-af0c-432e-811b-b89978f2b47f.md) · *ft*
-- [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](b2846cde-c387-4c3e-a886-84a048e07b2b.md) · *ft*
-- [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](babefd07-15a7-434e-8943-964e0014b479.md) · *ft*
-- [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](c371ed87-668a-4eb3-86cd-78f1adbca867.md) · *ft*
-- [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](c93250fe-ef3b-48ef-879b-342ba9fed5b2.md) · *ft*
 - [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](cacb5a54-b9d3-4ed9-b0b3-11e1c1d412bb.md) · *ft*
-- [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](ced2b69e-32c6-41b5-8fb0-cb95cbd65d01.md) · *ft*
-- [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](dd219fdd-c3df-4209-a687-ec2b45da1a9e.md) · *ft*
-- [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](e4684d2a-c213-43f6-8fae-be4a7b6ecaa5.md) · *ft*
-- [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](eec2868a-c67b-4d54-b815-a089e90ccbc7.md) · *ft*
-- [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](fb57811b-108d-4baf-b45f-d0bfa76ba356.md) · *ft*
 - [Tupperware on the brink of collapse](0305af0b-f748-4bea-9ec3-85060204f83c.md) · *ft*
 - [Letter: A distinction Khan forgets in the levelling-up debate](c7112a88-418c-4d44-9b23-5b0156f2a714.md) · *ft*
 - [FT Crossword: Number 17,386](baf2d4c3-88e9-49fb-9356-29cbbf6372b5.md) · *ft*

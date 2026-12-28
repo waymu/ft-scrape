@@ -1,6 +1,6 @@
 # 2023-04-05
 
-170 articles · [April 2023](../README.md)
+136 articles · [April 2023](../README.md)
 
 - [Letter: Looking at wrong culprit for financial market woes](d7e51b36-956f-4a80-9f43-cf017418aade.md) · *ft*
 - [Letter: China memory-chip maker’s property play](f031c592-bc05-43f2-9d76-cd70801389d7.md) · *ft*
@@ -126,41 +126,7 @@
 - [FirstFT: Hedge funds cash in on banking chaos](6b77bdb3-49dd-4a35-83f1-689647e52aca.md) · *martin-wolf* (gillian-tett)
 - [Uniqlo owner joins clothiers exiting Myanmar](c4c10380-87c6-4bcc-b6ca-87640be3912f.md) · *ft*
 - [BlackRock to manage $114bn of asset disposals after US bank failures](0db00ba2-6603-4d09-b736-60a0307bc75b.md) · *markets*
-- [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](01931f0e-4871-4158-8ce8-fa4684f09517.md) · *ft*
-- [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](0dce7fee-e0de-495a-8b5b-8d47c23a31c7.md) · *ft*
-- [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](13274ed3-4ce9-4732-90e0-5f8ed1b850f9.md) · *ft*
-- [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](13fee2f7-b478-4740-8005-e2a9b3b51de9.md) · *ft*
-- [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](1a454039-2e59-4e21-ac04-304e494394d0.md) · *ft*
-- [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](1df0a984-9f27-49a5-8d98-f913ae001342.md) · *ft*
-- [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](28e86c09-6bfb-4aed-b397-51cd24b58dc2.md) · *ft*
-- [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](2b54b46a-7209-46a4-9eb6-dbf26a4c2f34.md) · *ft*
-- [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](2f835abc-f68d-44ce-b3d0-3735c64cbe0e.md) · *ft*
-- [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](308bafe3-cce3-4896-997c-a01e4c64d8d6.md) · *ft*
-- [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](34f8aa2a-4ab6-4932-9d10-9748facf102d.md) · *ft*
-- [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](35d2a96f-13ea-4106-afa5-8531bf2892f7.md) · *ft*
-- [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](3acb2a0c-cd0d-453f-98aa-3935c46f3686.md) · *ft*
-- [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](4d3b79f8-5b61-461a-8d1b-b521dbddad32.md) · *ft*
-- [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](53221643-e327-4384-bc21-887bfee42287.md) · *ft*
-- [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](548fa561-6ea6-43ac-b688-ff0e96154a0d.md) · *ft*
-- [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](67fc8aa7-599b-428d-961b-09ae22b21095.md) · *ft*
-- [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](7029011d-b26e-4a2c-8f99-70d6f784647b.md) · *ft*
-- [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](89710fb4-afe4-47b3-b6db-54d043234f86.md) · *ft*
-- [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](a2691c81-4096-49b6-b250-904d7eb0f411.md) · *ft*
-- [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](a531cf56-9259-419d-a2be-86f0247009e7.md) · *ft*
-- [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](a89f2d08-f213-4498-a232-eb396f238fd0.md) · *ft*
-- [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](b2766fad-6f0e-44e7-a8b2-3c7d17c0400d.md) · *ft*
-- [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](b55279d8-3cb1-487a-9aa6-c6fb4f69da96.md) · *ft*
-- [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](c61b0805-add6-48f6-aaf8-2e461baf7fb6.md) · *ft*
-- [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](c97888f2-1f02-4483-8461-b9f96eaa6781.md) · *ft*
 - [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](d1202908-45bf-4c28-beba-454fe4badeb4.md) · *ft*
-- [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](d21f8f74-3fb6-4dd8-b0e0-d0f865569b04.md) · *ft*
-- [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](d35a9406-3fd1-4e4c-a66d-babd34810fe6.md) · *ft*
-- [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](d641b483-1374-4da8-8b44-108e7b332654.md) · *ft*
-- [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](d74ff206-d58f-471c-a4cc-c09a8683ee2e.md) · *ft*
-- [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](e8cf0a61-66b8-4a86-b0cb-03d31e77e207.md) · *ft*
-- [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](e915b3ee-6278-46bf-8454-a70497ce5e0f.md) · *ft*
-- [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](fce5a2fd-21bb-480c-9051-1a0166a04668.md) · *ft*
-- [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](fd8dffb2-df20-45fc-b685-c49ef583a27c.md) · *ft*
 - [Letter: African urban planning could avoid west’s mistakes](25696049-fd91-4526-8a24-5234f1cef39b.md) · *ft*
 - [FT Crossword: Number 17,379](919497ab-99dd-4de3-af42-20fc5d71f1a4.md) · *ft*
 - [James Norton in A Little Life: harrowing performance in a troubling drama — review](f066305f-73d9-4bd2-8828-58ef800e4624.md) · *ft*

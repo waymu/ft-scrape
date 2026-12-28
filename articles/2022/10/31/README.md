@@ -1,6 +1,6 @@
 # 2022-10-31
 
-156 articles · [October 2022](../README.md)
+112 articles · [October 2022](../README.md)
 
 - [FT Crossword: Number 17,239](df6384de-e65e-4c99-a4aa-1066c1f17629.md) · *ft*
 - [Letter: FT’s take on business in Riyadh irks this reader](d87ac076-a5a0-440c-b2c6-eb00d0a4405a.md) · *ft*
@@ -110,51 +110,7 @@
 - [Prosecutors charge accused assailant of Nancy Pelosi’s husband](5db63be0-3bdc-46c5-86df-dfbaa854d103.md) · *ft*
 - [Former Deutsche Bank trader seeks to overturn ‘spoofing’ conviction](e4b44c3c-2f7e-4f1c-bef0-07f75e908b99.md) · *ft*
 - [FirstFT: Biden accuses Big Oil of ‘profiteering’](7dd24da1-d77f-4833-adc3-17d9a126e448.md) · *ft*
-- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](02c1cf92-2456-47db-a870-7d4ae0d0d80c.md) · *ft*
-- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](0aee1696-554e-42da-aa7e-d45f81d390fb.md) · *ft*
-- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](0ed7e381-7d77-4bf0-8ea8-dd39ca7b240f.md) · *ft*
-- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](0f071ed2-f461-410a-bb1f-02d45d4815cb.md) · *ft*
-- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](103f16bf-8da3-4cd3-90dc-1ebc2588642f.md) · *ft*
-- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](203ecf87-420f-4753-bfc0-bc524a1782ea.md) · *ft*
-- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](239d5fa3-c83a-4f05-b6dd-0d70d491731b.md) · *ft*
-- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](291c9c43-9619-4203-bf70-4c4586498e73.md) · *ft*
-- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](30d8581c-82a9-4f7a-9bc8-da038e19de14.md) · *ft*
-- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](3a51bb6d-97a3-4962-8ba8-1d8065978ccd.md) · *ft*
-- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](3d1bbc96-1354-439c-b636-0aa7b676c694.md) · *ft*
-- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](43e942db-4f9b-4465-a997-ad65153c4241.md) · *ft*
-- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](4829a4c8-51df-400a-94f5-928ac677c647.md) · *ft*
-- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](4dd732c4-73a6-42e5-8466-e58a56b8bb59.md) · *ft*
-- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](4f25a864-2547-4b83-8278-dea675bfbf88.md) · *ft*
-- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](503241a2-2f0a-4232-b975-1f86f28a4658.md) · *ft*
-- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](5048f94e-f248-4ff2-a80e-06eeaf20219e.md) · *ft*
-- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](5738c14c-4f9a-4b4b-b680-03df79abe47f.md) · *ft*
-- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](6bcb3bd1-2bff-49f5-8796-7a1f5e66be45.md) · *ft*
-- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](7576e7f3-b3cb-45bb-a35f-7c45b452c319.md) · *ft*
-- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](7da5c4aa-0e59-4678-9894-15383f16f70d.md) · *ft*
-- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](7df42f55-45f6-49c4-8387-426e3ba28a7e.md) · *ft*
 - [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](8978e058-4173-4518-bcd5-2dab417ee4b6.md) · *ft*
-- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](96c4bfda-5936-40fe-827a-b49b047276e7.md) · *ft*
-- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](9a1ea8ee-2759-480e-9898-a453ad754f0e.md) · *ft*
-- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](a3a7fa89-154a-499a-a1ce-f444c281935c.md) · *ft*
-- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](a400be96-d2b3-4e52-b344-f018d28ada46.md) · *ft*
-- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](a536449c-4aeb-4770-9e36-0759a63a9212.md) · *ft*
-- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](a53cea9b-4820-4534-824f-374ccc85dfc9.md) · *ft*
-- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](ad331c58-bcd1-4255-a4d6-444fc8c09866.md) · *ft*
-- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](adb98396-f632-414a-9335-a432aba98394.md) · *ft*
-- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](ade31025-c16c-4fb6-a0e6-76ba9d902a8d.md) · *ft*
-- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](b292a386-0bd9-4d5e-be2b-2a91bd241060.md) · *ft*
-- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](b3702cfd-f916-4bb8-bb73-e43c9d8ae6e1.md) · *ft*
-- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](b8550b84-75a6-4b7a-8bc4-d946f7b91b9a.md) · *ft*
-- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](bf0c1746-0fe6-4923-9518-c47291011b50.md) · *ft*
-- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](d2014b0b-9bad-48c9-8620-ccd2ec0c3fea.md) · *ft*
-- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](d73a119a-d3e8-4d87-85af-625de00ef16e.md) · *ft*
-- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](db5fd9f9-b2d6-4945-adfe-e40796669286.md) · *ft*
-- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](e245f156-941a-4e03-8b68-8e148b2e7ffc.md) · *ft*
-- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](e340711a-1323-406b-9e1a-b998ef4e8071.md) · *ft*
-- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](e6ff01a8-c9d9-4f50-8357-9e05b948c523.md) · *ft*
-- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](e8235fdb-9190-4a19-a5b7-3676108cf836.md) · *ft*
-- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](f4d14382-feb3-4bcc-9bbe-9ee03e379a47.md) · *ft*
-- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](f6adac88-dbba-482d-b67c-ca05bc677b83.md) · *ft*
 - [Xi’s clean sweep: China marks new era with loyalist line-up](758019bb-418d-4c89-95f6-0c4dfea70281.md) · *ft*
 - [Jack Dorsey rolls his stake into Elon Musk-owned Twitter](f65414c4-f3e4-4bff-9af0-4960f922ce1d.md) · *technology*
 - [UK lags behind comparable countries in cancer survival rates, study finds](e5999ea6-fa60-4b0c-993b-4e88033ba6ea.md) · *ft*

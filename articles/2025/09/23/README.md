@@ -1,6 +1,6 @@
 # 2025-09-23
 
-144 articles · [September 2025](../README.md)
+106 articles · [September 2025](../README.md)
 
 - [Flights disrupted as Heathrow struck by cyber attack](eef3d280-0fa3-4808-aae2-59e5daa83012.md) · *ft*
 - [Correction: transposed names](6e637b2f-b94b-49df-b7e5-03c43127b640.md) · *ft*
@@ -70,45 +70,7 @@
 - [False War by Carlos Manuel Álvarez — a meditation on migration](735635b0-f5fe-422e-b5d1-54e5372ed882.md) · *ft*
 - [How bad could private credit default rates get?](c0a80240-684d-42ab-8662-eccde3bdf094.md) · *alphaville*
 - [US floats ‘large and forceful’ financial intervention to support Argentina](dd857190-73e9-44d3-944c-35f9840e3fca.md) · *ft*
-- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](051071f0-5192-4851-a5eb-84b6b65dd14a.md) · *ft*
-- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](070843d3-b13c-4d21-8a95-4e83a067bf5f.md) · *ft*
-- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](120634ba-586f-4d9f-a3d2-e0e63fe3c84d.md) · *ft*
-- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](2960a8d5-0d0d-4486-926d-e20cbfed3d84.md) · *ft*
-- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](2d493d09-aa60-4b3e-a543-be690a113c4c.md) · *ft*
-- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](2d774f38-0cb1-4305-8737-33878722525d.md) · *ft*
-- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](3107d9c9-7dac-4196-906c-6871f1709f87.md) · *ft*
-- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](361e11e6-b657-49b8-bfb6-609fb920c2eb.md) · *ft*
-- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](368a5f02-df23-440f-aa18-128572a2fe0c.md) · *ft*
-- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](383b5a13-182f-4974-b15a-4ffac5d0e677.md) · *ft*
-- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](3f166c6f-3f1f-4d18-9d97-0a0880db71fa.md) · *ft*
-- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](3fa8835a-6c69-46f6-8061-15f05dd89ea5.md) · *ft*
-- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](46e0eae8-93c7-4b71-be90-b0e287b371c8.md) · *ft*
-- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](4c0f82e6-686a-4ab1-b01d-e7701a27bd43.md) · *ft*
-- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](4fa7003d-9963-425f-be54-de7aaf2dd266.md) · *ft*
-- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](59f25b3c-f3c4-463a-8a0e-000a1b7634b1.md) · *ft*
-- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](5af9c58c-fd63-4299-aee1-2c87abedb5f1.md) · *ft*
-- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](62228694-cc8a-4c12-9823-0483a8156102.md) · *ft*
-- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](6798ef04-96b4-4b39-a045-d36f6289cade.md) · *ft*
-- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](6b6c2d00-a70b-4de8-a266-631bd1546592.md) · *ft*
-- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](6db4d691-372b-41fb-827d-ba768ca1032b.md) · *ft*
-- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](6e430f68-42c8-4312-afdb-29c69cc11d71.md) · *ft*
-- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](6eb42c4b-f0b8-49a0-b316-8fbaceefaea4.md) · *ft*
 - [As it happened: Donald Trump says Ukraine in position to win back all of its territory](755aac7e-18dd-4a43-b0c4-d6dd04f0e62b.md) · *ft*
-- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](822a84eb-56a8-405f-bb6c-a40b1b1bf5a8.md) · *ft*
-- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](9574d226-e3c5-4a29-90a2-b8ec646113e7.md) · *ft*
-- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](9c522c62-08aa-4dcd-8b02-8ec9ac826ede.md) · *ft*
-- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](a943c6f1-a5a8-4258-b788-129b27b30d22.md) · *ft*
-- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](b11453a9-9c5e-491f-a013-db508d3bcd66.md) · *ft*
-- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](b6d96b0d-fa85-415e-ae83-0c53e4cb4ede.md) · *ft*
-- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](bede82ac-298d-4e83-9ebc-cd54aff69411.md) · *ft*
-- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](c281e373-cda5-4714-a06c-0555fc06f405.md) · *ft*
-- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](d2ce30a5-be84-48a5-8535-ae57a546cfc9.md) · *ft*
-- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](dee53e1b-f284-4002-be7a-2215372cb8e5.md) · *ft*
-- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](e1538aee-437c-47fa-b4ba-f62b57492064.md) · *ft*
-- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](e3e6d70f-ee61-4159-b369-d37aa5ae911b.md) · *ft*
-- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](e835a657-75c8-4893-8ca8-3873827335fa.md) · *ft*
-- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](f8607585-d1bd-4ee2-9139-a27d669d9ed5.md) · *ft*
-- [As it happened: Donald Trump says Ukraine in position to win back all of its territory](fffb0121-a637-40d1-9a27-baa03aa3d745.md) · *ft*
 - [Don’t let Farage turn UK into Trump’s America, Davey tells Lib Dems](d766f04c-3a40-4dbe-9731-e05320ff1801.md) · *ft*
 - [Morningstar is feeling CRSPy](985e4d9b-f3bf-41f5-a97e-6843e48c029e.md) · *alphaville*
 - [Economic dynamism is the victim in Trump’s second term](fd490a15-d283-4955-9b46-597ab0730410.md) · *ft*

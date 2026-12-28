@@ -1,6 +1,6 @@
 # 2022-04-11
 
-144 articles · [April 2022](../README.md)
+101 articles · [April 2022](../README.md)
 
 - [Letter: Orban’s grand old party playbook is Putinesque](bc5da9aa-8259-4d46-9da2-cb6e85e67fdd.md) · *ft*
 - [Letter: Defending poorest against destitution requires funds](da962861-c87b-46cd-9bf0-791a76df7050.md) · *ft*
@@ -102,47 +102,4 @@
 - [Letter: Eliminating fossil fuels is unrealistic energy policy](8c633422-ffde-4edc-9293-8ebe1c88e4a5.md) · *ft*
 - [UK launches world-first ‘subscription’ model for antibiotic supply](c7cbebe4-8597-4340-8c55-56c4b423c1d1.md) · *ft*
 - [Britons more worried about the cost of living crisis than Covid](eb3542e0-62bd-41f5-ac82-6b9bdebe3d62.md) · *ft*
-- [Live news updates from April 12: Putin says peace talks with Kyiv at ‘dead end’, Johnson and Sunak fined for lockdown breaches](11e78935-182e-47f6-afef-a342b36bc9bd.md) · *ft*
-- [Live news updates from April 12: Putin says peace talks with Kyiv at ‘dead end’, Johnson and Sunak fined for lockdown breaches](13694a0f-9af8-4beb-88ee-0f6874afd2ba.md) · *ft*
-- [Live news updates from April 12: Putin says peace talks with Kyiv at ‘dead end’, Johnson and Sunak fined for lockdown breaches](180b21e0-a897-4358-9ff1-8a43c551429b.md) · *ft*
-- [Live news updates from April 12: Putin says peace talks with Kyiv at ‘dead end’, Johnson and Sunak fined for lockdown breaches](21a8d108-c60a-4af2-85b1-0e1e2ba6cb6f.md) · *ft*
-- [Live news updates from April 12: Putin says peace talks with Kyiv at ‘dead end’, Johnson and Sunak fined for lockdown breaches](21ff05a8-d248-4f80-8a8c-ab69c2e4fd1d.md) · *ft*
-- [Live news updates from April 12: Putin says peace talks with Kyiv at ‘dead end’, Johnson and Sunak fined for lockdown breaches](2ae5cf97-1255-4e7a-90e4-52395ff8ff05.md) · *ft*
-- [Live news updates from April 12: Putin says peace talks with Kyiv at ‘dead end’, Johnson and Sunak fined for lockdown breaches](33fc4188-1615-443e-a9c1-b8ae6c337173.md) · *ft*
-- [Live news updates from April 12: Putin says peace talks with Kyiv at ‘dead end’, Johnson and Sunak fined for lockdown breaches](380d5924-bff1-4488-b9d7-a17b006fb856.md) · *ft*
-- [Live news updates from April 12: Putin says peace talks with Kyiv at ‘dead end’, Johnson and Sunak fined for lockdown breaches](3ca4edba-76d7-4792-93ea-78334525ce37.md) · *ft*
-- [Live news updates from April 12: Putin says peace talks with Kyiv at ‘dead end’, Johnson and Sunak fined for lockdown breaches](3cd52811-b1a0-4eff-95b9-48debd6d5269.md) · *ft*
-- [Live news updates from April 12: Putin says peace talks with Kyiv at ‘dead end’, Johnson and Sunak fined for lockdown breaches](473f8efd-2e82-49e0-b2b0-4fae884cb5ed.md) · *ft*
-- [Live news updates from April 12: Putin says peace talks with Kyiv at ‘dead end’, Johnson and Sunak fined for lockdown breaches](550d8f41-2b1d-41ce-ad5d-547b2aa801b9.md) · *ft*
-- [Live news updates from April 12: Putin says peace talks with Kyiv at ‘dead end’, Johnson and Sunak fined for lockdown breaches](551ab627-6648-4463-8df4-fb7d643c6380.md) · *ft*
-- [Live news updates from April 12: Putin says peace talks with Kyiv at ‘dead end’, Johnson and Sunak fined for lockdown breaches](5cafcc44-b502-4772-a38c-5641ecea51cb.md) · *ft*
-- [Live news updates from April 12: Putin says peace talks with Kyiv at ‘dead end’, Johnson and Sunak fined for lockdown breaches](5f79d912-f1ae-4bbd-96b0-0ceb41cc9f91.md) · *ft*
-- [Live news updates from April 12: Putin says peace talks with Kyiv at ‘dead end’, Johnson and Sunak fined for lockdown breaches](6697c8df-5ad7-4940-b026-6f1768b40ad6.md) · *ft*
-- [Live news updates from April 12: Putin says peace talks with Kyiv at ‘dead end’, Johnson and Sunak fined for lockdown breaches](6a1c89ca-cd1a-452b-91f2-bbdf478094b6.md) · *ft*
-- [Live news updates from April 12: Putin says peace talks with Kyiv at ‘dead end’, Johnson and Sunak fined for lockdown breaches](6e088714-b6cc-4473-a0e9-deedd869cfca.md) · *ft*
-- [Live news updates from April 12: Putin says peace talks with Kyiv at ‘dead end’, Johnson and Sunak fined for lockdown breaches](6e84cef7-abfb-43cf-a60f-5231cabde388.md) · *ft*
-- [Live news updates from April 12: Putin says peace talks with Kyiv at ‘dead end’, Johnson and Sunak fined for lockdown breaches](80038943-1804-47c4-b98a-ec586bc223d9.md) · *ft*
-- [Live news updates from April 12: Putin says peace talks with Kyiv at ‘dead end’, Johnson and Sunak fined for lockdown breaches](831951da-289f-487a-a58e-9828df86a09c.md) · *ft*
 - [Live news updates from April 12: Putin says peace talks with Kyiv at ‘dead end’, Johnson and Sunak fined for lockdown breaches](8397113f-bc37-4376-9bde-339fded97569.md) · *ft*
-- [Live news updates from April 12: Putin says peace talks with Kyiv at ‘dead end’, Johnson and Sunak fined for lockdown breaches](85d061ed-2739-43e0-ab78-afd3cf746bc7.md) · *ft*
-- [Live news updates from April 12: Putin says peace talks with Kyiv at ‘dead end’, Johnson and Sunak fined for lockdown breaches](87494af1-77bc-467f-a4bb-cf705926dba5.md) · *ft*
-- [Live news updates from April 12: Putin says peace talks with Kyiv at ‘dead end’, Johnson and Sunak fined for lockdown breaches](a5cd9b32-f3d4-4fb6-93d6-5a940746e526.md) · *ft*
-- [Live news updates from April 12: Putin says peace talks with Kyiv at ‘dead end’, Johnson and Sunak fined for lockdown breaches](acaf18bb-9376-4e76-8994-c50b2e41f2b7.md) · *ft*
-- [Live news updates from April 12: Putin says peace talks with Kyiv at ‘dead end’, Johnson and Sunak fined for lockdown breaches](accb4272-fce2-4f74-9dcf-26027469c6ca.md) · *ft*
-- [Live news updates from April 12: Putin says peace talks with Kyiv at ‘dead end’, Johnson and Sunak fined for lockdown breaches](ad8de712-ee55-41c3-ac0e-a7e9d8e7634a.md) · *ft*
-- [Live news updates from April 12: Putin says peace talks with Kyiv at ‘dead end’, Johnson and Sunak fined for lockdown breaches](aed1af26-3b12-4a00-94b2-7ac34f8846a0.md) · *ft*
-- [Live news updates from April 12: Putin says peace talks with Kyiv at ‘dead end’, Johnson and Sunak fined for lockdown breaches](b00e97e7-74a0-4d32-97df-f5c7e1ecbf26.md) · *ft*
-- [Live news updates from April 12: Putin says peace talks with Kyiv at ‘dead end’, Johnson and Sunak fined for lockdown breaches](b5df8c46-a64e-49e0-8c92-c899fb1d1db9.md) · *ft*
-- [Live news updates from April 12: Putin says peace talks with Kyiv at ‘dead end’, Johnson and Sunak fined for lockdown breaches](bab96f35-e2f7-4983-b429-51c7baab17ae.md) · *ft*
-- [Live news updates from April 12: Putin says peace talks with Kyiv at ‘dead end’, Johnson and Sunak fined for lockdown breaches](c0466604-02b6-4997-985e-a1f656c30749.md) · *ft*
-- [Live news updates from April 12: Putin says peace talks with Kyiv at ‘dead end’, Johnson and Sunak fined for lockdown breaches](c313007d-361c-443e-87ac-89f39b6c8aba.md) · *ft*
-- [Live news updates from April 12: Putin says peace talks with Kyiv at ‘dead end’, Johnson and Sunak fined for lockdown breaches](cfb58536-5d5b-4018-8d1c-d5bab6d9d913.md) · *ft*
-- [Live news updates from April 12: Putin says peace talks with Kyiv at ‘dead end’, Johnson and Sunak fined for lockdown breaches](d5784a42-f2c8-4602-93df-48374f79ff93.md) · *ft*
-- [Live news updates from April 12: Putin says peace talks with Kyiv at ‘dead end’, Johnson and Sunak fined for lockdown breaches](e01ea1cb-cc48-49d8-a818-b64c8252709b.md) · *ft*
-- [Live news updates from April 12: Putin says peace talks with Kyiv at ‘dead end’, Johnson and Sunak fined for lockdown breaches](e1e1a176-4570-4b84-a3e1-0b8850291bc7.md) · *ft*
-- [Live news updates from April 12: Putin says peace talks with Kyiv at ‘dead end’, Johnson and Sunak fined for lockdown breaches](e1f8290d-2e35-49b4-a8c0-c8daf9a5fb5d.md) · *ft*
-- [Live news updates from April 12: Putin says peace talks with Kyiv at ‘dead end’, Johnson and Sunak fined for lockdown breaches](e9d942b2-f5c4-4ed2-b74f-d3baabf0344a.md) · *ft*
-- [Live news updates from April 12: Putin says peace talks with Kyiv at ‘dead end’, Johnson and Sunak fined for lockdown breaches](ed88f34d-c43b-4f5a-aec4-ef3e6dbe1d85.md) · *ft*
-- [Live news updates from April 12: Putin says peace talks with Kyiv at ‘dead end’, Johnson and Sunak fined for lockdown breaches](f191936d-bacc-4f4f-a5c2-6980af7dd568.md) · *ft*
-- [Live news updates from April 12: Putin says peace talks with Kyiv at ‘dead end’, Johnson and Sunak fined for lockdown breaches](f31d8128-6811-4885-b51d-c895960c1941.md) · *ft*
-- [Live news updates from April 12: Putin says peace talks with Kyiv at ‘dead end’, Johnson and Sunak fined for lockdown breaches](f6d8bd34-2a0f-49d7-844c-1d3e20e9ee4c.md) · *ft*

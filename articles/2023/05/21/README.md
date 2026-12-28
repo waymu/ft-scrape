@@ -1,6 +1,6 @@
 # 2023-05-21
 
-84 articles · [May 2023](../README.md)
+51 articles · [May 2023](../README.md)
 
 - [Bhutan turns to crypto in search of fast growth](1590e1dd-f278-47ff-aae0-2d1f3b0003cb.md) · *markets*
 - [Jamie Dimon turns tide of criticism over JPMorgan’s big spending plans](5e919805-414e-401e-a40d-82d31e7e9d6b.md) · *ft*
@@ -50,39 +50,6 @@
 - [European asset managers take on McDonald’s over antibiotics](b8f67acb-e38e-46e4-9dba-9022caa00763.md) · *markets*
 - [Keir Starmer promises Labour will get the NHS ‘back on its feet’](0ae51cab-ccc6-4163-b8d6-a572f81de641.md) · *ft*
 - [FirstFT: Legal firms Allen & Overy and Shearman & Sterling plan to merge](14a3d6cc-18cb-4bb9-9d8f-2c77882dd178.md) · *ft*
-- [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](01209634-7dc9-41b9-a85f-a11de2c7747a.md) · *ft*
-- [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](02bf40f8-c08d-4fb2-8b01-84b87dcf9bc7.md) · *ft*
-- [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](05eb3210-6987-4fa8-8a74-ba8b232b45a2.md) · *ft*
-- [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](33627bbf-98c1-4945-8c38-e60f38339ce7.md) · *ft*
-- [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](38055021-c9a9-4a04-9362-1b88cbfd20e0.md) · *ft*
-- [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](3c09266a-b149-4796-ba64-784c88991346.md) · *ft*
-- [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](3fae89cb-e631-4174-85db-a1f9301ac569.md) · *ft*
-- [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](3fe73713-bd04-4bd9-bac2-7f7398fafff2.md) · *ft*
-- [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](54e10e33-3db6-4ac0-a43e-736d68f2c15c.md) · *ft*
-- [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](54f17cb9-ddc9-42ad-a95f-848ab9153226.md) · *ft*
-- [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](5f012a70-79e1-4a1e-94f7-d43030ed03a7.md) · *ft*
-- [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](610e0134-31ee-40d7-a9f4-b386e4b336ed.md) · *ft*
-- [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](6879fad8-65c1-45b7-9728-6b778ef8f406.md) · *ft*
-- [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](7b3bbb6d-04b4-41ba-b29e-9e5b51640e5f.md) · *ft*
-- [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](815d62d0-1210-4f37-9dad-f998f9e34c07.md) · *ft*
-- [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](86ba8821-3db0-47e4-a03b-5b2749b5d6b9.md) · *ft*
-- [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](91b205ee-f921-40cc-a7e9-db0c722a292b.md) · *ft*
-- [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](91f0b2b0-ea39-4f53-803b-c6c1ef7b567d.md) · *ft*
-- [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](948f71e7-22c3-4cd6-bf45-ef89875e4acd.md) · *ft*
-- [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](a1f65a4b-da98-44b3-a69f-ee7a3164d3f5.md) · *ft*
-- [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](a2fbab14-73dd-4387-a1fa-7dff41c85ba1.md) · *ft*
-- [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](aacdfb75-8509-4df0-b6c7-0e1552d6c733.md) · *ft*
-- [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](acd6a81d-b64d-4fc0-985d-77383d6bca3a.md) · *ft*
 - [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](b583b2f1-f74e-41fa-854b-73c8b888d75b.md) · *ft*
-- [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](b7c4dd43-a337-4482-aeea-9026763b5bef.md) · *ft*
-- [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](bd05b061-3339-401a-b1d5-d64f9b963eac.md) · *ft*
-- [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](c2bf8767-aead-4372-931c-6c1f9a2c3541.md) · *ft*
-- [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](c305bd78-b00e-4121-9ce7-c47a2dfdbd38.md) · *ft*
-- [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](c574ae78-a28a-4196-be2f-21df28603a25.md) · *ft*
-- [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](ccb22cc8-9a49-476a-8e0b-ccff64746e78.md) · *ft*
-- [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](d1973812-86d5-4a3b-922f-3e28d14ef9de.md) · *ft*
-- [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](e7fab485-eb86-49ed-9ce5-d3f238f35e7f.md) · *ft*
-- [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](f78a38ca-f3d4-423f-8ef6-e2e190057588.md) · *ft*
-- [Live news updates from May 22: Meta hit with €1.2bn fine, India withdraws highest-denomination notes](f8c8ccd3-bc45-4dca-b3f2-e2730b46e350.md) · *ft*
 - [FT Crossword: Number 17,421](57e9c374-e2a7-479f-983e-e02ba908639f.md) · *ft*
 - [College leaders in England sound alarm on T-levels](018c0950-f634-4e3d-baf9-e3bf3818cde9.md) · *ft*

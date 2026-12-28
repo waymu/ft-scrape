@@ -9,7 +9,7 @@ rss_pub_date: "2023-02-22T23:31:42.525Z"
 barrier: null
 word_count: null
 paragraphs: 5
-fetched_at: "2026-12-17T06:06:07.984Z"
+fetched_at: "2026-12-17T06:06:44.721Z"
 sections: []
 tags: []
 source: "sweep"
@@ -19,7 +19,7 @@ source: "sweep"
 
 *[ft.com](https://www.ft.com/content/6ed3cd70-35c5-4a6f-aff6-7dfbce18e77c?syn-25a6b1a6=1) · Published 2023-02-22T23:31:42.525Z*
 
-![image](https://images.ft.com/v3/image/raw/ftcms%3A3f7e493d-1c67-4df2-9b8c-13e4c361a77c?source=next-article&fit=scale-down&quality=highest&width=700&dpr=1)
+![image](https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F3f7e493d-1c67-4df2-9b8c-13e4c361a77c.jpg?source=next-article&fit=scale-down&quality=highest&width=700&dpr=1)
 *© Reuters*
 
 The US Virgin Islands is demanding more documents from JPMorgan Chase chief executive Jamie Dimon in a lawsuit over the bank’s alleged decision to retain the late sex offender Jeffrey Epstein and his associates as customers despite numerous red flags.

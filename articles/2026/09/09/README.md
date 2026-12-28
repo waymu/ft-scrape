@@ -1,6 +1,6 @@
 # 2026-09-09
 
-101 articles · [September 2026](../README.md)
+89 articles · [September 2026](../README.md)
 
 - [Letter: Another reason that students are missing out](b57069a1-551e-4948-b76a-31d71d6d0216.md) · *ft*
 - [Letter: Those ‘crazy’ lawyer salaries should actually be higher](ba395320-dea6-422b-b044-4f5b64e5d786.md) · *ft*
@@ -54,20 +54,8 @@
 - [China’s giant trade surplus has an increasingly geopolitical twist](b397ced1-b9bc-4fe6-8dc7-20f0752e2591.md) · *ft*
 - [Silver Lake to merge French software groups Cegid and Silae in €10bn deal](2cc88608-04b2-4dcb-8c89-698f251de170.md) · *markets*
 - [Millennium to open office in Greece after investor charm offensive](bce40838-6b08-4a04-9937-627bdf64a1a9.md) · *ft*
-- [UK PMQs as it happened: Andy Burnham signals more support on cost of living](0f736c54-a0fe-4d41-9f9c-3f2a90fbd897.md) · *ft*
-- [UK PMQs as it happened: Andy Burnham signals more support on cost of living](1ad3f6e0-746b-4417-a1e3-9aa2c8f4aae8.md) · *ft*
-- [UK PMQs as it happened: Andy Burnham signals more support on cost of living](2641702f-fbbf-4564-b665-5173746d9fc4.md) · *ft*
 - [The Future Starts with Us by Gordon Brown — Brownism without the reckoning](2f8e54d2-ec95-48f1-a2a8-d34c774f48f8.md) · *ft*
-- [UK PMQs as it happened: Andy Burnham signals more support on cost of living](3c8c0c34-b047-4f47-8763-83f65707c966.md) · *ft*
-- [UK PMQs as it happened: Andy Burnham signals more support on cost of living](8574ba4e-ec24-4baa-b9b2-22a31287bf95.md) · *ft*
-- [UK PMQs as it happened: Andy Burnham signals more support on cost of living](8f1750d7-444b-4e49-b0d6-39419fe6d5be.md) · *ft*
-- [UK PMQs as it happened: Andy Burnham signals more support on cost of living](91f0772f-444d-46b6-a279-c9a3d8fd0946.md) · *ft*
-- [UK PMQs as it happened: Andy Burnham signals more support on cost of living](96097a07-3164-4699-a646-49fb3ca9b90c.md) · *ft*
-- [UK PMQs as it happened: Andy Burnham signals more support on cost of living](af8a9fad-099f-4307-ae9c-6cbd78b84e3e.md) · *ft*
 - [UK PMQs as it happened: Andy Burnham signals more support on cost of living](b6f7e0f4-ab56-4c7a-9238-44d83c244298.md) · *ft*
-- [UK PMQs as it happened: Andy Burnham signals more support on cost of living](dcb2d78c-b808-42c6-9f9f-31122c3051b1.md) · *ft*
-- [UK PMQs as it happened: Andy Burnham signals more support on cost of living](dd9373af-ce75-49a6-9109-49de6c4146f6.md) · *ft*
-- [UK PMQs as it happened: Andy Burnham signals more support on cost of living](ff8401e5-82bc-4483-9266-55a73d1dc003.md) · *ft*
 - [Mirrors are reaching new depths](d24c2645-cc17-4dc9-924f-e114a4e22a8d.md) · *ft*
 - [Mariana Mazzucato: ‘I’m not talking about utopias’](864ba0cd-a746-4c6b-99c3-ece80ac8be90.md) · *ft*
 - [Saudi Arabia’s other war enters dangerous new chapter](07e5851c-5e3b-43a8-ad23-527c0f191089.md) · *ft*

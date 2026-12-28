@@ -9,7 +9,7 @@ rss_pub_date: "2023-09-24T22:57:30.108Z"
 barrier: null
 word_count: null
 paragraphs: 6
-fetched_at: "2026-12-17T19:29:39.761Z"
+fetched_at: "2026-12-17T20:47:05.441Z"
 sections: []
 tags: []
 source: "sweep"
@@ -19,7 +19,7 @@ source: "sweep"
 
 *[ft.com](https://www.ft.com/content/2ecc94a5-a5fd-415c-8753-0cafeff6acbc?syn-25a6b1a6=1) · Published 2023-09-24T22:57:30.108Z*
 
-![image](https://images.ft.com/v3/image/raw/ftcms%3Ab1557e83-ee00-4a44-ac7d-cfaf56b1dc23?source=next-article&fit=scale-down&quality=highest&width=700&dpr=1)
+![image](https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fb1557e83-ee00-4a44-ac7d-cfaf56b1dc23.jpg?source=next-article&fit=scale-down&quality=highest&width=700&dpr=1)
 *Makoto Uchida, CEO of Nissan, said the company will launch no more engine-driven models in Europe © Bloomberg*
 
 The boss of Nissan has warned that the world “needs to move on” from engine-driven vehicles, in a rebuke to the UK’s decision to delay a phaseout of petrol and diesel car sales.

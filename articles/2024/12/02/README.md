@@ -1,6 +1,6 @@
 # 2024-12-02
 
-152 articles · [December 2024](../README.md)
+112 articles · [December 2024](../README.md)
 
 - [FT Crossword: Number 17,909](62c243db-1b2a-4706-811b-4b5f143201f8.md) · *ft*
 - [UK government sets new deadline to fix unsafe cladding on residential buildings](0d881854-67c6-49c5-a825-08c3789c56ca.md) · *ft*
@@ -108,47 +108,7 @@
 - [Trump warns of ‘hell to pay’ if Israeli hostages not released by January](3a3046a8-82a2-41ea-bc79-febe986ff62d.md) · *ft*
 - [Tesla loses bid to restore Elon Musk’s record $56bn pay package](9880470f-a3be-4d98-ab36-59604ee9baea.md) · *ft*
 - [FirstFT: Critics see chance to close US accounting regulator](7ff3eacf-1a13-4e2b-bdd2-7800a4a6c5d0.md) · *ft*
-- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](015dc24d-1ea6-4b03-a91e-60e464de80d2.md) · *ft*
-- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](06265e63-da77-40cc-b78e-77e808ad896b.md) · *ft*
-- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](08a94d17-d13b-47de-bf74-8acd36e87eae.md) · *ft*
-- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](0f48a853-41cf-46f5-b8b2-14f8a9e7f006.md) · *ft*
-- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](10a7542e-bc20-4118-a6a1-9521ecb4470b.md) · *ft*
-- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](13739cc4-1316-4759-a1db-ab9f037784cc.md) · *ft*
-- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](1781bbc2-f8c0-427e-80ab-571076f225ae.md) · *ft*
-- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](1b5bbf53-fa5e-4b8d-a3f1-684ed950009a.md) · *ft*
-- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](1c193212-e81d-4f93-882c-bfb65a0eaba8.md) · *ft*
-- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](270c9966-96d4-433d-807f-811ac7afaa54.md) · *ft*
-- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](3ba2fcbe-9a8c-4b31-b7c5-c6d0ad84af0e.md) · *ft*
-- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](3baa35f0-d088-4d07-b2cd-6e62cf687c12.md) · *ft*
-- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](3da8dd79-566d-4bc3-8e90-05bb2878e306.md) · *ft*
-- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](438ecd1c-f27c-4338-98b6-a48fa97c0757.md) · *ft*
-- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](4ddac164-39f5-42f6-9ea0-8b77c0055da8.md) · *ft*
-- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](4f34ac34-4f3f-4d03-b901-daabf2fe3efa.md) · *ft*
-- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](5293e26b-1a1c-4218-8b9a-380779e999c5.md) · *ft*
-- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](6fa86ec1-ba05-45ff-8196-60f9927a6da2.md) · *ft*
-- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](711cc3a9-d51c-49a2-a057-43ff47c8183e.md) · *ft*
-- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](7949b8ee-9662-453b-814b-ce897c001af2.md) · *ft*
-- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](7b5bd087-7693-413d-a0b3-9e46f0200bb7.md) · *ft*
-- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](7efc1722-e51d-4294-91d0-c88590f5ad3c.md) · *ft*
-- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](84f15e7b-6bcd-461c-8d60-2c50e567fc99.md) · *ft*
-- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](8c2aeb01-4fca-4a27-918f-820da4c34c35.md) · *ft*
-- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](9398f66f-8f2f-4078-bbc0-c4b9905593b8.md) · *ft*
-- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](9643ffad-fed1-4d7d-871e-41435258665f.md) · *ft*
-- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](9bfaf18d-41f7-44df-bccd-bfa4e480f30e.md) · *ft*
-- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](9edc8bcf-7040-4d6f-9611-ecc5bb1a4d57.md) · *ft*
-- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](b74c89b1-4305-48f0-a28b-190daef1568e.md) · *ft*
-- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](bc1f5c32-e94c-41a6-8efc-4eeb8ff7a43d.md) · *ft*
-- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](bc6da0e1-fe80-4e45-b946-befd0adef906.md) · *ft*
-- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](be603eee-c870-4f96-a254-70a981298060.md) · *ft*
-- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](c82d0901-15b0-4ae6-8e08-f0a0523c0a26.md) · *ft*
-- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](d5efe1ee-a828-4ee9-a83d-4ffdc919f686.md) · *ft*
 - [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](db063527-767f-4c77-8d72-99f23df7cb97.md) · *ft*
-- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](df35bb60-ed50-4489-9de7-e7e1637ec77e.md) · *ft*
-- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](e951da9b-0967-405d-be88-efd472affa96.md) · *ft*
-- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](ea1c7eb0-67c7-4b4d-8316-b496af2b56ca.md) · *ft*
-- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](ea459fcc-db85-456c-882e-40bcf059c257.md) · *ft*
-- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](ed88dec7-48a4-4bbf-b0aa-e777136660ba.md) · *ft*
-- [News updates from December 3: South Korea’s Yoon says he will drop martial law; BlackRock agrees $12bn deal for investment firm HPS](fb659c14-e1ba-4668-be64-0d20fd2ad048.md) · *ft*
 - [Letter: Cognoscenti should heed public’s common sense](2df4bf69-e758-4fbc-b35c-16d1dcfb5a99.md) · *ft*
 - [Letter: Double standards add insult to depositors’ losses](dc504ff6-95aa-4a09-9f75-4949fdfbd47b.md) · *ft*
 - [Letter: A compromise exists to restrain extreme voices](a48c82b9-5702-400b-8e69-93d3c085d030.md) · *ft*

@@ -1,6 +1,6 @@
 # 2022-05-12
 
-162 articles · [May 2022](../README.md)
+126 articles · [May 2022](../README.md)
 
 - [Bumble: dating app is no Match for Tinder](e38c0396-455c-4db1-ba96-fc8bebb33772.md) · *lex* (technology)
 - [Taliban force women to wear burka](d25ccd49-e8fe-4ff6-b2be-75d541d32089.md) · *ft*
@@ -127,40 +127,4 @@
 - [Letter: Education and training are key to fixing inequality](b389e6b1-a6c2-4734-80c5-f80caeea1337.md) · *ft*
 - [Letter: NHS raids staff from other states’ healthcare systems](ad4a4fe8-d1c8-4198-9211-fc4dd1bb108a.md) · *ft*
 - [Letter: Logic of the constitution applies to bearing arms too](5fd8756f-d3a9-44fa-9b93-202e43974e67.md) · *ft*
-- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](0143f1bb-5a91-4990-9007-99267ee7ac10.md) · *ft*
-- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](03382a94-753e-4523-bfca-d1e54c717481.md) · *ft*
-- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](1160b047-dd3d-4a33-b1f6-4895501b69d7.md) · *ft*
-- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](1c6d6a16-0cd6-4210-afe9-23537f6a75dc.md) · *ft*
-- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](1ce1f6d0-04b2-4b6f-800b-8abe7daea583.md) · *ft*
-- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](236afdfd-f3fa-4430-ac94-e4f827626130.md) · *ft*
-- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](339bc6bd-33da-49cd-aba8-00bff6299baf.md) · *ft*
-- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](35524c36-13fe-4fcd-b45f-76e8533a290c.md) · *ft*
-- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](42d9638e-0574-4743-b09a-b84d6185b5e5.md) · *ft*
-- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](44f15af2-ca03-4ad1-a435-8dabc19598b1.md) · *ft*
-- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](464f45a8-97fa-4973-97af-5d3abf8822bf.md) · *ft*
-- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](4ac4c8eb-1881-4f37-9b45-7da0888f16f2.md) · *ft*
-- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](4d2bed32-a1ac-4451-8356-c02d12bf5cd5.md) · *ft*
 - [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](512f07ba-dc18-4c97-aa06-9ab7e725bdae.md) · *ft*
-- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](587d312a-e1f0-4e0d-ba34-4163a886dcc1.md) · *ft*
-- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](5e88a028-e69d-4b52-aba5-e547872bf479.md) · *ft*
-- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](6c830ceb-5f0b-40ce-87c9-63473ea9d433.md) · *ft*
-- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](6d8d8052-7867-42a1-93cd-579d33759a8e.md) · *ft*
-- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](6e35f42c-1867-48cb-ae75-ade96f5ea577.md) · *ft*
-- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](706060fa-b18b-4fd0-bd43-a81a6522bf62.md) · *ft*
-- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](76267784-78fb-4646-bd1c-e0a9ef2d72fa.md) · *ft*
-- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](89bf578d-f24e-4769-9cee-c0c9902b95eb.md) · *ft*
-- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](89cf114d-516a-4ae2-9377-09070a9e6224.md) · *ft*
-- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](8bcf70eb-c4e3-4621-a4a7-fa574e9f98ea.md) · *ft*
-- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](928a55cc-fbc2-4b17-ad29-c2f37c5aa0f9.md) · *ft*
-- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](b4d1b3a1-c175-436a-8c4d-fe9c35ce5602.md) · *ft*
-- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](b512a749-c0e9-4fd1-860c-b9d94ae69e0f.md) · *ft*
-- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](b6daa95e-4d59-4eb8-b1c5-7e549e88db58.md) · *ft*
-- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](b73b0b65-8319-4819-80d9-f4491b981d84.md) · *ft*
-- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](cf486612-53a1-4668-9058-316a17c0fde1.md) · *ft*
-- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](e5bb4e22-1457-4c5d-8d90-d79b9a03be27.md) · *ft*
-- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](e63aa59f-1643-4fca-8e5d-2acb7cb6984f.md) · *ft*
-- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](e967c0d0-192a-4d57-add7-b040d0585fb5.md) · *ft*
-- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](f7cc1e89-dba2-4358-84cf-434473d86587.md) · *ft*
-- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](fbb05115-ee41-400e-a105-33c9f6141a89.md) · *ft*
-- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](fe90fca1-c3e6-4c8a-8e5e-dd75768b8909.md) · *ft*
-- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](feb8b624-b7d5-4948-9cd1-a7d50af0d1ca.md) · *ft*

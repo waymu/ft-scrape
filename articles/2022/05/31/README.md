@@ -1,6 +1,6 @@
 # 2022-05-31
 
-142 articles · [May 2022](../README.md)
+104 articles · [May 2022](../README.md)
 
 - [BlackRock’s Asia-Pacific boss confident brain drain is temporary](ad4a55c9-8204-4771-9970-eb4c2046242c.md) · *markets*
 - [Boris Johnson talks of reviving imperial measures](b7a5d650-6e0d-4766-834d-99da1efed434.md) · *ft*
@@ -95,45 +95,7 @@
 - [FirstFT: US to send longer-range rockets to Ukraine](b1974da9-4c03-4778-92dd-a397271cf801.md) · *martin-wolf*
 - [Why do so many working-class people feel alienated at work?](1f5aa82d-d25b-48d9-b71e-661ad539c8b2.md) · *ft*
 - [India’s unicorns cut jobs and close units to conserve scarce capital](4cd42d90-4161-472c-94bf-eef20f9979f6.md) · *technology*
-- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](0ad5dbeb-bca2-466f-9e77-0bd5d2c44922.md) · *ft*
-- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](19404dd0-1770-4086-b12c-89bebcd3743a.md) · *ft*
-- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](2053dc33-b315-4e4c-90f4-d7f43ee222b7.md) · *ft*
-- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](320877dd-d5de-48f8-98bc-4c3c5edf6277.md) · *ft*
-- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](3fc33057-3e7c-40d2-8a6b-08b418293476.md) · *ft*
-- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](3ff9dba8-f00d-47d3-9648-9eed601a8897.md) · *ft*
-- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](42ea1484-4300-4162-8a62-e9167cce0c23.md) · *ft*
-- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](4a3a611c-8c67-4344-abfc-6ab4228d1d01.md) · *ft*
-- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](4cc07ecc-b018-4c76-819a-ffabaae70e01.md) · *ft*
-- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](4edd5662-2bbe-4c71-85d3-08d8724bc019.md) · *ft*
-- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](52c094d0-98e8-4398-b36b-ab457234d257.md) · *ft*
-- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](52f14791-6868-4c35-a0ae-4dccb487452e.md) · *ft*
-- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](59fef8ac-7fd0-4d14-b408-1eb9a6343d6a.md) · *ft*
-- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](5c63e34f-7bf7-477c-aec5-d3684e194f85.md) · *ft*
-- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](62e77a1f-eeb3-47df-b1d7-c2ac5b287f90.md) · *ft*
-- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](6379e542-e566-4df3-b246-cb2021bc37d8.md) · *ft*
-- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](6effba77-482b-4cd2-acc5-ee5c1ed12b19.md) · *ft*
-- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](7068dd93-8a0e-4391-913e-3087b1b2e8eb.md) · *ft*
-- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](70e8eb9f-8e6f-4e46-b6c0-25803134b861.md) · *ft*
-- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](833bb9e6-5383-4959-a85d-ecbb9dd708cd.md) · *ft*
 - [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](83c57fca-e476-4486-9679-f4f9a09c0e44.md) · *ft*
-- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](854a4e0a-6789-4782-a2ac-ce22da70cec0.md) · *ft*
-- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](8e145aff-691f-4a04-8464-874974d71ad3.md) · *ft*
-- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](9b46b512-b257-4f15-aa18-4ee591c3b556.md) · *ft*
-- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](9e8fa63a-a4a6-4318-ba19-5df0a9c1bfce.md) · *ft*
-- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](a11f4e4b-0b80-4dac-864d-a6405281ab45.md) · *ft*
-- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](a766c89f-1074-4c31-86d9-7286ef348cf3.md) · *ft*
-- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](b0a2a29b-0231-49b6-a918-6bd74958af5d.md) · *ft*
-- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](c94cb6f6-0e79-4788-a24f-c86009df540a.md) · *ft*
-- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](cbe93f87-510f-4f79-ba23-996dafba7029.md) · *ft*
-- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](ceb97145-2b55-433b-9ee5-fed7dacb822a.md) · *ft*
-- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](d5fc2655-0bbb-4076-be20-d6b8f34f4643.md) · *ft*
-- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](dc9f08a4-78e6-4024-92f8-561e43fdde0a.md) · *ft*
-- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](e867c628-5033-4f85-8ad1-100bc3666f52.md) · *ft*
-- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](eb912734-5210-41fd-8c22-6f4345b15a12.md) · *ft*
-- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](f2f2e64c-d0df-44d8-af43-ceb2f4455569.md) · *ft*
-- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](f8e53b19-efe1-4f4f-a248-fc4b32af5944.md) · *ft*
-- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](fc50ba2b-2a83-4f26-b189-c0dfeb49d87c.md) · *ft*
-- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](fe2f21bb-cf94-4274-a56a-0eb01b27fdd6.md) · *ft*
 - [Forbes abandons plans to list via Spac](e84fb294-43bc-4601-8e81-e37230a2a18b.md) · *markets*
 - [US Supreme Court blocks Texas social media ‘censorship’ law](52d36815-f1f7-4e61-9e0c-7251fe3a7589.md) · *technology*
 - [Why do so many working-class people feel alienated at work?](e84a9ead-12ee-4734-8db8-e1e8e2f7d7e6.md) · *ft*

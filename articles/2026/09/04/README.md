@@ -1,6 +1,6 @@
 # 2026-09-04
 
-148 articles · [September 2026](../README.md)
+121 articles · [September 2026](../README.md)
 
 - [Trump adding a helipad to his White House renovations](98c21d71-1a91-4502-870a-f8d9e3147d1f.md) · *ft*
 - [Letter: Bald men fighting over a comb. What an apt image](e0d2da68-d898-4f6c-a729-829bea4463ba.md) · *ft*
@@ -73,34 +73,7 @@
 - [The missing $580,000 that could bring down South Africa’s president](0df60d9c-00ee-488d-a116-718b36d5d24c.md) · *ft*
 - [The best new tech for pets](2dc0ae51-5c3c-4076-906f-24736c9abb98.md) · *technology*
 - [Chicago: the ultimate insider addresses](630b8e10-38e0-400a-a4b5-1f92ca89ee99.md) · *ft*
-- [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](1428af68-ba31-4f5c-9713-3d3f09895f22.md) · *ft*
-- [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](18225c25-b225-4f31-a896-3f246aa45943.md) · *ft*
-- [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](230b72d0-b863-4b54-a7e9-d12f0286a84c.md) · *ft*
-- [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](231a6880-5771-4c81-b643-41be2e623547.md) · *ft*
-- [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](258ac268-137a-47b4-bdf8-458ae7ef76af.md) · *ft*
-- [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](306221f3-9476-4faa-b122-af955ff56192.md) · *ft*
-- [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](3926c6a1-0573-486c-8ae2-5cb886efb56f.md) · *ft*
-- [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](3a0db6e1-be7d-4bff-9052-9052e20b1331.md) · *ft*
-- [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](3ac6c225-0f8b-4392-8f20-bc2a8b351639.md) · *ft*
-- [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](408ba0cf-8554-4860-a044-d88a0f910aa7.md) · *ft*
-- [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](4b60ba59-7be7-4601-8b76-3e774869ce65.md) · *ft*
-- [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](5c982820-01c8-415b-8c94-fe2d68b15f87.md) · *ft*
-- [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](6c3a0346-afcf-4605-892c-5dab39a69144.md) · *ft*
-- [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](71bdb707-06e7-4bb6-b9fa-95b7e25d44b1.md) · *ft*
-- [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](858257dc-5700-45e1-8f1b-780eff3dd983.md) · *ft*
-- [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](866f749a-1165-4abf-8017-949dcb03cf35.md) · *ft*
-- [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](880555c4-a525-4efa-8414-014108aea6b6.md) · *ft*
-- [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](883d9b9d-6c1a-44fc-80f8-ea6004624e7d.md) · *ft*
-- [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](88a45dc8-4824-45d8-a309-216224f17d61.md) · *ft*
-- [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](8c64cf4e-2cd9-4403-b3f5-01bcd2438cfb.md) · *ft*
-- [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](92850298-04e2-4838-9aa0-2036063b57ba.md) · *ft*
-- [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](92be7f78-df54-44b3-adc5-870b7177f502.md) · *ft*
-- [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](d7609663-c98a-492f-8184-bb6c12b57235.md) · *ft*
 - [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](e252a325-8ee2-43d1-b2f5-002732210395.md) · *ft*
-- [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](f6fce9aa-09c1-4615-85c2-f4495089b7d3.md) · *ft*
-- [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](f72040d6-b500-44b9-8cb5-127a4f92e92e.md) · *ft*
-- [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](f961c28b-fd85-4e1a-8e69-b55098982e52.md) · *ft*
-- [Reform UK conference: Nigel Farage says party has ‘broken no law’ after donor sting](fe557754-fd2b-42b9-830c-a1ba44f6d1cd.md) · *ft*
 - [Mini Crossword Number 125](aaae3205-fb37-40db-826b-9aaec87e995a.md) · *ft*
 - [Binary Puzzle Number 125](9d48622c-b550-44fe-8d63-93269c5bfb6a.md) · *ft*
 - [Fear not the bond market skinny dippers](3a232341-a470-4270-84a7-5c0e5782db3b.md) · *markets*

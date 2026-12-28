@@ -1,6 +1,6 @@
 # 2023-05-04
 
-158 articles · [May 2023](../README.md)
+123 articles · [May 2023](../README.md)
 
 - [Hollywood writers strike](96feb779-17d2-46b4-a0d2-0d4bc44678f3.md) · *ft*
 - [Joe Biden set to nominate Philip Jefferson as Federal Reserve vice-chair](57c6e10d-5fbe-41b5-bf1e-33097936fd01.md) · *ft*
@@ -113,42 +113,7 @@
 - [FirstFT: All eyes on US jobs data](b0e90687-4e43-46cd-a871-4d0d5c601bc2.md) · *gillian-tett*
 - [Hedge fund billionaire Louis Bacon awarded $203mn in defamation feud](290cff8c-25b8-4e54-b768-56932574c1e3.md) · *ft*
 - [Correction: Randy Fine](fc7a63cd-5699-4b86-86fd-c5b45bfadedf.md) · *ft*
-- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](030fd015-4cc9-4267-83a3-8d969a8ddf7c.md) · *ft*
-- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](066d37c4-26b2-4fbd-9d9e-06cf2bee9af2.md) · *ft*
-- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](19ae84d2-8bf4-4550-b968-34b720237d27.md) · *ft*
-- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](1a13c65c-8bd7-4592-a34e-cb6b9ff9e356.md) · *ft*
-- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](1bd11649-c21f-4b6e-8355-33c670908615.md) · *ft*
-- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](1c3852b2-16a7-4cd1-9a5e-8ae23dab1886.md) · *ft*
-- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](1ff45039-9095-4ab5-9792-33166134f1e5.md) · *ft*
-- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](2212a14c-ef73-4756-b910-e3cf0ea39b03.md) · *ft*
-- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](2abd7cd8-579d-4a29-bd92-8740af5b7df5.md) · *ft*
-- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](2c8abaa9-ca0a-46e1-aada-1de2f43ea127.md) · *ft*
-- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](311f9334-cd20-48fe-b499-9a60049c1137.md) · *ft*
-- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](3ad6bf3f-a114-479c-bd5c-47bfb2b541a3.md) · *ft*
-- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](3e792460-c2de-4b28-80d3-5759e8b1dc6a.md) · *ft*
-- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](447149d8-c795-430a-8e4a-e055fa96eb77.md) · *ft*
 - [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](4cbc5326-8a27-42f9-8544-db82d6794691.md) · *ft*
-- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](5a03f56b-88eb-4153-9deb-3ed08e8d1eb6.md) · *ft*
-- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](673f1c36-b3cb-4035-8d66-a537f98efeb0.md) · *ft*
-- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](67a3d1fb-1081-4484-9039-c0812703f495.md) · *ft*
-- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](6a53e4ea-c64f-4d14-852e-783e09e26dd8.md) · *ft*
-- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](7151194a-7aed-4345-8766-48a40ad87bea.md) · *ft*
-- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](7b88fa56-7978-4dfd-91a6-fd6a6c33acaa.md) · *ft*
-- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](a0fb6a57-f258-4430-b418-9e77d4d64039.md) · *ft*
-- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](af7a786b-94d5-471a-ba3a-9949b70024d8.md) · *ft*
-- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](afd9bb8c-e04f-4ea2-8738-9dcf3cb1e3d9.md) · *ft*
-- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](b2ac26ba-7ba9-429f-bf54-e143f18997bb.md) · *ft*
-- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](c2a7492f-f6a9-48dc-bf0d-0ce57acce2ff.md) · *ft*
-- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](c4993503-61a9-4df4-99b2-98b529fbde31.md) · *ft*
-- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](c5cc396a-9f0a-487d-b016-6a953216f607.md) · *ft*
-- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](c905c94b-4953-431b-9a84-e3658c454ff7.md) · *ft*
-- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](d06f3650-43ce-4e56-b303-e606920b281e.md) · *ft*
-- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](d437f28f-1519-4fd7-a80f-032862579c06.md) · *ft*
-- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](d4fe2bdf-68cf-4703-a18b-54cc819b6000.md) · *ft*
-- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](dabd70e6-e74d-4560-88b5-5f4a4761359c.md) · *ft*
-- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](e1709f50-38e4-472b-9be8-583b5d4f3031.md) · *ft*
-- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](e762424d-0557-4e6f-a4dd-75cb4a00eace.md) · *ft*
-- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](f6dc85d1-f359-4ed6-8ca6-3a57906a0d08.md) · *ft*
 - [FT Crossword: Number 17,406](1b5abbff-4e10-4ad4-9e49-0d7920347fc3.md) · *ft*
 - [Letter: Billions become trillions](9767f382-1f92-4374-b266-846403628ddd.md) · *ft*
 - [Letter: Churchill’s weighing scales are not the best analogy](f14458dc-0ef2-4232-80a3-c6d9f9a7255e.md) · *ft*

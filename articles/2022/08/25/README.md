@@ -1,6 +1,6 @@
 # 2022-08-25
 
-133 articles · [August 2022](../README.md)
+104 articles · [August 2022](../README.md)
 
 - [China’s distressed asset funds struggle to profit from collapsing property sector](d7cdd672-79cd-4487-9a37-b0abfa86dc04.md) · *ft*
 - [Tech IPOs: quiet market creates backlog of companies waiting to go public](a505a793-9601-485b-ac8a-55785f910b03.md) · *markets* (equities, lex, technology)
@@ -100,36 +100,7 @@
 - [FirstFT: JPMorgan weighs adding India to bond index](85881a59-9937-4d3f-8b6f-c8c8dcb0f5a8.md) · *ft*
 - [Angola president to be re-elected with reduced majority](af5b3f42-052d-4b13-bcfb-62d603b8adef.md) · *ft*
 - [Liz Truss labels Boris Johnson’s handling of Covid crisis ‘draconian’](29c44cda-47b7-499d-8e57-5b84900a7a30.md) · *ft*
-- [Live news updates from August 26: Powell gives hawkish inflation speech, Europe gas prices hit record high](03110cc2-6aca-4dd5-a4ad-95576cca61fb.md) · *ft*
-- [Live news updates from August 26: Powell gives hawkish inflation speech, Europe gas prices hit record high](0415e5e3-6a3c-4797-ad0c-9725183be592.md) · *ft*
-- [Live news updates from August 26: Powell gives hawkish inflation speech, Europe gas prices hit record high](0a488980-8abe-49c9-9007-ab8073563264.md) · *ft*
-- [Live news updates from August 26: Powell gives hawkish inflation speech, Europe gas prices hit record high](0feb6f1d-ed8d-4256-b3c9-343e8347deca.md) · *ft*
-- [Live news updates from August 26: Powell gives hawkish inflation speech, Europe gas prices hit record high](33ce5e07-ad85-4f9b-8502-564d929ca8f4.md) · *ft*
-- [Live news updates from August 26: Powell gives hawkish inflation speech, Europe gas prices hit record high](38904cef-c84b-4f64-88d2-b0ef5aae6c0b.md) · *ft*
 - [Live news updates from August 26: Powell gives hawkish inflation speech, Europe gas prices hit record high](50cbce70-c380-4313-b62d-3cda50daddd7.md) · *ft*
-- [Live news updates from August 26: Powell gives hawkish inflation speech, Europe gas prices hit record high](5265e63b-b18a-4d42-891e-c6eb6cce7646.md) · *ft*
-- [Live news updates from August 26: Powell gives hawkish inflation speech, Europe gas prices hit record high](57a226da-efbe-499b-b09e-fde9aa8a1cce.md) · *ft*
-- [Live news updates from August 26: Powell gives hawkish inflation speech, Europe gas prices hit record high](660f854b-9998-498a-bbd0-363cd6423656.md) · *ft*
-- [Live news updates from August 26: Powell gives hawkish inflation speech, Europe gas prices hit record high](6cb3385d-3c36-481e-82d7-92f4a383d572.md) · *ft*
-- [Live news updates from August 26: Powell gives hawkish inflation speech, Europe gas prices hit record high](6eed6ebf-0ad7-47fe-b896-49a7c50c57de.md) · *ft*
-- [Live news updates from August 26: Powell gives hawkish inflation speech, Europe gas prices hit record high](798d5e6a-0267-4854-a0d2-793949ae5eaa.md) · *ft*
-- [Live news updates from August 26: Powell gives hawkish inflation speech, Europe gas prices hit record high](79e545f8-f6eb-478c-8ee6-54d7ba66d1f5.md) · *ft*
-- [Live news updates from August 26: Powell gives hawkish inflation speech, Europe gas prices hit record high](7f9be2cb-0aee-43bd-9b36-933eb6a640a2.md) · *ft*
-- [Live news updates from August 26: Powell gives hawkish inflation speech, Europe gas prices hit record high](8225a207-2b1b-4ecd-b455-d44bc5603123.md) · *ft*
-- [Live news updates from August 26: Powell gives hawkish inflation speech, Europe gas prices hit record high](95451c9a-5491-4138-be4e-a77b422d4445.md) · *ft*
-- [Live news updates from August 26: Powell gives hawkish inflation speech, Europe gas prices hit record high](9f83c8ca-b402-45bd-b3df-39f03f351fb7.md) · *ft*
-- [Live news updates from August 26: Powell gives hawkish inflation speech, Europe gas prices hit record high](aaa6a315-b5be-4986-8a26-26598cc6132b.md) · *ft*
-- [Live news updates from August 26: Powell gives hawkish inflation speech, Europe gas prices hit record high](afd869b7-6e75-4f7a-9f5c-f04fe945d718.md) · *ft*
-- [Live news updates from August 26: Powell gives hawkish inflation speech, Europe gas prices hit record high](b5c50d75-053d-4610-a485-d44caf39be09.md) · *ft*
-- [Live news updates from August 26: Powell gives hawkish inflation speech, Europe gas prices hit record high](b81842ae-ed15-44ff-ae5d-c26382c650d0.md) · *ft*
-- [Live news updates from August 26: Powell gives hawkish inflation speech, Europe gas prices hit record high](bd17dbcf-9e29-4154-8387-3eb091b24ac5.md) · *ft*
-- [Live news updates from August 26: Powell gives hawkish inflation speech, Europe gas prices hit record high](c6d4c56e-d1d9-4ba8-b5b3-4dd6b309a157.md) · *ft*
-- [Live news updates from August 26: Powell gives hawkish inflation speech, Europe gas prices hit record high](c7e15119-30e5-45c2-864e-049a35f6e6d4.md) · *ft*
-- [Live news updates from August 26: Powell gives hawkish inflation speech, Europe gas prices hit record high](d6deed74-145e-4950-8762-5d761e5e8fa9.md) · *ft*
-- [Live news updates from August 26: Powell gives hawkish inflation speech, Europe gas prices hit record high](de64b21a-a208-494f-bc57-eec7555873b3.md) · *ft*
-- [Live news updates from August 26: Powell gives hawkish inflation speech, Europe gas prices hit record high](e2f0c494-1147-4581-9752-0e8fdfbea7e8.md) · *ft*
-- [Live news updates from August 26: Powell gives hawkish inflation speech, Europe gas prices hit record high](e80418e6-5678-4296-9a8f-24763ce652e3.md) · *ft*
-- [Live news updates from August 26: Powell gives hawkish inflation speech, Europe gas prices hit record high](ffcd6f4a-93ee-4c25-95e1-3f09ee2d3a5c.md) · *ft*
 - [FT Crossword: Number 17,183](f6467749-e259-40c8-9d4a-2916c2085bf1.md) · *ft*
 - [Letter: Be wary of those using whisky investment ruses](0e96aaf5-787a-48e8-8d72-ae079d411290.md) · *ft*
 - [Letter: What happens when trust in central banks erodes](8632525e-8c87-4eca-8580-1b05f2ba3196.md) · *ft*

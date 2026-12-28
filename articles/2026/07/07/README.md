@@ -1,6 +1,6 @@
 # 2026-07-07
 
-132 articles · [July 2026](../README.md)
+101 articles · [July 2026](../README.md)
 
 - [Call for entries: High-growth companies Asia-Pacific 2027](e27443f7-4cc9-4c06-a22a-b239896c2b7c.md) · *ft*
 - [England go on to next round in World Cup following late-night defeat of Mexico](aca5e4c9-9b33-481d-8dac-81a8075d945e.md) · *ft*
@@ -67,38 +67,7 @@
 - [What markets, Mervyn and Maradona tell us about Fedspeak](8f35ac3c-f08a-4072-8b34-143f9aac67d6.md) · *ft*
 - [Nigel Farage by-election gambit undercut by rivals’ refusal to participate](e83009d2-1a82-4ec1-83aa-2447cf1fa19b.md) · *ft*
 - [The space bit of SpaceX is worth $8 a share, says Morgan Stanley](09a62ed4-16af-433c-adb7-c877d1975388.md) · *alphaville*
-- [Farage by-election move as it happened: Reform UK leader quits as MP](08d0d0fe-c82d-4d26-97f1-872cad381678.md) · *ft*
-- [Farage by-election move as it happened: Reform UK leader quits as MP](0b5a6b3b-297b-4e62-bdd0-6242aa5b72ab.md) · *ft*
-- [Farage by-election move as it happened: Reform UK leader quits as MP](0ec3e952-5f1a-4c25-b4c8-3661c8e4c615.md) · *ft*
-- [Farage by-election move as it happened: Reform UK leader quits as MP](1ae3fb86-7588-436d-bb4c-29ff6ecb97e1.md) · *ft*
-- [Farage by-election move as it happened: Reform UK leader quits as MP](1d378044-23dc-4655-95a6-7c73a5bc2cb6.md) · *ft*
-- [Farage by-election move as it happened: Reform UK leader quits as MP](1e230aee-8ea8-478e-8200-1880348918b4.md) · *ft*
-- [Farage by-election move as it happened: Reform UK leader quits as MP](2479cc1f-acb2-48f1-8aa5-bef660c3b888.md) · *ft*
-- [Farage by-election move as it happened: Reform UK leader quits as MP](3dc26aeb-80d1-4fcf-9f8c-c0e6bacce3da.md) · *ft*
-- [Farage by-election move as it happened: Reform UK leader quits as MP](43c91be5-8bbd-4b1b-98ae-0abcf1ef1a4b.md) · *ft*
-- [Farage by-election move as it happened: Reform UK leader quits as MP](56ab1fc5-e20f-45cc-b30c-d0c28929caa5.md) · *ft*
-- [Farage by-election move as it happened: Reform UK leader quits as MP](5f11f64f-f33e-4e7f-a030-46a30174ca7e.md) · *ft*
-- [Farage by-election move as it happened: Reform UK leader quits as MP](6667306d-428a-4c0c-a46f-6b675776ae40.md) · *ft*
-- [Farage by-election move as it happened: Reform UK leader quits as MP](742add54-63c7-4984-9432-6c96f9640623.md) · *ft*
-- [Farage by-election move as it happened: Reform UK leader quits as MP](75623a7e-0970-496a-9314-3a8465cc225f.md) · *ft*
-- [Farage by-election move as it happened: Reform UK leader quits as MP](83652197-1682-4283-8d10-4d9900876479.md) · *ft*
-- [Farage by-election move as it happened: Reform UK leader quits as MP](89774345-6ec7-4138-afaf-64fa4402ac59.md) · *ft*
-- [Farage by-election move as it happened: Reform UK leader quits as MP](8a03fb91-fe9e-4db1-9d2b-ddc871940280.md) · *ft*
-- [Farage by-election move as it happened: Reform UK leader quits as MP](9878ad87-bc64-49d5-a1d8-b9d34db826a8.md) · *ft*
-- [Farage by-election move as it happened: Reform UK leader quits as MP](9deeaf8a-01f8-489e-92e7-d9bd19735468.md) · *ft*
-- [Farage by-election move as it happened: Reform UK leader quits as MP](a2106453-5f44-4d89-b086-51d7b07943bf.md) · *ft*
-- [Farage by-election move as it happened: Reform UK leader quits as MP](a305256b-3c49-45a8-ad4b-275f71e4d761.md) · *ft*
-- [Farage by-election move as it happened: Reform UK leader quits as MP](b9daf9c1-0484-4ae6-a7fc-6d89c50e463b.md) · *ft*
 - [Farage by-election move as it happened: Reform UK leader quits as MP](c10ac5b2-00ba-47c1-85db-a6754e2794e6.md) · *ft*
-- [Farage by-election move as it happened: Reform UK leader quits as MP](cb6f10a8-bf73-498b-aa02-d91f526ed969.md) · *ft*
-- [Farage by-election move as it happened: Reform UK leader quits as MP](cd7c2759-c7d5-42ae-9753-4daefe874cc9.md) · *ft*
-- [Farage by-election move as it happened: Reform UK leader quits as MP](d47d4cbe-4791-4de5-bdc3-497c178d850d.md) · *ft*
-- [Farage by-election move as it happened: Reform UK leader quits as MP](d59e5e05-4cd8-4e33-8d5f-dfad11587bed.md) · *ft*
-- [Farage by-election move as it happened: Reform UK leader quits as MP](db1f2968-0847-4db0-8f48-a7bab0033667.md) · *ft*
-- [Farage by-election move as it happened: Reform UK leader quits as MP](e4b75152-dd0a-4d24-9c28-0b6d82ee3f27.md) · *ft*
-- [Farage by-election move as it happened: Reform UK leader quits as MP](f710f917-7460-4753-8828-855924b1afe2.md) · *ft*
-- [Farage by-election move as it happened: Reform UK leader quits as MP](fdea4fc6-f468-411f-8468-b005c2a19236.md) · *ft*
-- [Farage by-election move as it happened: Reform UK leader quits as MP](ff551235-9cdc-4de4-9455-fddcbc38871a.md) · *ft*
 - [Rise of non-compete clauses blamed for harming productivity](32800bf7-0eb8-4449-9e93-49bbe3a068e1.md) · *ft*
 - [Monaco bombing suspect shot dead in Kyiv](7aa116ab-44c2-4c1f-aa4e-6c91b064e237.md) · *ft*
 - [French far-right leader Le Pen cleared to run for president](2ceb7109-b936-4088-9816-a0667cd2e1f7.md) · *ft*

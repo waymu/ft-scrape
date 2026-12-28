@@ -1,6 +1,6 @@
 # 2024-08-21
 
-140 articles · [August 2024](../README.md)
+100 articles · [August 2024](../README.md)
 
 - [Letter: Why India is not ready for a seat on security council](6511a721-60f9-46bd-8a66-8a53c4e5ea02.md) · *ft*
 - [Letter: Interventionism is Swiss central bank success story](f0797032-d51d-4270-b893-e44ef8035f0b.md) · *ft*
@@ -100,45 +100,5 @@
 - [FirstFT: PwC China expects 6-month business ban over Evergrande audit](76efc1b7-3a8e-4a1a-94a9-bb5d6b86d1f0.md) · *ft*
 - [Franklin Templeton shares sink after top bond investor takes leave amid probes](39d30d90-e28a-4851-85e2-ab4503f1f015.md) · *markets*
 - [OpenAI joins opposition to California AI safety bill](bdba5c71-d4fe-4d1f-b4ab-d964963375c6.md) · *technology*
-- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](0cd8555e-05d0-4d8e-8168-0e6b8ec5c13a.md) · *ft*
-- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](15051c3b-f2b0-47be-933e-3e28a7a325c2.md) · *ft*
-- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](372edb17-b3b4-4c1c-83d9-45c301f8cbd7.md) · *ft*
-- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](394c5a43-c2c5-491c-afaa-d1461e42812f.md) · *ft*
-- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](428f2802-0e9a-419d-9d1a-3d1a0b9883f8.md) · *ft*
-- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](42c22f17-4965-45e7-823d-b217b2fc9787.md) · *ft*
-- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](4cd854bc-b59d-41f9-96b0-e8853c98f92b.md) · *ft*
-- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](4e83a7fd-7735-4e1b-9327-160c6e72d4df.md) · *ft*
-- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](53aa9081-7de0-47cc-9d7d-21dc9e231159.md) · *ft*
-- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](6ce52484-4d67-4bbc-abca-1a88f47ad804.md) · *ft*
-- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](6e1f276b-1689-40f5-a54c-7524c937f2f1.md) · *ft*
-- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](6e321650-2a8e-4e30-b620-c1e6c015c20e.md) · *ft*
-- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](6e74ae4e-21d8-46e2-8e57-a7d82ea9f650.md) · *ft*
-- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](7029da8c-a5e4-409b-824f-d2a416b21618.md) · *ft*
-- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](731ff174-2eb3-4d46-8968-39591aaccc12.md) · *ft*
-- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](73c447f8-cb01-46fe-bdbe-7f75a8818435.md) · *ft*
-- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](8494d716-060c-47e2-9136-045be677e4fc.md) · *ft*
-- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](84c22e05-4bb5-441d-a347-667abd8b9d0d.md) · *ft*
-- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](87032b3e-d050-4a3a-89af-7a8567c16ee0.md) · *ft*
-- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](94c0ff62-f120-4f63-9830-b0d579e2a16d.md) · *ft*
-- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](99a8f3cd-176b-4c72-8c4a-f2a512d59a67.md) · *ft*
-- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](9c6115c6-0499-46b2-80f5-f491940a4e86.md) · *ft*
-- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](9c6e9cba-8c22-414a-8722-d15539361e38.md) · *ft*
-- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](a3e8ab94-4f53-44da-85f2-d0307e50bb9d.md) · *ft*
-- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](a5a05e99-f9a8-4831-aa4d-019a9e6a276a.md) · *ft*
-- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](a804e0d6-52b9-4285-9f00-6274ca41670c.md) · *ft*
 - [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](af2b7204-6b0f-409f-877e-a5e0a9997edf.md) · *equities*
-- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](b01add16-7365-47b8-b1a1-9dff933be066.md) · *ft*
-- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](b5579e40-b76d-4e4f-9bf4-27ac029c2257.md) · *ft*
-- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](b7eeb8f4-7806-4409-b011-68713cf608ba.md) · *ft*
-- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](c0420713-43a0-4e33-a63a-22f7567a895d.md) · *ft*
-- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](c1f81df3-f24e-422f-a71d-d2b0f724e2cc.md) · *ft*
-- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](c9cf2d79-2615-4769-9948-7c9925529b0a.md) · *ft*
-- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](d1dfe7e4-ee44-4a2d-91d3-c0a4510bcb5f.md) · *ft*
-- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](d350d771-f4a0-4f83-98bc-2c06774e97f3.md) · *ft*
-- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](dd37e236-6409-4cb9-a32f-acd6fbffcd6f.md) · *ft*
-- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](f5971f47-140b-4287-9158-2710fc209da2.md) · *ft*
-- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](f61d9f77-de94-4efc-a3ee-14efe6d72ae6.md) · *ft*
-- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](fb6237d0-5910-4565-bc7f-e76c459da7f8.md) · *ft*
-- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](fc813fec-c880-4a58-81a3-f8b4d3574772.md) · *ft*
-- [News updates from August 22: Canada ends railway shutdown; Nestlé CEO Schneider to step down](fdb0b15f-c2a2-41e4-a1b8-40363a70b348.md) · *ft*
 - [FT Crossword: Number 17,821](b0fcd557-3ad0-4cc5-a942-adf0c7479a39.md) · *ft*

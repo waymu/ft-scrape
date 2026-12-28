@@ -1,6 +1,6 @@
 # 2022-03-22
 
-158 articles · [March 2022](../README.md)
+111 articles · [March 2022](../README.md)
 
 - [Letter: Green investing needs profits for growing returns](cdeec0ac-2aa5-41c1-9d19-e2a20b94cf8c.md) · *ft*
 - [FT Crossword: Number 17,049](9388f513-c4b5-4dee-bf1d-93e1a2602f01.md) · *ft*
@@ -112,51 +112,4 @@
 - [US agrees to ease tariffs on UK steel and aluminium imports](67d7b405-6877-4607-9ae0-a04b96a9b437.md) · *markets*
 - [Sunak to keep part of windfall cash despite appeals to cushion cost of living crisis](1456490b-608d-43cf-a471-305b4685d583.md) · *ft*
 - [Does office romance actually make you a better worker?](89939302-cfc6-42b1-a450-5becee018030.md) · *ft*
-- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](0006def7-8016-46b2-bcc5-d3a4bbd6a063.md) · *ft*
-- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](02e9864a-29f7-4593-9566-e32e1e66a426.md) · *ft*
-- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](05dfee7f-1679-4590-a514-f422815a6032.md) · *ft*
-- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](11fbbc13-7d32-4a19-b76f-e70a322f35c9.md) · *ft*
-- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](1834b3a7-bde5-4498-8c1c-521aa11f048f.md) · *ft*
-- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](2213e7fc-c77e-48a2-996e-885a2d166643.md) · *ft*
-- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](222a4e1f-0ba9-401d-8a42-846598d1d058.md) · *ft*
-- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](25d23e12-a9b5-4b83-a151-ee662bec7f7b.md) · *ft*
-- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](2e0a2595-7fb9-4356-a59c-1bf97513b88e.md) · *ft*
-- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](2e2d078f-5f75-497a-bf8a-d974fe1dce03.md) · *ft*
-- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](404ef232-bdb5-4908-a948-447abe2a50b3.md) · *ft*
-- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](47294bd3-c55c-4b8b-9828-a5a295495d15.md) · *ft*
-- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](516ef077-1e8b-4746-8ce2-2cb12377ccc0.md) · *ft*
-- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](55c5b430-bacf-498f-b3f5-d634a645da5a.md) · *ft*
-- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](57035ac4-a6da-4978-b390-2e610b302958.md) · *ft*
-- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](5d969d34-c8a7-4254-a5cc-0186f9c0dd88.md) · *ft*
-- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](5f08e67a-d2a6-42c0-bab7-18f2752079eb.md) · *ft*
-- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](665143bc-1fb8-4f95-9938-3fcdad26c652.md) · *ft*
-- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](6de2860b-f869-4097-860d-6d02d0866d32.md) · *ft*
-- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](74b5d35a-58d5-466f-af81-57d98fa24fc5.md) · *ft*
-- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](75f3f6bd-48c5-48eb-a952-109c31ef6892.md) · *ft*
-- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](85ce6049-07b0-4054-8e0a-55a3eb60ff0e.md) · *ft*
-- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](86645936-b7b3-4ca9-adc9-3953dd922aa4.md) · *ft*
-- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](8ce8d329-46c2-4e28-b12c-7b1c4344302e.md) · *ft*
-- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](8eea68de-3b9b-4050-9861-9d9076761e1a.md) · *ft*
-- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](a965eb6a-dc16-4925-87dc-c8adcfdd5c45.md) · *ft*
-- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](afd8274a-bc1a-43c9-8779-bcdc46e3dc9e.md) · *ft*
-- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](b50f343c-6e57-453f-932b-68c59682d324.md) · *ft*
-- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](b658c3f5-c9b2-44e0-877b-62dd5ccc5a5a.md) · *ft*
-- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](b9f838a0-3452-4e71-8483-abb8ba15cd3a.md) · *ft*
-- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](baeaf699-e341-45bb-a978-93dc970e8e40.md) · *ft*
-- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](bcf22f45-0901-476b-83fd-3a16943d7176.md) · *ft*
-- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](c6a8d0a1-e18d-456d-90f3-d7369595d3e5.md) · *ft*
-- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](c85af5c0-f9b6-41be-a1ad-9306aeab3a1f.md) · *ft*
-- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](cf252045-5d7f-49b7-9c04-70afb6a2f7c6.md) · *ft*
-- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](d02a5d11-ff17-4b78-b8df-f1dbea9a2088.md) · *ft*
-- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](d70f3d19-45ff-4baa-a0a6-fa025d505b08.md) · *ft*
-- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](dc4f089b-b082-4cdd-a566-883822a4c0d7.md) · *ft*
-- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](dc71ee28-47d2-4d69-80c4-4fbfcf87395e.md) · *ft*
-- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](dd0817a7-b00e-4487-8534-a9101e07550b.md) · *ft*
-- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](ddfa41e1-8035-421d-a1c0-6c3771473215.md) · *ft*
-- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](df003afd-1244-4f7c-aec0-b02027c0217e.md) · *ft*
-- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](e6137d10-ab12-44dc-800b-df26577578cb.md) · *ft*
 - [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](ee839e58-d1b1-43f2-95e9-ad4ef74efd62.md) · *ft*
-- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](f609aa9f-d544-4a7b-8d65-280d046af407.md) · *ft*
-- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](fcccd7cc-33f3-4371-8aab-7ae36938568c.md) · *ft*
-- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](fe9c4986-f467-49c7-a5d6-65f4e8d8fc9c.md) · *ft*
-- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](ff037d78-a97f-4d01-a5c6-3539ada9086e.md) · *ft*

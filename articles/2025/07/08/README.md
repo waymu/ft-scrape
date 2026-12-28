@@ -1,6 +1,6 @@
 # 2025-07-08
 
-140 articles · [July 2025](../README.md)
+104 articles · [July 2025](../README.md)
 
 - [Musk launches new America Party](dfe49d7c-3c5f-4751-b12c-dba19157e0a7.md) · *ft*
 - [Letter: Billion-dollar question](6941dd1b-d71e-4429-ba72-82914131df5f.md) · *ft*
@@ -54,43 +54,7 @@
 - [Norman Tebbit dies aged 94](f01bd5f2-c0e2-4029-919d-8b1411aaa9bc.md) · *ft*
 - [Novartis wins approval for first malaria drug for newborns](71f07328-6414-4ddb-89bc-4ec700b7f839.md) · *ft*
 - [UK faces ‘daunting’ risks to public finances, OBR warns](650576d0-408d-4dca-a8e8-88915d52bdca.md) · *ft*
-- [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](028708d7-df04-40d1-bdba-29a9bc69e38a.md) · *ft*
-- [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](036871a9-e2f1-431c-a665-2eeae52d05fc.md) · *ft*
-- [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](0d22eb24-859f-46f7-89ef-1d2605274f32.md) · *ft*
-- [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](0f0aaf54-be5a-40e3-abdb-efde6efbab51.md) · *ft*
-- [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](13a3b37f-f9ca-4c2b-a118-e655e0100214.md) · *ft*
-- [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](182a8f26-66bc-4a41-a633-3c66d87f489f.md) · *ft*
-- [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](1ea9b860-983b-4d2a-b060-3685b7c40e55.md) · *ft*
-- [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](412c5cbc-461f-4e83-a2bf-1e6e1a747984.md) · *ft*
-- [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](45324fcc-3f4c-4f54-adce-582432cceaf9.md) · *ft*
-- [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](459a3582-0b4b-4b4d-ac79-6164d45491b0.md) · *ft*
-- [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](4b2c0beb-8464-4139-a071-ec4a09c7cbf9.md) · *ft*
-- [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](5878b137-c37f-40ed-a924-bc87ec5de51b.md) · *ft*
-- [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](5b18c400-943b-4be7-9761-dead6fcd8a73.md) · *ft*
-- [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](5b9a8a67-94d9-4211-9914-245aec64217a.md) · *ft*
-- [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](5efa4297-3619-45ad-9087-1be882b2722b.md) · *ft*
-- [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](6c03103a-00da-432c-a141-10dcf2c4cd25.md) · *ft*
-- [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](743b93b4-a470-4b77-9441-4806de084ac8.md) · *ft*
-- [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](7cf9f5d5-0e93-494d-ba06-f225ee6e5856.md) · *ft*
-- [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](7f74d944-fe79-4d06-b3ed-5d9e4535332b.md) · *ft*
-- [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](83755420-38ca-4738-83d0-bfa8c17e23f7.md) · *ft*
-- [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](89f907c2-4b03-4462-9007-b5c7d220ec67.md) · *ft*
-- [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](8b898c32-c10f-4f66-91e4-3f26cd475aeb.md) · *ft*
-- [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](91e7a5b8-80e3-4fac-8bac-1de8718096b9.md) · *ft*
-- [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](99718aad-0c4f-43d4-a844-d2273461d58a.md) · *ft*
-- [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](9c775ffa-827c-4206-845d-400a2466b19b.md) · *ft*
-- [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](9dfc5648-3485-4bf8-884c-1c49dbbb06c4.md) · *ft*
-- [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](b096cd4c-b524-4dfb-9af7-7b1094d6e2ac.md) · *ft*
-- [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](b694ff12-84a3-45eb-b0e8-f7275bae9088.md) · *ft*
-- [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](ba8007fd-2606-4c7e-8fc2-bd691b872d3b.md) · *ft*
-- [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](cb9de8a1-531d-4001-9da7-e89fe03c23ab.md) · *ft*
-- [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](cf64b5e9-f640-4e69-83d1-89ab9c0347f7.md) · *ft*
-- [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](da0dea00-c58f-4f54-ab0c-9ffebfd82e77.md) · *ft*
-- [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](dc0eec51-9435-4aec-9c75-3d591f5ae385.md) · *ft*
 - [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](dd0f3164-cbdb-4339-adc5-53cb05e67523.md) · *ft*
-- [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](e462456b-34e3-4ac3-afb7-e9c4bfeafb72.md) · *ft*
-- [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](eaa4a08a-3e78-4854-8eb7-1178ae67ad77.md) · *ft*
-- [Trade war as it happened: US announces steep levies on copper and pharmaceuticals; Trump says ‘no extension’ to new August 1 tariff deadline](ec864160-fe61-4f64-af4a-95325d8ff07d.md) · *ft*
 - [Monzo fined £21mn after high-risk clients gave addresses such as Buckingham Palace](d9587544-fb84-40c0-aab5-89a75670285f.md) · *markets*
 - [SpaceX, Blue Origin stand to gain from tax benefit in Trump bill](7f8f31c6-5f01-4e94-b6bc-a71b86882b82.md) · *ft*
 - [Steel-manning Jane Street’s Indian defence](961071df-cd2c-46c5-8449-c8aa097c35ef.md) · *alphaville*

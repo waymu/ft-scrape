@@ -1,6 +1,6 @@
 # 2023-05-14
 
-82 articles · [May 2023](../README.md)
+43 articles · [May 2023](../README.md)
 
 - [DMG Mori tracks use of its machine tool products to prevent military application](c47296e8-662a-4f21-bf1b-226b238717e7.md) · *ft*
 - [Greece’s ‘greatest turnround’: from junk to investment grade](fcef4f83-f8db-4059-ae9b-34c4c871cb41.md) · *ft*
@@ -40,46 +40,7 @@
 - [Suella Braverman to press ahead with UK pledge to curb migration](9281e715-54fb-4a8a-804d-421f3ef2822d.md) · *ft*
 - [Unknown Rembrandt portraits unearthed after 200 years](29661cfa-cbee-453b-b787-96497d3d5d45.md) · *ft*
 - [FirstFT: Outline of a US debt deal emerges](a23f6566-0eaf-4389-8a9f-d70cbbd6fc09.md) · *ft*
-- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](05c29685-e8ff-4334-9e04-8d59e1507810.md) · *ft*
-- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](07165063-fd01-48cb-91e0-49ab388d522a.md) · *ft*
-- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](0cb6f7a5-350a-4509-9b63-97e8d6376ebb.md) · *ft*
-- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](0f4a3b34-7b75-480d-b062-a112322a2ec0.md) · *ft*
-- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](0f87234d-5f44-42a4-bc08-24a30dc8488e.md) · *ft*
-- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](0fd21b28-c0c9-414b-a0fd-f782a6d2b7b6.md) · *ft*
-- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](10075c89-7eb4-4f21-ae24-f9c4e5b053b9.md) · *ft*
-- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](14f2dedd-e852-4bdd-a244-627688ee8b59.md) · *ft*
-- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](1704ef06-c203-4dc0-b628-3affd5b3c3ad.md) · *ft*
-- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](18c91273-2002-4367-8330-a1aa6f27ee6a.md) · *ft*
-- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](1cc27b8c-ebb0-401f-add6-332a1940e7a3.md) · *ft*
-- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](36323d68-f4a2-40be-b2d3-ab5b7dbf1fa9.md) · *ft*
-- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](3b8e6c10-bb27-4ebf-a3c6-9090a8bc47c4.md) · *ft*
-- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](3eb784e6-ee69-45b6-a0bc-a799a1afbe56.md) · *ft*
 - [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](56d98a9c-d59e-4296-bf94-2a1926017818.md) · *ft*
-- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](5959917c-362f-4ae7-bacc-ab095fd93bb6.md) · *ft*
-- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](744e3ef8-1570-45d6-8ff3-c60c7c17fdcc.md) · *ft*
-- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](79c2c7eb-2da2-48d7-894d-ae9e8b61a257.md) · *ft*
-- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](7e02f16f-b7b6-461d-a5b1-4afc5c821192.md) · *ft*
-- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](884a3dc6-009b-4a50-a370-e46a3c903ff6.md) · *ft*
-- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](8e083192-0ba3-4612-81b8-59f6d75da0c4.md) · *ft*
-- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](8f6b3abc-5371-4588-bb1c-14cc80953c8f.md) · *ft*
-- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](94e62717-e2b9-4840-83fe-8f97680713f4.md) · *ft*
-- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](9aedfc42-7769-4e8e-9b8b-5158de1b1103.md) · *ft*
-- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](a2e5d68b-520f-4e26-b4ea-f7195107d3cd.md) · *ft*
-- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](a45d6561-6575-43df-8e36-2a2fb61f7041.md) · *ft*
-- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](ac713a9a-07c8-4d64-86bf-615565d75002.md) · *ft*
-- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](ae36a8e0-369f-4231-8c4c-c7d463af68ff.md) · *ft*
-- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](ae74fd8b-e617-4776-9654-150135b8b623.md) · *ft*
-- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](b1defd26-6b06-470f-8fc5-506667d3d3b0.md) · *ft*
-- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](bcba2907-b784-48c4-82d2-c21d4d7943c1.md) · *ft*
-- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](c7521842-17f7-426b-8c4f-5d0c017a84e5.md) · *ft*
-- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](d131de91-9f18-49d2-91f6-3186827abaaa.md) · *ft*
-- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](dea4e5b4-1f95-4ee4-85d2-d2f2d3ccc8c1.md) · *ft*
-- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](dfaa9cc8-48da-4471-b3cc-bcc811b4d268.md) · *ft*
-- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](e0ce1f04-2691-470b-a00a-e2c813057363.md) · *ft*
-- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](e1d21cf4-68cf-4361-8245-c4a3dd4185aa.md) · *ft*
-- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](e4fefa32-39a7-4375-8fb9-a7fd7144a5b6.md) · *ft*
-- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](ec0fe0d1-751d-4421-814f-77aabca20c8a.md) · *ft*
-- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](f15c96d9-f1a2-4c51-aa32-d55b5d72213a.md) · *ft*
 - [If it ain’t got that swing: three of Hong Kong’s top golf courses](2285e254-2bf5-4f80-b3a0-410166fc73b5.md) · *ft*
 - [FT Crossword: Number 17,415](27ab532c-7e64-41ae-b255-63faa037158a.md) · *ft*
 - [UK staff shortages hit education and health hardest, report finds](2ac64db2-e65b-470f-b397-eaa84a0e8e8b.md) · *ft*

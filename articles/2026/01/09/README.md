@@ -1,6 +1,6 @@
 # 2026-01-09
 
-142 articles · [January 2026](../README.md)
+109 articles · [January 2026](../README.md)
 
 - [FT Crossword: Number 18,263](a39530b9-cf7f-4084-9b0a-1aa19308a102.md) · *ft*
 - [Mukesh Ambani’s Reliance takes a beating](0f6f5feb-e113-432e-8190-68e4a05adf6a.md) · *ft*
@@ -103,40 +103,7 @@
 - [First Brands sues founder’s brother and its largest lender for fraud](7e077ab9-9d96-4642-b6ec-2d8306acf2cb.md) · *ft*
 - [High costs and family fallouts prompt wealthy to close investment offices](efcf9c75-669e-4045-b2a6-7026575407a9.md) · *ft*
 - [What is to stop Trump upending the rules in global finance too?](6f6919cf-56ba-40d9-aaf3-37b4562f14aa.md) · *markets*
-- [Venezuela oil meeting as it happened: Exxon tells Trump Venezuela ‘uninvestable’ without big changes, Chevron says Venezuela output can increase 50% in next 18 to 24 months](027e1fa5-3190-47bd-8bea-4bcf91ece15e.md) · *ft*
-- [Venezuela oil meeting as it happened: Exxon tells Trump Venezuela ‘uninvestable’ without big changes, Chevron says Venezuela output can increase 50% in next 18 to 24 months](062679d7-0166-4ed3-a010-3f581775ad9e.md) · *ft*
-- [Venezuela oil meeting as it happened: Exxon tells Trump Venezuela ‘uninvestable’ without big changes, Chevron says Venezuela output can increase 50% in next 18 to 24 months](078c2040-ae5d-47e2-ace7-24579724641d.md) · *ft*
-- [Venezuela oil meeting as it happened: Exxon tells Trump Venezuela ‘uninvestable’ without big changes, Chevron says Venezuela output can increase 50% in next 18 to 24 months](14303892-9db1-4c2b-96e0-7b49719fdfe5.md) · *ft*
-- [Venezuela oil meeting as it happened: Exxon tells Trump Venezuela ‘uninvestable’ without big changes, Chevron says Venezuela output can increase 50% in next 18 to 24 months](1cca7842-1dc1-4538-9c71-0a71f689ce6a.md) · *ft*
-- [Venezuela oil meeting as it happened: Exxon tells Trump Venezuela ‘uninvestable’ without big changes, Chevron says Venezuela output can increase 50% in next 18 to 24 months](1eff7697-1c95-4380-83fc-ed653b501b57.md) · *ft*
 - [Venezuela oil meeting as it happened: Exxon tells Trump Venezuela ‘uninvestable’ without big changes, Chevron says Venezuela output can increase 50% in next 18 to 24 months](29866a31-2a18-4463-9d61-c237feb5ab54.md) · *ft*
-- [Venezuela oil meeting as it happened: Exxon tells Trump Venezuela ‘uninvestable’ without big changes, Chevron says Venezuela output can increase 50% in next 18 to 24 months](2fada946-8de9-44a0-9d85-d9130d423247.md) · *ft*
-- [Venezuela oil meeting as it happened: Exxon tells Trump Venezuela ‘uninvestable’ without big changes, Chevron says Venezuela output can increase 50% in next 18 to 24 months](344037e2-b386-45b7-bde1-ec523c0dddc7.md) · *ft*
-- [Venezuela oil meeting as it happened: Exxon tells Trump Venezuela ‘uninvestable’ without big changes, Chevron says Venezuela output can increase 50% in next 18 to 24 months](38ac2cff-2402-4a21-a606-d1fb34b8dd9a.md) · *ft*
-- [Venezuela oil meeting as it happened: Exxon tells Trump Venezuela ‘uninvestable’ without big changes, Chevron says Venezuela output can increase 50% in next 18 to 24 months](38d7a18c-7304-48cd-94f0-67ee7e2963fc.md) · *ft*
-- [Venezuela oil meeting as it happened: Exxon tells Trump Venezuela ‘uninvestable’ without big changes, Chevron says Venezuela output can increase 50% in next 18 to 24 months](3a22bb56-373c-4e04-b690-3c0d04381ea0.md) · *ft*
-- [Venezuela oil meeting as it happened: Exxon tells Trump Venezuela ‘uninvestable’ without big changes, Chevron says Venezuela output can increase 50% in next 18 to 24 months](410f637d-4789-4910-b155-2716f927b3c8.md) · *ft*
-- [Venezuela oil meeting as it happened: Exxon tells Trump Venezuela ‘uninvestable’ without big changes, Chevron says Venezuela output can increase 50% in next 18 to 24 months](42dc01be-b1a2-4873-b2e7-ef458201e93a.md) · *ft*
-- [Venezuela oil meeting as it happened: Exxon tells Trump Venezuela ‘uninvestable’ without big changes, Chevron says Venezuela output can increase 50% in next 18 to 24 months](4651f00a-636b-4cae-9aa0-7d35d91aeb20.md) · *ft*
-- [Venezuela oil meeting as it happened: Exxon tells Trump Venezuela ‘uninvestable’ without big changes, Chevron says Venezuela output can increase 50% in next 18 to 24 months](468dc7f1-8ef6-408b-a699-01f68d6aaa1e.md) · *ft*
-- [Venezuela oil meeting as it happened: Exxon tells Trump Venezuela ‘uninvestable’ without big changes, Chevron says Venezuela output can increase 50% in next 18 to 24 months](46fe0ab2-eb8a-4cea-8a53-d5e2034079ff.md) · *ft*
-- [Venezuela oil meeting as it happened: Exxon tells Trump Venezuela ‘uninvestable’ without big changes, Chevron says Venezuela output can increase 50% in next 18 to 24 months](51cc7433-adb9-46b7-bd43-cc317d5cb344.md) · *ft*
-- [Venezuela oil meeting as it happened: Exxon tells Trump Venezuela ‘uninvestable’ without big changes, Chevron says Venezuela output can increase 50% in next 18 to 24 months](68b3fdbb-e640-43fb-b177-ac20db3e5524.md) · *ft*
-- [Venezuela oil meeting as it happened: Exxon tells Trump Venezuela ‘uninvestable’ without big changes, Chevron says Venezuela output can increase 50% in next 18 to 24 months](765c5abf-9754-4fa6-b97c-503382c6a8df.md) · *ft*
-- [Venezuela oil meeting as it happened: Exxon tells Trump Venezuela ‘uninvestable’ without big changes, Chevron says Venezuela output can increase 50% in next 18 to 24 months](852efe8f-9112-490d-9663-fa71c337b79a.md) · *ft*
-- [Venezuela oil meeting as it happened: Exxon tells Trump Venezuela ‘uninvestable’ without big changes, Chevron says Venezuela output can increase 50% in next 18 to 24 months](8e7240ee-be2b-4bcb-8c46-2193caf899d0.md) · *ft*
-- [Venezuela oil meeting as it happened: Exxon tells Trump Venezuela ‘uninvestable’ without big changes, Chevron says Venezuela output can increase 50% in next 18 to 24 months](9de8e9fb-6aa3-43fa-a01f-0ce014f78414.md) · *ft*
-- [Venezuela oil meeting as it happened: Exxon tells Trump Venezuela ‘uninvestable’ without big changes, Chevron says Venezuela output can increase 50% in next 18 to 24 months](a03e661a-b5aa-4ec4-93df-57dd6e92f83d.md) · *ft*
-- [Venezuela oil meeting as it happened: Exxon tells Trump Venezuela ‘uninvestable’ without big changes, Chevron says Venezuela output can increase 50% in next 18 to 24 months](a752b289-b0a6-4eed-b810-0ba7c099b57e.md) · *ft*
-- [Venezuela oil meeting as it happened: Exxon tells Trump Venezuela ‘uninvestable’ without big changes, Chevron says Venezuela output can increase 50% in next 18 to 24 months](b74ac5b9-bf90-46ab-8035-c68328882a6c.md) · *ft*
-- [Venezuela oil meeting as it happened: Exxon tells Trump Venezuela ‘uninvestable’ without big changes, Chevron says Venezuela output can increase 50% in next 18 to 24 months](c3e3f205-3ad1-4080-a2b5-2ca6e2f98879.md) · *ft*
-- [Venezuela oil meeting as it happened: Exxon tells Trump Venezuela ‘uninvestable’ without big changes, Chevron says Venezuela output can increase 50% in next 18 to 24 months](c8457beb-c1b1-4966-9194-9f57f9e12ba4.md) · *ft*
-- [Venezuela oil meeting as it happened: Exxon tells Trump Venezuela ‘uninvestable’ without big changes, Chevron says Venezuela output can increase 50% in next 18 to 24 months](d273182f-0539-488f-9fd5-4a6e3e4274b5.md) · *ft*
-- [Venezuela oil meeting as it happened: Exxon tells Trump Venezuela ‘uninvestable’ without big changes, Chevron says Venezuela output can increase 50% in next 18 to 24 months](d8f942bb-751d-45a6-b9de-a3fb142c4746.md) · *ft*
-- [Venezuela oil meeting as it happened: Exxon tells Trump Venezuela ‘uninvestable’ without big changes, Chevron says Venezuela output can increase 50% in next 18 to 24 months](da869a11-0ea4-4b84-8c40-630c170c9789.md) · *ft*
-- [Venezuela oil meeting as it happened: Exxon tells Trump Venezuela ‘uninvestable’ without big changes, Chevron says Venezuela output can increase 50% in next 18 to 24 months](dfee033b-6763-4521-897f-54af1a65317b.md) · *ft*
-- [Venezuela oil meeting as it happened: Exxon tells Trump Venezuela ‘uninvestable’ without big changes, Chevron says Venezuela output can increase 50% in next 18 to 24 months](fb03a0e2-9897-4bd7-8acb-40851611bc03.md) · *ft*
-- [Venezuela oil meeting as it happened: Exxon tells Trump Venezuela ‘uninvestable’ without big changes, Chevron says Venezuela output can increase 50% in next 18 to 24 months](fe90c18f-bfb2-4e0a-9239-cf1d6c00e445.md) · *ft*
 - [California’s divisive plan to tax billionaires](ddfcbf1a-4f20-4214-8c29-360396f599c3.md) · *technology*
 - [Why Trump wants to ‘run’ other countries](8f457728-4fed-4034-b3c5-5fbf1202eff6.md) · *ft*
 - [How Elon Musk’s Grok spread sexual deepfakes and child exploitation images](117af7cc-3fe6-4292-a706-7204b82bb8dc.md) · *technology*

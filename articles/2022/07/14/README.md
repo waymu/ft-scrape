@@ -1,6 +1,6 @@
 # 2022-07-14
 
-167 articles · [July 2022](../README.md)
+128 articles · [July 2022](../README.md)
 
 - [Brazil to turn on spending taps in run-up to presidential vote](e9574855-39b6-49ce-977e-058b87ace2d2.md) · *ft*
 - [China second-quarter GDP: five things to watch](e775f1e6-010d-4089-9c03-69ff86e385ac.md) · *ft*
@@ -120,45 +120,6 @@
 - [Ivana Trump, ex-president’s first wife and image-maker, dead at 73](36d13d54-e429-4b2f-bd0c-16ce4be61f74.md) · *ft*
 - [FirstFT: China’s economy escapes contraction — just](4a7b34d2-406e-4443-8d55-be0b33c03462.md) · *ft*
 - [India’s poorest suffer as cooking oil prices soar](f1e7dae2-cf0e-4432-bd53-554bc3501abc.md) · *ft*
-- [Live news updates from July 15: Copper rout worsens on recession fears, Sri Lankan president resigns](08f62c88-621e-45ef-b67c-136e7820a8b0.md) · *ft*
-- [Live news updates from July 15: Copper rout worsens on recession fears, Sri Lankan president resigns](0ca820bc-8c91-4e30-a142-735910167379.md) · *ft*
-- [Live news updates from July 15: Copper rout worsens on recession fears, Sri Lankan president resigns](1282b738-415d-4559-ae62-76ca529e9ae0.md) · *ft*
-- [Live news updates from July 15: Copper rout worsens on recession fears, Sri Lankan president resigns](158c23e9-6075-4973-baea-bae4f416c368.md) · *ft*
-- [Live news updates from July 15: Copper rout worsens on recession fears, Sri Lankan president resigns](171856ee-2211-4312-ba2f-bdd49c4a504b.md) · *ft*
-- [Live news updates from July 15: Copper rout worsens on recession fears, Sri Lankan president resigns](23bf4941-4f48-4360-a079-e4f29bd8a8cf.md) · *ft*
-- [Live news updates from July 15: Copper rout worsens on recession fears, Sri Lankan president resigns](253665b7-a196-4b58-8b3c-d98310207c13.md) · *ft*
-- [Live news updates from July 15: Copper rout worsens on recession fears, Sri Lankan president resigns](25f50647-7e5f-4bde-bc06-68fa1362c90c.md) · *ft*
-- [Live news updates from July 15: Copper rout worsens on recession fears, Sri Lankan president resigns](27f97130-9703-4ae5-abde-ba7d041e70f7.md) · *ft*
-- [Live news updates from July 15: Copper rout worsens on recession fears, Sri Lankan president resigns](29e69296-20e5-40d6-8049-b13f1c42b263.md) · *ft*
-- [Live news updates from July 15: Copper rout worsens on recession fears, Sri Lankan president resigns](2b54f6e7-c2a8-4f92-b196-1c93493d9eed.md) · *ft*
-- [Live news updates from July 15: Copper rout worsens on recession fears, Sri Lankan president resigns](2ec2d179-4a81-4f3e-816f-d65b900850b6.md) · *ft*
-- [Live news updates from July 15: Copper rout worsens on recession fears, Sri Lankan president resigns](389bb204-a98a-4c6f-9128-7f784f48ffb6.md) · *ft*
-- [Live news updates from July 15: Copper rout worsens on recession fears, Sri Lankan president resigns](39073278-e916-4de6-a6b0-4e6357202efa.md) · *ft*
-- [Live news updates from July 15: Copper rout worsens on recession fears, Sri Lankan president resigns](4cd2d27f-ae2d-4e38-9b05-11b430cd7717.md) · *ft*
-- [Live news updates from July 15: Copper rout worsens on recession fears, Sri Lankan president resigns](5b813d82-8019-46ed-8ee2-d4b6e285b4a9.md) · *ft*
-- [Live news updates from July 15: Copper rout worsens on recession fears, Sri Lankan president resigns](5ec5d251-b362-4f6d-86ba-2a7e41b9058e.md) · *ft*
-- [Live news updates from July 15: Copper rout worsens on recession fears, Sri Lankan president resigns](65ae2691-86ce-46c6-b738-b53714c237d2.md) · *ft*
-- [Live news updates from July 15: Copper rout worsens on recession fears, Sri Lankan president resigns](65be6ff8-ea51-49e3-8d67-3cbd61330d22.md) · *ft*
-- [Live news updates from July 15: Copper rout worsens on recession fears, Sri Lankan president resigns](69f018ac-6095-4851-aa99-5604152d0574.md) · *ft*
-- [Live news updates from July 15: Copper rout worsens on recession fears, Sri Lankan president resigns](6e8053be-42f2-4b2f-962e-7f88427426aa.md) · *ft*
-- [Live news updates from July 15: Copper rout worsens on recession fears, Sri Lankan president resigns](71453bb9-e324-4691-9914-a4622c240720.md) · *ft*
-- [Live news updates from July 15: Copper rout worsens on recession fears, Sri Lankan president resigns](728c3d67-0208-45a5-af59-f31550d91eca.md) · *ft*
-- [Live news updates from July 15: Copper rout worsens on recession fears, Sri Lankan president resigns](7653937c-fb2d-4d24-93b1-5c9d8aaecf1c.md) · *ft*
-- [Live news updates from July 15: Copper rout worsens on recession fears, Sri Lankan president resigns](7c0d8b58-0218-489b-b3ed-b8e8fb9a8d12.md) · *ft*
-- [Live news updates from July 15: Copper rout worsens on recession fears, Sri Lankan president resigns](89e1ced6-5129-4e36-978b-47a60de86eff.md) · *ft*
-- [Live news updates from July 15: Copper rout worsens on recession fears, Sri Lankan president resigns](93cf67a7-19a7-4e92-80ba-6ff4370ebd8a.md) · *ft*
-- [Live news updates from July 15: Copper rout worsens on recession fears, Sri Lankan president resigns](9dfe849d-29a3-4e8d-ae4b-e69da0a7f649.md) · *ft*
-- [Live news updates from July 15: Copper rout worsens on recession fears, Sri Lankan president resigns](aa569b84-c99b-4727-bb7b-428f3d768264.md) · *ft*
-- [Live news updates from July 15: Copper rout worsens on recession fears, Sri Lankan president resigns](b4dc1375-703f-4d5b-9d6a-d5b094e55c3c.md) · *ft*
-- [Live news updates from July 15: Copper rout worsens on recession fears, Sri Lankan president resigns](d9f95d6d-4635-4f8a-882f-8d008d9ff231.md) · *ft*
-- [Live news updates from July 15: Copper rout worsens on recession fears, Sri Lankan president resigns](db48f08f-9dc6-41f9-b129-1dde90234e6b.md) · *ft*
-- [Live news updates from July 15: Copper rout worsens on recession fears, Sri Lankan president resigns](e4cb4446-0a9c-4522-a50d-104c45e4d30b.md) · *ft*
-- [Live news updates from July 15: Copper rout worsens on recession fears, Sri Lankan president resigns](e56c2b72-1239-4ee6-9484-2eded6478ce2.md) · *ft*
-- [Live news updates from July 15: Copper rout worsens on recession fears, Sri Lankan president resigns](e733f703-a63a-45a4-98d5-93e0973bdcbf.md) · *ft*
-- [Live news updates from July 15: Copper rout worsens on recession fears, Sri Lankan president resigns](e81ec1cd-faba-4cb9-a8a2-ce9a8d9de674.md) · *ft*
-- [Live news updates from July 15: Copper rout worsens on recession fears, Sri Lankan president resigns](ed937519-dfed-41d2-9110-cb178c43435a.md) · *ft*
-- [Live news updates from July 15: Copper rout worsens on recession fears, Sri Lankan president resigns](eec64bfb-8891-42f0-9e09-533a62b7b108.md) · *ft*
-- [Live news updates from July 15: Copper rout worsens on recession fears, Sri Lankan president resigns](f13bf263-8e3b-40eb-b87d-3b9dea386934.md) · *ft*
 - [Live news updates from July 15: Copper rout worsens on recession fears, Sri Lankan president resigns](fbb27900-3c44-4bc1-969d-fad5616a0371.md) · *ft*
 - [Letter: Missed message on not throwing money away](0f2f5a9c-9a08-401d-a218-828f9679481e.md) · *martin-wolf*
 - [Letter: Why business leaders need to champion democracy](b79654de-4680-467b-a97e-5d381b5febfc.md) · *gillian-tett*

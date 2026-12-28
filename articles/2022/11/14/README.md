@@ -1,6 +1,6 @@
 # 2022-11-14
 
-163 articles · [November 2022](../README.md)
+117 articles · [November 2022](../README.md)
 
 - [FT Crossword: Number 17,251](a5d52355-2a0c-4dea-b302-f46c7561b76e.md) · *ft*
 - [Letter: Don’t forget rights in rush to find ‘transition’ minerals](7d43d25f-b79c-4c87-94cb-8d974965d829.md) · *ft*
@@ -118,50 +118,4 @@
 - [Hunt draws up new windfall tax on UK electricity generators](c58db3bd-86a9-4454-8d4f-457913660172.md) · *ft*
 - [Sunak quiet on defence budget as he signs off on £4.2bn frigate contract](7594a6c1-c8e5-4739-a1d1-ab4fc9b06229.md) · *ft*
 - [FirstFT: G20 rejects ‘era of war’](eab340fa-bd8e-4818-80c0-fe1df54af1f9.md) · *ft*
-- [Live news updates from November 15: Two killed in Poland near Ukrainian border, zero-Covid curbs Chinese retail sales](059fed80-d585-40c6-a0b5-6a1787eab796.md) · *ft*
-- [Live news updates from November 15: Two killed in Poland near Ukrainian border, zero-Covid curbs Chinese retail sales](0621b0ed-44f8-4110-aed5-2610683ece72.md) · *ft*
-- [Live news updates from November 15: Two killed in Poland near Ukrainian border, zero-Covid curbs Chinese retail sales](082b12ea-98e7-4c6b-8190-31b1e0bde47c.md) · *ft*
-- [Live news updates from November 15: Two killed in Poland near Ukrainian border, zero-Covid curbs Chinese retail sales](0d4198f6-196f-4f86-a1ec-3bc01cd3a4f8.md) · *ft*
-- [Live news updates from November 15: Two killed in Poland near Ukrainian border, zero-Covid curbs Chinese retail sales](0f427c5c-7413-40a5-90da-9efdefff58d4.md) · *ft*
-- [Live news updates from November 15: Two killed in Poland near Ukrainian border, zero-Covid curbs Chinese retail sales](1c30436a-1e7b-4b08-af01-6180d5124b4a.md) · *ft*
-- [Live news updates from November 15: Two killed in Poland near Ukrainian border, zero-Covid curbs Chinese retail sales](1c71711e-16bd-4a3e-a843-82cc6552cd3a.md) · *ft*
-- [Live news updates from November 15: Two killed in Poland near Ukrainian border, zero-Covid curbs Chinese retail sales](1c90ffd2-7c06-460a-99d9-8f7c72c4530a.md) · *ft*
-- [Live news updates from November 15: Two killed in Poland near Ukrainian border, zero-Covid curbs Chinese retail sales](1d2e8dfe-3f50-4be1-884c-0fea1be61be7.md) · *ft*
-- [Live news updates from November 15: Two killed in Poland near Ukrainian border, zero-Covid curbs Chinese retail sales](210bbbc2-1761-48ec-8a4d-5b567fa9af3d.md) · *ft*
-- [Live news updates from November 15: Two killed in Poland near Ukrainian border, zero-Covid curbs Chinese retail sales](23a61179-8d32-4a75-b9a1-090bd852f63d.md) · *ft*
-- [Live news updates from November 15: Two killed in Poland near Ukrainian border, zero-Covid curbs Chinese retail sales](2e61eab7-90e8-49e8-becf-9e8853ebfd71.md) · *ft*
-- [Live news updates from November 15: Two killed in Poland near Ukrainian border, zero-Covid curbs Chinese retail sales](2e8b49f6-5348-442e-aa54-4f5ea660b779.md) · *ft*
-- [Live news updates from November 15: Two killed in Poland near Ukrainian border, zero-Covid curbs Chinese retail sales](3b09d4ef-b474-4d44-8c7f-ab3e3bb9e8db.md) · *ft*
-- [Live news updates from November 15: Two killed in Poland near Ukrainian border, zero-Covid curbs Chinese retail sales](3c2626fc-0f72-47a5-bc06-5c2e7e6e39c3.md) · *ft*
-- [Live news updates from November 15: Two killed in Poland near Ukrainian border, zero-Covid curbs Chinese retail sales](410b44d7-210a-4405-9238-5e05500c572c.md) · *ft*
-- [Live news updates from November 15: Two killed in Poland near Ukrainian border, zero-Covid curbs Chinese retail sales](42b38ff7-99f4-4fa1-8980-a020048b3c1e.md) · *ft*
-- [Live news updates from November 15: Two killed in Poland near Ukrainian border, zero-Covid curbs Chinese retail sales](4d5021e8-e480-4c5d-8b65-59b461a64de6.md) · *ft*
-- [Live news updates from November 15: Two killed in Poland near Ukrainian border, zero-Covid curbs Chinese retail sales](4d9976a6-0515-4aab-8460-7a94355809dd.md) · *ft*
-- [Live news updates from November 15: Two killed in Poland near Ukrainian border, zero-Covid curbs Chinese retail sales](50f7643e-7acf-4705-8bb6-96cfaf875eb2.md) · *ft*
-- [Live news updates from November 15: Two killed in Poland near Ukrainian border, zero-Covid curbs Chinese retail sales](5fbb4f49-3eee-412f-a4e8-bf2db7d9eb34.md) · *ft*
-- [Live news updates from November 15: Two killed in Poland near Ukrainian border, zero-Covid curbs Chinese retail sales](67aec9dd-00de-416e-9099-cb0c36a77462.md) · *ft*
-- [Live news updates from November 15: Two killed in Poland near Ukrainian border, zero-Covid curbs Chinese retail sales](6f761cfe-779a-4f6f-b1df-2154e630c716.md) · *ft*
 - [Live news updates from November 15: Two killed in Poland near Ukrainian border, zero-Covid curbs Chinese retail sales](749cd7cf-c29d-4508-b2ea-e4f95fa16d2b.md) · *ft*
-- [Live news updates from November 15: Two killed in Poland near Ukrainian border, zero-Covid curbs Chinese retail sales](761984e4-d92b-4329-b2bd-5c232b64f3d1.md) · *ft*
-- [Live news updates from November 15: Two killed in Poland near Ukrainian border, zero-Covid curbs Chinese retail sales](776cf853-43c2-4b10-82d6-47979421a5b7.md) · *ft*
-- [Live news updates from November 15: Two killed in Poland near Ukrainian border, zero-Covid curbs Chinese retail sales](7840e4ae-ba76-4aeb-8614-1ea70d8dfe95.md) · *ft*
-- [Live news updates from November 15: Two killed in Poland near Ukrainian border, zero-Covid curbs Chinese retail sales](7aed24f6-95a6-4241-8d68-5f6c1e249d28.md) · *ft*
-- [Live news updates from November 15: Two killed in Poland near Ukrainian border, zero-Covid curbs Chinese retail sales](86135dd0-21a0-4e6a-ad86-053e402654ae.md) · *ft*
-- [Live news updates from November 15: Two killed in Poland near Ukrainian border, zero-Covid curbs Chinese retail sales](876c5366-548f-46be-b7b4-9496f696ba67.md) · *ft*
-- [Live news updates from November 15: Two killed in Poland near Ukrainian border, zero-Covid curbs Chinese retail sales](8aef836c-b0ec-4764-8b2f-220a4794c4ca.md) · *ft*
-- [Live news updates from November 15: Two killed in Poland near Ukrainian border, zero-Covid curbs Chinese retail sales](8df17554-dcda-4d2f-9b43-1f51feb0e5bf.md) · *ft*
-- [Live news updates from November 15: Two killed in Poland near Ukrainian border, zero-Covid curbs Chinese retail sales](905fb9b4-674a-420d-baf1-370ce1fea17d.md) · *ft*
-- [Live news updates from November 15: Two killed in Poland near Ukrainian border, zero-Covid curbs Chinese retail sales](a7bdc83a-0fd6-4c59-8fca-b0f520c648e8.md) · *ft*
-- [Live news updates from November 15: Two killed in Poland near Ukrainian border, zero-Covid curbs Chinese retail sales](a83b7bea-4dd4-41c9-a4fa-4b14e4d69828.md) · *ft*
-- [Live news updates from November 15: Two killed in Poland near Ukrainian border, zero-Covid curbs Chinese retail sales](a8a49a37-b3c2-4ad9-bf8f-97dae811df54.md) · *ft*
-- [Live news updates from November 15: Two killed in Poland near Ukrainian border, zero-Covid curbs Chinese retail sales](ab723d77-aec4-4bba-acb1-0893eeffe1c2.md) · *ft*
-- [Live news updates from November 15: Two killed in Poland near Ukrainian border, zero-Covid curbs Chinese retail sales](af8ee92f-60db-4b0a-be99-a0e08504f035.md) · *ft*
-- [Live news updates from November 15: Two killed in Poland near Ukrainian border, zero-Covid curbs Chinese retail sales](b010421c-1baf-4a05-9713-37d3cdceeb28.md) · *ft*
-- [Live news updates from November 15: Two killed in Poland near Ukrainian border, zero-Covid curbs Chinese retail sales](b637f484-6a50-481a-95ef-f3ccb1f6294c.md) · *ft*
-- [Live news updates from November 15: Two killed in Poland near Ukrainian border, zero-Covid curbs Chinese retail sales](b7196893-614b-428f-9e7b-6c743ce8ec7d.md) · *ft*
-- [Live news updates from November 15: Two killed in Poland near Ukrainian border, zero-Covid curbs Chinese retail sales](bb1b847e-1c77-4710-99b4-71c8073e2362.md) · *ft*
-- [Live news updates from November 15: Two killed in Poland near Ukrainian border, zero-Covid curbs Chinese retail sales](c76f6416-4384-42fa-ba45-b0e657053ce1.md) · *ft*
-- [Live news updates from November 15: Two killed in Poland near Ukrainian border, zero-Covid curbs Chinese retail sales](cd6743e4-37f5-42d5-9011-e182e4b8d5f7.md) · *ft*
-- [Live news updates from November 15: Two killed in Poland near Ukrainian border, zero-Covid curbs Chinese retail sales](ce340a4b-cb75-4e4c-9ea3-b741482885f1.md) · *ft*
-- [Live news updates from November 15: Two killed in Poland near Ukrainian border, zero-Covid curbs Chinese retail sales](e5acc6e1-1058-40e9-a62b-8c47fa042965.md) · *ft*
-- [Live news updates from November 15: Two killed in Poland near Ukrainian border, zero-Covid curbs Chinese retail sales](ef5e62fc-a891-4af7-a058-c55aaa2dba0b.md) · *ft*

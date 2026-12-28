@@ -1,6 +1,6 @@
 # 2026-07-29
 
-142 articles · [July 2026](../README.md)
+115 articles · [July 2026](../README.md)
 
 - [Letter: Britain’s looming need for a better fiscal framework](23e73e17-0fd3-40f3-ae46-5f49b5dbd6b7.md) · *ft*
 - [Letter: English social care and the dead hand of duplication](6b10bdd6-65bc-4320-8f16-c195712cbd7e.md) · *ft*
@@ -98,33 +98,6 @@
 - [Anthony Fauci invokes Fifth Amendment at fiery Senate hearing on Covid-19](35811ce1-84a7-4a59-aa91-15c6bdd24392.md) · *ft*
 - [Airbus profits surge as jet deliveries rise](c24a38a2-8f2b-4d5c-89e7-f8c167b2f2bb.md) · *ft*
 - [Federal Reserve decision as it happened: US borrowing costs hit highest since 2007 as central bank holds rates steady](0f9a8575-12ad-4c17-9ee0-50cdab5b8961.md) · *ft*
-- [Federal Reserve decision as it happened: US borrowing costs hit highest since 2007 as central bank holds rates steady](2500b710-d517-4419-a0be-88627b36c36e.md) · *ft*
-- [Federal Reserve decision as it happened: US borrowing costs hit highest since 2007 as central bank holds rates steady](2dd40dd9-42bf-46b9-8d98-ab4ac31c21f6.md) · *ft*
-- [Federal Reserve decision as it happened: US borrowing costs hit highest since 2007 as central bank holds rates steady](3479cb4f-e77c-43dd-a61c-50fd07d6e29f.md) · *ft*
-- [Federal Reserve decision as it happened: US borrowing costs hit highest since 2007 as central bank holds rates steady](39048d9d-0a59-46d5-b4c3-9b4ca59afd10.md) · *ft*
-- [Federal Reserve decision as it happened: US borrowing costs hit highest since 2007 as central bank holds rates steady](3a90cec9-6934-45c3-8ee0-265673234aa4.md) · *ft*
-- [Federal Reserve decision as it happened: US borrowing costs hit highest since 2007 as central bank holds rates steady](444b6707-6658-4844-b5a5-43165b970f28.md) · *ft*
-- [Federal Reserve decision as it happened: US borrowing costs hit highest since 2007 as central bank holds rates steady](47122c50-4b37-45ef-b710-20110974724b.md) · *ft*
-- [Federal Reserve decision as it happened: US borrowing costs hit highest since 2007 as central bank holds rates steady](57a4cf81-6105-4f08-bfbc-47371144bb66.md) · *ft*
-- [Federal Reserve decision as it happened: US borrowing costs hit highest since 2007 as central bank holds rates steady](5dd09700-d254-48fa-a938-c50897b38d54.md) · *ft*
-- [Federal Reserve decision as it happened: US borrowing costs hit highest since 2007 as central bank holds rates steady](721a223f-e70a-45df-86a2-b05ddc84171f.md) · *ft*
-- [Federal Reserve decision as it happened: US borrowing costs hit highest since 2007 as central bank holds rates steady](7d778972-b8a9-4450-a94c-cedf28537afc.md) · *ft*
-- [Federal Reserve decision as it happened: US borrowing costs hit highest since 2007 as central bank holds rates steady](7f83ed01-9e06-49ee-85c9-ce1377d1a7e9.md) · *ft*
-- [Federal Reserve decision as it happened: US borrowing costs hit highest since 2007 as central bank holds rates steady](7fd89a0f-faaf-4bc9-bce6-243c5374220c.md) · *ft*
-- [Federal Reserve decision as it happened: US borrowing costs hit highest since 2007 as central bank holds rates steady](8d85cacf-6107-409f-9bcf-cf2742bce886.md) · *ft*
-- [Federal Reserve decision as it happened: US borrowing costs hit highest since 2007 as central bank holds rates steady](8f87c9ff-08e4-48d1-83d5-f82dd6366103.md) · *ft*
-- [Federal Reserve decision as it happened: US borrowing costs hit highest since 2007 as central bank holds rates steady](93be857d-3180-4bd1-9577-f78e66a7fb32.md) · *ft*
-- [Federal Reserve decision as it happened: US borrowing costs hit highest since 2007 as central bank holds rates steady](95330379-7ef6-495f-a0be-6ca2dd0ab587.md) · *ft*
-- [Federal Reserve decision as it happened: US borrowing costs hit highest since 2007 as central bank holds rates steady](a1a1bae8-e3f8-4dbb-8214-c553d2819575.md) · *ft*
-- [Federal Reserve decision as it happened: US borrowing costs hit highest since 2007 as central bank holds rates steady](a59af7f9-2dc6-46e2-bef5-2dd7d7b6891e.md) · *ft*
-- [Federal Reserve decision as it happened: US borrowing costs hit highest since 2007 as central bank holds rates steady](c003433f-ac92-414c-ba81-9b35d1a8b7bd.md) · *ft*
-- [Federal Reserve decision as it happened: US borrowing costs hit highest since 2007 as central bank holds rates steady](dd6389fb-f664-452e-961c-5351456dcabc.md) · *ft*
-- [Federal Reserve decision as it happened: US borrowing costs hit highest since 2007 as central bank holds rates steady](df4e9664-c682-4b31-9909-3bb35446c446.md) · *ft*
-- [Federal Reserve decision as it happened: US borrowing costs hit highest since 2007 as central bank holds rates steady](e106e67e-3c34-408a-9ffc-b88b4a7c543b.md) · *ft*
-- [Federal Reserve decision as it happened: US borrowing costs hit highest since 2007 as central bank holds rates steady](e8e151cc-51cd-4dbb-829a-08bedbe4ede0.md) · *ft*
-- [Federal Reserve decision as it happened: US borrowing costs hit highest since 2007 as central bank holds rates steady](edd43b3b-7f5c-4eef-b082-f91aab03c649.md) · *ft*
-- [Federal Reserve decision as it happened: US borrowing costs hit highest since 2007 as central bank holds rates steady](f6b80733-007f-4ad1-871d-62a810818e3a.md) · *ft*
-- [Federal Reserve decision as it happened: US borrowing costs hit highest since 2007 as central bank holds rates steady](ffc45024-15ec-41bc-8a61-d138257109df.md) · *ft*
 - [Nvidia’s chips may be novel, but its ‘circular financing’ isn’t](33714af0-a646-4271-8078-49a87182917f.md) · *lex*
 - [France moves to expel pro-Kremlin TV personality](1be84be9-1945-4388-8ff7-b621b0ed1714.md) · *ft*
 - [US oil inventories fall to ‘precariously low’ level as Iran war disrupts supply](86f37415-cc80-4ea6-bc03-87c96cb831f4.md) · *markets*

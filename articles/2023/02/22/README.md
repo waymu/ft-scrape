@@ -1,6 +1,6 @@
 # 2023-02-22
 
-145 articles · [February 2023](../README.md)
+106 articles · [February 2023](../README.md)
 
 - [Letter: B Corp scores must include supply chain mapping data](8e0f1bb6-f515-4d6c-a2bd-6a9ac2bd339b.md) · *ft*
 - [Letter: Here’s my manifesto for a true democratic capitalism](a4241fa2-b313-439f-bfef-75951982d4e1.md) · *martin-wolf*
@@ -106,44 +106,5 @@
 - [New football watchdog lined up to tackle problems of English game](981f4408-eeda-4b1c-bd22-3093a0347161.md) · *ft*
 - [Japan readies ‘last hope’ measures to stop falling births](166ce9b9-de1f-4883-8081-8ec8e4b55dfb.md) · *ft*
 - [Eskom chief ousted after TV broadside against South Africa politics](c833dcda-02ae-4eb5-966b-8ae1b416c2a4.md) · *ft*
-- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](00edfcba-1d04-4aaa-9f42-dda5643b349a.md) · *ft*
-- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](043ebf22-9e84-495b-8c54-4e5b88d145d6.md) · *ft*
-- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](09719dc3-2ee3-4a6b-83a4-4fccb88ffdfc.md) · *ft*
-- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](0cf36d73-a965-4d5c-8fba-fae2a7e27fc3.md) · *ft*
-- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](100ee774-d5c0-44a6-a35d-d2bd5a207d59.md) · *ft*
-- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](17c19baa-e209-4429-8c87-8169ca21e295.md) · *ft*
-- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](1de40cbe-c854-4dc0-a6bc-95889f186bcd.md) · *ft*
-- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](23e9e905-2454-4fcd-b16c-8d1124ce1e9d.md) · *ft*
-- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](29a31640-be4f-444c-9e96-18f87edd1a82.md) · *ft*
-- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](34f938ce-e26e-472c-a70e-54f9e12ae2f2.md) · *ft*
-- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](3c37cb9a-fd73-4dcc-84d7-9bf21c1c032b.md) · *ft*
-- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](4361eb13-fb10-442c-9dcd-1b67568924fe.md) · *ft*
-- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](44aa65ee-05bc-4fc6-87d2-fc62af1f6bc6.md) · *ft*
-- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](453a8a9a-b3fc-43c7-bcdd-7d1ede4fb938.md) · *ft*
-- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](46ed6688-18bb-426c-85da-3c5b556f3fec.md) · *ft*
-- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](4c35df75-329b-4121-babf-8c81bc905bf3.md) · *ft*
-- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](52014fdd-b0ee-4db5-931b-e84f042bd546.md) · *ft*
-- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](5e11f675-e2ca-4687-9bf5-aa68fbd96859.md) · *ft*
-- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](5e36e386-b6d2-459b-87ce-5e5d902f3805.md) · *ft*
-- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](6d13cd97-4d00-4d24-b992-6cbb6c9ab150.md) · *ft*
 - [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](6ed3cd70-35c5-4a6f-aff6-7dfbce18e77c.md) · *ft*
-- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](6f712760-16d7-4bda-99b7-580f60091722.md) · *ft*
-- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](73e8ef9f-1255-469e-b0a5-e93fb7715244.md) · *ft*
-- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](89c883dd-341f-4cc0-bd13-da6ec1b15814.md) · *ft*
-- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](8be262a0-f10d-4ea3-91f1-77b295a997d9.md) · *ft*
-- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](908036c9-ee1c-4186-9c08-c59a267ab116.md) · *ft*
-- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](9417417d-78ff-41bc-83fa-1e79818cf804.md) · *ft*
-- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](9527f4f5-5418-45f9-90dc-b1573184cedc.md) · *ft*
-- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](9786878d-0c9d-4b49-872d-2e0369aafaa0.md) · *ft*
-- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](9825db1b-68ef-4048-91dd-23ca7c9492c4.md) · *ft*
-- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](ada110d6-fab1-40f3-8b2e-6fa4a1fc2424.md) · *ft*
-- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](c31a07d6-c0cf-4723-88e1-787825be806e.md) · *ft*
-- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](c49a8d5a-dfe0-4924-b2ce-a05eaf8d933d.md) · *ft*
-- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](ce39772e-d928-4819-8698-52191191898b.md) · *ft*
-- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](d1f55ccb-66c8-4ba8-b16a-a14cd86f37c9.md) · *ft*
-- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](d33811ce-7218-4c44-9a49-0b5060e0716a.md) · *ft*
-- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](d6320f84-db77-4684-8c00-3d3b3686dc03.md) · *ft*
-- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](db9b2811-9b25-4382-ba0b-b86c44eb32cf.md) · *ft*
-- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](fedb9252-2dda-48d2-9876-cfa73be36189.md) · *ft*
-- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](ffb1a65f-11a7-4c7f-b2cd-53bf30675759.md) · *ft*
 - [Three men arrested after off-duty police officer shot in Northern Ireland](a97fef17-d9ff-49bd-9688-a10a6e785cd6.md) · *ft*

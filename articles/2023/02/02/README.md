@@ -1,6 +1,6 @@
 # 2023-02-02
 
-152 articles · [February 2023](../README.md)
+115 articles · [February 2023](../README.md)
 
 - [FT Crossword: Number 17,322](bc637efb-abf5-4322-8a2d-875e5d7d7476.md) · *ft*
 - [Beware the great battery industry fallacy](b9a71f90-d28b-4330-adcc-54ca72847ee5.md) · *ft*
@@ -116,41 +116,4 @@
 - [Carlyle courts ex-Goldman executive Harvey Schwartz for CEO](5381dc9c-2c1d-4b76-82c5-4ac823f5a036.md) · *markets*
 - [Bangladesh smartphone keyboard sparks political controversy](7143d1ae-2c92-4bb5-bf2e-190d9e821aaa.md) · *technology*
 - [US accuses China of flying spy balloon over sensitive military sites](e6f51a97-87ff-44b8-8253-be4128b32171.md) · *ft*
-- [Live news updates from February 3: US jobs gains surge unexpectedly, FTSE 100 hits record high](01438302-cd58-40dd-b5d0-da69a1ef1a1d.md) · *ft*
-- [Live news updates from February 3: US jobs gains surge unexpectedly, FTSE 100 hits record high](0143cb81-e66f-4b99-8d14-e49b47a00cd2.md) · *ft*
 - [Live news updates from February 3: US jobs gains surge unexpectedly, FTSE 100 hits record high](03803936-1be7-4991-a290-897d5ffb4ec7.md) · *ft*
-- [Live news updates from February 3: US jobs gains surge unexpectedly, FTSE 100 hits record high](071fcc19-010b-4a82-b2ba-faf0c0b148b9.md) · *ft*
-- [Live news updates from February 3: US jobs gains surge unexpectedly, FTSE 100 hits record high](0b3de381-8868-47f0-b717-b786d84d2147.md) · *ft*
-- [Live news updates from February 3: US jobs gains surge unexpectedly, FTSE 100 hits record high](0fa51fb2-84d1-4750-aab8-bed3534c5ad1.md) · *ft*
-- [Live news updates from February 3: US jobs gains surge unexpectedly, FTSE 100 hits record high](1d7ed453-2a6a-4e9e-aa46-cba410848769.md) · *ft*
-- [Live news updates from February 3: US jobs gains surge unexpectedly, FTSE 100 hits record high](2523f57d-a232-426c-b170-da07dc767f70.md) · *ft*
-- [Live news updates from February 3: US jobs gains surge unexpectedly, FTSE 100 hits record high](2cca83fd-cbef-4c4a-8064-9e2f61bae3de.md) · *ft*
-- [Live news updates from February 3: US jobs gains surge unexpectedly, FTSE 100 hits record high](32548906-b04f-48a0-aee1-613fe4165240.md) · *ft*
-- [Live news updates from February 3: US jobs gains surge unexpectedly, FTSE 100 hits record high](3de39467-70fa-4a94-bbf1-33bab19e4dcf.md) · *ft*
-- [Live news updates from February 3: US jobs gains surge unexpectedly, FTSE 100 hits record high](42aaaa4f-e7dc-44e7-af90-2835a11b816a.md) · *ft*
-- [Live news updates from February 3: US jobs gains surge unexpectedly, FTSE 100 hits record high](4e75b1e4-5c25-4fb1-9a2f-3b6b3e12d410.md) · *ft*
-- [Live news updates from February 3: US jobs gains surge unexpectedly, FTSE 100 hits record high](50989b94-edb9-4361-8e26-3738885569c6.md) · *ft*
-- [Live news updates from February 3: US jobs gains surge unexpectedly, FTSE 100 hits record high](55c84b6c-de8b-4c02-a92a-03ee7c161f9a.md) · *ft*
-- [Live news updates from February 3: US jobs gains surge unexpectedly, FTSE 100 hits record high](59ab1880-5047-4bd5-9e07-bae056fdad72.md) · *ft*
-- [Live news updates from February 3: US jobs gains surge unexpectedly, FTSE 100 hits record high](63bb7ef3-906d-4d52-a051-b8ed1d90246e.md) · *ft*
-- [Live news updates from February 3: US jobs gains surge unexpectedly, FTSE 100 hits record high](714f2ce0-149a-4ef6-844a-013768559cca.md) · *ft*
-- [Live news updates from February 3: US jobs gains surge unexpectedly, FTSE 100 hits record high](789403b6-5647-4b27-9171-434ff0feb9b5.md) · *ft*
-- [Live news updates from February 3: US jobs gains surge unexpectedly, FTSE 100 hits record high](7c257049-af0d-4e83-828e-26310188907c.md) · *ft*
-- [Live news updates from February 3: US jobs gains surge unexpectedly, FTSE 100 hits record high](83d43af4-8fc9-48ef-8abc-ee8ba4fc9169.md) · *ft*
-- [Live news updates from February 3: US jobs gains surge unexpectedly, FTSE 100 hits record high](8b4c5b5a-613e-4c96-94b5-ca5b3c1eb0c4.md) · *ft*
-- [Live news updates from February 3: US jobs gains surge unexpectedly, FTSE 100 hits record high](8d9215dc-7e18-4c62-96b7-7f55820860a8.md) · *ft*
-- [Live news updates from February 3: US jobs gains surge unexpectedly, FTSE 100 hits record high](92aad5ad-e827-478e-b2cd-d7fe2deb5bfc.md) · *ft*
-- [Live news updates from February 3: US jobs gains surge unexpectedly, FTSE 100 hits record high](99d70fab-7ab5-4f39-b7c7-b249e7940135.md) · *ft*
-- [Live news updates from February 3: US jobs gains surge unexpectedly, FTSE 100 hits record high](9d0df6f3-bac9-4390-b62b-fe4be4c6cc65.md) · *ft*
-- [Live news updates from February 3: US jobs gains surge unexpectedly, FTSE 100 hits record high](ae2a4bb0-ffb7-47d1-bee7-1fe23f9581f1.md) · *ft*
-- [Live news updates from February 3: US jobs gains surge unexpectedly, FTSE 100 hits record high](b205d94b-7e85-451f-a1e1-2cc96dbb24ba.md) · *ft*
-- [Live news updates from February 3: US jobs gains surge unexpectedly, FTSE 100 hits record high](b4ec6ed6-cd4b-435b-8e2c-a1567fb04490.md) · *ft*
-- [Live news updates from February 3: US jobs gains surge unexpectedly, FTSE 100 hits record high](b62a9361-2a93-42f4-9cbb-d2f994a697a3.md) · *ft*
-- [Live news updates from February 3: US jobs gains surge unexpectedly, FTSE 100 hits record high](c7b413d9-847e-4f2d-a784-528d2e12b29f.md) · *ft*
-- [Live news updates from February 3: US jobs gains surge unexpectedly, FTSE 100 hits record high](d1a6d10f-2eec-41c3-8ffa-5d462fe8f40e.md) · *ft*
-- [Live news updates from February 3: US jobs gains surge unexpectedly, FTSE 100 hits record high](db8233b1-d075-4923-a047-6b16b8f64de4.md) · *ft*
-- [Live news updates from February 3: US jobs gains surge unexpectedly, FTSE 100 hits record high](e4e0eb52-5749-4b1d-bdd7-3e4d0eaa6a62.md) · *ft*
-- [Live news updates from February 3: US jobs gains surge unexpectedly, FTSE 100 hits record high](e4fe9edc-da08-4537-8eb9-b6acc8da0285.md) · *ft*
-- [Live news updates from February 3: US jobs gains surge unexpectedly, FTSE 100 hits record high](e5288cca-ece9-4c2d-941d-a6806ed1dfb1.md) · *ft*
-- [Live news updates from February 3: US jobs gains surge unexpectedly, FTSE 100 hits record high](ef817e30-bb62-42b0-a391-3ec259878267.md) · *ft*
-- [Live news updates from February 3: US jobs gains surge unexpectedly, FTSE 100 hits record high](fcff54f7-31cd-4aa8-b488-04aff5ead30c.md) · *ft*

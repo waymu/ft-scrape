@@ -1,6 +1,6 @@
 # 2022-06-27
 
-161 articles · [June 2022](../README.md)
+118 articles · [June 2022](../README.md)
 
 - [Letter: Holding a referendum on a complex matter is flawed](94bdd074-7bbf-48b0-a25f-bc4fb9602732.md) · *ft*
 - [Letter: Individuality can detract from the common good](ffeddb75-bdfe-4166-9e8c-354804b68ce8.md) · *ft*
@@ -107,50 +107,7 @@
 - [Will SBF go Robin Hood on Robinhood?](300f7070-2463-4e26-84e3-268e7a1b04ab.md) · *alphaville*
 - [US company spending on private jets for personal use hits 10-year high](acc17817-e14c-443c-91f4-b1e611de2dbf.md) · *ft*
 - [FirstFT: G7 explores energy price caps](7c41883f-e67c-4f7b-b2b0-926b52c4974b.md) · *ft*
-- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](02e4cb95-6efb-4b4a-afda-da74caa9f5aa.md) · *ft*
-- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](0ad0bc7f-0acc-4a4f-8ef3-371f47991cc6.md) · *ft*
-- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](13c857ef-0e9a-4611-846e-a4e7b73409cf.md) · *ft*
-- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](1652c951-0730-4d93-964c-af8cd5f6a8a3.md) · *ft*
-- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](16cc35f9-5e42-40cd-b294-e966434f7c24.md) · *ft*
-- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](1d7ec1cb-6b11-498f-8dbe-0678cb7a7011.md) · *ft*
-- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](1db4af77-d7a6-4b17-ac0f-989f0d83ad9e.md) · *ft*
-- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](2ca3fa89-c5a6-47db-b411-a12cdec6f890.md) · *ft*
-- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](4258b162-c03a-493c-b6c2-12b351d42f82.md) · *ft*
-- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](45118f0e-ba8f-4c8c-be70-49311107f59b.md) · *ft*
-- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](4571f25c-a4be-48e9-8ae2-9bd071e2b6fb.md) · *ft*
-- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](464316e6-22ae-4e10-bea3-9d40c3123c1a.md) · *ft*
-- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](46c923dd-3c6f-4379-9bf6-25ecb27fa468.md) · *ft*
-- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](4a0935c2-0cb2-4cc2-af35-a71360c52457.md) · *ft*
-- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](4efdcff1-467c-407b-8fed-fac833d49325.md) · *ft*
 - [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](53434572-07d3-4b16-9f39-7e66e97f9362.md) · *ft*
-- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](541e86eb-8239-472a-a605-8894d37c4047.md) · *ft*
-- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](5c4dc67b-fabc-41e3-ad56-23cde2d481c4.md) · *ft*
-- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](7327f09b-fa1f-42fb-8604-03d1f6b00ece.md) · *ft*
-- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](739cf9d7-3369-4198-8306-2321c305d8c5.md) · *ft*
-- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](7ce41ab5-353c-4c39-a1a8-2d41046881cc.md) · *ft*
-- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](846fb865-8ab1-4f08-a77e-b8c88b87ce0a.md) · *ft*
-- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](8b0b6749-4c12-49ba-8471-3bad6a4a46c3.md) · *ft*
-- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](8bc02cdb-ccfa-41ac-a845-9bd578095005.md) · *ft*
-- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](979ddf48-b860-4d93-8d49-fc16e82915cb.md) · *ft*
-- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](98f32647-5ae8-44d6-ad79-e813b265dd3a.md) · *ft*
-- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](9eb5c90f-0d34-436e-a6ab-137434f5b271.md) · *ft*
-- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](a07ebb08-ed7d-4c79-9757-1e7039416765.md) · *ft*
-- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](abc3cd06-fd0b-4fe5-883d-aee22ef4fe78.md) · *ft*
-- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](b24bf9b4-55ed-4a84-96ba-5ed39838fb3d.md) · *ft*
-- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](b4ded146-501b-4aa5-af45-0b45c95a85d7.md) · *ft*
-- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](babcd338-8e40-4561-ad09-7fd91a2755bc.md) · *ft*
-- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](beffe937-558b-44dc-8cff-85cc764721ca.md) · *ft*
-- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](cb48ee78-cc86-4809-8b68-cc2733621301.md) · *ft*
-- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](d1b7fb02-be8d-4944-85b0-f8b59c16e4c6.md) · *ft*
-- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](d3bcfa47-64b0-45b6-bf18-443395b2a6c6.md) · *ft*
-- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](d51c2511-d499-4f5c-92b3-72b2d3debfbc.md) · *ft*
-- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](d71b9fd8-9f10-4ced-9bbf-0476bbe044ee.md) · *ft*
-- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](dd2d88e8-e4fc-4dcc-9d89-c156323228b9.md) · *ft*
-- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](e7d8b40f-74e2-47de-a07c-ea458bea3ffa.md) · *ft*
-- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](ea397ecc-180e-4068-91c4-876c8d23480d.md) · *ft*
-- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](ebc047cf-5405-447e-92c6-449261b85fe2.md) · *ft*
-- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](f1825d05-6db0-4e7b-8133-ece3038d0112.md) · *ft*
-- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](f2d6ce83-a102-474b-80f8-56468daf9f52.md) · *ft*
 - [Pause in medication would improve Covid jab response for millions, study shows](9ff9047b-00ff-46a2-b308-de0fa3a0f935.md) · *ft*
 - [Stress tests drive higher capital requirements at 3 biggest US banks](a0cc4418-a16f-4e1a-9f84-b0dc6f4adbf0.md) · *markets* (equities)
 - [Letter: Britain must re-evaluate its position in the world](e42bd78c-c734-4a92-a3af-568fa26e2bbe.md) · *ft*

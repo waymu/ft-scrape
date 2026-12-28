@@ -1,6 +1,6 @@
 # 2023-08-27
 
-64 articles · [August 2023](../README.md)
+47 articles · [August 2023](../README.md)
 
 - [Power-starved North Korea turns to solar energy to keep the lights on](cff0639f-e095-465c-a6e9-3e418a7e30cf.md) · *ft*
 - [Ireland seeks to lure life science investment despite corporate tax rise](706578ed-6d66-4b16-9112-5026b77cdb95.md) · *ft*
@@ -43,24 +43,7 @@
 - [Western companies warn of hit from China’s sluggish rebound](5c74fcb4-7481-4709-8ac5-7438e1ef6ae1.md) · *ft*
 - [FirstFT: ‘No room to compromise’ with China on national security, says US commerce secretary](8bc70c26-8670-44a9-b797-b3a23feaf1e8.md) · *gillian-tett*
 - [Correction: darobactin](77ee47aa-9707-4214-8f2d-9f0fb6271b44.md) · *ft*
-- [News updates from August 28: Goldman to sell wealth advisory unit, Eurozone money supply shrinks](02f11f3b-b498-4c12-b476-775b975ac6ec.md) · *ft*
-- [News updates from August 28: Goldman to sell wealth advisory unit, Eurozone money supply shrinks](06a3535e-d246-455d-81d4-cbb33f479fbc.md) · *ft*
-- [News updates from August 28: Goldman to sell wealth advisory unit, Eurozone money supply shrinks](2fd6cb57-af3c-49d6-bd65-85d5b972db25.md) · *ft*
-- [News updates from August 28: Goldman to sell wealth advisory unit, Eurozone money supply shrinks](340d7ebd-fb64-4951-b502-f1e0b1a4da62.md) · *ft*
-- [News updates from August 28: Goldman to sell wealth advisory unit, Eurozone money supply shrinks](3627b6a7-36b2-4ef1-ba9d-19f9a8131104.md) · *ft*
-- [News updates from August 28: Goldman to sell wealth advisory unit, Eurozone money supply shrinks](77fd1897-c2e3-47d4-aef8-a30a72d397c1.md) · *ft*
-- [News updates from August 28: Goldman to sell wealth advisory unit, Eurozone money supply shrinks](7bcddee6-f895-4a9f-9fdc-a7c61b6ae6ea.md) · *ft*
-- [News updates from August 28: Goldman to sell wealth advisory unit, Eurozone money supply shrinks](7bd9b83e-564f-4f5e-9135-95057e8928b7.md) · *ft*
-- [News updates from August 28: Goldman to sell wealth advisory unit, Eurozone money supply shrinks](8736f5f0-f4f3-46ea-90bf-5c7cf57f8e24.md) · *ft*
-- [News updates from August 28: Goldman to sell wealth advisory unit, Eurozone money supply shrinks](8d2496bc-e4cf-4bf0-999c-1deecf4a6854.md) · *ft*
-- [News updates from August 28: Goldman to sell wealth advisory unit, Eurozone money supply shrinks](95448ba0-a3a9-44cc-8ff8-ca19a855716f.md) · *ft*
-- [News updates from August 28: Goldman to sell wealth advisory unit, Eurozone money supply shrinks](a1f56190-42ba-4873-9650-157b6adc97bf.md) · *ft*
-- [News updates from August 28: Goldman to sell wealth advisory unit, Eurozone money supply shrinks](a252cc19-8c1d-4c8c-b38e-134383d3f0cf.md) · *ft*
-- [News updates from August 28: Goldman to sell wealth advisory unit, Eurozone money supply shrinks](a6a78448-abf9-45b7-a3a6-0be3a8dfa889.md) · *ft*
-- [News updates from August 28: Goldman to sell wealth advisory unit, Eurozone money supply shrinks](b0c2c5da-30dd-4af8-9d78-9c2d89f5a4f9.md) · *ft*
 - [News updates from August 28: Goldman to sell wealth advisory unit, Eurozone money supply shrinks](c0b051d5-11a3-4d3e-a82f-dc89010bf74d.md) · *ft*
-- [News updates from August 28: Goldman to sell wealth advisory unit, Eurozone money supply shrinks](cb863b6f-9ff0-477e-a7ae-922ff07dfebe.md) · *ft*
-- [News updates from August 28: Goldman to sell wealth advisory unit, Eurozone money supply shrinks](f3e7e3a2-7602-470b-9e03-95047574a540.md) · *ft*
 - [FT Crossword: Number 17,507](04e5dd66-b2b7-48e4-bf65-dfb9eab060ea.md) · *ft*
 - [Markets are not signalling doom and gloom for China’s economy](1ac68c09-3b06-4dad-bdcc-febaa9a3961d.md) · *equities*
 - [Letter: Demographic challenge is less pressing than appears](ea81106e-1974-4d1d-91ce-317fc3c4fc15.md) · *ft*

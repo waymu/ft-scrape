@@ -1,6 +1,6 @@
 # 2022-11-21
 
-161 articles · [November 2022](../README.md)
+118 articles · [November 2022](../README.md)
 
 - [Letter: An apocalyptic prediction of an uninhabitable world](dc6e1dd8-4a23-48be-b616-56a96cfd70ca.md) · *ft*
 - [Letter: Sustainability, governance and corporate behaviour](c35caeb6-c160-4945-b613-448d4cedb196.md) · *ft*
@@ -119,47 +119,4 @@
 - [FirstFT: Bob Chapek’s rocky final days at Disney](aab0f0d8-16f1-4ee8-b4d5-5dd8b39471a5.md) · *ft*
 - [Penguin Random House’s $2.2bn deal for Simon & Schuster collapses](63f14a36-fb9b-400a-a7c9-e69290c58669.md) · *ft*
 - [Starmer warns businesses of end to ‘low pay and cheap labour’](3539c845-1ee4-4aae-8c2f-b0e693751f23.md) · *ft*
-- [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](007cc8b0-f23a-4950-8535-455a09d1bd81.md) · *ft*
-- [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](04ac18b9-1ed6-45e8-b0e7-2cd97ff1e8a1.md) · *ft*
-- [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](05803876-4714-4020-9192-67ac9b44c6df.md) · *ft*
-- [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](0f7d773e-ed9d-48a1-957b-f4eea198a30c.md) · *ft*
-- [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](0fb1181c-bdfb-4d7b-bea9-6edc07873ca1.md) · *ft*
-- [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](13d46629-d5ae-4aa0-856c-bb91f7b96e26.md) · *ft*
-- [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](19a3f93e-010f-42ea-a11a-a7b6c2ac801b.md) · *ft*
-- [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](1a0cb70e-89ab-4e7b-a618-ec4829b69ead.md) · *ft*
-- [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](27c7cbd9-9d32-486c-9041-d04990804033.md) · *ft*
-- [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](39c78942-84b9-4108-a89b-7c9b9935c5ea.md) · *ft*
 - [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](3f3930ab-daf2-476f-86b5-638b575d6028.md) · *ft*
-- [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](4248be7e-a43a-44a1-b81e-e581779710c5.md) · *ft*
-- [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](447208a8-e3b9-4261-893b-54f0aec1c2d5.md) · *ft*
-- [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](4b291256-9af2-4dd1-9bf9-e522a7447aec.md) · *ft*
-- [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](4d539200-46fe-4892-9dcf-c6355a987e9e.md) · *ft*
-- [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](5360dd70-8b04-4aab-954a-34ad7bd9c286.md) · *ft*
-- [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](544c61e4-1d47-4079-8ba8-9b56800502e1.md) · *ft*
-- [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](557018d8-131e-4757-b376-ca7392f5ef05.md) · *ft*
-- [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](566ca843-d506-4aee-b577-de5c0dfd46c7.md) · *ft*
-- [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](5e7ecc82-4054-4b2d-9456-b19e2560c6b7.md) · *ft*
-- [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](5f71b959-95cf-4ea2-bec3-6be2dd505288.md) · *ft*
-- [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](6011e4ce-1de2-4bcd-9aee-1ba439ff65f8.md) · *ft*
-- [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](60f7be16-ade4-4927-85f7-5077e468c82a.md) · *ft*
-- [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](62d55b16-9802-4d18-91d7-b6bb8a363032.md) · *ft*
-- [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](751e604a-f345-4222-b83b-c2256830db42.md) · *ft*
-- [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](7b1a117f-7740-49a4-94ed-3dd7ef877617.md) · *ft*
-- [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](87207f78-32e3-4634-bf78-45147f45d40d.md) · *ft*
-- [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](87c9325f-39bc-478e-8fdc-9de8f88a95f9.md) · *ft*
-- [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](8fab644a-9f57-4a3d-8577-f8f4d115b80a.md) · *ft*
-- [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](91462813-fcb4-45cd-b692-555c72faaaef.md) · *ft*
-- [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](9d2625e7-ffcd-4e94-a49b-6e07bc353c48.md) · *ft*
-- [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](a51fcc38-9d30-4eaf-bbe7-6639d149260f.md) · *ft*
-- [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](aae1dfa8-7b68-4509-9cb8-32efd607ad61.md) · *ft*
-- [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](ad7203f7-0023-4732-93b1-019bc1890068.md) · *ft*
-- [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](b7d84569-0b3f-4a03-a6a4-cb675fbfe91a.md) · *ft*
-- [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](bb3cb17f-504a-4229-b1dd-3123ea1bfea3.md) · *ft*
-- [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](cf4fa819-ddde-497b-aa4d-9ed8fe70d1ee.md) · *ft*
-- [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](d243ec51-2fcd-459a-be35-e39dfbcf52d1.md) · *ft*
-- [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](d26ee5dc-1774-4e01-abd8-ff9a5fc4fe06.md) · *ft*
-- [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](e6523fca-fcf1-4629-9238-6d47158d29ad.md) · *ft*
-- [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](eb31cfed-ab68-4aaf-b456-80ea799a91d9.md) · *ft*
-- [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](f1e9afaa-256a-49ef-b605-53267de37ca6.md) · *ft*
-- [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](f956b08a-2fd0-4dad-9846-00c87548da02.md) · *ft*
-- [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](f978894f-7ee4-450b-8462-f449d8293169.md) · *ft*

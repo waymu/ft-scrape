@@ -1,6 +1,6 @@
 # 2024-02-20
 
-146 articles · [February 2024](../README.md)
+102 articles · [February 2024](../README.md)
 
 - [Capital gains tax paid by small share of UK population, research shows](4e0918c0-979f-446b-be06-7770249d3740.md) · *ft*
 - [TUC urges UK business to ‘get on board’ with Labour’s worker rights plans](7fa2949f-5930-4268-8d87-ef97f004f5a2.md) · *ft*
@@ -102,49 +102,5 @@
 - [Citi raises CEO Jane Fraser’s pay to $26mn citing streamlining of strategy](d75e8bb4-d1d1-42f8-825c-102e9cff862c.md) · *ft*
 - [Why people-pleasers fail](b0778c7c-73f2-48a5-b849-501970755072.md) · *ft*
 - [Transcript: Why people-pleasers fail](ba385272-5b0f-4b26-a55e-3f2d800ac8fe.md) · *ft*
-- [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](052ad4ea-97ad-45d3-9997-ba353d8609e0.md) · *ft*
-- [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](08690151-341e-484a-a32a-fa483d3e9ace.md) · *ft*
-- [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](0b2f372d-3053-42a8-9fe9-9800b5122bf6.md) · *ft*
-- [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](1d38e8a1-7fc3-4851-8830-b12f037b8937.md) · *ft*
-- [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](1f9bd149-3848-4f16-96ae-dc78d9214951.md) · *ft*
-- [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](2b6a3c41-0061-466b-ba28-b6276545a9da.md) · *ft*
-- [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](33a0017d-5f1a-43ed-b698-11fe53493774.md) · *ft*
-- [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](34a06b2d-2324-4e94-8997-595edde025d4.md) · *ft*
-- [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](419fc385-e9fa-4a5d-b9c7-aa4ab282002a.md) · *ft*
-- [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](426bff02-0288-4293-85c8-71375b88cc2e.md) · *ft*
-- [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](46810c71-99a6-47b7-890f-3d7e8c7c8261.md) · *ft*
-- [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](46a54e6b-711c-4df8-a9ec-a5caa853c27d.md) · *ft*
-- [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](4d2e150d-d0dc-46ea-95bd-c29e787a9263.md) · *ft*
-- [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](51e979bf-925b-42ea-82f5-434e29b4db8d.md) · *ft*
-- [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](58daea9e-f12e-49d7-af25-2719dcca26fb.md) · *ft*
-- [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](674d62f6-115e-4b6d-93e5-74cfffcb41b8.md) · *ft*
-- [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](6916cc9d-7554-4e3b-9b89-0507390d5daa.md) · *ft*
 - [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](697ba0d5-a372-4d6d-a069-dfb026117f06.md) · *ft*
-- [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](6d14a40d-c1a6-4e77-90e2-e2b8c6023fe1.md) · *ft*
-- [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](75043107-f83b-4491-950c-419fda1fc1f8.md) · *ft*
-- [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](89bcf52b-5447-4289-a54e-718126d72713.md) · *ft*
-- [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](8b74272d-ec78-4c88-958f-b462b2e884d0.md) · *ft*
-- [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](8c50d3e2-dc0a-4b96-9798-f98457fc14fd.md) · *ft*
-- [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](90630d08-7983-41ae-8c5b-94a48c429383.md) · *ft*
-- [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](90e0bfc8-f325-468b-9bc4-0a5399bdcb30.md) · *ft*
-- [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](9ab68297-9b34-4b8d-807d-520312634f3c.md) · *ft*
-- [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](9af3691f-bea8-49f5-87ff-f5c5f9097296.md) · *ft*
-- [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](a0c1203b-c5cd-444e-b861-f90a75899b32.md) · *ft*
-- [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](a79fbfc3-da90-4f24-92a1-76f3493dad7b.md) · *ft*
-- [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](a8a65932-7a81-4ea5-8546-3ec58ba1b91d.md) · *ft*
-- [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](aa2c0ba9-51c9-4442-aa9f-7a2d5598ffe1.md) · *ft*
-- [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](afe0824c-3c4a-44da-b889-48da92f37d6b.md) · *ft*
-- [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](b8203078-2e8f-49de-897c-4c4b253e0efb.md) · *ft*
-- [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](b8c17ce2-695a-41b1-9f3b-c52a0c8079c8.md) · *ft*
-- [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](ba94a4a5-4acf-48aa-b1f2-cb88dd9ce459.md) · *ft*
-- [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](bcd9375f-f663-48da-9843-397a9d8e138c.md) · *ft*
-- [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](dcf107be-a25e-4615-98d0-778345b30a42.md) · *ft*
-- [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](dede3f5a-1ecd-4a4f-900c-c7ecfef26e99.md) · *ft*
-- [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](e194f6bc-9b48-4412-bc94-d0ddef659b57.md) · *ft*
-- [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](ebaec6cb-ba79-47c9-8e02-b34caf5afecf.md) · *ft*
-- [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](ef634247-c450-4ca7-9986-d8c59ca621e0.md) · *ft*
-- [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](f72424a2-1668-4a71-9bf3-5af3e945d49d.md) · *ft*
-- [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](f7d99f48-ae9f-474f-aa79-fb90c0a2070f.md) · *ft*
-- [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](fdb0fb34-7dda-4edb-a68c-4332834864b2.md) · *ft*
-- [News updates from February 21: Nvidia posts rosy revenue outlook, EU to sanction Chinese and Indian companies for Russia links](fec86f99-da18-47ef-913f-c70345d77db4.md) · *ft*
 - [Matt Smith is terrific in a blistering production of An Enemy of the People — review](600cb796-8fe9-4821-beb8-2c26bd76c30c.md) · *ft*

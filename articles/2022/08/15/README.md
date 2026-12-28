@@ -1,6 +1,6 @@
 # 2022-08-15
 
-128 articles · [August 2022](../README.md)
+98 articles · [August 2022](../README.md)
 
 - [Afghan roads once menaced by the Taliban are now safer — for some](c1271483-7c21-4241-b553-c12c8905d351.md) · *ft*
 - [Letter: Boredom is just as much a problem for the elderly](0f2b8e1e-da76-4b04-a152-ec24df3f4efc.md) · *ft*
@@ -89,37 +89,7 @@
 - [Correction: Swedish truckmaker Volvo AB](230d4e82-c7f9-4f20-8925-7ad99ba1b8a4.md) · *ft*
 - [Correction: Input costs](cc394882-755b-416e-b4ab-c29283eaef26.md) · *ft*
 - [Hedge fund Elliott sold Twitter stake before Elon Musk backed away from deal](b394b343-2a35-4674-8324-3d245fbea663.md) · *technology*
-- [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](161998b6-b603-4e66-8563-c9126ba8f7ff.md) · *ft*
-- [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](177c2636-fadc-4a7d-b5d9-2c2e2d40fdf9.md) · *ft*
-- [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](2425c530-b193-4354-a9c4-e958fe87829a.md) · *ft*
-- [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](38e8fce5-45e2-4f82-95f1-a5222fe22bb1.md) · *ft*
-- [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](3a84596b-ecf6-497e-9d0a-fa8281dd06db.md) · *ft*
-- [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](52f48dca-39fd-43ae-8644-ba9f602aea4a.md) · *ft*
-- [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](54ca8ab2-4b0b-4e8b-8738-9367f7b96529.md) · *ft*
-- [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](64ceafc4-4779-434c-9cf0-522dcd7d0034.md) · *ft*
-- [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](7b48bc2e-f890-4739-8154-53774eee7627.md) · *ft*
-- [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](7fa5afd4-90ff-4bf4-99ce-320d2cfb395e.md) · *ft*
-- [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](80dd8fc7-3446-4e3d-981a-3cde1d003713.md) · *ft*
-- [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](81c023ba-f724-4b70-b657-686e21fbc18c.md) · *ft*
-- [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](8b42ee7e-32e3-4525-848e-9a9e70ef8838.md) · *ft*
-- [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](9ca4e211-c2b8-4b93-9bdb-60d866a4663d.md) · *ft*
-- [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](a62fe483-c306-46ed-87dd-e51f4119007c.md) · *ft*
-- [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](a8c32327-bbaa-45c0-aeb2-27ce1e27fc7e.md) · *ft*
-- [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](ac8311eb-e7dc-444f-8838-5c6ceb0a9351.md) · *ft*
-- [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](bb3961f2-dc36-468d-871a-7c4fc56a37fa.md) · *ft*
-- [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](bc06bf87-b6b8-49ab-b74c-d109dd30261c.md) · *ft*
-- [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](c5195257-fa85-4c18-8bb6-4be08a2857c8.md) · *ft*
-- [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](c53e76f7-dd74-4725-80c1-4fff92c990e2.md) · *ft*
 - [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](cc8915bf-f176-409a-862c-e0f844343067.md) · *ft*
-- [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](cfe8b1df-3527-4dcc-a290-8ca0bd10f8d1.md) · *ft*
-- [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](d54ad094-7690-40e3-a6ac-d635b2b083cc.md) · *ft*
-- [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](d7436819-7c25-465e-9340-a8cad3db4f76.md) · *ft*
-- [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](d7630e42-f239-4de0-b40f-4b9dd4217d70.md) · *ft*
-- [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](e322b0ad-7a12-44e6-b712-dffa6c9ef90b.md) · *ft*
-- [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](e5fa72c8-eba7-4e1b-8acd-29659307ea60.md) · *ft*
-- [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](e648a834-ba95-4ff5-8871-e3cb4224700e.md) · *ft*
-- [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](f057a2ba-78c1-4a18-8c7b-7ef98ef60e56.md) · *ft*
-- [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](f2c61127-a12c-4d6d-8b8b-dd85c603abb5.md) · *ft*
 - [Letter: UK has reputation to keep on financial regulation](2e685eb6-7be5-4d15-bcc0-159d7f9675ce.md) · *ft*
 - [FT Crossword: Number 17,174](99817682-7ad4-4ba9-a880-d61838ebc5e6.md) · *ft*
 - [Letter: Drax biomass plant is ‘bonkers’ on both counts](92873802-fdeb-473b-b686-381393fe99ce.md) · *ft*

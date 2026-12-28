@@ -1,6 +1,6 @@
 # 2022-05-30
 
-130 articles · [May 2022](../README.md)
+95 articles · [May 2022](../README.md)
 
 - [Letter: HSBC’s board should look at other risk factors](05ee6b20-e863-4283-a9cf-2326cb91dccb.md) · *ft*
 - [Letter: Climate pain will be felt more in smaller economies](ff92a03b-76a2-4530-a653-ad5f286ce1a7.md) · *ft*
@@ -94,41 +94,6 @@
 - [Vietnam easier to reach after return to pre-Covid travel rules](f7e6fd97-efbb-4a62-8053-0c48e3165291.md) · *ft*
 - [FirstFT: Biden and Powell meet as inflation surges](dcea63a4-f216-4a06-89cd-096b3bcf166a.md) · *ft*
 - [Correction: private markets](18afbfbe-6482-4b17-9aa2-64742d04651c.md) · *ft*
-- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](0e8ac611-1ece-4dc9-8c2f-775c3f59caf5.md) · *ft*
-- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](115735b3-1b7d-467f-8afb-4a182aaf9ea8.md) · *ft*
-- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](18766b79-eea5-4b83-bb2f-16d5076967d9.md) · *ft*
-- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](1f6bf07d-d400-42a0-8b82-6e78fe1ac2aa.md) · *ft*
-- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](238da589-5c9f-4860-ba41-394fb855ff57.md) · *ft*
-- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](3197c0ff-74ab-4a74-8070-99d820f1df76.md) · *ft*
-- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](398342b3-9b94-4271-b3ee-35330da22df0.md) · *ft*
-- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](3cd5ee9d-e97a-4cb0-a21a-531b3d191e98.md) · *ft*
-- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](3fea7233-b052-43ec-af73-350c0aeb56fc.md) · *ft*
-- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](4712430f-e77e-4279-a3e8-652b17c7c2bd.md) · *ft*
-- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](5977d60e-47e5-46a6-8634-61148d6c23c4.md) · *ft*
-- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](5c0a0d88-d64c-4ff0-984f-b04e7ddeba0f.md) · *ft*
-- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](5d0201f1-9e86-45ae-a053-5e96c4d3e979.md) · *ft*
-- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](5e8f54d2-42df-4ee3-8d78-a3b55ddcb4ee.md) · *ft*
-- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](5fd024f4-ae5b-4b4f-8b4a-ff9b5aa11b21.md) · *ft*
-- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](62fba8e3-32be-4546-b543-921844d50baa.md) · *ft*
-- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](73e45537-a157-45cc-aafc-55b81b88102b.md) · *ft*
-- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](84ea46fd-52eb-4bbb-bd1f-193f5bd73bdc.md) · *ft*
-- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](9028316f-9004-41d9-b07b-a47e7cc221eb.md) · *ft*
-- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](9b20cf5d-0286-4cbd-9c1e-e80440730249.md) · *ft*
-- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](9d3ea125-930e-4ad2-8cca-a68f486f1a40.md) · *ft*
-- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](a165fcb1-cbbf-42b7-9336-176aec9dc54e.md) · *ft*
-- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](aee8c2c5-04eb-4c10-8780-2a8a068045fa.md) · *ft*
-- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](bc0efb42-c839-4657-9b85-b1cae81757f6.md) · *ft*
-- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](c9023edd-3b6b-4081-a79c-860deefb2db3.md) · *ft*
-- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](cc773d13-12fd-41e0-8546-6cff9fbe386f.md) · *ft*
-- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](d4d5c02e-1f5a-49e6-a8bc-3f6063a7b7f7.md) · *ft*
-- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](d51ee1ed-9516-48de-8f43-95e84a10ff8e.md) · *ft*
-- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](d78b431c-68a2-48b4-a3f4-56996bd97c52.md) · *ft*
 - [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](df6e1a3b-50bd-4e4f-9d4f-bf70179a4a23.md) · *ft*
-- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](e399398d-1dc0-4a19-b36d-26743d0a9f40.md) · *ft*
-- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](e5bcac8d-aadc-4d82-b486-1f2d91583a41.md) · *ft*
-- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](ef17b34e-185e-432a-96fd-4953f70e4865.md) · *ft*
-- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](f187946a-b406-4ae1-afc6-c36127fcacd9.md) · *ft*
-- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](fd81030a-4987-484c-9d37-9eb1461f854d.md) · *ft*
-- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](fe688ba5-19ce-4844-b777-432ea613ce1e.md) · *ft*
 - [FT Crossword: Number 17,108](ff3102e8-061f-4889-85d0-42ce1a8feca4.md) · *ft*
 - [UK ministers bow to pressure to water down audit and boardroom reforms](f9f21521-f354-42ed-92d3-ee9cf68e1534.md) · *markets*

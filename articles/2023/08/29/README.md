@@ -1,6 +1,6 @@
 # 2023-08-29
 
-126 articles · [August 2023](../README.md)
+92 articles · [August 2023](../README.md)
 
 - [Trial dates set for Trump in election interference charges](b885513a-a5ed-4106-b4f0-8eba83805d56.md) · *ft*
 - [China’s shoppers hesitate to spend big in face of deflation](fab5cae4-d741-4045-ad89-8e890ec3cc17.md) · *ft*
@@ -88,41 +88,7 @@
 - [Are Fridays dead?](5f23aacc-ed89-4554-bd2d-717193e58178.md) · *ft*
 - [Global automakers see chance to turn India into an export hub](ddaabe87-9933-4472-af82-4000ea0c0fe9.md) · *ft*
 - [Are Fridays dead?](29d72744-8411-43f0-8dff-4b9a3ca90478.md) · *ft*
-- [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](00dcfae7-ca5c-496e-999d-15a68c84e41e.md) · *ft*
-- [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](0907de2f-c52e-4abc-bbbc-1027a78660a2.md) · *ft*
-- [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](0bc35736-913a-4f05-8c9d-8bd4dc276884.md) · *ft*
-- [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](0f64f47f-80d4-4aaa-b16f-c3fa7604283c.md) · *ft*
-- [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](11cc0a09-4442-4dd9-926f-207f6ae5782d.md) · *ft*
-- [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](1347d437-8ba0-4105-ae1f-7817935f94d4.md) · *ft*
-- [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](1a6e19e6-d3e6-47d4-a5aa-76a96a0475ed.md) · *ft*
-- [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](271ce2bd-e2e8-496e-9c8f-32f6b5c5b1c7.md) · *ft*
-- [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](3be908b9-1c87-4793-9d40-ba282d2de6be.md) · *ft*
-- [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](4c8d9cad-3c4c-4bcc-a2d8-15ee9cca86db.md) · *ft*
-- [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](50b9b728-abee-4026-95aa-1b849f1e6a45.md) · *ft*
-- [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](5386e369-3e1e-416b-bdb1-a3117b570de2.md) · *ft*
-- [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](613fc1f5-3c51-4be0-831d-7ab906f6e449.md) · *ft*
-- [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](72d83d53-64bf-4f84-9e15-1bc011a2b3d3.md) · *ft*
-- [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](7842eeae-11f1-4f23-9863-1cf3a4395953.md) · *ft*
-- [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](82d47233-58ee-4204-b8d6-50447a929063.md) · *ft*
-- [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](8c5aec95-b2cd-4d0d-a539-7ed99b7d3d5f.md) · *ft*
 - [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](9884b948-91f6-4f25-b4fa-46e3db686a35.md) · *ft*
-- [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](98dc1b48-e3c3-47c7-8234-98f27b44317f.md) · *ft*
-- [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](9f1c7523-3ff6-4b63-9846-47d2ffda650b.md) · *ft*
-- [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](a3fc97cb-6156-422c-a51a-752a151dfcf6.md) · *ft*
-- [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](a8d68d5b-3619-45d1-858e-60d5047a73a7.md) · *ft*
-- [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](af304374-1338-422b-bbf8-ce51c2968802.md) · *ft*
-- [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](b0171604-fb60-42bc-8c02-224732397ec0.md) · *ft*
-- [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](b73d6bff-4566-4f66-b01f-01a7896c89bb.md) · *ft*
-- [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](b7558de0-9abb-45d1-8b7b-8e2b735f8231.md) · *ft*
-- [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](c7122335-8afc-4071-aa90-32aceb45fbd8.md) · *ft*
-- [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](c798ed33-0f82-4085-9231-0d312360f90a.md) · *ft*
-- [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](c9180bda-1fbd-419a-9c0d-c9e79ef7c8b8.md) · *ft*
-- [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](e4616e4d-4adf-49b3-9164-f2e5367a8891.md) · *ft*
-- [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](ea54bb10-5b00-475c-8ee5-809e6d7ad0c7.md) · *ft*
-- [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](f58255e8-9d9f-4cf1-b3d9-e4a8867793da.md) · *ft*
-- [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](f77adcc7-dc66-4ed6-a8af-b4be4a00d612.md) · *ft*
-- [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](f9591221-054d-4f0d-97b0-8c29a5af9d8e.md) · *ft*
-- [News updates from August 30: Country Garden loses record $7bn in H1, Gabonese military completes coup](fc4298fc-770c-4997-be6a-22bd716498c0.md) · *ft*
 - [FT Crossword: Number 17,509](865422cf-57c3-471f-b6bc-81b2a019653e.md) · *ft*
 - [One in 11 workers in England will be employed in NHS by 2036, IFS calculates](b85c54d4-1fb4-431d-9523-dacfe877901e.md) · *ft*
 - [British policy on China lacks clarity and coherence, say MPs](9304e774-2774-4a87-9c97-be5b13b06a33.md) · *ft*

@@ -1,6 +1,6 @@
 # 2024-08-22
 
-132 articles · [August 2024](../README.md)
+101 articles · [August 2024](../README.md)
 
 - [Letter: Some economic activities are worse than zero sum](754478a9-efb6-41c8-a22e-1dcb754d6b05.md) · *ft*
 - [Letter: How to make the Sum­mer Games more sus­tain­able](63ac40e0-00a3-445b-873d-9be34b921394.md) · *ft*
@@ -101,36 +101,5 @@
 - [Mexico’s president slams US ambassador’s ‘disrespectful’ criticism](2adb2ce3-478d-4524-9e41-ee93b5969f79.md) · *ft*
 - [Correction: Angolan rail­way line](31dd3aef-edac-4011-bab8-9e2da8ddbd6b.md) · *ft*
 - [Javier Milei suffers defeat on pension spending in Argentina’s senate](75d061e4-ccea-4bdb-bbbc-5f6982cbd595.md) · *ft*
-- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](12f70cba-5079-4b53-8fe2-75c3e69685fa.md) · *ft*
-- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](2201514b-70a5-41d2-bbcd-47a345d49787.md) · *ft*
-- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](306cf007-9da2-46e7-aef5-d539e1da817d.md) · *ft*
-- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](30948ca7-25b6-471f-a4b8-0f22fd1c3081.md) · *ft*
-- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](34494ab3-0fa9-4b7c-8cf3-5f2c205ad9ac.md) · *ft*
-- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](372942b2-cc9f-45e4-bc9a-dfe3e5cd8bf9.md) · *ft*
-- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](3768a4e7-01cf-4c98-901a-a1c7800b9eb4.md) · *ft*
-- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](39a7fe9e-8b72-4b39-8889-65029fb433e9.md) · *ft*
-- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](3bf0a594-ad1b-4de4-8234-9a916e2821f2.md) · *ft*
-- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](3fec5d62-16b0-44c4-8916-bb6b06240a11.md) · *ft*
-- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](417401ad-a5aa-4c37-8d32-a1584b6d933f.md) · *ft*
-- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](439ecece-772d-4b9f-bed2-c70d23acb228.md) · *ft*
-- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](4529cce4-c343-4179-a08c-1d9f49fa4701.md) · *ft*
-- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](4dc14dc6-48ca-4919-af42-4f189b1e6160.md) · *ft*
 - [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](4f0730d3-2c36-47cc-8aaf-bfd2385a0b61.md) · *ft*
-- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](531dc8a6-7998-42f3-a0fc-3ebf353276e0.md) · *ft*
-- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](553152fb-6b80-49aa-8b1d-b2b6aae7f28b.md) · *ft*
-- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](5bd56dd0-e966-4891-a8f3-d8f5f273bbc7.md) · *ft*
-- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](5bdf309f-230a-4da6-8376-7f056d35170e.md) · *ft*
-- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](72146cc6-f7db-4663-a3f2-20d9a6afce9f.md) · *ft*
-- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](98381044-8ed5-4469-856c-547e9c0b867a.md) · *ft*
-- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](9db1bdb4-6dfc-4496-9852-47acd6183398.md) · *ft*
-- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](aad7cb64-2508-418c-8b4a-fbcbcbe86128.md) · *ft*
-- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](ad96d2f2-e8cd-4c3c-b309-3bfba5749577.md) · *ft*
-- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](b52f33d1-ea74-48cc-8718-bc095dfe960d.md) · *ft*
-- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](ba97369b-460c-4c4e-b0c6-6605d7cbfe6e.md) · *ft*
-- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](bc9db1d6-749a-42b9-9087-a523be81ad27.md) · *ft*
-- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](da28eaa5-c1ae-4e0b-a435-e1e32b8967e6.md) · *ft*
-- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](e7eeca83-d5d2-4771-9c0d-c79418f22182.md) · *ft*
-- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](f652a5de-baea-46a5-8a6a-c01c3f5a57b7.md) · *ft*
-- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](f74a6cdd-cc11-4b8f-8e3b-cd1078b5f772.md) · *ft*
-- [News updates from August 23: Fed’s Powell says ‘time has come’ for rate cuts; S&P 500 closes in on record high](f84f4eff-0ab3-4e6e-b28b-35564e0c0ebd.md) · *ft*
 - [FT Crossword: Number 17,822](ce1e227d-9932-4350-b6bf-58088b84f0ba.md) · *ft*

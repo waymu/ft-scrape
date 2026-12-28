@@ -1,6 +1,6 @@
 # 2022-03-31
 
-154 articles · [March 2022](../README.md)
+113 articles · [March 2022](../README.md)
 
 - [Letter: Any trial would easily establish Russian guilt](1fe9e053-46ff-456b-ac82-5342d93c797a.md) · *ft*
 - [Letter: Finding a single point of failure in GPS signal](c033750a-8880-4ead-a57d-c117c982a638.md) · *ft*
@@ -114,45 +114,4 @@
 - [FirstFT: Historic oil release pushes prices lower](ff54687a-f6ea-4bdf-8933-1aadb470e1ed.md) · *gillian-tett*
 - [Amazon workers in Staten Island vote to form first US union](7c9fe555-6ac7-47ff-bff2-877a43b0b871.md) · *technology*
 - [FT Crossword: Number 17,058](3e0dec6d-6fa4-41fa-829c-270c92b46149.md) · *ft*
-- [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](14180888-1bb1-4d3b-a243-802527214018.md) · *ft*
-- [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](1c016350-effb-4ad3-9252-2fc64601a9f6.md) · *ft*
-- [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](21c9c524-fc96-4cf8-9edc-7c201bd827cf.md) · *ft*
-- [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](28907858-89f8-4d15-92f5-18615050f30a.md) · *ft*
-- [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](296a6fdd-a516-475c-863c-dcc8afe24d0d.md) · *ft*
-- [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](2a9c7bd0-be4f-4d3d-b8c4-9c3ab111e028.md) · *ft*
-- [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](2e5371ed-55fa-4461-b8ef-82b94413988a.md) · *ft*
-- [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](312d57c2-5dc6-4887-9fdc-cbf279e84390.md) · *ft*
-- [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](39208f3f-47a8-4d01-88b8-1bcac2ce6f42.md) · *ft*
-- [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](3925e09e-213c-4715-90fb-bf8b849d3a5d.md) · *ft*
-- [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](3dd619c0-0ff4-48f6-bbdf-6eba1601d74e.md) · *ft*
-- [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](46ae2c59-5cb7-4db0-8a06-3a56d0239f70.md) · *ft*
-- [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](48830c6a-de8b-4b98-a1d6-121361a3e4d6.md) · *ft*
-- [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](496c1583-d7d0-491d-be33-6169c1434918.md) · *ft*
-- [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](59557f77-cb3c-4c54-a7bf-a2b564044701.md) · *ft*
-- [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](613292c4-6f2a-4567-8dd6-a1b42e4f3beb.md) · *ft*
-- [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](63770b54-06de-4ea1-9720-a574b33979c6.md) · *ft*
-- [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](6559a2fb-7e32-4cd1-bd5e-70ffbd30bfa5.md) · *ft*
-- [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](6f31d28b-9117-4356-a982-4ac8c39487ec.md) · *ft*
-- [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](7761cc7e-9901-44bb-a9e2-ec51d82397ef.md) · *ft*
-- [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](819e7207-8f19-4ccd-af98-9791ac5101d4.md) · *ft*
-- [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](85dd68d7-d40a-458f-8507-f4500fed2e15.md) · *ft*
-- [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](8c2992dd-fe36-4b7b-a5b1-7ccd23b2a7bc.md) · *ft*
-- [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](8ea8c33e-77f9-4bb6-9037-51bfd588600a.md) · *ft*
 - [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](920e1ea6-e952-4935-b84d-46a2c573235f.md) · *ft*
-- [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](9756beff-f085-446f-9ecc-2945228cf225.md) · *ft*
-- [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](9a182813-2b43-4896-97cc-4745667c3e5b.md) · *ft*
-- [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](9be0f742-0bcc-43b8-95a8-c349689248a1.md) · *ft*
-- [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](aa129824-9ecb-469d-85dd-57991ac65d24.md) · *ft*
-- [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](ab9e8acd-bc29-4d7f-934b-9fdfae27092e.md) · *ft*
-- [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](b0803129-738b-45d0-a363-a63174750c76.md) · *ft*
-- [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](b88142b6-7d25-49a7-9d89-84dfbe6676a8.md) · *ft*
-- [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](bc1b2889-4e7d-4216-9787-2a190a364aa1.md) · *ft*
-- [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](be9fc130-d959-4277-b807-bb4ed6514a2d.md) · *ft*
-- [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](c8c478ab-0ed1-4681-a836-0afb7802cbc6.md) · *ft*
-- [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](cba30f40-c016-42ef-8f96-b7ff6c78688c.md) · *ft*
-- [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](d6a9f48a-6f5d-4040-876a-f7f01a1dd4f7.md) · *ft*
-- [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](e2aaeec2-845e-4c02-8b3f-8018ab70623c.md) · *ft*
-- [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](e341310b-c766-412c-a51a-be5e9559b10a.md) · *ft*
-- [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](ebaaf050-f2d8-4fe5-beee-02a81ab82fd3.md) · *ft*
-- [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](ede335fd-8114-49aa-a2b1-0f052f2307c8.md) · *ft*
-- [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](f1059f6a-7800-4afe-9cd2-8a849603beaa.md) · *ft*

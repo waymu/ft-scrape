@@ -1,6 +1,6 @@
 # 2025-08-07
 
-147 articles · [August 2025](../README.md)
+112 articles · [August 2025](../README.md)
 
 - [National Institute of Economic and Social Research warns Rachel Reeves of tax rises to come](f7442cef-79a1-46a4-be58-4184b6c69e07.md) · *ft*
 - [Donald Trump says Hassett and Warsh are leading contenders for top Fed job](a0e7c56f-a6b7-4031-9ebf-28a2dec05abf.md) · *ft*
@@ -60,42 +60,7 @@
 - [The magic of childhood in the Netherlands](7a66685f-df17-4987-88f0-9acc7f4ec64c.md) · *ft*
 - [CEO of law firm behind £36bn BHP suit abruptly replaced](c38f23cd-3ab6-4314-aa1f-a56182bf19dc.md) · *ft*
 - [European industry grapples with shift to green power for factories](01b23dcf-10d8-4072-a86b-adf962f7fef5.md) · *ft*
-- [As it happened: Bank of England cuts rates to 4% in tight vote](086d74b2-4049-4357-b8e8-71b8cdee496d.md) · *ft*
-- [As it happened: Bank of England cuts rates to 4% in tight vote](0ec2f80e-e582-415a-a773-c1b5a0c01168.md) · *ft*
-- [As it happened: Bank of England cuts rates to 4% in tight vote](176572de-a79f-4f44-a562-c252694237ef.md) · *ft*
 - [As it happened: Bank of England cuts rates to 4% in tight vote](236cb06f-50c9-4a99-bff2-a4968f4b0df7.md) · *ft*
-- [As it happened: Bank of England cuts rates to 4% in tight vote](39879638-d388-4581-985a-4fe91070cc4e.md) · *ft*
-- [As it happened: Bank of England cuts rates to 4% in tight vote](3a81887d-143e-4dc5-9838-4b7f96eb19d5.md) · *ft*
-- [As it happened: Bank of England cuts rates to 4% in tight vote](3f47ca11-8d62-4a4e-9ccd-5a377697fe57.md) · *ft*
-- [As it happened: Bank of England cuts rates to 4% in tight vote](4494651a-f7ed-45f8-945c-3bf8b8fcb580.md) · *ft*
-- [As it happened: Bank of England cuts rates to 4% in tight vote](45ff9689-ea5c-44ba-961b-d64830997a42.md) · *ft*
-- [As it happened: Bank of England cuts rates to 4% in tight vote](47be6a1c-51ac-4ef5-993f-e9220b809fb5.md) · *ft*
-- [As it happened: Bank of England cuts rates to 4% in tight vote](4adcea2b-fabe-4934-a3d0-a820d95b9731.md) · *ft*
-- [As it happened: Bank of England cuts rates to 4% in tight vote](4c522fbf-3318-4d63-b129-7a7cc61a23b8.md) · *ft*
-- [As it happened: Bank of England cuts rates to 4% in tight vote](506ab05a-6940-49e1-8415-62bcff6fc239.md) · *ft*
-- [As it happened: Bank of England cuts rates to 4% in tight vote](530744e3-7d60-49be-9d3c-fb43f5a8a4b4.md) · *ft*
-- [As it happened: Bank of England cuts rates to 4% in tight vote](58048bef-05c1-42c7-a33b-b5c5d2f50217.md) · *ft*
-- [As it happened: Bank of England cuts rates to 4% in tight vote](58d7343a-00e3-4311-9e0c-62219aabb2c9.md) · *ft*
-- [As it happened: Bank of England cuts rates to 4% in tight vote](7a94f616-8864-4c17-a727-99d9c88819ea.md) · *ft*
-- [As it happened: Bank of England cuts rates to 4% in tight vote](7eff561e-020b-4feb-a0b1-68d970909c59.md) · *ft*
-- [As it happened: Bank of England cuts rates to 4% in tight vote](95b70c0e-03e3-45f9-9b95-5a45c8944f72.md) · *ft*
-- [As it happened: Bank of England cuts rates to 4% in tight vote](a33ac549-fe78-41f7-ae67-cf23b888810d.md) · *ft*
-- [As it happened: Bank of England cuts rates to 4% in tight vote](a68ff69a-90a7-4009-b83b-c1f1c2a63a92.md) · *ft*
-- [As it happened: Bank of England cuts rates to 4% in tight vote](a69f8836-8cdc-48cb-9c93-164a8a059436.md) · *ft*
-- [As it happened: Bank of England cuts rates to 4% in tight vote](ace03414-98e3-491a-800b-903c023dcb2f.md) · *ft*
-- [As it happened: Bank of England cuts rates to 4% in tight vote](adb39c43-d36b-4320-bcd2-b150f58f7ae0.md) · *ft*
-- [As it happened: Bank of England cuts rates to 4% in tight vote](b14772f9-60ba-4ef8-952c-27819e1d8ccd.md) · *ft*
-- [As it happened: Bank of England cuts rates to 4% in tight vote](bab0ef59-c29b-4a96-8248-bf79cd84e248.md) · *ft*
-- [As it happened: Bank of England cuts rates to 4% in tight vote](d23965d0-7584-4872-85ad-9b3a69271fa0.md) · *ft*
-- [As it happened: Bank of England cuts rates to 4% in tight vote](d7c57426-a121-4450-a646-27db36402f68.md) · *ft*
-- [As it happened: Bank of England cuts rates to 4% in tight vote](d8c3f5a7-2924-4687-97cc-8bb5c0fa7249.md) · *ft*
-- [As it happened: Bank of England cuts rates to 4% in tight vote](e016c0a1-70c4-4115-997c-0c51052d52ae.md) · *ft*
-- [As it happened: Bank of England cuts rates to 4% in tight vote](f29caf0b-8ef3-4f9a-a348-84e9e27f3511.md) · *ft*
-- [As it happened: Bank of England cuts rates to 4% in tight vote](f391040b-b4a8-43ec-a578-b7531cc9afce.md) · *ft*
-- [As it happened: Bank of England cuts rates to 4% in tight vote](f7c3d90c-5f3c-40ea-b1a2-bc800acade54.md) · *ft*
-- [As it happened: Bank of England cuts rates to 4% in tight vote](f82f019e-df67-45ce-b803-2870e32bbf11.md) · *ft*
-- [As it happened: Bank of England cuts rates to 4% in tight vote](f9999118-8ec6-47e2-9cbd-3c7427fd35ad.md) · *ft*
-- [As it happened: Bank of England cuts rates to 4% in tight vote](ffd8d8a2-7565-46b5-ab61-850312464fc7.md) · *ft*
 - [Israeli group strikes $35bn natural gas deal with Egypt despite Gaza conflict](d6999680-2466-4f3f-9a58-99596549ff2d.md) · *markets*
 - [The Unworthy by Roy Jacobsen — a fierce and moving portrait of teens at war](7ed07c23-f5fc-411c-8559-73f931507c65.md) · *ft*
 - [How more efficient data centres could unlock the AI boom](cb970062-5311-477b-8e43-93b67c2fd79c.md) · *technology*

@@ -1,6 +1,6 @@
 # 2026-04-23
 
-141 articles · [April 2026](../README.md)
+115 articles · [April 2026](../README.md)
 
 - [Partitions and permit delays: the UK law firms sticking with China](ce490046-9727-496c-9e58-544a372443e1.md) · *ft*
 - [Correction: American Civil War](702a80a7-78f9-4ab0-995c-2a837c557aac.md) · *ft*
@@ -83,33 +83,7 @@
 - [Medical data of 500,000 people in UK for sale on Chinese site](2022ff7b-ec38-4a03-90a3-d80a33133118.md) · *technology*
 - [Half of EU banks bereft of female executives](d90393f8-805e-4aa2-98a3-e4f1e1f2a15b.md) · *markets*
 - [Will AI widen inequality between workers?](81d56337-1f9c-4378-bfcc-4a4caf5b9b25.md) · *technology*
-- [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](04443931-c718-4b09-9a56-02f3dcb893af.md) · *ft*
-- [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](0763311c-6312-476f-b01b-e745be161eb8.md) · *ft*
-- [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](11b01fa7-0a6f-42c6-b2ae-7135df91d8ce.md) · *ft*
-- [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](2050fef0-acc9-45fe-8481-073b31f333ea.md) · *ft*
-- [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](24fba75c-ee8d-410f-98af-fb0d1bffed08.md) · *ft*
-- [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](3174b14e-7a10-4434-bc17-c63f48afb100.md) · *ft*
-- [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](45c3dce4-6e77-4b22-8fcf-52a4048dc79f.md) · *ft*
-- [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](4becedf4-9f86-43eb-8ef7-78e2cd56e54f.md) · *ft*
-- [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](68f59d6d-435e-4033-af78-cfa206fa7413.md) · *ft*
-- [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](730f572b-edf7-4633-bdfd-1707f16d445b.md) · *markets*
-- [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](749a7a42-78a4-496a-b69a-92b5ca368d56.md) · *ft*
-- [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](76f01fed-f1e7-4eea-ade0-e6d85100b94c.md) · *ft*
-- [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](7e854257-b575-47a5-8856-edd200c5f419.md) · *ft*
-- [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](80ea480b-482b-47c6-9108-965166a0e374.md) · *ft*
-- [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](97eae6c1-43e2-46a7-ba1a-d9c720656a1a.md) · *ft*
-- [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](b2ac443b-e9e6-46cf-99f9-31cc5f90a7fd.md) · *ft*
-- [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](bf4f1894-0358-4b44-bf0d-d309ae2ecec0.md) · *ft*
-- [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](c55d731d-74ed-411f-a8cd-1dced9791c0c.md) · *ft*
-- [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](c6326d0a-7020-44d9-aecf-75b26f9bc94e.md) · *ft*
-- [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](cab28179-7d3d-45a9-b36e-a4b97f01db98.md) · *ft*
-- [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](cae9cfff-c3eb-4ef1-9d02-d9417b6f8e55.md) · *ft*
-- [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](cdbbec83-9418-4136-83bc-5a84b16aef2c.md) · *ft*
-- [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](e47cd962-80ba-4630-949c-8b96a15e1638.md) · *ft*
-- [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](ef9601fa-5593-4914-ad5a-116b2ec6a9b4.md) · *ft*
-- [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](f3b0e754-4c16-4cca-8fe5-19164c2c6048.md) · *ft*
-- [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](f77024a5-61fe-4072-9687-b1965e8dadc6.md) · *ft*
-- [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](fc870e51-c9ad-45ac-a6c2-01eeba3375fd.md) · *ft*
+- [Middle East crisis day 55 as it happened: Donald Trump says Israel and Lebanon will extend ceasefire by 3 weeks](730f572b-edf7-4633-bdfd-1707f16d445b.md) · *ft*
 - [US-Iran war hits new stalemate with shaky ceasefire deal](023332d2-c0d3-4d1f-9b05-413c39cc1642.md) · *gillian-tett*
 - [BP suffers heavy defeat in investor climate vote](eeaac3fe-399c-46bc-9838-2d325d4d3eb8.md) · *markets*
 - [UK consumer confidence falls to lowest level in more than two years](91bba1e2-525d-47ee-ae03-b710388deb56.md) · *ft*

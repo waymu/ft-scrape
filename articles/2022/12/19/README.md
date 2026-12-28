@@ -1,6 +1,6 @@
 # 2022-12-19
 
-137 articles · [December 2022](../README.md)
+106 articles · [December 2022](../README.md)
 
 - [FT Crossword: Number 17,281](0d41c0e3-f0a8-43d7-a99f-5c4b69b9e5b1.md) · *ft*
 - [Letter: Recalling an era when Moscow led space race](4d0dcaf5-9fa3-45ba-a938-903c7a5b49b4.md) · *ft*
@@ -107,35 +107,4 @@
 - [Ron Perelman’s Revlon stake to be wiped out in bankruptcy settlement](3ab49585-e0c3-458f-9d1e-9fddd123174d.md) · *ft*
 - [Brazil’s supreme court declares ‘secret budget’ unconstitutional](0b130aa6-73ce-48ff-b627-a2f5a1780135.md) · *ft*
 - [UK mortgage guarantee scheme extended by a year](d0b0988b-2e7e-4b9f-9907-40c9ed9c97ff.md) · *ft*
-- [Live news updates from December 20: Putin warns Ukraine war becoming complicated, BOJ policy change stuns markets](085619e8-9cc9-457f-8b23-ef297e202c34.md) · *ft*
-- [Live news updates from December 20: Putin warns Ukraine war becoming complicated, BOJ policy change stuns markets](0956fcf9-8f1e-4f91-a295-6cd330d3cf00.md) · *ft*
-- [Live news updates from December 20: Putin warns Ukraine war becoming complicated, BOJ policy change stuns markets](17f1f589-9d5c-45f6-a938-ed4d6256632c.md) · *ft*
-- [Live news updates from December 20: Putin warns Ukraine war becoming complicated, BOJ policy change stuns markets](18f8c829-3fe8-4d4e-8bd2-a2c941064529.md) · *ft*
-- [Live news updates from December 20: Putin warns Ukraine war becoming complicated, BOJ policy change stuns markets](1dc20dcc-3659-4a2f-804d-9d221ed2c447.md) · *ft*
 - [Live news updates from December 20: Putin warns Ukraine war becoming complicated, BOJ policy change stuns markets](22b094c0-f8a1-4092-9c11-e384edc91e8c.md) · *ft*
-- [Live news updates from December 20: Putin warns Ukraine war becoming complicated, BOJ policy change stuns markets](2561eda0-689e-46e4-a69a-8e8012f4db4a.md) · *ft*
-- [Live news updates from December 20: Putin warns Ukraine war becoming complicated, BOJ policy change stuns markets](320318aa-b883-4c17-843a-2c343b13d1c4.md) · *ft*
-- [Live news updates from December 20: Putin warns Ukraine war becoming complicated, BOJ policy change stuns markets](3925d6d5-7ff1-4755-80af-f127f9fa11d0.md) · *ft*
-- [Live news updates from December 20: Putin warns Ukraine war becoming complicated, BOJ policy change stuns markets](4836825f-a023-4b95-a5da-ab2128061be2.md) · *ft*
-- [Live news updates from December 20: Putin warns Ukraine war becoming complicated, BOJ policy change stuns markets](56b3a828-68f9-40e1-8e2f-924dce2cde45.md) · *ft*
-- [Live news updates from December 20: Putin warns Ukraine war becoming complicated, BOJ policy change stuns markets](5a9b2e11-3562-4c89-bdf5-76d0ed46f1c1.md) · *ft*
-- [Live news updates from December 20: Putin warns Ukraine war becoming complicated, BOJ policy change stuns markets](5b64e1a3-c59b-4484-8dd3-5331863dee2b.md) · *ft*
-- [Live news updates from December 20: Putin warns Ukraine war becoming complicated, BOJ policy change stuns markets](65b1515f-6475-4044-aa73-46f29d579c5c.md) · *ft*
-- [Live news updates from December 20: Putin warns Ukraine war becoming complicated, BOJ policy change stuns markets](6d870286-a1ec-4840-b078-06d353525e35.md) · *ft*
-- [Live news updates from December 20: Putin warns Ukraine war becoming complicated, BOJ policy change stuns markets](7d8add52-543f-48a4-ad74-0e5360a37c12.md) · *ft*
-- [Live news updates from December 20: Putin warns Ukraine war becoming complicated, BOJ policy change stuns markets](7fd5b981-8d51-4edc-b69c-dede853caa04.md) · *ft*
-- [Live news updates from December 20: Putin warns Ukraine war becoming complicated, BOJ policy change stuns markets](9178450a-85cb-4b78-96db-a9df9d2b546a.md) · *ft*
-- [Live news updates from December 20: Putin warns Ukraine war becoming complicated, BOJ policy change stuns markets](96471330-4b9a-4d9b-a7e7-a9a33cbfdf9b.md) · *ft*
-- [Live news updates from December 20: Putin warns Ukraine war becoming complicated, BOJ policy change stuns markets](99e24f95-25fa-4c62-a38f-760802792754.md) · *ft*
-- [Live news updates from December 20: Putin warns Ukraine war becoming complicated, BOJ policy change stuns markets](9a2187af-5ae7-4b55-a540-3fdd19524a09.md) · *ft*
-- [Live news updates from December 20: Putin warns Ukraine war becoming complicated, BOJ policy change stuns markets](9b98c333-7cc3-41f9-942f-2374abe6255b.md) · *ft*
-- [Live news updates from December 20: Putin warns Ukraine war becoming complicated, BOJ policy change stuns markets](a6780933-d75b-4794-b04c-cf133dacf45a.md) · *ft*
-- [Live news updates from December 20: Putin warns Ukraine war becoming complicated, BOJ policy change stuns markets](b9ea7918-60f6-4c35-a122-d10b7a7a4bb4.md) · *ft*
-- [Live news updates from December 20: Putin warns Ukraine war becoming complicated, BOJ policy change stuns markets](c00658a3-a32c-4f6a-ba1d-74a8c818aa2e.md) · *ft*
-- [Live news updates from December 20: Putin warns Ukraine war becoming complicated, BOJ policy change stuns markets](c36d2cb6-9e27-4c6d-9228-72a33d72e86c.md) · *ft*
-- [Live news updates from December 20: Putin warns Ukraine war becoming complicated, BOJ policy change stuns markets](c6bfc9e5-4c8a-47c2-8177-6c29fba428f2.md) · *ft*
-- [Live news updates from December 20: Putin warns Ukraine war becoming complicated, BOJ policy change stuns markets](cfd38349-847c-41a4-9ee5-275210c4a332.md) · *ft*
-- [Live news updates from December 20: Putin warns Ukraine war becoming complicated, BOJ policy change stuns markets](d42831be-e19a-4c5f-994d-27f938da918a.md) · *ft*
-- [Live news updates from December 20: Putin warns Ukraine war becoming complicated, BOJ policy change stuns markets](dc652f3b-47e9-49cf-96e9-d1d02f3251d6.md) · *ft*
-- [Live news updates from December 20: Putin warns Ukraine war becoming complicated, BOJ policy change stuns markets](f319ad91-e3cc-4b29-a537-97eb02b8e641.md) · *ft*
-- [Live news updates from December 20: Putin warns Ukraine war becoming complicated, BOJ policy change stuns markets](f466910e-d92b-4dc8-a5f8-8f0d88bd4f66.md) · *ft*

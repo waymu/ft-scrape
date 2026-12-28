@@ -1,6 +1,6 @@
 # 2022-09-15
 
-142 articles · [September 2022](../README.md)
+110 articles · [September 2022](../README.md)
 
 - [Guo Guangchang’s empire under scrutiny as Fosun shares fall](eb25137a-13eb-43e1-b765-1b700be1d6c4.md) · *ft*
 - [Patreon: fight for talent makes creator economy more costly](31e13c3f-9d29-44a2-ba38-4b44b9269eaa.md) · *lex* (technology)
@@ -105,39 +105,7 @@
 - [Climate change intensified Pakistan rains up to 50%, report indicates](f64c5592-70da-40aa-aabd-35c5ad86af9e.md) · *ft*
 - [FirstFT: US mortgage rates top 6%](717e4f04-23f4-4e3f-b196-4bbd53a98c01.md) · *ft*
 - [US companies to be rewarded for clawing back pay from staff who break law](2583b36a-0e01-4964-9cb6-bb527536e570.md) · *markets*
-- [Live news updates from September 16: India’s Modi chides Putin over Ukraine war, Sterling hits 37-year low](05a21821-7b1c-41e0-b44d-841de41f4c12.md) · *ft*
-- [Live news updates from September 16: India’s Modi chides Putin over Ukraine war, Sterling hits 37-year low](05b09a6a-01ca-426e-8cca-c2bd890c0ff7.md) · *ft*
-- [Live news updates from September 16: India’s Modi chides Putin over Ukraine war, Sterling hits 37-year low](0a1fe379-fb5e-400c-9337-e95c6806ca4a.md) · *ft*
-- [Live news updates from September 16: India’s Modi chides Putin over Ukraine war, Sterling hits 37-year low](154ac3d5-8d26-45cb-944b-30c1fbb0dd3f.md) · *ft*
-- [Live news updates from September 16: India’s Modi chides Putin over Ukraine war, Sterling hits 37-year low](1d8f5a8b-1b27-4091-ae43-cc9180d927fc.md) · *ft*
-- [Live news updates from September 16: India’s Modi chides Putin over Ukraine war, Sterling hits 37-year low](1fe6e2b5-9574-4302-91dc-00067a65a8dd.md) · *ft*
-- [Live news updates from September 16: India’s Modi chides Putin over Ukraine war, Sterling hits 37-year low](28ee6661-34b5-4010-9522-7df2d0e8e647.md) · *ft*
-- [Live news updates from September 16: India’s Modi chides Putin over Ukraine war, Sterling hits 37-year low](36c5094b-3d23-402d-9c4e-edbb8d166c6a.md) · *ft*
-- [Live news updates from September 16: India’s Modi chides Putin over Ukraine war, Sterling hits 37-year low](4b47fd5e-73a2-4b94-a234-40115f5156ac.md) · *ft*
 - [Live news updates from September 16: India’s Modi chides Putin over Ukraine war, Sterling hits 37-year low](50991465-f4bb-4802-9a16-0d7e65b49c7f.md) · *ft*
-- [Live news updates from September 16: India’s Modi chides Putin over Ukraine war, Sterling hits 37-year low](56ee85b5-fd60-4cb4-91da-6e49760fda11.md) · *ft*
-- [Live news updates from September 16: India’s Modi chides Putin over Ukraine war, Sterling hits 37-year low](5efadc1f-18b1-460c-bd60-9e8fda316b63.md) · *ft*
-- [Live news updates from September 16: India’s Modi chides Putin over Ukraine war, Sterling hits 37-year low](6575b5ad-b839-4d01-bef0-cb3b3172bc57.md) · *ft*
-- [Live news updates from September 16: India’s Modi chides Putin over Ukraine war, Sterling hits 37-year low](686e2b35-7be6-4286-b7cd-ff3bf1cd51e3.md) · *ft*
-- [Live news updates from September 16: India’s Modi chides Putin over Ukraine war, Sterling hits 37-year low](6d8d54a3-c61d-4186-b816-51e07fcb3948.md) · *ft*
-- [Live news updates from September 16: India’s Modi chides Putin over Ukraine war, Sterling hits 37-year low](72172ca2-8d3d-4aaa-84bc-f2131a9a2e28.md) · *ft*
-- [Live news updates from September 16: India’s Modi chides Putin over Ukraine war, Sterling hits 37-year low](7fa10fdf-c0f7-4f89-aaa1-afd36b24c386.md) · *ft*
-- [Live news updates from September 16: India’s Modi chides Putin over Ukraine war, Sterling hits 37-year low](8af107b3-0faa-4f87-9e58-7fa7f3ea5f46.md) · *ft*
-- [Live news updates from September 16: India’s Modi chides Putin over Ukraine war, Sterling hits 37-year low](90ec0cc6-710a-493a-b1d6-18d623eafe11.md) · *ft*
-- [Live news updates from September 16: India’s Modi chides Putin over Ukraine war, Sterling hits 37-year low](93709727-e1c7-487d-ac09-cd8258dd6f43.md) · *ft*
-- [Live news updates from September 16: India’s Modi chides Putin over Ukraine war, Sterling hits 37-year low](a9a267d7-dd62-46ca-b353-d15d488169f0.md) · *ft*
-- [Live news updates from September 16: India’s Modi chides Putin over Ukraine war, Sterling hits 37-year low](aa7ea392-b641-437f-9601-d0ccb52c33f0.md) · *ft*
-- [Live news updates from September 16: India’s Modi chides Putin over Ukraine war, Sterling hits 37-year low](ae4487fc-705a-42ed-9764-0722fa17d9cc.md) · *ft*
-- [Live news updates from September 16: India’s Modi chides Putin over Ukraine war, Sterling hits 37-year low](ce284a8f-d126-4f7d-8867-a1b43c32399e.md) · *ft*
-- [Live news updates from September 16: India’s Modi chides Putin over Ukraine war, Sterling hits 37-year low](d0d0b5ab-c55b-488a-a83d-355d48daa926.md) · *ft*
-- [Live news updates from September 16: India’s Modi chides Putin over Ukraine war, Sterling hits 37-year low](d45c7038-5e5c-4575-8b00-9b3731d0366f.md) · *ft*
-- [Live news updates from September 16: India’s Modi chides Putin over Ukraine war, Sterling hits 37-year low](d70f6ea8-2289-4850-8881-8856f47fb35c.md) · *ft*
-- [Live news updates from September 16: India’s Modi chides Putin over Ukraine war, Sterling hits 37-year low](dc9217d8-4ba4-4a5a-a3b6-860eff03ccea.md) · *ft*
-- [Live news updates from September 16: India’s Modi chides Putin over Ukraine war, Sterling hits 37-year low](e010e064-a4fb-45f4-b351-3e5b0cca898e.md) · *ft*
-- [Live news updates from September 16: India’s Modi chides Putin over Ukraine war, Sterling hits 37-year low](e6a29023-15a0-441d-819c-034b0c4092a2.md) · *ft*
-- [Live news updates from September 16: India’s Modi chides Putin over Ukraine war, Sterling hits 37-year low](f5bf73b4-6978-4065-b9ad-850ed6515418.md) · *ft*
-- [Live news updates from September 16: India’s Modi chides Putin over Ukraine war, Sterling hits 37-year low](f87e928c-8c28-4a47-bab9-14742676daa7.md) · *ft*
-- [Live news updates from September 16: India’s Modi chides Putin over Ukraine war, Sterling hits 37-year low](fffc48de-d2b9-4ab2-add2-38c730ccf691.md) · *ft*
 - [FedEx shares plunge after profit warning linked to gloomy economy](bf0076e4-6030-41a9-b36a-64d62f5e695a.md) · *ft*
 - [FT Crossword: Number 17,201](be01d1b7-df68-4443-9f99-4af6741841c4.md) · *ft*
 - [Letter: Judge Japan not on its EV sales but its hybrid success](a951262c-1c17-467e-b500-f130a63c6eb4.md) · *ft*

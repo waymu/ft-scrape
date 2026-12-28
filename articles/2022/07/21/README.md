@@ -1,6 +1,6 @@
 # 2022-07-21
 
-175 articles · [July 2022](../README.md)
+141 articles · [July 2022](../README.md)
 
 - [Joe Biden says Pentagon does not support Nancy Pelosi visit to Taiwan](84d06d4b-1888-4149-88f3-abe48278e43b.md) · *ft*
 - [UK motoring groups attack supermarkets over fuel prices](6e3f67f9-d442-4a28-9a42-ddf925f5c84f.md) · *ft*
@@ -134,41 +134,7 @@
 - [Fish farms innovate to meet Japan’s demand for bluefin tuna](b49b58f8-af43-4cdc-a360-c97e17fdf084.md) · *ft*
 - [FirstFT: Donald Trump was glued to Fox News as January 6 riot unfolded](ae47e692-de7c-4263-9184-957b3058946b.md) · *gillian-tett*
 - [Barcelona seals further €300mn from US group Sixth Street](31c59273-d04c-428a-80a5-d11c4c75a484.md) · *ft*
-- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](0705f6dc-2164-4c0d-8643-6c379565f815.md) · *ft*
-- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](0fcbadc4-a1d2-4e20-a9a7-faa751afa612.md) · *ft*
-- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](1aa1f7d6-34ff-40c7-9738-101ca2ab0c69.md) · *ft*
 - [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](2b52b57e-4434-493f-a6e4-fbe64b8bc0b6.md) · *ft*
-- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](36b6551d-45c5-4358-bc25-95690f2367a2.md) · *ft*
-- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](3d17fe11-9f47-4a01-b59f-0750751628b0.md) · *ft*
-- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](3f6da92d-0b10-4d16-9e5d-7936da6bd94c.md) · *ft*
-- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](4b4598dc-74e4-42c7-9888-4325ac6a7733.md) · *ft*
-- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](53f126f0-84b1-4a98-b105-2639e80e2a07.md) · *ft*
-- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](5486edbe-e566-4a58-a70c-40c9d2c1bf4c.md) · *ft*
-- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](55e87058-4cc2-45c4-bc4e-c958c308c451.md) · *ft*
-- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](55fdd9e4-47c6-4ed2-bfea-5f48e9877682.md) · *ft*
-- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](5a6279f0-cf41-43a2-9411-1950f7b525b5.md) · *ft*
-- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](5cdea1f6-df4f-402b-bd00-d152e1f97e64.md) · *ft*
-- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](68dacbbd-0a34-49c7-9dee-64e623454eb7.md) · *ft*
-- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](6ce470d2-ed0b-427e-98c0-afc9ba3363d3.md) · *ft*
-- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](6d52ae6f-ed7e-4c19-a722-bc58c0a4ceea.md) · *ft*
-- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](7250eead-8485-456b-8271-cfb5b86c1eb4.md) · *ft*
-- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](77f7dccb-0579-4bd9-9645-f1e07058f2ad.md) · *ft*
-- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](8333213d-294b-4d7b-9b5c-e533cfff4bc2.md) · *ft*
-- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](8a626901-d0c6-471b-82bb-0a0ddd2bca57.md) · *ft*
-- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](8cfb016a-b260-46c9-8137-373b11acc7ef.md) · *ft*
-- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](8d92d668-960a-4f73-a5bb-c3475f3ff9ee.md) · *ft*
-- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](91b9e00e-67b3-46b8-b7ef-9a69ff2564bd.md) · *ft*
-- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](949a1d48-15f7-4662-ac45-d74f489cab26.md) · *ft*
-- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](a06dc29b-c9b6-45e6-8033-a26ad65bab74.md) · *ft*
-- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](b14be107-7445-4bc3-a491-a5f0c4962e79.md) · *ft*
-- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](c4f1a9d7-e73e-4fdb-a5ab-eb3ba8088843.md) · *ft*
-- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](c87dd73b-d6de-4fc8-a6ce-b68c9d5e90f4.md) · *ft*
-- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](cc25abf0-01ca-4cd6-a196-bf05e591d2fd.md) · *ft*
-- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](d2262c3c-45ca-4aac-9cf3-c230269c9b58.md) · *ft*
-- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](dbebac9c-b867-45f7-9fcf-47b8a0746f24.md) · *ft*
-- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](e71dd6d5-dac8-4c54-960b-dd137d2e568e.md) · *ft*
-- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](ec9cc924-73ea-4802-b853-2521c7af9632.md) · *ft*
-- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](effab6f8-6d54-4cdf-b698-dbde7c9d7e94.md) · *ft*
 - [Sri Lanka police clear protest site stoking fear of more unrest](d1c2ff52-5bfa-4af4-8f6c-999e2520a7ed.md) · *ft*
 - [Correction: Allen & Overy](96a6a893-f5ce-4059-bc7b-71ddd5c8f6c4.md) · *ft*
 - [Letter: It’s right party activists pick Johnson’s successor](1718d89f-4f4f-476b-bea5-d1f5b4768570.md) · *ft*

@@ -1,6 +1,6 @@
 # 2024-10-20
 
-79 articles · [October 2024](../README.md)
+47 articles · [October 2024](../README.md)
 
 - [Former general Prabowo takes helm in Indonesia](659720d6-e2f9-4322-8825-7980ef1a167c.md) · *ft*
 - [PwC offers ‘managing director’ title to retain staff who will not be partner](c5d22b8b-2d1a-4b33-95c6-6e673e215f68.md) · *ft*
@@ -44,39 +44,7 @@
 - [Israel strikes Hizbollah-linked lender in Lebanon](ce4324e4-46b3-4316-80b4-9b1a17fee830.md) · *ft*
 - [France takes stake in Sanofi unit as part of €16bn sale to CD&R](b83157a6-08c4-4dc1-a5f6-3f5ebafb42c4.md) · *ft*
 - [FirstFT: Calls grow for investigation into Musk election giveaways](eaedf6ca-ef33-4b6f-a5fd-05506b6855d0.md) · *ft*
-- [News updates from October 21: Disney names James Gorman as chair; China cuts lending rates](00cb9762-5e46-48c9-bd5a-2183f3499098.md) · *ft*
-- [News updates from October 21: Disney names James Gorman as chair; China cuts lending rates](079958af-3fdc-4c4f-80fa-71e008bb95e2.md) · *ft*
-- [News updates from October 21: Disney names James Gorman as chair; China cuts lending rates](1505387c-39c9-4c8a-94ab-6507efca342e.md) · *ft*
-- [News updates from October 21: Disney names James Gorman as chair; China cuts lending rates](15afe54e-d03b-43fa-9e9b-0cdce419b8d3.md) · *ft*
-- [News updates from October 21: Disney names James Gorman as chair; China cuts lending rates](17239f83-c075-4491-88de-4d23819a98b8.md) · *ft*
-- [News updates from October 21: Disney names James Gorman as chair; China cuts lending rates](19840674-727a-4cbd-be36-1f8b3d75c588.md) · *ft*
-- [News updates from October 21: Disney names James Gorman as chair; China cuts lending rates](2cb23a59-61bd-4327-a12b-42cacb0a3f5c.md) · *ft*
-- [News updates from October 21: Disney names James Gorman as chair; China cuts lending rates](2cd66f2c-beb2-46a2-9d37-bd7388ea6c8e.md) · *ft*
-- [News updates from October 21: Disney names James Gorman as chair; China cuts lending rates](33b4dae0-9006-4bee-bff6-7e9f30c71fec.md) · *ft*
-- [News updates from October 21: Disney names James Gorman as chair; China cuts lending rates](43361b37-13b3-4238-846c-d29d85a1b951.md) · *ft*
-- [News updates from October 21: Disney names James Gorman as chair; China cuts lending rates](49542966-4cd0-4d0b-826e-f3a50873ee65.md) · *ft*
-- [News updates from October 21: Disney names James Gorman as chair; China cuts lending rates](4ef974f7-576c-4c14-ad00-d39d0caab193.md) · *ft*
-- [News updates from October 21: Disney names James Gorman as chair; China cuts lending rates](551eff75-c107-4dbc-9fa3-9af18a6752fb.md) · *ft*
-- [News updates from October 21: Disney names James Gorman as chair; China cuts lending rates](5538857d-f5b5-4b90-868a-2e13b070995a.md) · *ft*
-- [News updates from October 21: Disney names James Gorman as chair; China cuts lending rates](58f400a8-f425-49bc-aa10-4294cad180e8.md) · *ft*
-- [News updates from October 21: Disney names James Gorman as chair; China cuts lending rates](695a3f3a-cb7c-4f04-8e9b-a6969abef1b0.md) · *ft*
-- [News updates from October 21: Disney names James Gorman as chair; China cuts lending rates](6bbc0f38-f5a1-41db-b39c-bc31099fa2c6.md) · *ft*
-- [News updates from October 21: Disney names James Gorman as chair; China cuts lending rates](6c8f8ce4-f3aa-40dc-9bd9-27d46030ba6c.md) · *ft*
-- [News updates from October 21: Disney names James Gorman as chair; China cuts lending rates](732be810-72cd-4e25-bfcf-ce222c511871.md) · *ft*
-- [News updates from October 21: Disney names James Gorman as chair; China cuts lending rates](7e875486-b22e-4847-9e06-6c05680f6546.md) · *ft*
-- [News updates from October 21: Disney names James Gorman as chair; China cuts lending rates](927c3e3f-3ce3-479a-a592-5af595461282.md) · *ft*
-- [News updates from October 21: Disney names James Gorman as chair; China cuts lending rates](94694d39-5a24-41ef-b9d6-6c7071b97da3.md) · *ft*
-- [News updates from October 21: Disney names James Gorman as chair; China cuts lending rates](9c7b95ad-3e60-4cc8-a1a6-0f9c101c6ba3.md) · *ft*
-- [News updates from October 21: Disney names James Gorman as chair; China cuts lending rates](a05c30ad-b2b8-4e8f-88c9-a965970cee83.md) · *ft*
-- [News updates from October 21: Disney names James Gorman as chair; China cuts lending rates](a0cf57f9-4c83-456b-b9fc-4741d006a498.md) · *ft*
-- [News updates from October 21: Disney names James Gorman as chair; China cuts lending rates](a4181d12-c255-407f-bf0f-431fb89ba297.md) · *ft*
 - [News updates from October 21: Disney names James Gorman as chair; China cuts lending rates](c27edc91-ef73-4008-826e-376b941186ab.md) · *ft*
-- [News updates from October 21: Disney names James Gorman as chair; China cuts lending rates](d0731d3a-7251-4b25-bf06-fa0fac7f8434.md) · *ft*
-- [News updates from October 21: Disney names James Gorman as chair; China cuts lending rates](d1202aac-9090-4bd9-af00-aa0eb36cf62f.md) · *ft*
-- [News updates from October 21: Disney names James Gorman as chair; China cuts lending rates](d1a9bfa1-cb83-4595-90a7-87ba06813b56.md) · *ft*
-- [News updates from October 21: Disney names James Gorman as chair; China cuts lending rates](d3a78c78-56dc-4eca-b903-fcb412f6ae14.md) · *ft*
-- [News updates from October 21: Disney names James Gorman as chair; China cuts lending rates](d9c079ec-0a95-4c6e-bcce-db8e54fca26b.md) · *ft*
-- [News updates from October 21: Disney names James Gorman as chair; China cuts lending rates](fc4b6da9-7e7d-4d68-8fb1-29436bb74877.md) · *ft*
 - [FT Crossword: Number 17,873](18d29449-214c-47ab-a8dd-0debe4534c68.md) · *ft*
 - [Public to be asked for suggestions on how to fix NHS](c18b4787-a343-4d0a-9a95-23ce740c99ed.md) · *ft*
 - [Top UK law firms raise hourly rates by 40% in five years](541f8b38-d657-4542-a7de-8c92a113db28.md) · *ft*

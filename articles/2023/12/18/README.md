@@ -1,6 +1,6 @@
 # 2023-12-18
 
-148 articles · [December 2023](../README.md)
+104 articles · [December 2023](../README.md)
 
 - [FT Crossword: Number 17,603](cf680df4-6495-4f4f-b967-6659f7c52633.md) · *ft*
 - [UK’s biggest companies failing to close pay gap, says report](ce0fa1d4-9883-4252-a79e-96548c3cecef.md) · *ft*
@@ -104,49 +104,5 @@
 - [Expanded US-led naval task force to protect Red Sea shipping as attacks mount](deb4d0e7-e439-46bd-9cae-9f9da7a4b607.md) · *markets*
 - [New data bill criticised for loosening rules on direct marketing sent to voters](3ed68928-b727-48ae-91a7-993508d9398b.md) · *technology*
 - [FirstFT: US strengthens Red Sea defence force](ba7b185b-dd42-441b-99b3-75843c1d5ee0.md) · *ft*
-- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](03b22f76-5f3f-4722-b093-402fda0e8cfc.md) · *ft*
-- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](07efa42f-a0f4-4a2d-be0a-d94c3212eadb.md) · *ft*
-- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](1f0d2376-c37c-425c-8442-95dd09f08cc1.md) · *ft*
-- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](22dc8cc7-7008-4e7d-bc7f-cc60a486e3c2.md) · *ft*
-- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](41161ab8-4355-4a13-af8f-674e1ee8f66d.md) · *ft*
-- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](45c27496-f036-4b73-9676-d196927daaad.md) · *ft*
-- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](54589930-81e1-44cb-b602-7cfe80c72757.md) · *ft*
-- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](56027899-92b1-4fd1-ac9e-60214af107b3.md) · *ft*
-- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](5a0d346d-2432-436b-8987-8bd6aecf5669.md) · *ft*
-- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](5b364f38-3f0b-408b-b3f5-ff005899e2ed.md) · *ft*
-- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](5ba81412-4a6e-4c36-b34d-6fc12115d21b.md) · *ft*
-- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](608533f2-15b6-430b-9ebf-f68d41c69ac6.md) · *ft*
-- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](6531793a-2c9f-476f-9173-ed910cfe3bb9.md) · *ft*
-- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](6bece23c-7155-404e-a170-f2e1b06fe665.md) · *ft*
-- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](6df90018-8457-4f60-9eb5-05f770aea5de.md) · *ft*
-- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](6ff70469-d3c0-4bdc-8fbe-e3832835dc9a.md) · *ft*
-- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](75897341-20c5-466c-8e20-cf201c7082d2.md) · *ft*
-- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](784ee688-9878-4c8e-b976-e8940b9cc254.md) · *ft*
-- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](7c569ce0-68a6-4599-9b09-56304d427e92.md) · *ft*
-- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](86826ca3-fbfe-46cf-a08c-f7e7ce62e2bb.md) · *ft*
-- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](8750aa33-d50f-43ce-ad0c-2dbf638cf512.md) · *ft*
-- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](89ec42fe-7ce2-420f-9bad-1829e155e9fd.md) · *ft*
-- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](8e5cf45d-4d67-4cfc-b363-ffc8ec027f2f.md) · *ft*
-- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](8ed3956e-e325-4a9d-a7dc-008c70f0abcf.md) · *ft*
-- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](9299a647-c5fa-4f2c-9ceb-045722987f4f.md) · *ft*
-- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](9a69bb8f-e5c0-41d3-ad72-c787032f998f.md) · *ft*
-- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](a1cfeb91-b7ba-4f7a-a007-0d2f385dc4b2.md) · *ft*
 - [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](a22fce51-16ad-480d-bb85-c947b5aec634.md) · *ft*
-- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](ae3484ca-a8df-4028-9948-fcf63bb4052f.md) · *ft*
-- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](afaa1f89-31b3-4d50-8b4a-cdcf07064e54.md) · *ft*
-- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](b0be2838-6638-4319-8752-8e1afd26418c.md) · *ft*
-- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](b148f781-0b4e-4070-967f-b1a893cf8355.md) · *ft*
-- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](b4d7032b-179b-4b9b-8cef-ab44119a8784.md) · *ft*
-- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](b4db6c5d-c073-4405-b4bc-3d6d18aca2d1.md) · *ft*
-- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](b63e522f-2c0e-4e82-8c20-4350250efa8c.md) · *ft*
-- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](bfc1fbe6-627b-40da-9ba0-b43111875f6c.md) · *ft*
-- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](c4b55694-1097-4005-a495-df49792833e8.md) · *ft*
-- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](c6da3a33-929a-4be5-bd22-8efe71aff7a9.md) · *ft*
-- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](c9dbde58-8315-4267-80fe-0382360af4f1.md) · *ft*
-- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](d1eaf946-e1c8-4600-b4f9-3b68d4b9f838.md) · *ft*
-- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](d83fe7b3-77b0-4256-8612-40bd707f1c1d.md) · *ft*
-- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](e560d317-a9a3-4547-b1a3-091547f70a1d.md) · *ft*
-- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](ef29e7c0-0994-4e71-8033-27b25824eebd.md) · *ft*
-- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](f8d6d0d7-263a-4eab-8412-bc3c716cba29.md) · *ft*
-- [News updates from December 19: Maersk diverts ships to avoid Red Sea, Israel says it is ready for another pause](feeaeeaf-db3e-4bf5-ade1-6e711d7e52db.md) · *ft*
 - [Cardinal convicted of fraud in Vatican court case protests his innocence](a7d38a86-0013-424e-b3b6-44eafcb3c224.md) · *ft*

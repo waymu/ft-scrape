@@ -1,6 +1,6 @@
 # 2022-03-29
 
-161 articles · [March 2022](../README.md)
+116 articles · [March 2022](../README.md)
 
 - [Letter: German nuclear power phaseout is pure madness](793d2976-c12c-4752-a2df-98120a4efbc1.md) · *ft*
 - [FT Crossword: Number 17,055](4918d947-3bed-4e33-b3e8-f4da1aa19246.md) · *ft*
@@ -115,51 +115,6 @@
 - [Public satisfaction with the NHS falls to 25-year low across Britain](799aad7d-b430-488a-ae2d-e9e1151d1ffd.md) · *ft*
 - [Billions still at risk from Covid PPE contracts, says UK spending watchdog](3abcd250-84e4-48a7-8076-adab4e61bbb5.md) · *ft*
 - [Shanghai’s alternating Covid lockdown batters bankers and vegetable buyers](00362e61-d3d5-4364-9069-196aaa0592d5.md) · *ft*
-- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](0c1cd7ba-8642-4a46-9e67-c6c2cb9075fe.md) · *ft*
-- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](13364488-fd58-4280-adb1-0a7e252e756d.md) · *ft*
-- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](151aa207-63d6-4dcd-ade6-e1d54099d6f5.md) · *ft*
-- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](1ab957c5-f16d-42aa-b400-34cceb626cc4.md) · *ft*
-- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](20516887-c873-4baa-a388-95915c311526.md) · *ft*
-- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](2ed53d34-2a9d-4152-91bc-617fb4d5a64b.md) · *ft*
-- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](31596fa4-90ff-459a-828a-82a41cf29da9.md) · *ft*
-- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](322319f1-219a-40fd-9d93-27f4b8f3900b.md) · *ft*
-- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](32d62757-8871-40fd-bf9f-2caa7d4dfdc2.md) · *ft*
-- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](33c1d8c7-d8e9-4e28-b5cb-baa7c6f08dd1.md) · *ft*
-- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](3a767fc6-8601-4350-87e3-f2e8a953ef3d.md) · *ft*
-- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](3e1a9e37-ec57-4e4c-bb4a-0fc7e99daad5.md) · *ft*
-- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](4096ef68-3b0d-48e9-8b1a-45acc596a983.md) · *ft*
-- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](46861912-5cd6-4f78-af84-e5586412ccdd.md) · *ft*
-- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](489225e1-a5ee-45fe-b4a8-4547f73d4b1b.md) · *ft*
-- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](4d2fd8af-567b-4a1b-b017-e3c8f97aa45b.md) · *ft*
-- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](54708a40-534a-488d-aefc-3becb1d85ca5.md) · *ft*
-- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](5ca40706-7f79-4d0b-8763-0cb8b9b8f5b7.md) · *ft*
-- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](5ce7317e-b512-4f64-a7b5-5433276d1629.md) · *ft*
-- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](5f9078a7-4567-4261-9265-afcbca8db663.md) · *ft*
-- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](68a45a0a-82bf-48a5-85fa-5929a44381ed.md) · *ft*
-- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](6fba793e-9b59-4dc5-9fe8-f5348389e1c6.md) · *ft*
-- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](7305dd3a-52f4-4b5a-9f17-db49c66fab4b.md) · *ft*
-- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](735469d1-6fb5-425b-9017-a8b38e9e6903.md) · *ft*
-- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](7c53009d-9b41-40eb-a347-c53ffd2f04cb.md) · *ft*
-- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](7f7b71d4-730c-4e8e-b73c-13df10e7e249.md) · *ft*
-- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](82b33efa-60fc-4fa3-8682-579496f6b1a6.md) · *ft*
-- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](84b64324-6fcc-43ec-a9b0-54e6e456700d.md) · *ft*
-- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](87c7a40a-8937-4d04-b3b2-6ac6a2dd0bc6.md) · *ft*
-- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](8ada181c-9634-4c6c-8f39-c9e7110d6448.md) · *ft*
-- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](8d284d76-1e1b-4d17-872a-73836727feb6.md) · *ft*
-- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](91ef2dc2-9225-4333-afea-e2baf764084e.md) · *ft*
-- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](97ef3e1a-4f90-48f3-bd85-96e53268ae5e.md) · *ft*
-- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](9b28ee01-2ef7-4f89-9d16-99edf5e968f4.md) · *ft*
 - [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](a0a442e6-5603-4b16-8218-e5fd36b0e1bf.md) · *ft*
-- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](a0aca5a3-2c04-486f-98a8-bc6795b9505d.md) · *ft*
-- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](a13709d9-e619-43f6-acef-dfb9ecb18004.md) · *ft*
-- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](b38e3c9e-e629-463b-94e7-beae44cdedf5.md) · *ft*
-- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](c9d57629-bd4a-4e99-a006-d491ab1b14b4.md) · *ft*
-- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](ce6d4178-c394-46de-adcb-a70bb5fb497b.md) · *ft*
-- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](ce8517e8-f293-456e-9ec9-2c34feb43937.md) · *ft*
-- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](db482b70-991d-4cdb-bd67-af5973e9931f.md) · *ft*
-- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](dede05f1-ad09-4808-9b5d-2b253ca379b2.md) · *ft*
-- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](e4db2e06-cd5a-4757-8a5d-813c2df55945.md) · *ft*
-- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](ec1ca32b-fe4e-4d59-9939-3e8440d2a216.md) · *ft*
-- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](f112fd4f-e93f-4092-bde5-529ba641ccf8.md) · *ft*
 - [FT Crossword: Number 17,056](ee037c96-2195-4b6b-bf4e-31a5b3dd4d66.md) · *ft*
 - [Japan must hit inflation target via domestic demand, Kishida aide insists](924facf0-b656-4afc-8ffe-96a878666849.md) · *ft*

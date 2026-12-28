@@ -1,6 +1,6 @@
 # 2023-10-20
 
-157 articles · [October 2023](../README.md)
+136 articles · [October 2023](../README.md)
 
 - [Joe Biden urges Congress to provide new funds for Israel and Ukraine](b203de84-7a1c-4e1b-844a-740742751c83.md) · *ft*
 - [Keir Starmer seeks to ‘follow in footsteps’ of Tony Blair after by-election victories](dbc198bd-70b9-44ae-bd99-7ba1c66e1657.md) · *ft*
@@ -49,27 +49,6 @@
 - [Tightened US rules throttle Alibaba and Baidu’s AI chip development](ef157204-a204-4512-8c50-fe60e166b41e.md) · *technology*
 - [Brookfield’s ‘core’ weakness](7e0c3f90-872c-4f7b-941b-db35a8499e12.md) · *alphaville*
 - [Indonesia presidential race starts with Joko Widodo’s legacy and family in focus](893d7146-7842-4683-9d2d-da10a0ae4f24.md) · *ft*
-- [Day 14 of Israel conflict as it happened: Israel confirms release of two US hostages by Hamas](0d0a4d0e-8746-4dc3-afc8-dc91f71b1b60.md) · *ft*
-- [Day 14 of Israel conflict as it happened: Israel confirms release of two US hostages by Hamas](0df8205a-4b3d-4785-a780-88b8ee62007f.md) · *ft*
-- [Day 14 of Israel conflict as it happened: Israel confirms release of two US hostages by Hamas](1b4f0bca-1faa-4f0d-964d-fea655b76b9a.md) · *ft*
-- [Day 14 of Israel conflict as it happened: Israel confirms release of two US hostages by Hamas](24512879-7c2e-4f08-a2c1-a08f2599385a.md) · *ft*
-- [Day 14 of Israel conflict as it happened: Israel confirms release of two US hostages by Hamas](278216dd-eb77-4890-be38-0abc685abd06.md) · *ft*
-- [Day 14 of Israel conflict as it happened: Israel confirms release of two US hostages by Hamas](28162085-5074-480d-bfd5-9e4304b21b55.md) · *ft*
-- [Day 14 of Israel conflict as it happened: Israel confirms release of two US hostages by Hamas](4d0fbb77-f416-4846-bd7b-438165ed87d4.md) · *ft*
-- [Day 14 of Israel conflict as it happened: Israel confirms release of two US hostages by Hamas](5742cb5a-00d1-4f2f-a6fd-950f90bb9b70.md) · *ft*
-- [Day 14 of Israel conflict as it happened: Israel confirms release of two US hostages by Hamas](73c9cf37-265d-4833-88f3-7b21f4271bac.md) · *ft*
-- [Day 14 of Israel conflict as it happened: Israel confirms release of two US hostages by Hamas](7f5645f0-b3cb-4c20-9b76-73abb61ec2fc.md) · *ft*
-- [Day 14 of Israel conflict as it happened: Israel confirms release of two US hostages by Hamas](8f883994-8e67-4969-a46a-19b5017717eb.md) · *ft*
-- [Day 14 of Israel conflict as it happened: Israel confirms release of two US hostages by Hamas](91046381-7300-40c5-8773-a4e1dda3013b.md) · *ft*
-- [Day 14 of Israel conflict as it happened: Israel confirms release of two US hostages by Hamas](9248cafd-8130-4bd6-a6a7-10d73866bfca.md) · *ft*
-- [Day 14 of Israel conflict as it happened: Israel confirms release of two US hostages by Hamas](9d459777-c720-4685-b331-e07eb12c28fa.md) · *ft*
-- [Day 14 of Israel conflict as it happened: Israel confirms release of two US hostages by Hamas](a55934f8-3975-48fd-8b41-9478fdbe70c2.md) · *ft*
-- [Day 14 of Israel conflict as it happened: Israel confirms release of two US hostages by Hamas](a75d1efd-ff9f-4930-a6eb-dc1ff6d2fcd4.md) · *ft*
-- [Day 14 of Israel conflict as it happened: Israel confirms release of two US hostages by Hamas](b6a1ed20-838a-49f1-a4b6-6b734a0478fc.md) · *ft*
-- [Day 14 of Israel conflict as it happened: Israel confirms release of two US hostages by Hamas](c20081ad-6591-4f1f-852f-dca3b84f8955.md) · *ft*
-- [Day 14 of Israel conflict as it happened: Israel confirms release of two US hostages by Hamas](c490a846-d917-43ca-bf04-0df719b15219.md) · *ft*
-- [Day 14 of Israel conflict as it happened: Israel confirms release of two US hostages by Hamas](d1c1bd2f-1864-4234-8f41-d9de1cb3b2c2.md) · *ft*
-- [Day 14 of Israel conflict as it happened: Israel confirms release of two US hostages by Hamas](da665da3-4361-4e16-b4e5-04b1edbc26d0.md) · *ft*
 - [Day 14 of Israel conflict as it happened: Israel confirms release of two US hostages by Hamas](eaebf98f-22b6-47c9-9bb7-861cf4b48130.md) · *ft*
 - [UK government borrowing was lower than forecast in September](04025c7b-6a47-4845-b36c-c61988a639f8.md) · *ft*
 - [Telegraph and Spectator put up for sale](e4d50a28-3228-4623-a4a6-3143baa638de.md) · *ft*

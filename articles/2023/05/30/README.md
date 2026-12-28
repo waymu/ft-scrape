@@ -1,6 +1,6 @@
 # 2023-05-30
 
-145 articles · [May 2023](../README.md)
+103 articles · [May 2023](../README.md)
 
 - [The billionaire whose electrode empire powers China’s EV dominance](33918e1f-4fb8-496c-bdc4-e1f34fae9377.md) · *ft*
 - [German start-up wins initial funding for revolutionary fusion energy machine](c777f0db-1a4b-4ced-b02a-c27178032a50.md) · *technology*
@@ -102,48 +102,6 @@
 - [The post pandemic workplace: what to wear?](6f8ca910-488b-4bdc-b26c-20664a110d46.md) · *ft*
 - [The post pandemic workplace: what to wear?](1a0ad5eb-ad30-4999-a4fa-8c2e3b5b27f0.md) · *ft*
 - [Pentagon accuses Chinese fighter jet of ‘aggressive’ action near US plane](c8b9d754-a782-4f98-8944-881573c606a8.md) · *ft*
-- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](0b601ddb-c04a-47a9-aad3-d2719d97336a.md) · *ft*
-- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](1be2bfd7-eaf9-43a2-9c70-b0c60a6127f8.md) · *ft*
-- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](216749b1-fae1-47e4-b621-560ec755fd02.md) · *ft*
-- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](2265b239-bbe9-4fd6-bd0d-7285c096d5e7.md) · *ft*
-- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](29ff61cb-c613-4443-a93f-d3a63d04cc37.md) · *ft*
-- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](2bb36714-72e8-4b2a-81b9-60746597962c.md) · *ft*
-- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](314f151e-274e-4b84-bebb-da7133447a20.md) · *ft*
-- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](335ae3f7-ab17-411f-b8a3-babe1eb3408d.md) · *ft*
-- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](3e790573-4673-46cd-bd4b-638ba8e33a65.md) · *ft*
-- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](405d6c9f-f495-46e9-9903-71839ff27f88.md) · *ft*
-- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](5160b888-dd64-4088-90d8-7fc689e42dea.md) · *ft*
-- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](5bfeb4bf-3fd3-422b-86d1-2dfe2f8c57c6.md) · *ft*
-- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](5c312590-707e-4ae7-96a6-e3c9389e8afa.md) · *ft*
-- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](6053b2f2-9ae2-430e-a99c-573285eedad4.md) · *ft*
-- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](6ddbc8c7-dc32-43b4-b0c4-8a999de0a340.md) · *ft*
-- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](6f6008b3-f2eb-4113-b5c8-cf3627686872.md) · *ft*
-- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](73330b5d-7215-4a84-98ab-5a5ac0d41817.md) · *ft*
-- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](7e14b9f8-d2bf-4c79-afbc-1b77ea32fa47.md) · *ft*
-- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](7e55ccec-25ba-4f91-9028-013ba6a07ca8.md) · *ft*
-- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](7e6c1c1f-f54f-4c72-886c-7f446b7dfeeb.md) · *ft*
 - [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](809b79db-4eda-4da6-904a-442a5d39d065.md) · *ft*
-- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](82152e5e-dad8-40ef-b100-b84989e41d8d.md) · *ft*
-- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](830538c4-7f15-4c9c-80b5-4b52825b8a28.md) · *ft*
-- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](8b8f259e-46f9-4699-baba-3d7c4d08ef7d.md) · *ft*
-- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](9046af9e-c99a-4649-8874-a94411d0f249.md) · *ft*
-- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](93cf4e5c-e100-4f6e-aa33-2f4ce42e4700.md) · *ft*
-- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](985a3f8e-0427-4276-a316-17e4285c3ae7.md) · *ft*
-- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](a17ccd00-a405-44e9-846d-220229786055.md) · *ft*
-- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](b24a8726-0ad1-4a2f-aebd-77160b5da6b3.md) · *ft*
-- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](bb41d896-c91a-49ec-9ca3-b38a9daaa023.md) · *ft*
-- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](bd0f7f99-d482-4a75-aad1-5f835efe017f.md) · *ft*
-- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](bd2cdc80-fd8f-42ba-90b8-8a8c1fd5c977.md) · *ft*
-- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](c70b2d4e-ef8c-4d96-89dc-e307ee800d8f.md) · *ft*
-- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](cdc619ba-d6b0-43f1-aaaf-0c18f64df749.md) · *ft*
-- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](ce09d593-e56c-4f37-a36e-2674f322919f.md) · *ft*
-- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](db1eae98-c685-4050-84d8-958312b9c4ba.md) · *ft*
-- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](dda93602-a088-4e70-b31a-cc87785902e7.md) · *ft*
-- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](e736d969-71fb-410d-9239-2011136bf06d.md) · *ft*
-- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](edf95ed1-6dcb-42c0-936b-91af34b8428d.md) · *ft*
-- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](eeb8e41a-aa64-451d-a418-1bdb579e1352.md) · *ft*
-- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](f024d487-7cd3-4bf6-b989-6a6216f918ac.md) · *ft*
-- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](f05f4597-5244-4799-aa12-9d4bdb56ea61.md) · *ft*
-- [Live news updates from May 31: Macron backs Nato ‘path’ for Ukraine, US jobs openings jump](fe7c32c5-3710-4f76-bd1f-01809eb1df2e.md) · *ft*
 - [FT Crossword: Number 17,430](34925e33-fa11-436f-b06a-fac2b2bb9cb6.md) · *ft*
 - [Activist shareholders threaten Japan’s AGM season](1e05e8f2-83c6-4a7f-a28c-a9ca055604cf.md) · *ft*

@@ -1,6 +1,6 @@
 # 2023-01-02
 
-79 articles · [January 2023](../README.md)
+50 articles · [January 2023](../README.md)
 
 - [FT Crossword: Number 17,294](e4aee3d2-03b7-4144-b271-9474aea19565.md) · *ft*
 - [Hong Kong home sales drop to lowest level since 2008 financial crisis](9c595e08-fa26-453c-a91b-ee9412f741ce.md) · *ft*
@@ -51,33 +51,4 @@
 - [UK economists’ survey: ‘miserable’ year ahead for households](955b568a-c924-421a-bc0f-caa85d37007b.md) · *ft*
 - [FirstFT: A new era for Congress](ba48fc50-ec0e-4007-9b6f-bfca5b221464.md) · *ft*
 - [Correction: ‘Pushmi-Pullyu’](3c783abb-a5d2-475b-8a2a-67d204e99db2.md) · *ft*
-- [Live news updates from January 3: Bankman-Fried pleads not guilty, McCarthy loses three Speaker votes](05f6e6c2-b341-4afc-bc8a-5ca5154e9990.md) · *ft*
-- [Live news updates from January 3: Bankman-Fried pleads not guilty, McCarthy loses three Speaker votes](1056ff8e-7118-48d2-8983-264f754ba038.md) · *ft*
-- [Live news updates from January 3: Bankman-Fried pleads not guilty, McCarthy loses three Speaker votes](1219f5e9-ad03-4eaf-9241-34533562ab9c.md) · *ft*
-- [Live news updates from January 3: Bankman-Fried pleads not guilty, McCarthy loses three Speaker votes](2974fabb-7726-4479-b269-b48468b77029.md) · *ft*
 - [Live news updates from January 3: Bankman-Fried pleads not guilty, McCarthy loses three Speaker votes](2e615b8c-b462-4962-9c94-2a058fa2091a.md) · *ft*
-- [Live news updates from January 3: Bankman-Fried pleads not guilty, McCarthy loses three Speaker votes](396159d5-66c2-48d9-b2a7-853d20541be5.md) · *ft*
-- [Live news updates from January 3: Bankman-Fried pleads not guilty, McCarthy loses three Speaker votes](46b8f06f-ab14-4eb5-8cd0-205aa8506993.md) · *ft*
-- [Live news updates from January 3: Bankman-Fried pleads not guilty, McCarthy loses three Speaker votes](4c5eb3b3-4172-4df7-9b9d-a11ac097b9a2.md) · *ft*
-- [Live news updates from January 3: Bankman-Fried pleads not guilty, McCarthy loses three Speaker votes](501ed42e-7cdb-4769-bad5-ff80c3a29a31.md) · *ft*
-- [Live news updates from January 3: Bankman-Fried pleads not guilty, McCarthy loses three Speaker votes](57d12524-3276-41b3-b001-5c5043f3ea8e.md) · *ft*
-- [Live news updates from January 3: Bankman-Fried pleads not guilty, McCarthy loses three Speaker votes](59b477f7-9f2c-4e0c-9c62-9031281ee09d.md) · *ft*
-- [Live news updates from January 3: Bankman-Fried pleads not guilty, McCarthy loses three Speaker votes](62a001c7-ab2c-48a1-8f00-9a886afffd3b.md) · *ft*
-- [Live news updates from January 3: Bankman-Fried pleads not guilty, McCarthy loses three Speaker votes](630b91a6-b7f7-431a-aa42-c14fd07eb7dd.md) · *ft*
-- [Live news updates from January 3: Bankman-Fried pleads not guilty, McCarthy loses three Speaker votes](6783c1ee-994b-4678-97ec-ebe74b902046.md) · *ft*
-- [Live news updates from January 3: Bankman-Fried pleads not guilty, McCarthy loses three Speaker votes](727fb154-ceb9-40ef-8b6b-8c5ef8864815.md) · *ft*
-- [Live news updates from January 3: Bankman-Fried pleads not guilty, McCarthy loses three Speaker votes](77d60af5-2a91-4fea-89d6-06f65c016e08.md) · *ft*
-- [Live news updates from January 3: Bankman-Fried pleads not guilty, McCarthy loses three Speaker votes](871e62bf-b3aa-4d2f-bccd-a71ab5786106.md) · *ft*
-- [Live news updates from January 3: Bankman-Fried pleads not guilty, McCarthy loses three Speaker votes](88ecd6fc-6e64-4f5e-b7b7-231503da77b1.md) · *ft*
-- [Live news updates from January 3: Bankman-Fried pleads not guilty, McCarthy loses three Speaker votes](8c3e38d6-8a5c-46c1-841a-8f25c597def6.md) · *ft*
-- [Live news updates from January 3: Bankman-Fried pleads not guilty, McCarthy loses three Speaker votes](95fe339c-a0d6-47b1-a0fe-8ea82352a026.md) · *ft*
-- [Live news updates from January 3: Bankman-Fried pleads not guilty, McCarthy loses three Speaker votes](985345ee-6a83-41f9-998e-a7499c53ea80.md) · *ft*
-- [Live news updates from January 3: Bankman-Fried pleads not guilty, McCarthy loses three Speaker votes](9c58db08-3a6f-491f-a2fa-5091347d6adf.md) · *ft*
-- [Live news updates from January 3: Bankman-Fried pleads not guilty, McCarthy loses three Speaker votes](9f370c1a-8a13-4d76-a810-0184deadb0df.md) · *ft*
-- [Live news updates from January 3: Bankman-Fried pleads not guilty, McCarthy loses three Speaker votes](c5efdcc7-d8b5-47cf-94fc-e7a135b16c9c.md) · *ft*
-- [Live news updates from January 3: Bankman-Fried pleads not guilty, McCarthy loses three Speaker votes](d0042a93-e118-4e6f-bfe5-488a0ff19ecf.md) · *ft*
-- [Live news updates from January 3: Bankman-Fried pleads not guilty, McCarthy loses three Speaker votes](d01efaa8-e678-4119-a17b-55db9c51ba1e.md) · *ft*
-- [Live news updates from January 3: Bankman-Fried pleads not guilty, McCarthy loses three Speaker votes](d0b50568-744d-4d17-878d-3f01efca3e40.md) · *ft*
-- [Live news updates from January 3: Bankman-Fried pleads not guilty, McCarthy loses three Speaker votes](d825ea65-659e-4055-b390-c60dc3236dcb.md) · *ft*
-- [Live news updates from January 3: Bankman-Fried pleads not guilty, McCarthy loses three Speaker votes](e5e6b82c-f192-4849-a528-335dfd4b5677.md) · *ft*
-- [Live news updates from January 3: Bankman-Fried pleads not guilty, McCarthy loses three Speaker votes](ef33e49c-9465-4fe8-ab23-8aaacfaa41db.md) · *ft*

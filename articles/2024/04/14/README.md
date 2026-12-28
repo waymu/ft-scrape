@@ -1,6 +1,6 @@
 # 2024-04-14
 
-82 articles · [April 2024](../README.md)
+48 articles · [April 2024](../README.md)
 
 - [Currency crisis pushes consumer groups from Nigeria](a4f91e34-bd11-408d-989c-e56ecd3b0fc7.md) · *ft*
 - [The savoir flair of Martin Brûlé](192f143b-6b13-4429-a616-977e02ce68d3.md) · *ft*
@@ -43,41 +43,7 @@
 - [China’s capital markets activity falls to multi-decade lows](9ce26256-0304-42a8-9f78-5c203d02d95c.md) · *markets*
 - [Caution or ‘crushing attack’? Israel faces tough choices after Iran strikes](dd04b920-f855-4d2a-b10e-0bea1919b408.md) · *ft*
 - [FirstFT: Biden urges Israel to show restraint after Iran’s attack](2be81565-aa78-4770-91d5-ecd77a0fb782.md) · *martin-wolf*
-- [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](04b53439-e322-4d47-a0d3-caee1d34b1b6.md) · *ft*
-- [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](06af11a1-5091-42de-85bd-0595925b7b0e.md) · *ft*
-- [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](06f0b36d-0c0b-4c7a-8689-254369c280a1.md) · *ft*
-- [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](071ff504-6479-48ed-b4c3-11f9fbaa4b01.md) · *ft*
-- [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](0c008c0a-2dd7-497a-bde7-0a4d1a1c6d7b.md) · *ft*
-- [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](1663d2d8-4f63-4a44-ad14-8b18c3913b9c.md) · *ft*
-- [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](1e68e311-f035-49cc-bb44-d0dfdff39dae.md) · *ft*
-- [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](1f24a331-d1d9-4ca7-b5d2-ec5883bc5bee.md) · *ft*
-- [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](22f75ebe-717c-4aed-b0ef-977d3a10b28b.md) · *ft*
-- [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](31e2d3d6-0d93-4f68-b1cc-58654477e833.md) · *ft*
-- [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](333e4730-3908-4172-8b6b-129c58c5738a.md) · *ft*
-- [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](39ddf659-791d-4b6a-93f6-d7d1adb6544c.md) · *ft*
-- [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](3cde82d4-1e9d-47ae-9e9c-42a9441c1d37.md) · *ft*
-- [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](40e56ed9-995c-4951-85f3-1e9f703c6be7.md) · *ft*
-- [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](44074884-419d-412c-879b-ba680421be01.md) · *ft*
-- [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](44e0e2fd-660f-4877-b16b-4dff3d78cc6d.md) · *ft*
-- [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](7f7e0e5d-f9b8-4de6-b12f-618ed7282d2d.md) · *ft*
 - [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](83dd865f-cd5d-48a2-b02f-451c956154b6.md) · *ft*
-- [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](854a67ce-c5c3-4a6b-be74-a21dcf5d9117.md) · *ft*
-- [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](8e2dc6e9-0e9a-47b1-8173-41cd679f08ce.md) · *ft*
-- [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](90d0d85a-b380-492d-b3fa-2a51b0653cd8.md) · *ft*
-- [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](99cb5aac-c6ad-43cf-9e72-c3ad60b916b8.md) · *ft*
-- [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](9cc40187-5a64-43cb-ba9a-f3f5b3da654f.md) · *ft*
-- [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](9ea574aa-d17d-4ba6-8c03-fcf7fd7230c5.md) · *ft*
-- [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](a7add2dc-6034-4b99-9458-86673335a701.md) · *ft*
-- [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](b1e014c5-4bc2-46ba-9734-6c25e1a56492.md) · *ft*
-- [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](c0a09a67-7966-41d5-876a-9d9b84dbcd49.md) · *ft*
-- [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](c9746065-1cfe-4286-9bab-dedb585f7675.md) · *ft*
-- [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](cb038763-8640-4676-a92b-68a2f99311a3.md) · *ft*
-- [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](dc37c1ae-96a3-4f09-ba03-475a2dfcc9aa.md) · *ft*
-- [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](dc50feff-f0a1-4095-ab76-08e707318a09.md) · *ft*
-- [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](dc6f2219-d9fe-4d76-ace2-a479c2ad83d1.md) · *ft*
-- [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](e9c92b2e-cf90-4cb0-ab8a-965f07cfb919.md) · *ft*
-- [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](eda467d4-777c-4732-8d70-c504b82a9113.md) · *ft*
-- [News updates from April 15: US retail sales rise more than expected; Yen falls below ¥154 per dollar](f49d98f7-5785-4506-a1d6-1fd668afd358.md) · *ft*
 - [UK home insurers hit by surge in weather damage claims](5fd77e9f-ff50-484c-93f8-def5bab00db1.md) · *ft*
 - [FT Crossword: Number 17,708](9a387226-8253-4c0d-b287-93411b26edd0.md) · *ft*
 - [UK digital bank Zopa turns profit as it eyes IPO](72e50a62-57e8-495e-b919-e6c610e1099b.md) · *markets*

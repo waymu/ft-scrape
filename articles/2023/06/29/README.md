@@ -1,6 +1,6 @@
 # 2023-06-29
 
-167 articles · [June 2023](../README.md)
+125 articles · [June 2023](../README.md)
 
 - [Thames Water faces financial collapse](07a5b801-9b99-436b-9f7b-5eb9a206275d.md) · *ft*
 - [Microsoft and Activision CEOs fight for their $75bn deal in court hearing](4cd369a0-49c5-4b7c-bd4a-05e547deb4b3.md) · *technology*
@@ -117,49 +117,7 @@
 - [NHS aims to double training places for doctors and nurses](8803e035-9b51-40ff-8697-d84e1c487ad7.md) · *ft*
 - [FirstFT: Bankers’ fees plunge to near-decade low](89e4ce80-36d6-4998-9f34-42e0f8808722.md) · *gillian-tett*
 - [US special envoy for Iran on leave amid security clearance review](cd531293-da82-4050-8a3a-18a79eca58d4.md) · *ft*
-- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](017d651c-dd1d-4b47-acd3-4b78f3ff4fe4.md) · *ft*
-- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](02d0cc7b-e2b3-44b3-a3f8-310821314cba.md) · *ft*
-- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](06c38f02-d81e-40e2-a8df-9c97b975ec93.md) · *ft*
-- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](125c3b39-07d1-476a-9914-0abaae8c8db2.md) · *ft*
 - [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](126f205a-825d-4fff-bd57-d96bab87eea5.md) · *ft*
-- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](21b2caef-ad82-41b1-abff-620dff94ffc9.md) · *ft*
-- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](245df0b4-cb12-48a3-8f85-392e6c7dc0a6.md) · *ft*
-- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](2bf8c526-b495-428d-93c9-82f39f95785f.md) · *ft*
-- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](30a86e1f-5f26-4e3e-895f-ab514f134ee9.md) · *ft*
-- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](38718486-8490-4c93-b044-6147490ce1d9.md) · *ft*
-- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](39d205f6-998b-4c48-b51d-d2bc7dc29f5c.md) · *ft*
-- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](3ae41d97-02ea-485d-86ac-49d6e7b8fc5a.md) · *ft*
-- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](408929ea-e6f9-4f2e-a53e-18bed8780498.md) · *ft*
-- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](447b9adf-2746-4bd7-a3fd-e3991279f0a3.md) · *ft*
-- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](54a87e10-1664-4840-ba3a-2f84feb70edc.md) · *ft*
-- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](5d70a05c-a0b7-4ac7-8a40-3ea38536d523.md) · *ft*
-- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](5fd41e6c-deb9-4fbe-8310-037081ce8f25.md) · *ft*
-- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](700b74c8-ef54-4e1c-abb1-2ffbcddd0a55.md) · *ft*
-- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](7e42ed5a-4839-4189-b6bf-485a28eb84ae.md) · *ft*
-- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](86acce7d-2f23-429e-9a90-72a0cb65e37e.md) · *ft*
-- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](871cf5e5-3d65-4140-a214-0c3aca8d1f0d.md) · *ft*
-- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](9c44169c-6959-4dea-b855-0d8e5c6ba702.md) · *ft*
-- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](9d6cb67b-294d-458b-b8c5-f7b8fd8ac43c.md) · *ft*
-- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](9d99a666-2459-43dd-862a-98864bd041af.md) · *ft*
-- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](aa9e4f14-83b0-4812-8a5c-c520e6e3dc41.md) · *ft*
-- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](b070cf9e-c83f-472c-869b-9c0dea8406c5.md) · *ft*
-- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](b34e1c34-8767-4feb-950f-907ddbe75627.md) · *ft*
-- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](b403482a-e2d0-4af4-9362-09b928c28214.md) · *ft*
-- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](bd413cc4-e187-4757-96be-83ac8922840c.md) · *ft*
-- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](c2659a20-73d4-4f51-97d3-1f3d15aa2f9a.md) · *ft*
-- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](c8eaae4d-ce5a-4f1f-b0ee-b0a3a242c723.md) · *ft*
-- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](cadc7099-cceb-4bfd-b38a-d936d2275d4e.md) · *ft*
-- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](ce4a9788-120a-4721-918d-125244bca4e3.md) · *ft*
-- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](cfec05ab-26f9-46cd-bdbf-868d266ef399.md) · *ft*
-- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](da5078a6-502d-416b-b9e1-d21df44317c3.md) · *ft*
-- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](ddd2388c-cb32-42a9-b74e-4973cf3cee5c.md) · *ft*
-- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](e1db02e9-f3f4-4d9a-8ede-bb1c7ba8b689.md) · *ft*
-- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](e8ad9d78-a8cd-49b9-b09e-58b983edc071.md) · *ft*
-- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](ecf1b607-6e7c-4277-a9f7-7e4e0e53fc1a.md) · *ft*
-- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](ee9c07be-8642-4cb6-a648-a40633dcbbf0.md) · *ft*
-- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](f4588c9a-97fc-4eee-b0c7-dc53c7e96e1a.md) · *ft*
-- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](fc5eeabd-f352-4346-a6df-59a933d34bcc.md) · *ft*
-- [Live news updates from June 30: US Supreme Court strikes down Biden’s student loan relief plan, French riots plunge Macron into crisis](fe4269a9-3cc9-4637-9ca6-524a0650bda7.md) · *ft*
 - [Letter: Fraudsters took $64, but still helped me save cash](421e0640-d40e-48bc-9b6c-4ffa75d4ad91.md) · *ft*
 - [Letter: How clean water puts climate on the agenda](09a3a293-8538-425e-b2f2-cabc7df52a6b.md) · *ft*
 - [Letter: Boosting army at expense of navy is perilous choice](b9b3df87-5ff9-4ef7-89ca-f57786a12c3b.md) · *ft*

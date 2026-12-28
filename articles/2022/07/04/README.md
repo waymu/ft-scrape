@@ -1,6 +1,6 @@
 # 2022-07-04
 
-147 articles · [July 2022](../README.md)
+104 articles · [July 2022](../README.md)
 
 - [Letter: Pension schemes damaged by bond market valuations](ab694d8a-da43-4d2e-9ead-5ff1353cda3d.md) · *ft*
 - [Letter: Truss plays blame game over Northern Ireland](460a83c1-ae58-41f2-a360-11278443dca6.md) · *ft*
@@ -100,50 +100,7 @@
 - [FT Crossword: Number 17,138](02414102-7b5e-448b-bba2-43da545b8f80.md) · *ft*
 - [Letter: Will sanctions mean Africans are left to starve?](4ccac627-aeed-43d7-9637-989c69834155.md) · *ft*
 - [Letter: Why stay-at-home option can end the holiday blues](4939e1c8-873a-4ecc-bcf0-ef4bd0408c8c.md) · *ft*
-- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](08612602-51da-44fb-a3d6-6db19a575bbe.md) · *ft*
-- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](0a2cc77a-31fd-4045-817f-4c5e0efec796.md) · *ft*
-- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](14c3376c-162e-46b8-8d4b-36f84964c6c4.md) · *ft*
-- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](167b5380-ea04-4155-9081-5cfbbda8d21c.md) · *ft*
-- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](173ebdaa-591e-41db-b114-351c66976f42.md) · *ft*
-- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](182e5699-78f3-4389-9264-872a8d8ef708.md) · *ft*
-- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](1a5df735-9b91-4012-a9e7-3660badd42b9.md) · *ft*
-- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](2672350f-a076-4738-b017-7d332e30ab74.md) · *ft*
-- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](26af8c06-812c-4812-98e9-5e748539872e.md) · *ft*
-- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](3674d938-dd3a-4df7-9c16-214b5f847273.md) · *ft*
-- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](394fbb6e-845e-413d-a8fb-0de7eff01046.md) · *ft*
-- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](3d7b31fe-e316-47da-ab64-41633a14e43d.md) · *ft*
-- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](49b2222b-c055-4c5c-ba17-a27d71ec2ec7.md) · *ft*
-- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](54498d95-3def-428f-a890-9568e88e793a.md) · *ft*
-- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](59d4aaa7-9b61-4dde-ac74-d672ac51063a.md) · *ft*
-- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](5d76afb8-db8f-4617-8bd6-152fdbaf0f45.md) · *ft*
-- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](6079a074-478b-4866-9670-b5ae68168169.md) · *ft*
-- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](6a4dd218-7fbf-48a0-98a2-685a4467359a.md) · *ft*
-- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](813bb7b0-5936-4ad5-8b75-3d95a349bd6b.md) · *ft*
-- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](84486581-3c29-4ada-a530-bb27f3a8ceea.md) · *ft*
-- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](86a6bd00-f4e3-4b66-871c-11a7c6eb405d.md) · *ft*
-- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](8999440a-e1a7-459c-8850-2fc5e5ec4923.md) · *ft*
-- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](90571455-4682-421a-b9ae-106ae015abf8.md) · *ft*
-- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](93458858-0102-4664-8bf1-6e87508a9011.md) · *ft*
-- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](9c13506f-816f-42eb-bed0-8552e7eba445.md) · *ft*
-- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](9c436099-7615-4f31-83d5-46fb01f02f00.md) · *ft*
-- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](a4095dea-6149-4b62-ac8c-3ee66b22f67d.md) · *ft*
-- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](a4e93aae-1ed8-4707-b1c0-51b744bc54ea.md) · *ft*
-- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](a54be72b-f771-4b72-8fd5-f589869fc7fe.md) · *ft*
-- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](a5e98de0-f2e8-46d8-951b-78e1d6d68ef1.md) · *ft*
-- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](abe6103a-ad98-4a94-8b1c-764174c9bca9.md) · *ft*
-- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](abf77fee-7894-4471-bbd6-65ff0b4f2974.md) · *ft*
 - [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](ad7088f5-08f8-4e91-9319-50fec6886b4e.md) · *ft*
-- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](ae43529f-a849-483c-a1e1-2ddecdebb7c4.md) · *ft*
-- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](b9176727-6b94-439b-a5c8-ed06ff2dcc11.md) · *ft*
-- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](bc49f1d3-8bc2-4ec8-b278-749466d5b1b0.md) · *ft*
-- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](bd2ccc2c-1bc2-48d0-ad25-859ade7f6170.md) · *ft*
-- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](cbacf339-8c1d-417d-8204-104f2a2fa607.md) · *ft*
-- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](d0e98057-436d-4049-8767-725a50243935.md) · *ft*
-- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](d12017c7-c32a-4783-9073-4c00513778c7.md) · *ft*
-- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](d3ab4ba9-8056-4db6-b053-b5cb75ad6005.md) · *ft*
-- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](d49c211a-52c5-47f3-bab5-1d2fd2154685.md) · *ft*
-- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](d8a5695c-f4c4-4f5a-9760-ed87ef931b31.md) · *ft*
-- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](f4e72ad1-6321-42c7-bb83-ede699c366d7.md) · *ft*
 - [Universities in England to crack down on degrees grade inflation](334bbc66-3ccb-4f6c-986b-a8d46f3801b0.md) · *ft*
 - [Letter: Fifty years is an eternity in America’s abortion debate](5405d517-10ad-4d1e-b8f6-61f795126196.md) · *ft*
 - [Hong Kong’s IPO market still lags behind other exchanges](54ab01ca-2d2c-413f-8eb5-c3d1380c9282.md) · *markets* (equities)

@@ -1,6 +1,6 @@
 # 2022-12-22
 
-117 articles · [December 2022](../README.md)
+91 articles · [December 2022](../README.md)
 
 - [Letter: Federal powers exist to thwart America’s Nimbies](ad7687a6-b603-4684-a320-de1add5dac8a.md) · *ft*
 - [FT Crossword: Number 17,284](0784af6f-5626-48e2-80ae-50f1c1bb39b9.md) · *ft*
@@ -92,30 +92,4 @@
 - [From Pakistan to the Philippines, women break open closed industries](99bfaaaf-1f9f-4a66-bf05-f0252e251ff9.md) · *ft*
 - [Correction: Covid deaths in Hong Kong](7125602f-7582-445d-b211-b0f8525d9c69.md) · *ft*
 - [Merck antiviral trial shows promising impact on Covid recovery time](9f59f9e8-83d1-4e8f-94e6-dc3aa4aae6dc.md) · *ft*
-- [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](01e86f39-e09c-41f9-863b-04751f31b5d3.md) · *ft*
 - [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](02ace74f-8ebd-4c73-9d19-1b8b7b075ea0.md) · *ft*
-- [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](0c5bbda5-2fe7-4a50-b9a9-ba31969841b7.md) · *ft*
-- [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](12e21576-ced7-47ec-9ffa-2473253cc902.md) · *ft*
-- [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](34cf7ee4-575a-4167-be76-8dd68a8cc2fe.md) · *ft*
-- [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](3856ac07-2f3d-43c3-8659-4cc204451d32.md) · *ft*
-- [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](3c379242-8d66-413e-9678-62f64a33a751.md) · *ft*
-- [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](3c66b9d9-8a42-47ca-8ff5-f500544a3aad.md) · *ft*
-- [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](3ca358a6-7d2c-4d2c-85ec-e092d93b09a1.md) · *ft*
-- [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](521b7640-c030-4d64-9f7b-6986f93749d7.md) · *ft*
-- [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](6a505d16-984f-4d8c-bbf3-ad546f65588b.md) · *ft*
-- [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](6a51776a-6a62-4cf6-93ec-6f9c6d28a132.md) · *ft*
-- [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](6fd61f4f-b16f-44a4-b8eb-1ed07f1ca49b.md) · *ft*
-- [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](71fd0c13-0b90-488c-8d3f-8c8d2f063a9c.md) · *ft*
-- [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](754ea836-52a6-4dd3-99c0-d079a3faf2fe.md) · *ft*
-- [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](90dfe9ad-8b27-4dc6-96af-26e551155b90.md) · *ft*
-- [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](9aef90fe-43d5-469c-8f83-484a3e229ab0.md) · *ft*
-- [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](a6cc9e05-c4a6-4b36-bf6c-f5d1ca2a1b24.md) · *ft*
-- [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](b68b402b-1971-4daf-a7e8-602ccfdf3538.md) · *ft*
-- [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](c06b1465-d29d-4c56-bb8c-d05244b6d32c.md) · *ft*
-- [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](c93cb1a5-4ee6-47d3-a359-fa29f69a535c.md) · *ft*
-- [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](cd8610e8-ae89-429d-ac16-6a45c328ec5d.md) · *ft*
-- [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](ebbe85e4-0a7a-4c3e-b7cf-f593fd25d18d.md) · *ft*
-- [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](ec2f3481-b726-4309-86f0-9dc1cefb81fc.md) · *ft*
-- [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](ef42e604-8fce-47fb-bf94-df494a171346.md) · *ft*
-- [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](f0051e55-1e08-4817-82a9-24d331448e23.md) · *ft*
-- [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](f9117619-5eb1-466c-95c3-1caf3cd9c602.md) · *ft*

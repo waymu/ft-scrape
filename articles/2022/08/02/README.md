@@ -1,6 +1,6 @@
 # 2022-08-02
 
-123 articles · [August 2022](../README.md)
+83 articles · [August 2022](../README.md)
 
 - [Investors worry that India has passed ‘peak outsourcing’](6fdcc5d9-21bb-4c98-8a54-2ac3d2050062.md) · *technology*
 - [Hong Kong casino tycoon considers Macau move to avoid US delisting](32773a90-a9ad-4594-aa8b-06ec48064085.md) · *markets* (equities)
@@ -79,47 +79,7 @@
 - [Bain barred from UK state contracts over ‘grave misconduct’ in South Africa](79bc3b96-9be4-4c1e-8cbf-41aeb2848207.md) · *ft*
 - [FirstFT: Pelosi pledges support for Taiwan](edcaf27a-039b-4eda-9a57-2e5e58c9d446.md) · *ft*
 - [How big a pay rise do you need right now?](6bbbebc2-ec30-491f-a767-acb8126e910c.md) · *ft*
-- [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](021e3be5-6970-4008-a3f6-fbaedb363da6.md) · *ft*
-- [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](09e85f2a-ab92-4e53-9997-8ee8448f7bb6.md) · *ft*
-- [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](0b36b1b7-d93d-4372-8d2e-3b072101cc05.md) · *ft*
-- [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](0cd743ca-071c-4c27-9c39-dea543b2e8d7.md) · *ft*
-- [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](14823d19-9834-47af-bba8-aa5353ba95dc.md) · *ft*
-- [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](1b6e5889-14e9-43e7-bfdf-5b65c65350f5.md) · *ft*
-- [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](1c6237f2-47cc-4fe9-bf90-24b04d867521.md) · *ft*
-- [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](24f6903e-7b2e-43b8-8f2e-0f055ef68c37.md) · *ft*
-- [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](2c9c1d83-e0eb-483b-951b-a329320841d5.md) · *ft*
-- [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](302743d8-c3fe-43b4-9ca8-9c941b5fa6c4.md) · *ft*
-- [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](3a2dea40-a71b-4d85-8440-49b5bab8a5e4.md) · *ft*
-- [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](3bece20a-7ef5-46b7-b060-d01b8d17be25.md) · *ft*
-- [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](3f1b38d2-e878-43e7-928c-e78bc3a0ae1e.md) · *ft*
-- [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](40e07e38-c029-45f7-851d-c9777e4395a3.md) · *ft*
-- [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](42908f30-1c97-41f4-9e50-15485c119db5.md) · *ft*
-- [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](4aee7d37-5a33-49b9-b9fe-d65e753a8a91.md) · *ft*
-- [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](4fea1651-e50f-49fe-aa00-bfbe6745b02f.md) · *ft*
-- [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](57800b5c-0b47-4135-9bfb-ed5c2fff55a3.md) · *ft*
-- [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](5836ba74-73c9-4f1c-8aa7-eb7368894e73.md) · *ft*
-- [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](5e34b669-fa3b-4b8b-90a2-6ef505dcaaa4.md) · *ft*
-- [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](5ff15f34-be34-4992-aada-91c1073611ea.md) · *ft*
-- [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](6062335e-c2e6-4e4d-9d35-da88e3fbed2a.md) · *ft*
-- [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](6189a4b3-55cf-4fb4-9d0a-863e60d9069d.md) · *ft*
-- [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](63de167c-3d20-4617-b6ac-0026074e199a.md) · *ft*
-- [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](6aa252f2-a3d7-4869-88f8-d86304518009.md) · *ft*
-- [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](769d2523-097e-4ef4-940c-763bd0b99808.md) · *ft*
-- [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](8e2cabe1-c878-472a-b2bd-412c6102176a.md) · *ft*
-- [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](9251b488-cd2c-41b6-b582-01c2d25562f1.md) · *ft*
-- [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](97918ce1-33c8-4d87-b1fe-1aa6ad5a91cb.md) · *ft*
-- [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](992bbc07-38b7-4a27-a4fc-e1a646b2fa37.md) · *ft*
-- [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](9b123a62-68b6-41e3-be4a-71bef6643618.md) · *ft*
-- [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](a695cbcc-4abc-428a-bf16-de1d62fc1ec4.md) · *ft*
-- [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](adb85e2b-2026-4f86-895b-d673b09934df.md) · *ft*
-- [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](bbd40308-f088-41b3-8f45-991f5259a8b2.md) · *ft*
-- [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](c3fd7309-8045-42cd-8212-25c9cb21bdda.md) · *ft*
-- [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](c7c4e8c4-024c-48a3-9dac-6e47d6a2c3f8.md) · *ft*
-- [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](c893ab09-8ef7-4543-b07b-837241635cb8.md) · *ft*
-- [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](d05530da-9663-45b2-bc64-346e86d0658c.md) · *ft*
 - [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](d10d29a4-18c7-4063-a8d2-a3ab58bfb2c7.md) · *ft*
-- [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](d922cff8-bebf-4d07-8d80-632e3beb80e7.md) · *ft*
-- [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](d957e501-8d30-45d2-b6c8-5914cf0da4fd.md) · *ft*
 - [FT Crossword: Number 17,163](fa0ff717-cf0b-40c4-9dfa-571c0038e195.md) · *ft*
 - [UK risks deepening recession, warns think-tank](258faa69-0ab1-4b73-8cc7-902059f094d9.md) · *ft*
 - [Letter: London ambition benefits the UK capital market](2abdfc4f-b60a-4f7a-bfb5-4e9ec5f1e063.md) · *ft*

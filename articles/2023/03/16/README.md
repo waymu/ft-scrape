@@ -1,6 +1,6 @@
 # 2023-03-16
 
-171 articles · [March 2023](../README.md)
+131 articles · [March 2023](../README.md)
 
 - [Letter: UK start-ups feel let down that SVB was able to fail](6d037d3d-c699-4c74-af7b-d97b15f925e1.md) · *ft*
 - [Letter: Wine bottles, cylindrical or square, the great debate](f12219c4-9db8-405f-9b3a-e197003ab416.md) · *ft*
@@ -132,44 +132,4 @@
 - [Correction: R&D support](e2f31854-cd64-423c-b8f8-8f502334c90e.md) · *ft*
 - [The ‘three Js’ who put together a rescue deal for First Republic](000405f8-90c5-4b24-9ee8-0d4403b117db.md) · *ft*
 - [Cash pours into US money market funds as investors flee bank turmoil](7177bc70-1cff-46a9-ba87-adae0af276c4.md) · *markets*
-- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](06a016b5-ad85-44b4-9bbe-6d9025903cbf.md) · *ft*
-- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](0accf4b4-8c6a-4dad-9550-10c78447a0a5.md) · *ft*
-- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](0c59a691-2b72-484d-bfa3-d83b05b40bb8.md) · *ft*
-- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](19bdb881-f653-45d6-a32b-c845f642dc33.md) · *ft*
-- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](1c3df349-537a-4cb3-a3a6-0ee3e4d50885.md) · *ft*
-- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](23381f2a-17f8-4d60-bca5-8415a5422116.md) · *ft*
-- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](2964680b-5aa0-4532-bf22-fa8bf0e405a0.md) · *ft*
-- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](30ffe2ff-997f-439f-b2f6-1f78adb39ced.md) · *ft*
-- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](352942cb-37c6-4787-8b96-16eb9994a96d.md) · *ft*
-- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](35c0ff29-fec5-42d8-b00c-b34223984f9b.md) · *ft*
-- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](3de15e1c-bc2e-4f33-9859-036e86fca58b.md) · *ft*
-- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](3ebf29a2-fe4b-4f45-a0f3-89120e41ddc5.md) · *ft*
-- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](4059238f-9b2b-4b77-a406-36c7626dc52c.md) · *ft*
-- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](49608db8-60c7-42aa-ad92-a9feb64d2f1d.md) · *ft*
-- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](4cc9948b-1d96-4270-9993-66a4818b2550.md) · *ft*
-- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](5188b6f8-cc75-4992-8e83-f7f4ff29fbb3.md) · *ft*
-- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](5775b6d1-5bc4-461c-b86c-1a488e313c8f.md) · *ft*
-- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](58bde7bc-fd68-4242-b08e-8fe7497a30d8.md) · *ft*
-- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](5c9a4fc2-2618-4154-b8f4-9f6baf6fa702.md) · *ft*
-- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](5e2a93da-cc5d-4fa9-99c3-411601c38de2.md) · *ft*
-- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](6e65d4e0-0363-40f8-853b-3e9edcd20f67.md) · *ft*
-- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](86c19504-7752-4c9e-8a4b-2b2485e9f0a9.md) · *ft*
-- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](86f05d71-b171-4435-9239-99c128ea38d8.md) · *ft*
-- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](8fb6e668-763e-404a-a992-57261d70996a.md) · *ft*
-- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](901cb8e7-130c-42e1-b019-bb5c949e8082.md) · *ft*
-- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](91794171-1eca-4cf5-b119-0360aa236e93.md) · *ft*
-- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](9230f155-f4d0-4ca3-8b57-aa78d3bc0845.md) · *ft*
-- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](a264ca68-f1fc-4a35-96c8-12541c435baa.md) · *ft*
-- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](b3d10d13-42b0-49b9-9fa3-af5b30271ea2.md) · *ft*
-- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](b507254b-7660-4f68-920e-b62d7368e51d.md) · *ft*
-- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](c496dc26-f372-49f7-880d-6aa56999736b.md) · *ft*
-- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](d14c6a7e-2986-4241-8bcd-05955a634131.md) · *ft*
-- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](d6e9f367-8a36-48ca-b5ec-dca41c697956.md) · *ft*
-- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](d771dc1e-3e13-4c36-8131-487085af8bb8.md) · *ft*
-- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](d8dd8e0d-a110-454d-9071-26710c7d25cd.md) · *ft*
 - [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](e34e00d2-e6f5-408d-90c8-bb6f7e06741f.md) · *ft*
-- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](e552d2d3-d1e6-4444-b573-25ce0ce07fc0.md) · *ft*
-- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](e8066b4c-0d63-49f7-ade3-3e5a45c577bb.md) · *ft*
-- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](e9dab120-8647-41fe-9c3b-ea7611d61e41.md) · *ft*
-- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](f6078faa-c26c-41b9-b993-e3f4e10b7348.md) · *ft*
-- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](f92653b8-9b69-40e1-a9bb-0bdad3ccf199.md) · *ft*

@@ -1,6 +1,6 @@
 # 2022-06-09
 
-136 articles · [June 2022](../README.md)
+109 articles · [June 2022](../README.md)
 
 - [World wealth to grow despite turmoil](9b04394a-a200-4eef-9797-c047e107402e.md) · *ft*
 - [Runs on Chinese local banks spur fears over health of regional lenders](fc0ba3e7-605f-46c3-b388-6bc44968cdda.md) · *ft*
@@ -104,34 +104,7 @@
 - [Unison warns of public-sector strikes unless pay deals match cost of living](7266de82-6510-4b10-a655-d57ab21335ec.md) · *ft*
 - [FirstFT: January 6 riot was part of ‘attempted coup’ by Donald Trump, committee alleges](bf0d27d5-0844-4aa2-8cdb-1f1bbba08bf9.md) · *gillian-tett*
 - [Correction: Multiverse](66b42135-c56f-4a68-8cf0-7c82649a28f4.md) · *ft*
-- [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](0059261d-f9e0-4089-90bf-7fe1b58e8cd5.md) · *ft*
-- [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](0105b4d0-e0f2-41d9-9ad6-9f54843f5c7e.md) · *ft*
-- [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](024a6591-24dd-4773-a3ff-4ebc5f809d81.md) · *ft*
-- [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](0fec48ea-fb55-4bab-95ff-ba15059fc511.md) · *ft*
-- [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](198dd170-91c9-40ac-bb2e-50295a78fe7b.md) · *ft*
-- [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](31922b31-d175-40f0-8ac9-8a5b31352e48.md) · *ft*
-- [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](3c80abe0-bda6-4943-a04a-b2ef8b9e77d3.md) · *ft*
-- [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](461e8a51-55f5-4d62-9998-7d35544f42b1.md) · *ft*
-- [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](4ee28c4a-5961-40b2-a176-ee7e520c5592.md) · *ft*
-- [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](57a6cb6a-4749-439b-9752-289496c3a08a.md) · *ft*
-- [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](5b3646e3-75de-4933-b1ac-9879056f109f.md) · *ft*
-- [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](5c9dcc3d-cb9a-40a0-8265-cff21cd3f745.md) · *ft*
-- [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](7194adef-119f-44c4-b407-6e0722b0c056.md) · *ft*
-- [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](86430c7c-db7b-4ea2-90da-62d2dba26a0d.md) · *ft*
-- [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](867ac2bf-9d6a-43fe-8c6a-5506b686566f.md) · *ft*
-- [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](98f7277c-34f6-478d-bd06-a031abf1d51e.md) · *ft*
-- [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](9922b865-e1d7-4086-aeac-edac3ba9c70a.md) · *ft*
-- [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](9e3d3983-7125-4630-acd3-39cf2cc77507.md) · *ft*
-- [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](b14f6d00-0d1b-4a45-b52e-5b3272e603a7.md) · *ft*
 - [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](b1a29981-6eb5-49dd-aee6-29259198a242.md) · *ft*
-- [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](b256b324-e58a-443a-abfc-f34e20630625.md) · *ft*
-- [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](b5fe1111-7ec7-438d-96ae-7c5e46eaafac.md) · *ft*
-- [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](c68c826e-fb15-4267-91ca-d075989860cd.md) · *ft*
-- [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](c9944600-928b-4a63-af5b-d01514145e86.md) · *ft*
-- [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](cbf47d26-9f6e-487f-af91-6f6870a8d423.md) · *ft*
-- [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](d4285dea-c925-445c-8d60-04f69ec122ce.md) · *ft*
-- [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](e7d17f72-3331-46a5-b068-be5c67626552.md) · *ft*
-- [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](efde34e8-1a70-4953-bdaa-287f30e607ab.md) · *ft*
 - [FT Crossword: Number 17,117](692dfc9d-d4ae-4a63-a22b-47aaea4a5aa8.md) · *ft*
 - [Letter: Imagine the fuss if London sought to exit the UK](57212555-acc4-4954-bdf9-a0bdb33fd6dc.md) · *ft*
 - [Letter: Blame senior management for why we work so hard](cb6fc25e-7410-4fd5-96c0-ca0418580f09.md) · *ft*

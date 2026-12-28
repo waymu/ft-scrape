@@ -1,6 +1,6 @@
 # 2024-11-13
 
-168 articles · [November 2024](../README.md)
+123 articles · [November 2024](../README.md)
 
 - [Letter: A simpler explanation for postwar drift to the left](b37a2680-f07a-4104-b104-8feeb280118d.md) · *ft*
 - [Letter: Vienna was not only city to commemorate the plague](3e4eafd1-2809-4956-8391-0aeba4716f0a.md) · *ft*
@@ -122,51 +122,6 @@
 - [Donald Trump taps loyalists Matt Gaetz and Tulsi Gabbard for key roles](f2604105-c2df-4d35-b1ba-3992d98ce980.md) · *ft*
 - [Reeves to force council pensions to consolidate into 8 ‘megafunds’](0b5a0e5f-3474-49bf-8b6a-ee67e7df44c7.md) · *markets*
 - [FirstFT: Republicans complete Congress sweep](5e5379e4-715f-4f85-80b2-ffc334a51fc6.md) · *ft*
-- [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](00896449-791d-4c48-8906-034f26013428.md) · *ft*
-- [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](167714f6-bdae-4876-99a2-c14f16bbc98c.md) · *ft*
-- [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](1e833303-a2fd-4893-b690-396638a6ba9e.md) · *ft*
-- [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](219eb7ff-c651-4c2c-bd97-45912ad76115.md) · *ft*
-- [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](2c3a7bd6-9119-4f11-9ec7-066b84593c92.md) · *ft*
-- [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](3c906ddc-334d-40a3-b656-1786b77fe827.md) · *ft*
-- [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](4f5b763f-b306-4d32-bebe-19e2cc13c8f6.md) · *ft*
-- [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](59b67181-9dfe-42c5-bcb4-a6a461feb186.md) · *ft*
-- [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](615832de-7f6e-44fa-8afa-b917e6f21475.md) · *ft*
-- [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](6586b130-ae77-4908-ac42-898663aa1dc4.md) · *ft*
-- [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](69fd7e8d-e367-4427-911c-421d2d1e6a73.md) · *ft*
-- [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](6c9336a0-6a2b-4db4-85e3-83d0326d7309.md) · *ft*
-- [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](76745b5b-c039-4a83-8e2a-fe6b24c2c312.md) · *ft*
-- [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](7de97998-65c9-4afa-bd18-fd9473ee29ed.md) · *ft*
-- [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](7f0a7477-5b0e-4d43-9689-560df5215022.md) · *ft*
-- [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](867feb4b-1a7a-4268-bcec-dc0f0736fa10.md) · *ft*
-- [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](8ca2e9e3-066c-4e44-b396-85a381afd9bc.md) · *ft*
-- [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](93ad5ddb-9a3e-44f7-9d5d-71bef8e81f99.md) · *ft*
-- [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](95d28d9e-1dd9-4ad1-8594-d21a4b4b430a.md) · *ft*
-- [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](99614e95-d11b-47e6-9df2-c0410f1b878e.md) · *ft*
-- [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](9df1049a-25a3-440a-903c-6b8ac604bbed.md) · *ft*
-- [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](9ed92b82-1736-42c4-8710-2836781f0b42.md) · *ft*
-- [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](9f029d89-19e0-47be-834b-c9ef83be19b7.md) · *ft*
-- [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](a4d8b2ed-01c6-4e76-a7de-d002c0da6cf5.md) · *ft*
-- [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](a5765650-11ca-4f21-97b1-6b7aa7974dda.md) · *ft*
-- [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](ad1ad4c6-efe5-4e12-943b-ad76d809fd16.md) · *ft*
-- [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](ae0c487a-9ad9-4456-b4fc-cb966ae2e83c.md) · *ft*
-- [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](ae37bdac-af3b-4ebd-a3fb-6e4df2adbea0.md) · *ft*
-- [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](b138ac02-6dbb-4485-9e34-7b3cdd5abe4a.md) · *ft*
-- [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](b4c4963a-f897-46fe-bafd-88e9913fe571.md) · *ft*
-- [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](b77d0710-6c02-4219-8f6b-99b60047ee67.md) · *ft*
-- [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](b844707f-6040-4c78-9a02-3975fa77e0b9.md) · *ft*
-- [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](bdd556b3-00e3-4f64-a0d7-7e3a23279c2f.md) · *ft*
-- [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](c5383355-cfb3-4ea4-89fc-92fba26a10f6.md) · *ft*
-- [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](c7aa10de-aa4c-40d9-aafa-2199be66e72f.md) · *ft*
 - [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](d1e4868e-0f85-4b89-9f90-1f72aeafc8be.md) · *ft*
-- [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](d841873a-e4d8-4a5d-aa3c-df6445fdc43c.md) · *ft*
-- [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](d89cf952-1497-49d2-978e-7ce2f70c44c5.md) · *ft*
-- [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](d951bc4b-3d3f-43cb-b2ce-9add71dd9843.md) · *ft*
-- [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](da0c40a4-bf23-4822-b824-d00028e796c5.md) · *ft*
-- [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](dbfb23b8-9eee-4837-892d-70464767577c.md) · *ft*
-- [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](de98f60e-b0f0-46fe-9633-295fdbfbed1e.md) · *ft*
-- [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](f53a786c-76e4-4532-a04c-ae7515ad2914.md) · *ft*
-- [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](fb1f7819-7967-4438-8c6a-5c28e5cffb5d.md) · *ft*
-- [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](fee185a0-eed2-44dd-93d6-1647d6be64dd.md) · *ft*
-- [News updates from November 14: Trump picks Robert Kennedy Jr to run health department; Powell says no ‘hurry’ to lower rates further](ffb1ab4a-41b0-4b8d-8e4a-7c3043f577eb.md) · *ft*
 - [Elon Musk given new ‘efficiency’ role in second Trump administration](24e6df0c-ae45-4a12-90b9-f76a30e99792.md) · *ft*
 - [Donald Trump secures control of Congress as Republicans win House majority](26387a5c-425d-428c-9a57-922f16a15864.md) · *ft*

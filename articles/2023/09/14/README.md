@@ -1,6 +1,6 @@
 # 2023-09-14
 
-170 articles · [September 2023](../README.md)
+130 articles · [September 2023](../README.md)
 
 - [Thai voters complain of betrayal after Thaksin Shinawatra’s return](516e2ba6-1b23-4c4c-bdb8-524c7074266e.md) · *ft*
 - [Harry Styles was right about oversized collars](a75f6953-8320-40bc-ad61-b5bdc7fbccb4.md) · *ft*
@@ -120,47 +120,7 @@
 - [Chinese defence minister under investigation by Beijing, US believes](d0fa10c5-303c-4129-8283-a147639f70b3.md) · *ft*
 - [Correction: Big Read](4cac42fa-0e30-4e53-8060-ca51d6e297c2.md) · *ft*
 - [Correction: Sberbank](079c86d8-26cd-4ab1-840a-157c3b7a651c.md) · *ft*
-- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](0131397a-3c95-4293-8b55-43af0a66f1af.md) · *ft*
-- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](0e750935-a25a-4a88-a70c-e309449cf51c.md) · *ft*
-- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](10c4d46c-dc49-4f68-9e8b-a03787b27082.md) · *ft*
 - [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](111455b0-a8ac-46c8-98f7-cda94bef13a1.md) · *ft*
-- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](133ceae0-abb1-41fa-b7e4-dec3d1252106.md) · *ft*
-- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](2bc04a5e-e290-4e7f-bba4-53a756f45716.md) · *ft*
-- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](3b14d25e-b208-426b-bbe7-b59607735583.md) · *ft*
-- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](3bfd3988-287c-4916-b52f-fe0e3cced063.md) · *ft*
-- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](439aeab3-e5ae-47ce-9dda-555df53b28aa.md) · *ft*
-- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](56d16c0a-274a-4525-8cf8-04027f485563.md) · *ft*
-- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](593c2d0c-9005-4090-88f7-48316f56e18a.md) · *ft*
-- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](594553ef-531b-4735-a290-28b7681f2318.md) · *ft*
-- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](5a2831c7-1157-49f4-a211-058697347fdf.md) · *ft*
-- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](5d7296ad-6836-4bf3-b5f9-35a4d2b4a855.md) · *ft*
-- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](75dd61af-b2dd-48d5-a803-57a7d79b7154.md) · *ft*
-- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](75fdcc20-0b2b-43be-823d-4ddcade4cbe3.md) · *ft*
-- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](83f24717-cef3-42b1-8ba5-231da4b93055.md) · *ft*
-- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](84098c71-d2d6-482e-a23f-f9ee177059e7.md) · *ft*
-- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](8d7f1ab5-414b-4013-a17b-78c754b96419.md) · *ft*
-- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](94cdba2e-6270-4450-93a3-18d07cc3ee5b.md) · *ft*
-- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](9bce6d01-82c4-4503-9158-d4d30c9a968e.md) · *ft*
-- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](9f26ec57-0934-426d-b481-da721d455d2b.md) · *ft*
-- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](a3a33dfe-8c46-4148-9bb3-3024b48fe3e9.md) · *ft*
-- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](af84ddbc-f57b-4675-b441-9727dd34334d.md) · *ft*
-- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](b064aef8-725c-4655-b0d7-91d069426706.md) · *ft*
-- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](b7b5925d-aba2-4c10-946e-15bb8c1bfce7.md) · *ft*
-- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](bdf6179d-69f7-4620-9d42-2b9d34c36b47.md) · *ft*
-- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](c4001e36-7422-4c79-ab6c-e1c05e5902d4.md) · *ft*
-- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](cda5cdc5-3ed2-48ef-b322-8fc7a0e4a39e.md) · *ft*
-- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](d1181f85-85c7-4400-bcd9-2a0757fded0a.md) · *ft*
-- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](d189569c-c95f-4676-859d-057ef5104357.md) · *ft*
-- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](d18bfcfd-f33e-4154-9894-1e04f6c7571f.md) · *ft*
-- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](d2cf2f77-6b37-4497-96a4-051951f61588.md) · *ft*
-- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](d500abe0-4efa-4a2b-8348-c0eeb80c94c4.md) · *ft*
-- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](d7d0d1f7-ded3-4e80-8f82-7bd87e2b3e04.md) · *ft*
-- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](da802f31-c140-49bf-90de-2470688a4238.md) · *ft*
-- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](db2b781b-f45a-405c-8b8e-698d603d9483.md) · *ft*
-- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](dcad543e-f97a-4f46-b350-c07ed895058f.md) · *ft*
-- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](e4bca369-a943-4964-ad49-91d7848f312a.md) · *ft*
-- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](ebef843b-4d99-431a-b626-3a6996200130.md) · *ft*
-- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](faacb306-c3a6-4632-a94a-1db163efcf53.md) · *ft*
 - [Correction: UK mortgages](41e24d09-bb67-40c8-88a4-dce02e37e46f.md) · *ft*
 - [Letter: Is ‘territorial compromise’ even in Russia’s lexicon?](d4776402-5125-4688-b2fa-efb073e2c43f.md) · *ft*
 - [Letter: Banx’s lunar vantage point lacked a bit of accuracy](20d47512-d597-4f60-b01a-5141159da8d5.md) · *ft*

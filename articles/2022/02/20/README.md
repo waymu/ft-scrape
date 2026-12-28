@@ -1,6 +1,6 @@
 # 2022-02-20
 
-83 articles · [February 2022](../README.md)
+43 articles · [February 2022](../README.md)
 
 - [Japan’s ‘national resilience’ has taken a battering](89b66c3e-20a5-490b-8a0d-4da03a777860.md) · *ft*
 - [Five chic city stays for £200 or less](37839ee5-e3b6-48bf-adcc-87f6b02c792a.md) · *ft*
@@ -44,44 +44,4 @@
 - [FirstFT: Biden and Putin agree ‘in principle’ to Ukraine summit](d4bb2c7f-bd99-4ae9-8efb-08715487dc52.md) · *ft*
 - [Richard Nixon in China: 50 years on](5546e1d9-f222-4136-bd8a-2b6932f0028d.md) · *ft*
 - [Correction: MSCI’s indexes](eed04a56-a5d1-4fe1-b8b4-37978231763e.md) · *ft*
-- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](062b99d3-1fd3-4361-b01f-b1a980abcb70.md) · *ft*
-- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](1082fb32-4001-4a65-abb9-b684f59c6483.md) · *ft*
-- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](12e49ebc-4b92-43e1-b014-c12fdf854d65.md) · *ft*
-- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](13afd867-3240-4008-8e25-8c37fc32801a.md) · *ft*
-- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](14939313-25e4-4f13-9ee2-8f5d7fbe7187.md) · *ft*
-- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](1b1ce887-9999-4d31-979b-01f581a08faa.md) · *ft*
-- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](1b4212b9-ffb0-43cd-98ce-0205528d1010.md) · *ft*
-- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](1b6c17ea-6f27-4118-a347-83129d41ee84.md) · *ft*
-- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](1caf3d0c-07f6-4334-9441-44462c624fcc.md) · *ft*
-- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](1f4cb146-66bd-4b61-948a-5dcb10649aa6.md) · *ft*
-- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](1fc4dfd3-9272-499a-963e-10021d227b20.md) · *ft*
-- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](2c43b353-c050-4f07-8684-8a7c5be234ba.md) · *ft*
-- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](2d62dc26-0a28-4953-acf2-c8a410ab5f37.md) · *ft*
-- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](393a6a7d-5caf-465b-b61e-6ee4ee1ced28.md) · *ft*
-- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](412c6eaa-8f76-49ab-a4be-8aef4ae54fa0.md) · *ft*
-- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](42f6b07c-cb0d-4486-b511-953132e706f3.md) · *ft*
-- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](48c6ac53-06c4-4388-a09b-a34ba2c2a2b5.md) · *ft*
-- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](4b9840fd-b2c3-4177-affe-daf29d516c95.md) · *ft*
-- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](5e2f5346-b88d-456b-9fd0-b1d635ae1491.md) · *ft*
-- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](5e533ca3-b307-490e-b44b-7f499feaa8fb.md) · *ft*
-- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](63f71eba-c35c-4e6d-a725-1e981c68a1b3.md) · *ft*
-- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](65cb902d-55c7-4494-a1e6-e03ffa502c5b.md) · *ft*
-- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](6bc05cb2-5f95-492c-871a-9a219551e5fc.md) · *ft*
-- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](6be484da-a2b8-478b-aaef-0c1b19779df7.md) · *ft*
-- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](71ea8fe5-0a72-492c-ad59-3af66996d5b9.md) · *ft*
-- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](94e54c85-f583-4358-9731-8235d4ae469b.md) · *ft*
-- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](9d662e0a-6c88-4338-8464-303f930b35a3.md) · *ft*
-- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](9d723e72-bb0c-4d46-ba4a-23f12e3052fc.md) · *ft*
-- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](a06d3809-a3f3-4510-a90f-06ce961ba587.md) · *ft*
-- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](a2f66a05-0e15-43da-aa79-19258eae345c.md) · *ft*
-- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](a9779156-f0f6-4a70-8048-46f1ae641086.md) · *ft*
-- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](b3fb1a29-2938-4ea8-ba9f-f8a51f580dd5.md) · *ft*
-- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](b5456dfb-2e5f-493a-88b2-67d249aff764.md) · *ft*
-- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](c885efa0-6f61-4e34-8d80-214e5a83d310.md) · *ft*
-- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](cee4d628-1f32-469e-b8bd-e7031e00b843.md) · *ft*
 - [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](d0b9bab8-9445-4e16-b370-fda85fd5f431.md) · *ft*
-- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](d54599ca-7d32-44d4-92ef-8aa21ff439bc.md) · *ft*
-- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](d6a01a40-2571-42b6-a903-ae40d2104946.md) · *ft*
-- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](d86bfbc5-3dce-4aa0-b1b3-f12db23d9c43.md) · *ft*
-- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](efbc74c0-2f76-4094-a7b1-f53f00684ed5.md) · *ft*
-- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](fbdc7f36-730c-418d-9b4e-062127cc4302.md) · *ft*

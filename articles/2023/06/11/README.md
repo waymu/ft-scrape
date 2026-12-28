@@ -1,6 +1,6 @@
 # 2023-06-11
 
-88 articles · [June 2023](../README.md)
+53 articles · [June 2023](../README.md)
 
 - [Foreign banks left out of initial public offerings in China](07a3cfba-33ef-4268-a880-6241e1f791af.md) · *markets*
 - [Surge in STIs in England sparks anxiety over reproductive health](4a6145f7-3514-4e45-a05c-d1409aafdac7.md) · *ft*
@@ -52,41 +52,6 @@
 - [Letter: Wessex Water’s structure — ‘simple and transparent’](dec9a82d-1f3e-42e4-9211-0c4ae92f1679.md) · *ft*
 - [Letter: An affront to the Indian scientists who went before](625951e9-f05c-488e-bd99-3226fca3bff6.md) · *ft*
 - [Letter: How Hume’s model defined gold standard era](313e5c7d-9ddc-4653-a06b-58fbd8357681.md) · *ft*
-- [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](01efcef4-ac78-490e-8a78-ff3efc04bb66.md) · *ft*
-- [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](099c21c6-f273-4cde-b9aa-b7f0eddae23f.md) · *ft*
-- [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](12b0e08d-05ad-4bba-b61f-177f2d044781.md) · *ft*
-- [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](132eac71-2d8f-4251-8ba8-5a653c779d20.md) · *ft*
 - [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](1ef725a1-328f-4a01-a6a0-4795bbb37460.md) · *ft*
-- [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](1fdb7c6d-3f7f-4d7b-bd6d-5432b497e329.md) · *ft*
-- [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](37ce4d98-6613-4bce-a830-99f85fffa632.md) · *ft*
-- [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](3ea2efc6-8364-429f-ae3b-c867caf35dc0.md) · *ft*
-- [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](41d960ab-9712-4925-9cab-d380a4231138.md) · *ft*
-- [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](42295caf-5623-4801-94af-002fe725d1a3.md) · *ft*
-- [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](4b6bb9be-4689-4c12-922d-d41faba91d5f.md) · *ft*
-- [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](4ef7aacd-e0fa-4d3d-97f4-c758019cafe1.md) · *ft*
-- [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](56ec039f-acec-4301-9eee-8bf7955032e8.md) · *ft*
-- [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](5ad35ad9-0e94-42fa-92c1-0bcee301ffd4.md) · *ft*
-- [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](5d0a1d0c-44dc-4264-bc14-0b83324580f1.md) · *ft*
-- [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](698482f5-c887-4190-840c-3bd0681f3cb1.md) · *ft*
-- [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](6bd68cf0-7053-40d0-afd9-80cebce8ab51.md) · *ft*
-- [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](74557ab8-82c6-45bf-acfb-f7c849b3953b.md) · *ft*
-- [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](7f255d0c-a340-4bb3-a95e-d61fa2e7dca0.md) · *ft*
-- [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](849c30ad-f5d5-41e2-b175-3fbfdfa8b2e4.md) · *ft*
-- [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](8fb07c77-7ac1-4dcf-b998-14786127ff60.md) · *ft*
-- [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](a163abe4-58d3-4a7d-bb41-f51ca33be816.md) · *ft*
-- [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](aed44243-c7d8-4109-b727-97681fa78fa9.md) · *ft*
-- [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](b2be2f6c-7da5-4f0a-9146-36d630db7485.md) · *ft*
-- [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](b89b5bee-d4ef-4737-9aa6-1dcd465d5e0b.md) · *ft*
-- [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](b9eade33-4ccf-457b-96ba-fa6389ddfc1a.md) · *ft*
-- [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](bb5d0cfb-74ef-4f63-a692-5932d762ce1a.md) · *ft*
-- [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](c3088ebe-e39d-4633-9d2f-532c48a1b97d.md) · *ft*
-- [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](c999bee2-fcc2-4c49-b6ee-b684f55bb4a4.md) · *ft*
-- [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](cc2e8ad0-660a-45a2-af01-0f9043ac87f0.md) · *ft*
-- [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](d4113617-9439-427d-a98e-09f4f6e0df37.md) · *ft*
-- [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](d63681ae-fdf3-475c-be03-38a0b2835069.md) · *ft*
-- [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](db91717e-2396-4c80-9828-418c740e641f.md) · *ft*
-- [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](dc6d7122-d406-4f21-8450-5960d78f2fb6.md) · *ft*
-- [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](ef6bdb9a-1f87-430f-96bf-75ad51769abc.md) · *ft*
-- [Live news updates from June 12: JPMorgan to settle Epstein lawsuit, Silvio Berlusconi dies at 86](fdfb9822-ac13-41df-8af7-d34857bc2eaf.md) · *ft*
 - [HMRC ‘omitted’ costs to taxpayers from case for digital tax project](d7193250-037e-459e-bdc6-d5b7b3517d83.md) · *ft*
 - [UK car insurance costs set for further rise in 2024](8415e6b6-7aed-4c01-97a1-28cec35d503c.md) · *ft*

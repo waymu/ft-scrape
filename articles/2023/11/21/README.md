@@ -1,6 +1,6 @@
 # 2023-11-21
 
-159 articles · [November 2023](../README.md)
+117 articles · [November 2023](../README.md)
 
 - [FT Crossword: Number 17,580](faa099e9-6602-46ac-99d6-6e94aedd8169.md) · *ft*
 - [Letter: Holding women back is bad for an economy too](372e984b-ba3c-49e3-b3c5-c7b3e650cfff.md) · *ft*
@@ -118,46 +118,4 @@
 - [Transcript: Workplace pressure — how to cope](f9dc3303-c83d-477c-bba9-b353e118a462.md) · *ft*
 - [Correction: Painting by Eleanor Daly](0f9414b1-6f66-429c-9b57-3f8b97cd98ee.md) · *ft*
 - [Scott Shleifer to step down from private equity role at Tiger Global](a98c8d17-51a1-461d-aa9a-8b344f98c171.md) · *markets*
-- [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](143daca9-b8c3-4918-a19b-68b2029626b7.md) · *ft*
-- [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](170cd7bc-e0df-4875-92cc-449edb01bf12.md) · *ft*
-- [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](1eb7998d-8d49-4ebf-bb50-c8ea46feb2c8.md) · *ft*
-- [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](2619a9f4-169f-46e4-a994-82ee75349e1e.md) · *ft*
-- [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](3057e169-8249-4b71-b0bb-4af49e70b29c.md) · *ft*
-- [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](3e4f2c4f-02b5-4454-bd82-dc71bc844a3a.md) · *ft*
-- [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](4fdb1579-3a3a-4ce6-bb88-5144eb6005fd.md) · *ft*
-- [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](503e31c1-d7dd-4a2b-bb1b-3d065c16ff07.md) · *ft*
-- [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](532a9b10-2781-45ea-8662-0adf026b2473.md) · *ft*
-- [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](5624ede8-5550-44e8-9793-8a92e749c6d9.md) · *ft*
-- [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](56d72c72-73ab-4362-a2ef-71659b81f43e.md) · *ft*
-- [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](5b8cedd2-8ee6-41c6-9025-8e814521258c.md) · *ft*
-- [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](5c40d98c-a6cd-4f95-9926-ad8028a46337.md) · *ft*
-- [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](5fa14238-92db-452b-be7d-d67e2b25900a.md) · *ft*
 - [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](6280aa4e-73d1-40b7-b9e0-cb1ba9789e6b.md) · *ft*
-- [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](65cdcf16-5ca8-4c40-83ec-f7ab8cf99f32.md) · *ft*
-- [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](6af064f4-f24c-484f-b07a-785cac3f196c.md) · *ft*
-- [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](852f4b59-0658-479b-87d1-8a45f6ae05b5.md) · *ft*
-- [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](8619dd15-9ef2-4ba8-b20e-8b90c8c8a78e.md) · *ft*
-- [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](867f6fe6-6fd6-4a50-b31a-4472edddbc2f.md) · *ft*
-- [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](89a8d27c-f8ef-497c-9f1b-7222f940eaf6.md) · *ft*
-- [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](8e59cdb8-da14-4895-b830-36da068962d1.md) · *ft*
-- [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](94a3df0d-5d1c-4f2d-b553-7f2de618e6c6.md) · *ft*
-- [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](95bc3565-2518-42a0-bc67-16bf7e3b9735.md) · *ft*
-- [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](96a96b57-4cae-4267-a92c-01cb70c36e92.md) · *ft*
-- [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](985cf561-dede-44cf-9a5e-c1e861a1968b.md) · *ft*
-- [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](9de87239-c100-409d-b5a8-4bd5235f896a.md) · *ft*
-- [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](ab65a086-b333-4a1c-8b02-46415843b6a5.md) · *ft*
-- [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](b43e6718-da6b-4398-9220-23367b478688.md) · *ft*
-- [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](b64cb412-a8a8-40ca-a46f-261b80b8c899.md) · *ft*
-- [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](b9df7356-8dc4-4f9d-b988-ef7511fb8de7.md) · *ft*
-- [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](baa17f5d-e0e0-4562-b103-e4f91eaf7eb8.md) · *ft*
-- [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](c4113aca-682a-4670-993d-d5adaf59a9d1.md) · *ft*
-- [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](cb68d185-c6d5-4f4f-9397-d64359b0883e.md) · *ft*
-- [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](ccd91cdc-e65c-4270-9158-65d8912a5eb7.md) · *ft*
-- [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](d2778b01-4f97-40a5-8f82-5e3f326ce101.md) · *ft*
-- [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](d34c0994-8c15-42a3-aab6-22b572882f63.md) · *ft*
-- [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](dc72ff56-bbd8-49b2-ac61-9d1cf1d484db.md) · *ft*
-- [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](de1b6587-041d-49c1-b11e-0f5fdcaa38a5.md) · *ft*
-- [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](e3043172-29f9-4167-a167-6d02ec5103f1.md) · *ft*
-- [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](f06983c1-0799-4a76-81e6-a3e794987eab.md) · *ft*
-- [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](fc20c0ea-f9b6-4127-84b8-aef8879709ef.md) · *ft*
-- [Live news: News updates from November 22: Sam Altman to return as Open AI CEO, Far-right leader set to come first in Dutch elections](ffcbbc90-f7b1-43ef-8432-5d7f33a88c17.md) · *ft*

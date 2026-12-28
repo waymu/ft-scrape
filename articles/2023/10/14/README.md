@@ -1,6 +1,6 @@
 # 2023-10-14
 
-68 articles · [October 2023](../README.md)
+30 articles · [October 2023](../README.md)
 
 - [TikTok courier slashes $1bn Hong Kong IPO target on weak investor demand](34ea5376-442c-48d1-9d34-7900269e9541.md) · *markets*
 - [Rules of war: international law and the Israel-Hamas conflict](0f7886df-e70e-4b7d-a4b2-03d7553949d1.md) · *ft*
@@ -20,45 +20,7 @@
 - [Welcome to Norway, the world’s most unlikely wine hotspot](0d0ffefb-b38e-471e-9ab3-1d72cc40bc4f.md) · *ft*
 - [Israel prepares for ‘significant’ ground operations as Gazans stream south](eb4717fc-432e-4251-b778-7a365f8de825.md) · *ft*
 - [Borrell calls on China to treat EU as a ‘geopolitical power’ in its own right](d4fd8f5f-be0e-417e-bce6-f9219557e4a7.md) · *ft*
-- [Day eight of Israel conflict as it happened: Israel planning ‘significant ground operations’ in Gaza](01b28e49-e747-4567-afdb-4976cb2789ca.md) · *ft*
-- [Day eight of Israel conflict as it happened: Israel planning ‘significant ground operations’ in Gaza](07e5195e-a48b-4634-8ce3-2f1276ab600c.md) · *ft*
-- [Day eight of Israel conflict as it happened: Israel planning ‘significant ground operations’ in Gaza](0aaf5bcb-8746-476a-86b0-fb289647e684.md) · *ft*
-- [Day eight of Israel conflict as it happened: Israel planning ‘significant ground operations’ in Gaza](0ee5baa3-a423-43b0-bb5a-793f610b23bc.md) · *ft*
-- [Day eight of Israel conflict as it happened: Israel planning ‘significant ground operations’ in Gaza](16175aab-d924-4aeb-ba64-845837edc7d8.md) · *ft*
-- [Day eight of Israel conflict as it happened: Israel planning ‘significant ground operations’ in Gaza](1e35ceeb-720f-418b-894a-f8bd90289d73.md) · *ft*
-- [Day eight of Israel conflict as it happened: Israel planning ‘significant ground operations’ in Gaza](20030cd6-9412-42aa-a873-d493b26daf3b.md) · *ft*
-- [Day eight of Israel conflict as it happened: Israel planning ‘significant ground operations’ in Gaza](35342635-b3df-4c33-a914-7f2410f626e8.md) · *ft*
-- [Day eight of Israel conflict as it happened: Israel planning ‘significant ground operations’ in Gaza](36fa8133-52e2-459c-8e4c-2c24dbb6d00f.md) · *ft*
-- [Day eight of Israel conflict as it happened: Israel planning ‘significant ground operations’ in Gaza](38068d15-91c3-45b2-b2c0-49dbf956c6c6.md) · *ft*
-- [Day eight of Israel conflict as it happened: Israel planning ‘significant ground operations’ in Gaza](3ce817da-0c23-4d0a-ac62-c79c60573f61.md) · *ft*
-- [Day eight of Israel conflict as it happened: Israel planning ‘significant ground operations’ in Gaza](3fd33dfd-4326-4371-9f75-3a215e51b9a7.md) · *ft*
 - [Day eight of Israel conflict as it happened: Israel planning ‘significant ground operations’ in Gaza](41db0843-fefb-4abf-ad0e-a390f7c73d7d.md) · *ft*
-- [Day eight of Israel conflict as it happened: Israel planning ‘significant ground operations’ in Gaza](466fed1d-0dd4-412c-a940-40b1b2936fd9.md) · *ft*
-- [Day eight of Israel conflict as it happened: Israel planning ‘significant ground operations’ in Gaza](49fe94ee-bd96-49ef-8baa-b74cfc75a30e.md) · *ft*
-- [Day eight of Israel conflict as it happened: Israel planning ‘significant ground operations’ in Gaza](5f881e45-4fce-47db-991f-faf0c861f2c6.md) · *ft*
-- [Day eight of Israel conflict as it happened: Israel planning ‘significant ground operations’ in Gaza](61f059c1-5900-48e2-9504-812e55ef396e.md) · *ft*
-- [Day eight of Israel conflict as it happened: Israel planning ‘significant ground operations’ in Gaza](628c8010-d6e0-4583-8226-71c8e9b1e027.md) · *ft*
-- [Day eight of Israel conflict as it happened: Israel planning ‘significant ground operations’ in Gaza](6d4a64ee-3c28-4d3d-8525-fa5cc64cc3b5.md) · *ft*
-- [Day eight of Israel conflict as it happened: Israel planning ‘significant ground operations’ in Gaza](71ab91ba-dc19-4b49-869a-3bcfe8956189.md) · *ft*
-- [Day eight of Israel conflict as it happened: Israel planning ‘significant ground operations’ in Gaza](725f89ad-f17d-4f4f-8a1d-8295a38b49c7.md) · *ft*
-- [Day eight of Israel conflict as it happened: Israel planning ‘significant ground operations’ in Gaza](77fb7dae-8e2e-4c5b-bf39-f132acfc9073.md) · *ft*
-- [Day eight of Israel conflict as it happened: Israel planning ‘significant ground operations’ in Gaza](7a99d9dd-5411-481d-a000-1716c3b97cd3.md) · *ft*
-- [Day eight of Israel conflict as it happened: Israel planning ‘significant ground operations’ in Gaza](7c533f67-debc-4dd9-a71a-0701339ba75c.md) · *ft*
-- [Day eight of Israel conflict as it happened: Israel planning ‘significant ground operations’ in Gaza](7f44d493-f3db-4e6c-bfb8-0d29df28f7ca.md) · *ft*
-- [Day eight of Israel conflict as it happened: Israel planning ‘significant ground operations’ in Gaza](8377e1ad-0d99-4c3f-b49c-2e9c34a9a3cf.md) · *ft*
-- [Day eight of Israel conflict as it happened: Israel planning ‘significant ground operations’ in Gaza](8880f222-fed0-4ef2-98d2-e14c3d02057f.md) · *ft*
-- [Day eight of Israel conflict as it happened: Israel planning ‘significant ground operations’ in Gaza](9218b1a4-c7c3-452d-a847-b5ecdce917e5.md) · *ft*
-- [Day eight of Israel conflict as it happened: Israel planning ‘significant ground operations’ in Gaza](a93b0059-f1f0-4d4b-b094-faa24d099306.md) · *ft*
-- [Day eight of Israel conflict as it happened: Israel planning ‘significant ground operations’ in Gaza](abd429cf-36e8-47b5-aae1-3f8d3751f572.md) · *ft*
-- [Day eight of Israel conflict as it happened: Israel planning ‘significant ground operations’ in Gaza](bc3e04b5-0b74-44db-a48c-252fdb5608ba.md) · *ft*
-- [Day eight of Israel conflict as it happened: Israel planning ‘significant ground operations’ in Gaza](bf699df9-b505-4a51-a27c-d25c7a379858.md) · *ft*
-- [Day eight of Israel conflict as it happened: Israel planning ‘significant ground operations’ in Gaza](c05af7e5-7804-4c63-a3c5-5a2be59501ef.md) · *ft*
-- [Day eight of Israel conflict as it happened: Israel planning ‘significant ground operations’ in Gaza](c38087dc-f800-4b78-8085-c4b061b33743.md) · *ft*
-- [Day eight of Israel conflict as it happened: Israel planning ‘significant ground operations’ in Gaza](d2933303-969d-4463-b4c0-fc912671f7f5.md) · *ft*
-- [Day eight of Israel conflict as it happened: Israel planning ‘significant ground operations’ in Gaza](deff2825-5c47-405f-9be6-9f5512268095.md) · *ft*
-- [Day eight of Israel conflict as it happened: Israel planning ‘significant ground operations’ in Gaza](e380d832-6edd-4f90-9b4c-bf83b1ffff60.md) · *ft*
-- [Day eight of Israel conflict as it happened: Israel planning ‘significant ground operations’ in Gaza](f1bb8e81-8697-4b2c-a955-cd9e30f19a61.md) · *ft*
-- [Day eight of Israel conflict as it happened: Israel planning ‘significant ground operations’ in Gaza](fbfe6ae5-eabf-4d59-a77c-7f4ba9ddf84e.md) · *ft*
 - [Cricket set for a Hollywood return](d65e1894-8979-4aa5-b1a0-82deb8027150.md) · *ft*
 - [Turkey’s republic enters its second century](790b2232-3896-4588-8e52-3435e1a8348f.md) · *ft*
 - [HTSI editor’s letter: the autumn 2023 interior design trends to know](cab8b3dd-c2fb-4b25-9757-d76d63416194.md) · *ft*

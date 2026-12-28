@@ -1,6 +1,6 @@
 # 2022-06-30
 
-149 articles · [June 2022](../README.md)
+115 articles · [June 2022](../README.md)
 
 - [China clamps down on Hong Kong as Xi Jinping ventures outside the mainland](fd1f27fa-6b71-4357-9bf7-64f39e9e92b1.md) · *ft*
 - [Alliances are key for ambitious company legal teams](bb52c5e2-47f7-4a86-af54-a3b9953a09cc.md) · *ft*
@@ -110,41 +110,7 @@
 - [Postmasters caught up in IT scandal awarded £19.5mn compensation](13264c66-4f72-4302-a971-266b98da2824.md) · *ft*
 - [Tory deputy chief whip stands down after admitting drunken behaviour](8de9264e-36ef-4d74-9af4-82b4c17ba19d.md) · *ft*
 - [FirstFT: Corporate fundraising slides during market rout of 2022](74c9d8dd-cd01-405b-8b6f-b7f5a10e9d8c.md) · *ft*
-- [Live news updates from July 1: Crypto in focus as FTX buys BlockFi and Voyager Digital halts trading, Eurozone inflation hits record](10ffe690-57eb-493b-a8a5-faa405731f8c.md) · *ft*
-- [Live news updates from July 1: Crypto in focus as FTX buys BlockFi and Voyager Digital halts trading, Eurozone inflation hits record](17502007-d142-4e7a-8f89-35f2b80ce98d.md) · *ft*
-- [Live news updates from July 1: Crypto in focus as FTX buys BlockFi and Voyager Digital halts trading, Eurozone inflation hits record](180eefa6-fbb8-4272-9a0c-d1e271b2fc95.md) · *ft*
-- [Live news updates from July 1: Crypto in focus as FTX buys BlockFi and Voyager Digital halts trading, Eurozone inflation hits record](259bf5bd-5e45-41e5-9893-31b35658b266.md) · *ft*
-- [Live news updates from July 1: Crypto in focus as FTX buys BlockFi and Voyager Digital halts trading, Eurozone inflation hits record](339d9bbf-dd9b-4159-8cf1-d48347ddf6a4.md) · *ft*
 - [Live news updates from July 1: Crypto in focus as FTX buys BlockFi and Voyager Digital halts trading, Eurozone inflation hits record](3ba3cfbb-25f2-4038-af91-64e160bb0783.md) · *ft*
-- [Live news updates from July 1: Crypto in focus as FTX buys BlockFi and Voyager Digital halts trading, Eurozone inflation hits record](3dab9232-cd06-4e62-8de2-9b725cc6f22e.md) · *ft*
-- [Live news updates from July 1: Crypto in focus as FTX buys BlockFi and Voyager Digital halts trading, Eurozone inflation hits record](3e964d31-c932-4a84-a6aa-1eb905945b08.md) · *ft*
-- [Live news updates from July 1: Crypto in focus as FTX buys BlockFi and Voyager Digital halts trading, Eurozone inflation hits record](3f941f83-342d-494c-bcc3-5179e8d1f9d2.md) · *ft*
-- [Live news updates from July 1: Crypto in focus as FTX buys BlockFi and Voyager Digital halts trading, Eurozone inflation hits record](449eece8-77f3-4597-93e5-245ef0e3ba23.md) · *ft*
-- [Live news updates from July 1: Crypto in focus as FTX buys BlockFi and Voyager Digital halts trading, Eurozone inflation hits record](4b508ac4-ee46-4f78-bfcb-45663614f5c5.md) · *ft*
-- [Live news updates from July 1: Crypto in focus as FTX buys BlockFi and Voyager Digital halts trading, Eurozone inflation hits record](4c1945f0-d599-4db5-b17c-a6decee0f87e.md) · *ft*
-- [Live news updates from July 1: Crypto in focus as FTX buys BlockFi and Voyager Digital halts trading, Eurozone inflation hits record](4fa618d0-63b0-4b6e-a5b7-84f6f0ee2b3d.md) · *ft*
-- [Live news updates from July 1: Crypto in focus as FTX buys BlockFi and Voyager Digital halts trading, Eurozone inflation hits record](522e9016-debc-44ff-9fbb-ec438116b6bf.md) · *ft*
-- [Live news updates from July 1: Crypto in focus as FTX buys BlockFi and Voyager Digital halts trading, Eurozone inflation hits record](58422d14-42a7-45ad-a763-45a59d18398f.md) · *ft*
-- [Live news updates from July 1: Crypto in focus as FTX buys BlockFi and Voyager Digital halts trading, Eurozone inflation hits record](584ca2d8-da72-4283-9c52-24382be1b5f5.md) · *ft*
-- [Live news updates from July 1: Crypto in focus as FTX buys BlockFi and Voyager Digital halts trading, Eurozone inflation hits record](6132dee6-a6c3-4c8b-aabc-ff7ceada3f1a.md) · *ft*
-- [Live news updates from July 1: Crypto in focus as FTX buys BlockFi and Voyager Digital halts trading, Eurozone inflation hits record](6c5fcb63-97c2-49a7-9556-10128a991934.md) · *ft*
-- [Live news updates from July 1: Crypto in focus as FTX buys BlockFi and Voyager Digital halts trading, Eurozone inflation hits record](805a6e8e-64f0-457b-9b15-030da3252511.md) · *ft*
-- [Live news updates from July 1: Crypto in focus as FTX buys BlockFi and Voyager Digital halts trading, Eurozone inflation hits record](80dfdac2-964d-4eb1-97c3-61c922649bdd.md) · *ft*
-- [Live news updates from July 1: Crypto in focus as FTX buys BlockFi and Voyager Digital halts trading, Eurozone inflation hits record](9ecd02dc-297c-40b7-8125-591d4cd36328.md) · *ft*
-- [Live news updates from July 1: Crypto in focus as FTX buys BlockFi and Voyager Digital halts trading, Eurozone inflation hits record](a29567ac-c3f6-48b7-a12f-510fe4269738.md) · *ft*
-- [Live news updates from July 1: Crypto in focus as FTX buys BlockFi and Voyager Digital halts trading, Eurozone inflation hits record](abc6f16a-298b-49c9-9471-94de7e71667c.md) · *ft*
-- [Live news updates from July 1: Crypto in focus as FTX buys BlockFi and Voyager Digital halts trading, Eurozone inflation hits record](abd5db2b-fd36-47e0-8fd7-b32c3cbd4b48.md) · *ft*
-- [Live news updates from July 1: Crypto in focus as FTX buys BlockFi and Voyager Digital halts trading, Eurozone inflation hits record](b524306d-60b0-4efc-96c2-4544cb805a96.md) · *ft*
-- [Live news updates from July 1: Crypto in focus as FTX buys BlockFi and Voyager Digital halts trading, Eurozone inflation hits record](bc40c7f0-e8d3-40b6-8ef0-32baf695f856.md) · *ft*
-- [Live news updates from July 1: Crypto in focus as FTX buys BlockFi and Voyager Digital halts trading, Eurozone inflation hits record](c13bdbc8-bfc5-44a2-9c6f-dd05dd73c867.md) · *ft*
-- [Live news updates from July 1: Crypto in focus as FTX buys BlockFi and Voyager Digital halts trading, Eurozone inflation hits record](cecfa32a-a833-4e54-8c1b-72b9f90bdbed.md) · *ft*
-- [Live news updates from July 1: Crypto in focus as FTX buys BlockFi and Voyager Digital halts trading, Eurozone inflation hits record](d3239a03-0a1e-4596-be82-2fcf38053762.md) · *ft*
-- [Live news updates from July 1: Crypto in focus as FTX buys BlockFi and Voyager Digital halts trading, Eurozone inflation hits record](ddf29671-baf3-4047-bf35-c0bfe394fbbf.md) · *ft*
-- [Live news updates from July 1: Crypto in focus as FTX buys BlockFi and Voyager Digital halts trading, Eurozone inflation hits record](e3f04bf2-769e-4062-a179-d72e90def548.md) · *ft*
-- [Live news updates from July 1: Crypto in focus as FTX buys BlockFi and Voyager Digital halts trading, Eurozone inflation hits record](f0e5a524-7948-4b0f-99ca-cb51c14e743c.md) · *ft*
-- [Live news updates from July 1: Crypto in focus as FTX buys BlockFi and Voyager Digital halts trading, Eurozone inflation hits record](f18f3792-c592-4f12-9b54-044b9e270ac6.md) · *ft*
-- [Live news updates from July 1: Crypto in focus as FTX buys BlockFi and Voyager Digital halts trading, Eurozone inflation hits record](f1c41aca-00a0-470e-b675-532a09e1d19c.md) · *ft*
-- [Live news updates from July 1: Crypto in focus as FTX buys BlockFi and Voyager Digital halts trading, Eurozone inflation hits record](f254a348-ec0a-49be-b6b1-562380418e5d.md) · *ft*
 - [Letter: Science offers the solution to clean aviation fuels](b27e0e82-f5b5-425a-bd3f-b3e9774bad42.md) · *ft*
 - [FT Crossword: Number 17,135](9181dda4-fc20-4695-b669-d9f3e6f60884.md) · *ft*
 - [Letter: Britain’s EU exit does not hinder qualified foreigners](341ac73c-a315-4035-a00a-2e927bf16b4a.md) · *ft*

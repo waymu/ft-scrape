@@ -1,6 +1,6 @@
 # 2026-03-20
 
-161 articles · [March 2026](../README.md)
+119 articles · [March 2026](../README.md)
 
 - [FT Crossword: Number 18,323](be533230-c8d1-48bd-9c26-4e1b4dc52fd9.md) · *ft*
 - [Supermicro drops 33% after co-founder charged with smuggling Nvidia chips to China](d605ebac-bfae-4cec-a7d9-8696f2a5d748.md) · *technology*
@@ -120,46 +120,4 @@
 - [UK lets US use British bases to strike Iranian missile sites targeting Strait of Hormuz](fa30d8c8-7de2-4013-a7b9-5ece5908dcb1.md) · *ft*
 - [Can Europe break free from US tech dominance? You asked, we answered](18aed4ff-365d-43a4-bbff-e9156f9b3ea3.md) · *technology*
 - [Elon Musk defrauded Twitter investors during buyout, jury finds](88161509-efe4-4b7b-8465-d66645b445d0.md) · *technology*
-- [Middle East war day 22 as it happened: Trump sets 48-hour deadline for Iran to open Strait of Hormuz](000ba892-9fcf-4fca-92c3-bcbf0de732a4.md) · *ft*
-- [Middle East war day 22 as it happened: Trump sets 48-hour deadline for Iran to open Strait of Hormuz](02ad56ee-9f60-4482-8501-934f652b1a6d.md) · *ft*
-- [Middle East war day 22 as it happened: Trump sets 48-hour deadline for Iran to open Strait of Hormuz](06cca13e-f587-469a-bcbd-1bbebc1e9e8f.md) · *ft*
-- [Middle East war day 22 as it happened: Trump sets 48-hour deadline for Iran to open Strait of Hormuz](1222a255-fc3b-4e73-aaad-46e9d2784ecc.md) · *ft*
-- [Middle East war day 22 as it happened: Trump sets 48-hour deadline for Iran to open Strait of Hormuz](19340e3d-1c71-4cd8-9f28-fd7987f4b2bc.md) · *ft*
-- [Middle East war day 22 as it happened: Trump sets 48-hour deadline for Iran to open Strait of Hormuz](19900500-914a-439e-95de-64cad6b90734.md) · *ft*
-- [Middle East war day 22 as it happened: Trump sets 48-hour deadline for Iran to open Strait of Hormuz](2043cbf3-8e47-431a-9e8e-b3e6ae153a4b.md) · *ft*
-- [Middle East war day 22 as it happened: Trump sets 48-hour deadline for Iran to open Strait of Hormuz](319e3208-190c-4e7e-ac66-34623122a91c.md) · *ft*
-- [Middle East war day 22 as it happened: Trump sets 48-hour deadline for Iran to open Strait of Hormuz](35cb7ac9-802b-4727-9d53-5141fb8914c2.md) · *ft*
-- [Middle East war day 22 as it happened: Trump sets 48-hour deadline for Iran to open Strait of Hormuz](3cc609d9-f653-49dd-b62e-e4e6d637c2f7.md) · *ft*
-- [Middle East war day 22 as it happened: Trump sets 48-hour deadline for Iran to open Strait of Hormuz](3e862d98-cd1d-402c-8b4f-d79d5097dd39.md) · *ft*
-- [Middle East war day 22 as it happened: Trump sets 48-hour deadline for Iran to open Strait of Hormuz](44839572-a3b3-4730-a7d2-5c51711ae0c5.md) · *ft*
-- [Middle East war day 22 as it happened: Trump sets 48-hour deadline for Iran to open Strait of Hormuz](5250a87e-c0ed-423a-a4fe-cc65593105ed.md) · *ft*
-- [Middle East war day 22 as it happened: Trump sets 48-hour deadline for Iran to open Strait of Hormuz](550ce228-24f8-4774-8434-705c6c3b1064.md) · *ft*
-- [Middle East war day 22 as it happened: Trump sets 48-hour deadline for Iran to open Strait of Hormuz](56ffe717-51ce-430b-8fc1-8d04beb09464.md) · *ft*
-- [Middle East war day 22 as it happened: Trump sets 48-hour deadline for Iran to open Strait of Hormuz](5c38c404-9f3b-4108-be97-019d043cddd0.md) · *markets*
-- [Middle East war day 22 as it happened: Trump sets 48-hour deadline for Iran to open Strait of Hormuz](612efc52-868c-4e92-9508-aeb166b92926.md) · *ft*
-- [Middle East war day 22 as it happened: Trump sets 48-hour deadline for Iran to open Strait of Hormuz](6bd3e9ad-1448-4009-80be-f045b0ce5acd.md) · *ft*
-- [Middle East war day 22 as it happened: Trump sets 48-hour deadline for Iran to open Strait of Hormuz](6c081f75-9445-44ea-94b0-cbbb4a838aa1.md) · *ft*
-- [Middle East war day 22 as it happened: Trump sets 48-hour deadline for Iran to open Strait of Hormuz](6ed9e0a6-b0a3-4f28-b746-9b2f403de473.md) · *ft*
-- [Middle East war day 22 as it happened: Trump sets 48-hour deadline for Iran to open Strait of Hormuz](71b2548e-53e6-43cc-a7cf-dfe939a1b1b8.md) · *ft*
-- [Middle East war day 22 as it happened: Trump sets 48-hour deadline for Iran to open Strait of Hormuz](77d60edf-a57f-4421-acc0-e4433b471edd.md) · *ft*
-- [Middle East war day 22 as it happened: Trump sets 48-hour deadline for Iran to open Strait of Hormuz](8034a6bd-574c-47fe-bc93-189502831b5b.md) · *ft*
-- [Middle East war day 22 as it happened: Trump sets 48-hour deadline for Iran to open Strait of Hormuz](810cd698-4991-428f-ba71-d2bc5c7d502b.md) · *ft*
-- [Middle East war day 22 as it happened: Trump sets 48-hour deadline for Iran to open Strait of Hormuz](841085f2-0684-452b-97fc-b355d81b51e4.md) · *ft*
-- [Middle East war day 22 as it happened: Trump sets 48-hour deadline for Iran to open Strait of Hormuz](8d7b21ca-73b3-4d05-8686-a6fc104c6596.md) · *ft*
-- [Middle East war day 22 as it happened: Trump sets 48-hour deadline for Iran to open Strait of Hormuz](90d35aeb-3e85-4887-9dc9-73d6fdddc797.md) · *ft*
-- [Middle East war day 22 as it happened: Trump sets 48-hour deadline for Iran to open Strait of Hormuz](99d84a15-e148-47e0-92ac-1b5c84bbd6f4.md) · *ft*
-- [Middle East war day 22 as it happened: Trump sets 48-hour deadline for Iran to open Strait of Hormuz](a4c042a0-1b7f-471f-bebc-128776b0b787.md) · *ft*
-- [Middle East war day 22 as it happened: Trump sets 48-hour deadline for Iran to open Strait of Hormuz](b54bd1e0-04a1-480a-9585-165bbfdd9b43.md) · *ft*
-- [Middle East war day 22 as it happened: Trump sets 48-hour deadline for Iran to open Strait of Hormuz](c05c6b8d-e76d-4955-b437-f2b39f5f4708.md) · *ft*
-- [Middle East war day 22 as it happened: Trump sets 48-hour deadline for Iran to open Strait of Hormuz](ca29874a-8a8f-4bc7-a79c-c35174b08013.md) · *ft*
-- [Middle East war day 22 as it happened: Trump sets 48-hour deadline for Iran to open Strait of Hormuz](ce0bedd2-470b-4caf-8868-ff2b71329984.md) · *ft*
-- [Middle East war day 22 as it happened: Trump sets 48-hour deadline for Iran to open Strait of Hormuz](d4658cda-5e70-4ef2-80b5-7728e287409e.md) · *ft*
-- [Middle East war day 22 as it happened: Trump sets 48-hour deadline for Iran to open Strait of Hormuz](d59d85a1-b30e-4cb8-8a83-50a2e71a1ac6.md) · *ft*
-- [Middle East war day 22 as it happened: Trump sets 48-hour deadline for Iran to open Strait of Hormuz](da987620-3027-4799-bb08-0ab13ec693be.md) · *ft*
-- [Middle East war day 22 as it happened: Trump sets 48-hour deadline for Iran to open Strait of Hormuz](db3c71f6-f434-4aa6-9926-5fa5c83f42ed.md) · *ft*
-- [Middle East war day 22 as it happened: Trump sets 48-hour deadline for Iran to open Strait of Hormuz](db401fc2-ab8c-4cab-80bc-4c8e961f609f.md) · *ft*
-- [Middle East war day 22 as it happened: Trump sets 48-hour deadline for Iran to open Strait of Hormuz](f14d5440-46c6-4619-b65a-ac54e029a498.md) · *ft*
-- [Middle East war day 22 as it happened: Trump sets 48-hour deadline for Iran to open Strait of Hormuz](f342fc26-689c-4834-a906-d2ee70841af5.md) · *ft*
-- [Middle East war day 22 as it happened: Trump sets 48-hour deadline for Iran to open Strait of Hormuz](f54e92d5-3d66-4db4-bf8c-83d40835c26a.md) · *ft*
-- [Middle East war day 22 as it happened: Trump sets 48-hour deadline for Iran to open Strait of Hormuz](f673c368-a527-4654-bef4-d1ca9541ce88.md) · *ft*
-- [Middle East war day 22 as it happened: Trump sets 48-hour deadline for Iran to open Strait of Hormuz](f7b445dc-e847-4173-9882-8a79b99218cd.md) · *ft*
+- [Middle East war day 22 as it happened: Trump sets 48-hour deadline for Iran to open Strait of Hormuz](5c38c404-9f3b-4108-be97-019d043cddd0.md) · *ft*

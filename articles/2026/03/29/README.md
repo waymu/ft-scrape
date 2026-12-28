@@ -1,6 +1,6 @@
 # 2026-03-29
 
-76 articles · [March 2026](../README.md)
+46 articles · [March 2026](../README.md)
 
 - [Sunday Number 138: News Puzzle](d25241f7-4f83-4e25-8049-2df628f2c078.md) · *ft*
 - [Indian conglomerate Vedanta to split in five next month](951cd2b2-b965-42c0-9b19-a6641b95c063.md) · *markets*
@@ -26,37 +26,7 @@
 - [The Pentagon-Anthropic dispute is a test of control](35e58efe-8601-4c33-af91-007659b679cc.md) · *technology*
 - [School politics class: It’s time to end Britain’s first-past-the-post election lottery](43f317d9-e6bb-44d7-8b17-ddd7163af833.md) · *ft*
 - [US High School Economics class: The cost of America’s sports betting habit](c779c718-486e-4174-95f2-33213539f7b0.md) · *ft*
-- [Middle East war day 30 as it happened: Benjamin Netanyahu to expand Israel’s invasion of Lebanon, Yemen’s Houthis claimed they launched a second attack on Israel.](01ad4d1d-67e5-475a-beee-04c7d4dc895f.md) · *ft*
-- [Middle East war day 30 as it happened: Benjamin Netanyahu to expand Israel’s invasion of Lebanon, Yemen’s Houthis claimed they launched a second attack on Israel.](051a26be-8bbb-4f00-9ea2-8fec54cd7512.md) · *ft*
-- [Middle East war day 30 as it happened: Benjamin Netanyahu to expand Israel’s invasion of Lebanon, Yemen’s Houthis claimed they launched a second attack on Israel.](06bd9ca7-af73-4a4e-9d6a-2750e7db0edf.md) · *ft*
 - [Middle East war day 30 as it happened: Benjamin Netanyahu to expand Israel’s invasion of Lebanon, Yemen’s Houthis claimed they launched a second attack on Israel.](21607fce-182d-45d1-bcf2-d2a78f9339cb.md) · *markets*
-- [Middle East war day 30 as it happened: Benjamin Netanyahu to expand Israel’s invasion of Lebanon, Yemen’s Houthis claimed they launched a second attack on Israel.](29ef8d0e-8839-43ae-bd13-7266bff0cb8e.md) · *ft*
-- [Middle East war day 30 as it happened: Benjamin Netanyahu to expand Israel’s invasion of Lebanon, Yemen’s Houthis claimed they launched a second attack on Israel.](340e385a-6323-4222-982c-44ec54f1dc39.md) · *ft*
-- [Middle East war day 30 as it happened: Benjamin Netanyahu to expand Israel’s invasion of Lebanon, Yemen’s Houthis claimed they launched a second attack on Israel.](3dd66504-7e44-4699-952d-bf7879882207.md) · *ft*
-- [Middle East war day 30 as it happened: Benjamin Netanyahu to expand Israel’s invasion of Lebanon, Yemen’s Houthis claimed they launched a second attack on Israel.](3fc61b0f-a526-41bb-aac6-b5365cd2e818.md) · *ft*
-- [Middle East war day 30 as it happened: Benjamin Netanyahu to expand Israel’s invasion of Lebanon, Yemen’s Houthis claimed they launched a second attack on Israel.](409dc7e8-f3d4-472f-a324-6210b495a91f.md) · *ft*
-- [Middle East war day 30 as it happened: Benjamin Netanyahu to expand Israel’s invasion of Lebanon, Yemen’s Houthis claimed they launched a second attack on Israel.](4cd154d9-a621-4d65-a7e4-70c798a11ca5.md) · *ft*
-- [Middle East war day 30 as it happened: Benjamin Netanyahu to expand Israel’s invasion of Lebanon, Yemen’s Houthis claimed they launched a second attack on Israel.](4e474148-e505-4b4f-8d1f-17cd0e2430ca.md) · *ft*
-- [Middle East war day 30 as it happened: Benjamin Netanyahu to expand Israel’s invasion of Lebanon, Yemen’s Houthis claimed they launched a second attack on Israel.](52c53c85-9ed6-49c9-8888-050332665e89.md) · *ft*
-- [Middle East war day 30 as it happened: Benjamin Netanyahu to expand Israel’s invasion of Lebanon, Yemen’s Houthis claimed they launched a second attack on Israel.](53f90b81-1cc2-417e-a519-2561efe5135c.md) · *ft*
-- [Middle East war day 30 as it happened: Benjamin Netanyahu to expand Israel’s invasion of Lebanon, Yemen’s Houthis claimed they launched a second attack on Israel.](6bc4ab7a-0391-4d13-8cba-e87ceee35fe2.md) · *ft*
-- [Middle East war day 30 as it happened: Benjamin Netanyahu to expand Israel’s invasion of Lebanon, Yemen’s Houthis claimed they launched a second attack on Israel.](7d6f8b37-445c-452e-bb7d-29a60712969c.md) · *ft*
-- [Middle East war day 30 as it happened: Benjamin Netanyahu to expand Israel’s invasion of Lebanon, Yemen’s Houthis claimed they launched a second attack on Israel.](7fd7b94d-253b-4637-bfc8-2402fecbe1d2.md) · *ft*
-- [Middle East war day 30 as it happened: Benjamin Netanyahu to expand Israel’s invasion of Lebanon, Yemen’s Houthis claimed they launched a second attack on Israel.](89ebbf83-208b-4368-9008-88c0f0540a7d.md) · *ft*
-- [Middle East war day 30 as it happened: Benjamin Netanyahu to expand Israel’s invasion of Lebanon, Yemen’s Houthis claimed they launched a second attack on Israel.](8e05c5e7-417e-4a1a-a70b-4ae91e8b3fd4.md) · *ft*
-- [Middle East war day 30 as it happened: Benjamin Netanyahu to expand Israel’s invasion of Lebanon, Yemen’s Houthis claimed they launched a second attack on Israel.](906bafe9-3245-41cf-978c-8b86833d2fc2.md) · *ft*
-- [Middle East war day 30 as it happened: Benjamin Netanyahu to expand Israel’s invasion of Lebanon, Yemen’s Houthis claimed they launched a second attack on Israel.](999a2c38-8430-4f60-96f3-34dcfda30a41.md) · *ft*
-- [Middle East war day 30 as it happened: Benjamin Netanyahu to expand Israel’s invasion of Lebanon, Yemen’s Houthis claimed they launched a second attack on Israel.](9d63f9c7-5455-49d7-b886-c95862423375.md) · *ft*
-- [Middle East war day 30 as it happened: Benjamin Netanyahu to expand Israel’s invasion of Lebanon, Yemen’s Houthis claimed they launched a second attack on Israel.](a28a1af6-d1bc-48bd-bdd0-590306ec5237.md) · *ft*
-- [Middle East war day 30 as it happened: Benjamin Netanyahu to expand Israel’s invasion of Lebanon, Yemen’s Houthis claimed they launched a second attack on Israel.](b6e8952c-4bc7-44f5-9136-dbbeeee5ad08.md) · *ft*
-- [Middle East war day 30 as it happened: Benjamin Netanyahu to expand Israel’s invasion of Lebanon, Yemen’s Houthis claimed they launched a second attack on Israel.](be85f071-a645-4e28-aebb-5f3d5746ddca.md) · *ft*
-- [Middle East war day 30 as it happened: Benjamin Netanyahu to expand Israel’s invasion of Lebanon, Yemen’s Houthis claimed they launched a second attack on Israel.](cc275b14-f2ce-462c-9240-25253797710f.md) · *ft*
-- [Middle East war day 30 as it happened: Benjamin Netanyahu to expand Israel’s invasion of Lebanon, Yemen’s Houthis claimed they launched a second attack on Israel.](d2e09074-3fc3-416c-ae01-5192652f25dd.md) · *ft*
-- [Middle East war day 30 as it happened: Benjamin Netanyahu to expand Israel’s invasion of Lebanon, Yemen’s Houthis claimed they launched a second attack on Israel.](d6c5fdaa-5796-4e93-99cc-f01ecce6cbd4.md) · *ft*
-- [Middle East war day 30 as it happened: Benjamin Netanyahu to expand Israel’s invasion of Lebanon, Yemen’s Houthis claimed they launched a second attack on Israel.](d8a1959a-58c4-40bf-b636-65fb3ec692e8.md) · *ft*
-- [Middle East war day 30 as it happened: Benjamin Netanyahu to expand Israel’s invasion of Lebanon, Yemen’s Houthis claimed they launched a second attack on Israel.](df99d40f-09fa-45df-b616-c2d527b9bbf0.md) · *ft*
-- [Middle East war day 30 as it happened: Benjamin Netanyahu to expand Israel’s invasion of Lebanon, Yemen’s Houthis claimed they launched a second attack on Israel.](ed982384-7c08-44fa-8d9f-ca0961ed77ea.md) · *ft*
-- [Middle East war day 30 as it happened: Benjamin Netanyahu to expand Israel’s invasion of Lebanon, Yemen’s Houthis claimed they launched a second attack on Israel.](f7087b92-16e7-4f34-8420-0efddcb7b6a2.md) · *ft*
 - [Iran’s aggression will bring Gulf countries closer to the US](d36bee82-d905-4e10-8bcd-7960ce832406.md) · *ft*
 - [Social media has been put on notice](dd7606e1-8350-4d88-8026-7afaaf5a23a5.md) · *ft-view*
 - [The Iran war will cement China’s superpower status](47edd17c-366f-42e4-b0cf-c20e065210d2.md) · *markets*

@@ -1,6 +1,6 @@
 # 2023-07-02
 
-71 articles · [July 2023](../README.md)
+42 articles · [July 2023](../README.md)
 
 - [Musk ignites backlash with move to limit number of Twitter posts users can view](1789b1bd-ff60-4608-a62b-890c1c8409d5.md) · *technology*
 - [‘We like Ikea, but it’s not working for us’: how Jesper Brodin dealt with unhappy customers](72b409ee-cec3-45d6-9e2e-453d72d11987.md) · *ft*
@@ -34,35 +34,6 @@
 - [Tesla delivers record number of cars as price cut pays off for Musk](537d10f8-83e7-4af9-b083-336720b7cced.md) · *technology*
 - [Police killing of teenager reopens old wounds for France’s minorities](0ea2827f-3643-4587-8738-6737f4dd4fb1.md) · *ft*
 - [FirstFT: Apple forced to slash Vision Pro headset production target](c4550f86-4a95-4240-9422-85e4b4f800a3.md) · *ft*
-- [News updates from July 3: March on Moscow was aimed at ‘mobilising society’, says Prigozhin, Tesla delivers record number of cars](04357712-aaae-46c2-8e6f-810beb423c6f.md) · *ft*
-- [News updates from July 3: March on Moscow was aimed at ‘mobilising society’, says Prigozhin, Tesla delivers record number of cars](16167ce5-ef45-4503-aa44-288abad71f31.md) · *ft*
-- [News updates from July 3: March on Moscow was aimed at ‘mobilising society’, says Prigozhin, Tesla delivers record number of cars](1c17a2d5-0862-4fab-980c-24011a3816b9.md) · *ft*
-- [News updates from July 3: March on Moscow was aimed at ‘mobilising society’, says Prigozhin, Tesla delivers record number of cars](32090f0e-472f-462f-9f4e-d7fb02f23ef0.md) · *ft*
-- [News updates from July 3: March on Moscow was aimed at ‘mobilising society’, says Prigozhin, Tesla delivers record number of cars](341684b0-b70d-48aa-96ba-a3794f89a814.md) · *ft*
-- [News updates from July 3: March on Moscow was aimed at ‘mobilising society’, says Prigozhin, Tesla delivers record number of cars](3536aff6-1685-4d74-943a-d072b0f27e70.md) · *ft*
-- [News updates from July 3: March on Moscow was aimed at ‘mobilising society’, says Prigozhin, Tesla delivers record number of cars](3ae8e9bf-e5e5-4443-90de-42c07ab2b7cf.md) · *ft*
-- [News updates from July 3: March on Moscow was aimed at ‘mobilising society’, says Prigozhin, Tesla delivers record number of cars](42ea65ba-7ef2-4ab4-9044-477dab12aabe.md) · *ft*
-- [News updates from July 3: March on Moscow was aimed at ‘mobilising society’, says Prigozhin, Tesla delivers record number of cars](4352a1c5-67df-4449-a283-8d0d5e62f181.md) · *ft*
-- [News updates from July 3: March on Moscow was aimed at ‘mobilising society’, says Prigozhin, Tesla delivers record number of cars](5bf6b49b-f515-4adc-baeb-d56d3efe7330.md) · *ft*
-- [News updates from July 3: March on Moscow was aimed at ‘mobilising society’, says Prigozhin, Tesla delivers record number of cars](6e00d305-93be-4474-a3d0-6b2679885cc1.md) · *ft*
-- [News updates from July 3: March on Moscow was aimed at ‘mobilising society’, says Prigozhin, Tesla delivers record number of cars](7520fd4b-339a-4e57-8e4e-b6143557f9f3.md) · *ft*
-- [News updates from July 3: March on Moscow was aimed at ‘mobilising society’, says Prigozhin, Tesla delivers record number of cars](778f606a-c89f-4d0d-b833-f8aaf026d988.md) · *ft*
-- [News updates from July 3: March on Moscow was aimed at ‘mobilising society’, says Prigozhin, Tesla delivers record number of cars](78817498-3331-4b01-8da9-28bb07f15d80.md) · *ft*
-- [News updates from July 3: March on Moscow was aimed at ‘mobilising society’, says Prigozhin, Tesla delivers record number of cars](7cce3978-23c3-4d7c-a60c-4f5e83733ba9.md) · *ft*
-- [News updates from July 3: March on Moscow was aimed at ‘mobilising society’, says Prigozhin, Tesla delivers record number of cars](80b25219-e0ea-46c2-83b7-94f195d86e2f.md) · *ft*
-- [News updates from July 3: March on Moscow was aimed at ‘mobilising society’, says Prigozhin, Tesla delivers record number of cars](9b2db5b9-36f8-4a21-92f0-aa89f4624e23.md) · *ft*
-- [News updates from July 3: March on Moscow was aimed at ‘mobilising society’, says Prigozhin, Tesla delivers record number of cars](9d229703-9ff3-467f-8deb-21b9524617af.md) · *ft*
-- [News updates from July 3: March on Moscow was aimed at ‘mobilising society’, says Prigozhin, Tesla delivers record number of cars](9ef682b6-9131-436c-8139-dd3f13d6e048.md) · *ft*
-- [News updates from July 3: March on Moscow was aimed at ‘mobilising society’, says Prigozhin, Tesla delivers record number of cars](9fce2d99-a20b-4edc-a202-eccf90b70884.md) · *ft*
-- [News updates from July 3: March on Moscow was aimed at ‘mobilising society’, says Prigozhin, Tesla delivers record number of cars](aba29438-ce30-483e-8ec6-c982c40b3122.md) · *ft*
-- [News updates from July 3: March on Moscow was aimed at ‘mobilising society’, says Prigozhin, Tesla delivers record number of cars](b367a35b-fdb5-4c61-bb41-003957eccfc6.md) · *ft*
-- [News updates from July 3: March on Moscow was aimed at ‘mobilising society’, says Prigozhin, Tesla delivers record number of cars](b98f4294-4c6d-4572-a2a9-8511c5e9d1e2.md) · *ft*
-- [News updates from July 3: March on Moscow was aimed at ‘mobilising society’, says Prigozhin, Tesla delivers record number of cars](bc03ecb5-bb6b-46d3-a13d-ccb1e9712cb8.md) · *ft*
-- [News updates from July 3: March on Moscow was aimed at ‘mobilising society’, says Prigozhin, Tesla delivers record number of cars](c0d9420b-b893-4ccc-a49a-3669314a3ae8.md) · *ft*
-- [News updates from July 3: March on Moscow was aimed at ‘mobilising society’, says Prigozhin, Tesla delivers record number of cars](c71a88e9-fbc4-464f-bd5b-76ca0e7119e7.md) · *ft*
-- [News updates from July 3: March on Moscow was aimed at ‘mobilising society’, says Prigozhin, Tesla delivers record number of cars](cce79059-6530-4798-a2af-c68d3f6b8061.md) · *ft*
-- [News updates from July 3: March on Moscow was aimed at ‘mobilising society’, says Prigozhin, Tesla delivers record number of cars](e4f4fdc2-df1c-4803-84d3-9aedd642efe8.md) · *ft*
-- [News updates from July 3: March on Moscow was aimed at ‘mobilising society’, says Prigozhin, Tesla delivers record number of cars](f3ace9b8-eae9-4348-bd6e-faec618d5ef4.md) · *ft*
 - [News updates from July 3: March on Moscow was aimed at ‘mobilising society’, says Prigozhin, Tesla delivers record number of cars](fe64b646-053c-4bb0-bd8f-8ac9156fed92.md) · *ft*
 - [FT Crossword: Number 17,458](d1b74d6a-6e63-4eb0-98a0-e122f14ec5cc.md) · *ft*
 - [Japan’s food producers aim to cultivate a taste for fake fish](63397cbb-7943-46cd-a66d-590fb186e4e0.md) · *ft*

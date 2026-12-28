@@ -1,6 +1,6 @@
 # 2024-03-03
 
-86 articles · [March 2024](../README.md)
+49 articles · [March 2024](../README.md)
 
 - [Sunday Number 34: World Puzzle](c1ebfbd8-1ae4-4167-9328-1a3949f15a56.md) · *ft*
 - [Geography class: AI boom sparks concern over Big Tech’s water consumption](a5a20823-d26f-4701-8afa-18a46a2eea98.md) · *ft*
@@ -50,41 +50,4 @@
 - [Iran election turnout slumps as hardliners prevail](c2e621aa-d5c3-498b-9e00-c114b2d31776.md) · *ft*
 - [Jeremy Hunt lines up personal tax cuts for Budget](1b4f19d7-c7e5-4d16-a7c1-1c12ec0d0592.md) · *ft*
 - [FirstFT: John Kerry vows to keep on working to finance climate transition](c87f3fda-41f3-4954-b81d-3c841741585f.md) · *ft*
-- [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](02509c37-798c-4625-a3d2-7e5116721f0a.md) · *ft*
-- [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](0d11e0be-111c-46fc-ac3a-b6584ac2ff99.md) · *ft*
-- [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](0fc81810-885d-483b-b503-17b0eb053019.md) · *ft*
-- [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](10ed8e38-f3a8-4eea-bb3c-9913c6d8cb2e.md) · *ft*
-- [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](227b735e-c3c9-4941-8f1b-5b3eb848e137.md) · *ft*
-- [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](250b8dca-d2dc-4c96-b4be-36f5c1eb9fac.md) · *ft*
-- [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](268f7890-9535-47a1-87ef-46dfabbc98ca.md) · *ft*
-- [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](294efd49-48a4-4511-b0ff-f2e4ebee581a.md) · *ft*
-- [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](31863b9b-85c0-48d4-a3b2-8a195c62bf3e.md) · *ft*
-- [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](33969e19-0b46-4ee8-88ff-c645ddcddc5b.md) · *ft*
-- [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](3670c2e2-eb62-4c7e-87b3-f0f5938a3429.md) · *ft*
-- [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](39c5d048-aa12-4c76-ad2a-3241ed83d8d0.md) · *ft*
-- [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](3c5506b4-acd3-4403-a7fe-99ef1c10a7a5.md) · *ft*
-- [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](3d7ee2ba-0aac-4c91-ac7d-b416b620f5b3.md) · *ft*
-- [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](42b5e4bd-a940-4146-9ccf-f321bbc39de0.md) · *ft*
-- [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](533fe701-64fa-4b5c-a0f2-a93506c54415.md) · *ft*
-- [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](5436a6f8-679b-4cd8-b819-eccc31b84ffe.md) · *ft*
-- [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](5ddf7237-0cc7-4d77-9ec7-e22f8e380339.md) · *ft*
-- [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](7db22572-0450-4c9a-8ebb-6c9926c424b7.md) · *ft*
-- [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](80f63240-5caa-4dc5-a819-7f9b8209134a.md) · *ft*
-- [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](89103a00-86b0-4778-b11e-648e703a4e33.md) · *ft*
-- [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](a23f438e-c661-4b89-bd87-85470eb1df16.md) · *ft*
-- [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](a97ae07d-c90a-4d71-a498-5f7e9d540bb5.md) · *ft*
-- [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](a99b9c60-696f-4753-8c8e-708d741b188b.md) · *ft*
-- [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](aba13b1f-d64a-4e11-8430-95389fe64bc4.md) · *ft*
-- [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](ad1ea929-d0f4-445d-9872-7f0e35baf5e0.md) · *ft*
-- [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](ad789c68-faff-466a-aaae-021e839cdd9d.md) · *ft*
-- [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](aeb489ad-798e-4ca1-b102-ea296a1c012b.md) · *ft*
-- [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](c3feaa73-0fbc-4048-9a9c-e7b485743cac.md) · *ft*
-- [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](ce2953eb-418c-4b88-ab5d-123ea8532e05.md) · *ft*
-- [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](ce97b32f-db17-4047-a468-699385b34acf.md) · *ft*
 - [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](d6f5a71b-175c-4f76-8a7d-efe3062dce61.md) · *equities*
-- [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](db3db0f9-787d-46b9-a2f3-16e7424508be.md) · *ft*
-- [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](e5402e68-b1f3-488b-876e-ecfa872d2c7c.md) · *ft*
-- [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](eec5fa96-8190-4cb2-afbd-9b9a4f0d3c01.md) · *ft*
-- [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](f2d6c406-3c08-4832-bafa-9e80b0e64e4f.md) · *ft*
-- [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](f5790f39-00f6-4960-ab4b-371e7f11f564.md) · *ft*
-- [News updates from March 4: US Supreme Court rules Trump can remain on Colorado ballot; aviation regulator finds compliance issues at Boeing](fe7680ef-641b-456c-9aa7-d4976ad9101b.md) · *ft*

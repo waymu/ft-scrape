@@ -1,6 +1,6 @@
 # 2022-10-05
 
-150 articles · [October 2022](../README.md)
+109 articles · [October 2022](../README.md)
 
 - [Letter: Bearing all the hallmarks](4f0a400c-5931-4fbe-94ee-77cf5047afe9.md) · *ft*
 - [Letter: Cool-headed commentary on why this is not a crisis](db25bb41-3565-49d6-8820-8555f4cc8f7f.md) · *ft*
@@ -97,48 +97,7 @@
 - [Investors reap big rewards from bets on Elon Musk closing Twitter deal](ce93702d-4106-418c-b5c3-43d5ccf348c8.md) · *technology*
 - [FirstFT: White House accuses Opec+ of aligning with Russia](b0c7f8d7-43fe-446d-8b5c-24829db22d5b.md) · *martin-wolf* (gillian-tett)
 - [UFC rival One Championship looks beyond Asian market](f4c9f9a3-2fee-42b0-ab05-81e992561ac2.md) · *ft*
-- [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](04a1d3e5-77be-4b92-9be7-deb4bd4f037a.md) · *ft*
-- [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](0da3463a-a86d-4b8e-b0c6-e3bab6f02238.md) · *ft*
-- [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](14a071a2-8bf4-4f3e-9d66-3a4169021aab.md) · *ft*
-- [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](168b3bf1-243a-4973-9a0d-8f66f7610af6.md) · *ft*
-- [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](16abd3ad-3908-49fc-b87e-417c0f110ea5.md) · *ft*
-- [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](183f1e68-5791-4866-8452-a447e8115a87.md) · *ft*
-- [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](1a43680b-fd41-4ba6-ac40-99f335058d4f.md) · *ft*
-- [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](1c784f65-eea6-40ea-ba6f-e3e645636a95.md) · *ft*
-- [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](2abcbaae-0a83-45a2-a494-963fa80193f9.md) · *ft*
-- [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](2d07d8b5-5e1a-4462-8a70-6902dcb9514e.md) · *ft*
-- [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](33b336b6-b9ca-4987-939c-fee77d3550e8.md) · *ft*
-- [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](34d09ea7-88fb-4e72-a8b5-13bd84eda356.md) · *ft*
-- [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](3c8a458e-5f36-49cb-9b99-98d499423f02.md) · *ft*
-- [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](44b979c5-ffd2-41a1-8372-16a972f15d07.md) · *ft*
-- [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](4dcec2ec-817f-48d7-8fa3-4c9c2f7fa1a4.md) · *ft*
-- [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](577da455-1676-41ac-a365-d5cabd8ffb6e.md) · *ft*
-- [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](6be420b8-a0bd-4ae7-b106-702fb75d0032.md) · *ft*
-- [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](73e59643-9aa5-4add-b94c-ac9efb240c07.md) · *ft*
-- [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](768cc31e-b2a3-4655-9068-ab85aa460edb.md) · *ft*
-- [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](7cc9da22-4ab0-4577-98fb-83af99ef7799.md) · *ft*
-- [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](7d093b2d-b0b4-44c0-8565-1a708785d5e3.md) · *ft*
-- [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](81277ba0-dc7f-4bd3-a214-b29e21e99266.md) · *ft*
-- [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](85a4891e-d0b9-4523-99fe-505bcf48d6b9.md) · *ft*
-- [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](8c3608c2-b4f6-42a3-85e7-0e8997e39511.md) · *ft*
-- [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](8e16a8f1-34da-4ce7-8d99-096a451400c7.md) · *ft*
-- [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](91416d03-82ea-475a-97b7-ae4bf58d95fc.md) · *ft*
-- [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](9f01a1ea-a424-4c14-823d-def85aeb082a.md) · *ft*
-- [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](a3ee487d-53dd-490b-bb16-32693d669557.md) · *ft*
-- [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](accda2c3-0136-403d-8850-6518394e5f93.md) · *ft*
-- [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](b17d5bc2-b658-4df7-8a8b-4b283cd9f6f3.md) · *ft*
-- [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](b8d99174-ec63-44c9-b61c-d7996dedf3bd.md) · *ft*
-- [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](b91bfedc-69bb-4a5b-872b-d4f2fb30baab.md) · *ft*
-- [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](c3751496-2c1d-47a2-86d3-2c932354a2a0.md) · *ft*
 - [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](c907698c-a286-4685-b4ef-4805d497fb0a.md) · *ft*
-- [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](d04b130d-a324-41db-83b5-0267831870c4.md) · *ft*
-- [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](da6b9fa1-edea-4c5d-a52c-5d6a9bcc36ac.md) · *ft*
-- [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](ddc6cef5-6a7b-44af-a556-cacaf2167129.md) · *ft*
-- [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](de418aee-cd2b-4869-8455-7d0c96c549d8.md) · *ft*
-- [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](e1679e20-1ef2-45be-81a8-66fbab3f81f0.md) · *ft*
-- [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](e9addf1b-aed3-4ce1-a555-793c69648cf4.md) · *ft*
-- [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](ef226c58-13c6-4c04-9692-77bb0004cfc4.md) · *ft*
-- [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](f24b422a-affb-43f2-a805-02abd8a5fb4d.md) · *ft*
 - [Second rating agency cuts UK outlook in wake of mini-Budget](88e5d6a1-82b3-460c-872d-d839e0a7bed3.md) · *ft*
 - [Twitter/X.com: lessons from WeChat suggest Musk will struggle to create a super app](71be98b4-b835-4dd0-8872-c745733ef650.md) · *lex* (technology)
 - [FT Crossword: Number 17,218](27986549-7db2-46e1-8696-3f95324c4151.md) · *ft*

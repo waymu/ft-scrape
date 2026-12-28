@@ -1,6 +1,6 @@
 # 2024-08-05
 
-154 articles · [August 2024](../README.md)
+112 articles · [August 2024](../README.md)
 
 - [Letter: It’s not just car numbers in China that have multiplied](b1bc81a3-3de5-4280-9ff1-6f3de61efc39.md) · *ft*
 - [Letter: Cancer story — educational but also heart-wrenching](d6cce1ff-971e-4866-8dee-48c740a9c89a.md) · *ft*
@@ -102,49 +102,7 @@
 - [Google loses landmark US antitrust case over search dominance](8896a83a-74ac-49e5-9296-3545b1094919.md) · *technology*
 - [UN sacks nine staff over possible role in October 7 Hamas attack on Israel](19cfe181-fbf9-4184-a1c6-3fc8edab7ea7.md) · *ft*
 - [FirstFT: ‘Monopolist’ Google loses landmark antitrust case](139e47a6-e0cd-4b5c-8695-795c84303655.md) · *martin-wolf*
-- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](01fe7231-2842-4d23-ba6f-02379e55a08f.md) · *ft*
-- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](04490e16-fe46-4f19-b29a-1b670781fb5b.md) · *ft*
-- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](12ebf71e-6293-4252-8c0c-e69e952104dd.md) · *ft*
-- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](1323b284-5775-4b2c-b0f1-4a7db2004782.md) · *ft*
-- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](14628e9d-26d7-4022-bee7-c27f35e9987f.md) · *ft*
-- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](17ca9b2f-550d-4281-b201-d3f986f88dba.md) · *ft*
-- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](1866c7d2-69fd-493f-9550-4905149deb5f.md) · *ft*
-- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](1c7d9b72-fc9f-4536-a722-0e22c4c4f0d0.md) · *ft*
-- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](1cc7fd6c-7d68-4743-bb90-9d46cb7e45aa.md) · *ft*
-- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](36671278-9872-4c50-a77a-68abc49fad28.md) · *ft*
-- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](3726ddb1-885a-4ed3-9adb-00b15ef11e11.md) · *ft*
-- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](3adda4a8-25af-4632-871a-a1ab3ce17a2d.md) · *ft*
-- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](4316e07a-af2e-4355-ad58-1a174da05b4b.md) · *ft*
-- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](46a67ec9-853a-40aa-98b4-47a2e6944f56.md) · *ft*
-- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](4bb5e44d-d57a-4e81-a026-12c019ea41cb.md) · *ft*
-- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](4e2908c3-bee3-441d-acc7-4a34712e6288.md) · *ft*
-- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](53255d09-32fc-44b8-b043-cb31709ca237.md) · *ft*
-- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](5533f9c3-deff-45dc-9219-34dadd83dd31.md) · *ft*
-- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](5a787bf8-8cac-4ee8-9092-0dace5ae4710.md) · *ft*
-- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](5f37e7eb-bd6e-4571-a42c-67c16cb187b3.md) · *ft*
-- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](68a5fcbf-b2e0-42ab-aafa-9441878e90f6.md) · *ft*
-- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](69b7cd8a-2d93-4f23-bbcd-a311e3f90755.md) · *ft*
-- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](708ad6da-1c07-4c60-9e7f-c91789c44ac9.md) · *ft*
-- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](7945c9cb-5453-49a8-9dff-a567fea03d28.md) · *ft*
-- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](7ff35c86-53ff-44c0-bdd1-f4542a1284db.md) · *ft*
-- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](8b4a0d03-a725-40b8-b255-cd664b7cd68b.md) · *ft*
-- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](8f6f230e-2d64-41df-93f9-37c772556fd9.md) · *ft*
-- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](9924612b-a1ef-4d51-bcb0-65fa360af049.md) · *ft*
-- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](9d0a2d04-69b8-4300-a8d8-5aa5dd911f02.md) · *ft*
-- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](9e0b8e60-1a8c-4750-b7f9-d0737c463d91.md) · *ft*
-- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](a174c3aa-4545-4ff8-91e8-121039dada64.md) · *ft*
-- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](a338a52c-80dd-4252-bbf2-23f26b519109.md) · *ft*
-- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](a447e85b-fafe-425e-ae0f-e67f4326cfd8.md) · *ft*
 - [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](acbdfd1f-7549-437d-9e64-02b1f40cddc6.md) · *ft*
-- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](b22360a4-3b2e-4aa6-a6a9-dfa3a4616384.md) · *ft*
-- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](bf71cf75-0174-4a65-95b5-59962ab7593c.md) · *ft*
-- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](cc94f2f6-427a-4db0-8f1a-22b87dd9ffc8.md) · *ft*
-- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](d6e9e2e6-3f75-43ef-b58a-2c45c2f449c0.md) · *ft*
-- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](dac2a285-863b-40cb-a925-5fb89e79dbd1.md) · *ft*
-- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](dc373d19-2246-4cd2-98fd-1532ca0bc7b8.md) · *ft*
-- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](e9619ee6-52fc-428b-a410-f5ab8696078c.md) · *ft*
-- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](f2aea44d-a68e-4e18-910f-1356395d4d54.md) · *ft*
-- [News updates from August 6: Kamala Harris chooses Tim Walz as running mate; Hamas picks Sinwar as new leader](f9cffafd-c28b-4127-9367-c53473ba0cc4.md) · *ft*
 - [FT Crossword: Number 17,807](8cdfdc4f-8326-43f2-a0b9-0ff76deaa800.md) · *ft*
 - [Letter: Here are some of the issues pension reform must solve](fb59379e-207b-4c4e-86b2-edd78f86eaa6.md) · *ft*
 - [Letter: Mogul, magnate or tycoon: what’s the pecking order?](a888c17e-6725-4843-9798-fffb12c1ea30.md) · *ft*

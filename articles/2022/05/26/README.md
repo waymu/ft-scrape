@@ -1,6 +1,6 @@
 # 2022-05-26
 
-155 articles · [May 2022](../README.md)
+122 articles · [May 2022](../README.md)
 
 - [China turns a blind eye to labour violations to spur economy](95eef31a-eb04-40e2-8fad-5dc38a0d6cb7.md) · *ft*
 - [Letter: If FT Letters can do it, why can’t the BoE?](2de22ce0-34b5-4783-8dbd-51c287e979ea.md) · *ft*
@@ -118,40 +118,7 @@
 - [FirstFT: Police defend handling of Texas shooting](c02e6158-7b05-441a-bb0b-79bd44bc5236.md) · *gillian-tett*
 - [Geetanjali Shree and Daisy Rockwell win International Booker Prize for Tomb of Sand](60c76995-5c8e-424c-88d9-8671ba673084.md) · *ft*
 - [Correction: Venture Global LNG](623c90e0-a552-4d52-ba3d-0e624d023770.md) · *ft*
-- [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](08202d29-4515-4e0b-bf64-ec3f7cda7fb4.md) · *ft*
-- [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](0864d35b-2d9b-481d-a24e-79c176c74598.md) · *ft*
-- [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](0e28114e-04cf-4291-b694-fa77ace1fa76.md) · *ft*
-- [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](11cb4b24-0e7b-4188-b0d2-45ce7a9f3752.md) · *ft*
-- [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](19a995e1-b735-4d82-999a-233f4aefecb9.md) · *ft*
-- [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](19b61c37-f89a-40bc-9888-92356567dd1f.md) · *ft*
-- [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](2052ef00-5bc5-4af1-a812-bae43c0d5be3.md) · *ft*
-- [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](27973564-a0b6-4fd6-b968-b88fb36b4d6e.md) · *ft*
-- [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](2aeca893-e5f8-4d1c-86b4-fe2fe8fd7e11.md) · *ft*
-- [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](306d0382-1606-4d68-93b5-f2ef4eee0e01.md) · *ft*
-- [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](4ab27ab9-7c20-4c7a-bed5-0ac36c29637e.md) · *ft*
-- [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](4c9a6fc7-9f11-45ce-8b05-93d4d061e88a.md) · *ft*
-- [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](51cde008-b35a-493b-b419-d01a25ab3b25.md) · *ft*
-- [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](5be21d99-b07d-429d-bd99-c8b8d78f84ac.md) · *ft*
 - [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](62de8720-77eb-4983-91ef-497afeb2ed6d.md) · *ft*
-- [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](66c00b51-d2a2-40c9-a97e-7fef37a7ee56.md) · *ft*
-- [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](6b5c186e-cc33-4044-b9c4-9f3d7db6a607.md) · *ft*
-- [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](6ee3fcf8-dd77-48c7-a07a-43f11925e663.md) · *ft*
-- [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](7009d0b8-3cd5-47ad-b02e-8fc6b9e568cb.md) · *ft*
-- [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](8c42acad-1067-4618-b828-27e9138426a2.md) · *ft*
-- [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](9dc3a542-8c13-4ed2-b753-0f529eec0d1e.md) · *ft*
-- [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](a34730b2-6afe-4d94-9fbb-b545a4f88c79.md) · *ft*
-- [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](a8227dfa-69c6-48dd-b11a-a5896bea5a50.md) · *ft*
-- [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](a9a3189b-a5da-4e2f-ab08-1e549e5ece64.md) · *ft*
-- [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](b131654d-6a16-4069-bace-37b9668b9c44.md) · *ft*
-- [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](b80d8420-8736-4eac-b93e-aad4fe0d054a.md) · *ft*
-- [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](ba85aad3-ab55-4b7f-8fc8-42a96222b689.md) · *ft*
-- [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](bf118781-6e27-4da9-ad2f-95a54c72b29a.md) · *ft*
-- [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](cbff8102-43ad-4ede-a39a-aeb1c12fe550.md) · *ft*
-- [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](cde8ca5e-c210-48b5-a64f-000558c9d35f.md) · *ft*
-- [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](d0fb3021-8356-4eca-843f-4d1dfd3c8985.md) · *ft*
-- [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](d5201025-38a5-4a24-9cb9-9c3aa9fbe2d9.md) · *ft*
-- [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](d69575c3-d3c1-4db1-9da9-d10b38b71b7d.md) · *ft*
-- [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](db13db93-2fe9-4db7-8fbe-b21941202b77.md) · *ft*
 - [FT Crossword: Number 17,105](71e3b000-0809-461c-92f3-e62df7c7780d.md) · *ft*
 - [Letter: Developing Cumbrian coal is plain common sense](aaaa8649-1e0f-4ff6-9fa5-d4876f989a8a.md) · *ft*
 - [Letter: HSBC contrarian sticks to ‘markets know best’ mantra](8912276a-aeaf-474f-881d-c3d34c3f39a3.md) · *ft*

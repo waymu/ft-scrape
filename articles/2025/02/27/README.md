@@ -1,6 +1,6 @@
 # 2025-02-27
 
-168 articles · [February 2025](../README.md)
+131 articles · [February 2025](../README.md)
 
 - [Letter: Pity to sully FT Weekend](09512009-acdd-4390-bdb4-997dbfef8751.md) · *ft*
 - [FT Crossword: Number 17,986](debf7bed-d23b-403d-b197-67300c2c0eab.md) · *ft*
@@ -106,44 +106,7 @@
 - [Santander executive under criminal investigation in Brazil](2dd92851-8bb8-43a1-86e5-fe86ae334f95.md) · *ft*
 - [Vladimir Putin hopeful after US talks on Ukraine ceasefire](9373ca1c-649b-4b62-94e4-68e1b3f5b320.md) · *ft*
 - [Salad-serving super-stocks attempt to prolong their shelf life](83996edc-1d44-4a89-97f4-c8bc60f6bc49.md) · *lex*
-- [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](0f92517a-91d4-44f9-9d8a-cdc64fd4c3e7.md) · *ft*
-- [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](17f7bb9b-8743-43b5-a559-fd98fd669680.md) · *ft*
-- [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](199fb977-a600-4e7b-8be4-cbf165e14428.md) · *ft*
-- [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](22180f2e-f083-41fa-b47d-0b86b786f8fb.md) · *ft*
-- [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](24743ac6-62c2-4d3d-a067-72c2a76967f0.md) · *ft*
-- [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](2daa2d9d-f793-4ac4-84b3-b0a20fd445c3.md) · *ft*
-- [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](3557d4a6-7567-4a4b-86e7-a5b5f2f52850.md) · *ft*
-- [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](356f96d6-bb04-44a2-b964-b96fd064c956.md) · *ft*
-- [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](3afe8b19-6615-41d0-8bb7-88e12f80299f.md) · *ft*
-- [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](3e753dba-39fb-44b1-9ff0-1e058036cfe6.md) · *ft*
-- [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](47aa2bfc-0938-4b83-88b3-d58241e61424.md) · *ft*
-- [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](53bf9803-fffc-4c57-ae97-ba6810315b08.md) · *ft*
-- [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](5fa6eec2-2b22-4572-a91b-b116446d3df1.md) · *ft*
-- [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](63f322c9-ef62-470c-b49a-2dd50525c5c0.md) · *ft*
-- [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](6dd677a0-4bb5-43f6-813d-12f597c177f1.md) · *ft*
-- [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](6eb2f03c-fca3-44a9-80ed-7250775f0e61.md) · *ft*
-- [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](756c1826-3d9b-499e-af0a-7d3fcdbfd7ae.md) · *ft*
-- [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](7f71e2a2-90bc-4810-90f3-0885cfb9b155.md) · *ft*
-- [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](82990623-5300-4175-bef8-cc1dc3f4cb5f.md) · *ft*
-- [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](998399b4-f456-48fd-a79c-52929e03f62d.md) · *ft*
-- [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](9c3cdea7-72c7-4009-8930-97d6b037afbf.md) · *ft*
-- [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](a0fd1c8c-648c-4040-bb42-409301eb1d9c.md) · *ft*
-- [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](a20f2f13-5578-48d1-ad9b-74e0c496e49e.md) · *ft*
-- [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](a31bdf2c-012b-4bf8-9d3e-756d4db9dfac.md) · *ft*
 - [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](a56d1e25-547a-4aaf-8802-aa31a31bdf1f.md) · *ft*
-- [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](aeef9d76-6590-4e08-96e6-bed0a65a336f.md) · *ft*
-- [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](b5160b2e-ca8f-4135-ad3e-13a909094e85.md) · *ft*
-- [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](b7646574-20ee-4c4b-8ae2-83deeb1a56f8.md) · *ft*
-- [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](be7691ad-bd14-4e1e-9396-8bbdc87d85b5.md) · *ft*
-- [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](c50137ef-581e-4bcd-ac6f-52d66625ac14.md) · *ft*
-- [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](c76188ec-5976-4517-a7a5-208bfbd12bb0.md) · *ft*
-- [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](cd370911-390d-481a-a46f-1724c5978086.md) · *ft*
-- [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](d0769282-9e84-416e-9fad-6dc3f2e90b29.md) · *ft*
-- [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](d1c77a90-9ed3-4423-ac25-efd0e4c3f6ac.md) · *ft*
-- [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](dfc11f32-92f8-47e8-ac7c-516913a651eb.md) · *ft*
-- [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](e4f377a1-dec5-4ff6-bbfc-7e51d494f768.md) · *ft*
-- [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](f465043e-0ec6-4516-9ea3-ada04e6a7e67.md) · *ft*
-- [Trump-Starmer meeting as it happened: US is working on trade deal with the UK that could spare Britain from tariffs](ff4d79d4-a40c-4a3d-afeb-478038710311.md) · *ft*
 - [G20 finance chiefs fail to agree joint communique after trade and climate clashes](9c6e46c8-4571-4747-83cf-2937f3173f08.md) · *ft*
 - [Ernest Cole: Lost and Found film review — inspiring portrait of a forgotten photographer](0b8d1c07-3f55-4a03-90f9-8d15d55328cf.md) · *ft*
 - [The Summer with Carmen film review — Greek comedy of sun, sex and screenwriting](3ccecd68-db2c-40d7-870a-934a29742ccd.md) · *ft*

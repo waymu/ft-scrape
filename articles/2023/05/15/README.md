@@ -1,6 +1,6 @@
 # 2023-05-15
 
-167 articles · [May 2023](../README.md)
+125 articles · [May 2023](../README.md)
 
 - [Letter: Harmonising accounting practice can create discord](efa516b7-25ac-402b-b250-9864c2f8ea72.md) · *ft*
 - [Letter: On China, don’t elide trade with national security](74d941a9-b48b-46d7-ad67-f4764995ceea.md) · *ft*
@@ -114,49 +114,7 @@
 - [Janet Yellen warns of jump in US borrowing costs amid debt ceiling stand-off](37038af8-8722-4754-983a-31e77fd46506.md) · *markets*
 - [FirstFT: Ford to scale back in China](ecea0612-e64c-4ca6-93dc-b1af6cc6e231.md) · *martin-wolf*
 - [Correction: Babylon](7beaa1eb-80ae-4217-af85-ed1aed8c9ca7.md) · *ft*
-- [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](0728519a-b7d8-4f1c-bfee-0ecec5d9760b.md) · *ft*
-- [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](0731b5ef-fa95-4103-baaa-45dfe14f2737.md) · *ft*
-- [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](08902dce-6ace-405f-aef7-055ff0cb68f3.md) · *ft*
-- [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](0abdbf92-289c-4820-911e-5a3e762137f7.md) · *ft*
-- [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](0c44a7d2-2f6b-485b-ae25-6747724098ef.md) · *ft*
-- [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](16ea8be7-4ce3-4ece-9976-ed3fcea6322f.md) · *ft*
-- [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](197e0954-2626-4b41-aaeb-864ac9a99018.md) · *ft*
-- [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](229c311e-df52-47c4-9c0c-d50a36966699.md) · *ft*
-- [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](24e0434b-9ad7-4399-8110-67bdc619f0e8.md) · *ft*
-- [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](258f6c54-8a3b-40f5-82b9-7f0c53a5514f.md) · *ft*
-- [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](2a19a960-9687-4b5c-9631-89debe14eddf.md) · *ft*
-- [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](2e1d3d2a-b993-4fea-bc69-2f8ce4d06925.md) · *ft*
-- [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](32fd130b-2a6b-447d-928c-541f729a979d.md) · *ft*
-- [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](3491ce8c-b4ef-4218-8060-60bf03769a3d.md) · *ft*
 - [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](3a3ea049-699f-4f92-8b5e-d0aba9023dce.md) · *ft*
-- [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](45e5ee5e-fcc7-4eff-a9f9-2269d5434056.md) · *ft*
-- [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](55095a3a-85cd-46e4-824d-9db5cab34ec6.md) · *ft*
-- [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](55bff1d3-3250-4466-9c98-6ab267d5b19c.md) · *ft*
-- [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](6247421d-2450-4cfd-a9b1-74427500bc86.md) · *ft*
-- [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](695ac9b1-18db-413a-b65e-ddfb2a79557a.md) · *ft*
-- [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](72c17a67-8bb5-405e-aaa3-f66122229f3b.md) · *ft*
-- [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](775b6b85-031d-4576-b9a0-e36457d3daed.md) · *ft*
-- [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](815f1d55-f0c1-49a0-94c9-1ab827df3590.md) · *ft*
-- [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](8217aa55-797b-4232-9e0f-58cbef48c5e7.md) · *ft*
-- [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](84d3eb0e-262f-4480-b2c5-34a969ca8e80.md) · *ft*
-- [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](86f6b42a-e063-413e-a189-a300477c1f7a.md) · *ft*
-- [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](99909de0-0e76-4d34-8c99-05193545caef.md) · *ft*
-- [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](a6adbe08-646d-4653-b69a-2a18c1cf0dc4.md) · *ft*
-- [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](a884b686-9486-4482-a31e-3baea8df0588.md) · *ft*
-- [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](a9b23f3d-caf8-42f7-8ef1-8c7951ec5dd5.md) · *ft*
-- [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](af195082-129c-4f34-ac06-e59ab317f7df.md) · *ft*
-- [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](b676d1e3-4dff-4f4f-b926-3fecbb58aef2.md) · *ft*
-- [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](b92d5de7-c468-4653-b132-3f9586d32647.md) · *ft*
-- [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](bdb1df99-c689-4d76-9dcb-980d974a16d9.md) · *ft*
-- [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](d12a1386-5136-4829-aa06-25c49a5c0a09.md) · *ft*
-- [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](d18c36bc-787b-4430-bff1-f89a03aecbe1.md) · *ft*
-- [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](e1c736df-929a-406b-871a-bd57b62c227f.md) · *ft*
-- [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](e42544e2-1fbd-4c16-8e38-12d3aa834032.md) · *ft*
-- [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](e7752480-b8ab-484f-a058-39591a205f22.md) · *ft*
-- [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](eb46d4a1-dbe6-4929-9f31-d9484b12b8ca.md) · *ft*
-- [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](f2aee45d-c158-48e4-87c3-4186dfb25676.md) · *ft*
-- [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](f3adb72f-8357-4024-b4d8-5acc5ec15eb3.md) · *ft*
-- [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](fd3ae6b9-b5ab-4355-93e7-8a75ffa5828d.md) · *ft*
 - [Report faults FBI’s handling of probe into alleged Trump-Russia collusion](913f769f-29ef-4506-a120-d0163af351ea.md) · *ft*
 - [Letter: Acerbic observations about Post Office ethics](7538182d-147d-4395-8ffa-0b68e47d3fa1.md) · *ft*
 - [Letter: PwC Australia tax leak story got me thinking](c6a733ab-bf85-4788-ad02-19731daeb382.md) · *ft*

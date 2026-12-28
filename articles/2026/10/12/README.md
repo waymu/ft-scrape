@@ -1,6 +1,6 @@
 # 2026-10-12
 
-93 articles · [October 2026](../README.md)
+82 articles · [October 2026](../README.md)
 
 - [Correction: Big Read charts](4c89088c-69db-4537-a9b2-769a0086264b.md) · *ft*
 - [Letter: A Trump whaling age adage](b2383aef-df66-4eb3-b46a-baf47770e31e.md) · *ft*
@@ -44,17 +44,6 @@
 - [And the FTAV charts quiz winner is . . .](3e94e815-95b9-4e8d-9219-c9066cec08f6.md) · *alphaville*
 - [Andy Burnham’s own goal](c9eea573-6d36-467e-b7f4-90c1d957cb33.md) · *ft*
 - [Riyadh defiant as Houthis launch new missile strikes on Saudi Arabia](ad0b6e93-708c-46c6-a1f2-e6248c934faf.md) · *ft*
-- [Nobel Economics Prize as it happened: Robert E Hall and Michael Woodford share 2026 award](059778fb-821f-4fe0-969b-b5b80f1cd7da.md) · *ft*
-- [Nobel Economics Prize as it happened: Robert E Hall and Michael Woodford share 2026 award](26572d5c-4f9d-4878-8e21-00854e007b4d.md) · *ft*
-- [Nobel Economics Prize as it happened: Robert E Hall and Michael Woodford share 2026 award](5982be44-04cf-4add-98d8-a2938052d917.md) · *ft*
-- [Nobel Economics Prize as it happened: Robert E Hall and Michael Woodford share 2026 award](62f4d58d-67fa-491e-9e6c-9b3e5609de75.md) · *ft*
-- [Nobel Economics Prize as it happened: Robert E Hall and Michael Woodford share 2026 award](93bb43d3-9ce3-4264-9d19-c7ea6a09828d.md) · *ft*
-- [Nobel Economics Prize as it happened: Robert E Hall and Michael Woodford share 2026 award](ac705543-9526-46a5-9f31-ea3847807cd0.md) · *ft*
-- [Nobel Economics Prize as it happened: Robert E Hall and Michael Woodford share 2026 award](afc4b097-8885-4842-a9b1-64e2ee10c707.md) · *ft*
-- [Nobel Economics Prize as it happened: Robert E Hall and Michael Woodford share 2026 award](b7b19838-f9e9-455e-9136-f2e334d75da2.md) · *ft*
-- [Nobel Economics Prize as it happened: Robert E Hall and Michael Woodford share 2026 award](e0e05944-428f-444b-81d1-fd9d6d74d6e7.md) · *ft*
-- [Nobel Economics Prize as it happened: Robert E Hall and Michael Woodford share 2026 award](e6d9d3f2-82dd-48bf-ae59-9c169317e60c.md) · *ft*
-- [Nobel Economics Prize as it happened: Robert E Hall and Michael Woodford share 2026 award](f2225e44-8a2c-414a-aa5a-4dd774e3795c.md) · *ft*
 - [Nobel Economics Prize as it happened: Robert E Hall and Michael Woodford share 2026 award](f4463a28-832d-4a2d-acc5-d83e258610cb.md) · *alphaville*
 - [Putin is breaching Trump’s ‘energy ceasefire’, Zelenskyy says](863619b6-c4a7-4b1a-8a53-6950d47d1833.md) · *ft*
 - [German labour minister resigns as Merz coalition strains deepen](46b33d0d-274d-496e-9c42-1d4cf18b65cb.md) · *ft*

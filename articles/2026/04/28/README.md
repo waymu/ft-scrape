@@ -1,6 +1,6 @@
 # 2026-04-28
 
-157 articles · [April 2026](../README.md)
+121 articles · [April 2026](../README.md)
 
 - [Correction: Vella Ramasawmy](54366370-2bc6-44f4-84eb-3a40b16319f2.md) · *ft*
 - [Rivian CEO’s $403mn pay package dwarfs those of top US car bosses](aabef226-0a42-4cde-9cc1-687e0f4a9d3a.md) · *ft*
@@ -56,43 +56,7 @@
 - [Barclays takes £228mn hit from collapse of UK mortgage lender MFS](2b8ea9d1-2fbe-4fa5-b1b3-4319f5bc02ee.md) · *ft*
 - [FTAV’s further reading](9deb4d3d-33e0-4afc-b89e-765ef8b44161.md) · *alphaville*
 - [Bank of Japan holds rates with hawkish guidance](daa29d4c-3303-47c8-8fa4-d14cca4b2f2a.md) · *ft*
-- [UK politics as it happened: Foreign Office not consulted ahead of Mandelson appointment](010cb556-7145-40a9-9802-9270d75319ac.md) · *ft*
-- [UK politics as it happened: Foreign Office not consulted ahead of Mandelson appointment](0a8c9e49-8741-415e-b602-e27d0b73814c.md) · *ft*
-- [UK politics as it happened: Foreign Office not consulted ahead of Mandelson appointment](168c9906-2ecc-4ecd-a9be-ed86ed69ef00.md) · *ft*
-- [UK politics as it happened: Foreign Office not consulted ahead of Mandelson appointment](1e37ffe8-a68e-40eb-b195-7d9373bdf268.md) · *ft*
-- [UK politics as it happened: Foreign Office not consulted ahead of Mandelson appointment](20fbeee8-e693-4f64-afcb-386794263ed1.md) · *ft*
-- [UK politics as it happened: Foreign Office not consulted ahead of Mandelson appointment](29a29b38-efc6-486b-a585-1647eec3565a.md) · *ft*
-- [UK politics as it happened: Foreign Office not consulted ahead of Mandelson appointment](3723b8a0-dcda-4db5-b9c6-69d866134241.md) · *ft*
-- [UK politics as it happened: Foreign Office not consulted ahead of Mandelson appointment](3f31b5a9-c08a-43af-86e4-b5afc110225e.md) · *ft*
-- [UK politics as it happened: Foreign Office not consulted ahead of Mandelson appointment](436984fe-1775-406e-9390-b8920df78fd0.md) · *ft*
-- [UK politics as it happened: Foreign Office not consulted ahead of Mandelson appointment](4f573f50-e54c-4cde-9d7e-f4ad92b98ca8.md) · *ft*
-- [UK politics as it happened: Foreign Office not consulted ahead of Mandelson appointment](4f7f6fde-4e08-4057-85b5-a54e86b8dbd7.md) · *ft*
-- [UK politics as it happened: Foreign Office not consulted ahead of Mandelson appointment](5b564158-d4af-4e37-8b2b-6261a11b784e.md) · *ft*
-- [UK politics as it happened: Foreign Office not consulted ahead of Mandelson appointment](619f97eb-6c0e-40df-baec-b8dc0354e4e6.md) · *ft*
-- [UK politics as it happened: Foreign Office not consulted ahead of Mandelson appointment](65293a84-7819-4690-845d-c5f292566295.md) · *ft*
-- [UK politics as it happened: Foreign Office not consulted ahead of Mandelson appointment](6b48c75e-207a-449f-89db-b300b369f518.md) · *ft*
-- [UK politics as it happened: Foreign Office not consulted ahead of Mandelson appointment](6f2482c1-92ee-4059-9f93-1a828bc06f15.md) · *ft*
-- [UK politics as it happened: Foreign Office not consulted ahead of Mandelson appointment](775ea55e-9091-4f32-88b2-a27b323eadce.md) · *ft*
-- [UK politics as it happened: Foreign Office not consulted ahead of Mandelson appointment](82b12330-effc-4a4d-87d8-1d9b2c04b4ce.md) · *ft*
 - [UK politics as it happened: Foreign Office not consulted ahead of Mandelson appointment](853b4ea4-0bae-4706-bc4a-3a3082ac30f6.md) · *ft*
-- [UK politics as it happened: Foreign Office not consulted ahead of Mandelson appointment](a5a35461-9d5c-45d1-a797-3d714aace2f2.md) · *ft*
-- [UK politics as it happened: Foreign Office not consulted ahead of Mandelson appointment](abaea53d-1909-4119-a701-3bf14c6f2ed0.md) · *ft*
-- [UK politics as it happened: Foreign Office not consulted ahead of Mandelson appointment](b00e8798-9542-4229-aebf-28bad11576f4.md) · *ft*
-- [UK politics as it happened: Foreign Office not consulted ahead of Mandelson appointment](bb164628-9a2c-4e85-ab23-df51516c5c2c.md) · *ft*
-- [UK politics as it happened: Foreign Office not consulted ahead of Mandelson appointment](c3492ba5-66b0-470d-af76-c77464ea2d27.md) · *ft*
-- [UK politics as it happened: Foreign Office not consulted ahead of Mandelson appointment](d1a33d26-620a-40a9-9bad-47099cedbea2.md) · *ft*
-- [UK politics as it happened: Foreign Office not consulted ahead of Mandelson appointment](da1a6cc8-a02d-436f-8996-7dc833ca9ec0.md) · *ft*
-- [UK politics as it happened: Foreign Office not consulted ahead of Mandelson appointment](de6b4794-f090-41ea-b8f7-ea8a715f0c1c.md) · *ft*
-- [UK politics as it happened: Foreign Office not consulted ahead of Mandelson appointment](e90f8ed9-1bcf-4f82-a3ac-04b90aec9110.md) · *ft*
-- [UK politics as it happened: Foreign Office not consulted ahead of Mandelson appointment](eaacde18-e768-4ffe-a108-5cca71030318.md) · *ft*
-- [UK politics as it happened: Foreign Office not consulted ahead of Mandelson appointment](eb3180f6-2985-4fe4-ae40-57ae0e129f48.md) · *ft*
-- [UK politics as it happened: Foreign Office not consulted ahead of Mandelson appointment](eb872cb1-620e-41c0-917a-1075998233f8.md) · *ft*
-- [UK politics as it happened: Foreign Office not consulted ahead of Mandelson appointment](eee3df2e-2a33-44a8-b60b-c08446967561.md) · *ft*
-- [UK politics as it happened: Foreign Office not consulted ahead of Mandelson appointment](f5c32551-2552-4d90-b820-46eecb1ffbc3.md) · *ft*
-- [UK politics as it happened: Foreign Office not consulted ahead of Mandelson appointment](f5cf8509-e7c5-4e81-bcaa-dd2486e00057.md) · *ft*
-- [UK politics as it happened: Foreign Office not consulted ahead of Mandelson appointment](f8f750a6-99a8-402e-a429-b64ae2b5d38a.md) · *ft*
-- [UK politics as it happened: Foreign Office not consulted ahead of Mandelson appointment](fa79daa3-2084-4fac-951c-160e3ebdba23.md) · *ft*
-- [UK politics as it happened: Foreign Office not consulted ahead of Mandelson appointment](fe661805-69ec-43d5-b77a-65ae0ded8846.md) · *ft*
 - [Novartis sales fall as blockbuster patents expire](0e74a0c0-af79-4526-a32a-fbb1ad58190a.md) · *ft*
 - [Mandelson scandal is chance for Badenoch to impress in parliament](b428c08c-8b0a-4ec3-a434-1d83b43cd718.md) · *ft*
 - [Export restrictions on critical materials up fivefold since 2009, says OECD](275bb86a-a656-4584-90a4-60fdfb2afc01.md) · *markets*

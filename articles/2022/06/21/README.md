@@ -1,6 +1,6 @@
 # 2022-06-21
 
-144 articles · [June 2022](../README.md)
+103 articles · [June 2022](../README.md)
 
 - [Macau’s Covid crackdown leaves Stanley Ho’s SJM casino group burning cash](83a6b9a0-de6a-49d6-8176-3ff34d55caec.md) · *ft*
 - [Elon Musk’s Starlink aid to Ukraine triggers scrutiny in China over US military links](df032357-51e7-4635-baaa-f053dcc0c4c1.md) · *technology*
@@ -96,48 +96,7 @@
 - [Pornhub owner MindGeek loses top two executives](4881e8d7-751e-4316-a1aa-63eaae890566.md) · *technology*
 - [Joe Biden blasts Chevron chief as ‘sensitive’ after fuel-price criticism](d6a9e937-1b5e-4c5b-8338-1e112ee0be0d.md) · *markets*
 - [Correction: Datawatch graphic](4df1d837-de74-43ad-abd3-6f2bfc9dc6a1.md) · *ft*
-- [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](0f3c26cb-1651-4527-add4-30d62c06ca98.md) · *ft*
-- [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](10239099-fe1f-4408-9edf-222d319d2fd3.md) · *ft*
-- [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](1264e368-f598-4f86-a431-e1651e5fecdf.md) · *ft*
-- [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](13959de6-c859-4bbe-9a7a-d2f4f8120f4e.md) · *ft*
-- [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](15b1b50f-cde7-4e54-8d09-717cc4c05229.md) · *ft*
-- [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](184c4da2-7e6f-4361-88d8-75838eca491a.md) · *ft*
-- [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](2142b5b7-a478-4069-a2c9-b63d2c0b8aeb.md) · *ft*
-- [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](21c0e381-ed7b-4ed9-8583-05f46a253b43.md) · *ft*
-- [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](25491b20-6288-40c7-bcfd-8711196883ef.md) · *ft*
-- [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](258fad21-8454-45c7-8031-f81e44b15051.md) · *ft*
-- [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](26f5d3d5-e47d-4587-b75a-2aa2e36d036e.md) · *ft*
-- [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](2ccf7db6-2c7a-483d-8bc9-fa32bad482b9.md) · *ft*
 - [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](3415feed-0e0e-4511-add3-522e6be570ca.md) · *ft*
-- [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](3bcfcba0-94b7-4280-bbf9-6d5c15a1d8f4.md) · *ft*
-- [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](491edd1b-fd95-48c7-ba44-24542920d141.md) · *ft*
-- [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](541be84c-a13d-4cba-bbe7-cb7cdb897837.md) · *ft*
-- [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](5477d897-14f9-47d3-b6a6-ef0ec4cfb0e1.md) · *ft*
-- [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](587fc84f-fe9a-47d6-a582-a329c9fcf480.md) · *ft*
-- [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](69129cf2-0990-4d1c-b20c-c708344c9f87.md) · *ft*
-- [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](69ad4053-813d-44be-b970-030a4dfb08d0.md) · *ft*
-- [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](71e59e6a-df8e-4fd3-bd72-6eb4e01b28a8.md) · *ft*
-- [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](7b4a2dd8-b6ae-4565-a769-b4805890fce6.md) · *ft*
-- [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](7c5b173d-aea7-4f05-93da-2f5a286861a1.md) · *ft*
-- [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](80f5cd49-205a-448b-ba77-9c33fa6063dc.md) · *ft*
-- [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](87d81ede-ed53-4ef7-8c1e-1a9d4d5cef4e.md) · *ft*
-- [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](8b654429-e51d-4904-aed4-8d7aba7189e6.md) · *ft*
-- [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](8b671f16-3939-414f-a87c-678e130802e7.md) · *ft*
-- [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](ac9d0c8c-cf13-4397-93ef-a48651d0a9f3.md) · *ft*
-- [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](ad7290f3-95d7-4f80-aeb1-29ccb6effc23.md) · *ft*
-- [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](ae2469f4-d47f-4d7d-af8a-7dfd6cfe889a.md) · *ft*
-- [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](af276771-c0f6-4654-b024-060e26564a64.md) · *ft*
-- [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](b3002467-b250-400d-9f27-b9866c48ed12.md) · *ft*
-- [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](b7d60aa9-88b5-4f28-ab3a-cd15111ffee6.md) · *ft*
-- [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](c5bee8b0-bb07-4785-b92c-9eeab0e481c1.md) · *ft*
-- [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](cb22b03d-e50d-43e8-b844-deccc3d38d07.md) · *ft*
-- [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](ce635f17-254b-4a20-a516-313ab1f9c9b9.md) · *ft*
-- [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](d6b65b8f-e49f-45eb-87b8-3f8c37021d03.md) · *ft*
-- [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](dd1c427e-d1c0-4696-9d6c-7943c9a27cfd.md) · *ft*
-- [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](e7315550-d848-4393-963a-5c50b280e265.md) · *ft*
-- [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](ec41436f-5a05-490c-a114-2e23a295d07c.md) · *ft*
-- [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](f7e38790-2491-4e62-a38e-2b7f415f8135.md) · *ft*
-- [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](fe1a7d37-ff8e-42a6-bef6-6a09eeb8a180.md) · *ft*
 - [FT Crossword: Number 17,127](831dfd54-079e-4268-a803-b9b839581c05.md) · *ft*
 - [Letter: Top guns’ lives are on a preordained flight path](c290d521-ff6d-4b37-afff-70a11a495047.md) · *ft*
 - [Letter: Talleyrand didn’t say that](5fe0ca15-2f62-488b-8163-3a31e15b3b0e.md) · *ft*

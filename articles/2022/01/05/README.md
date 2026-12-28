@@ -1,6 +1,6 @@
 # 2022-01-05
 
-122 articles · [January 2022](../README.md)
+82 articles · [January 2022](../README.md)
 
 - [Letter: France’s EU presidency must back silver economy](ebf806e9-5f52-4233-b372-c0f6488eef61.md) · *ft*
 - [Letter: Churchill correctly foresaw the perils of appeasement](676f30b5-2e64-4b75-aaf7-322650474e23.md) · *ft*
@@ -83,44 +83,4 @@
 - [FirstFT: Biden to blame Trump for Capitol riots in speech on anniversary of attacks](617ce21f-4098-4285-9949-170489bde3e7.md) · *gillian-tett*
 - [Hong Kong faces higher food prices as government tightens pandemic restrictions](f31edc79-f7df-48d7-badf-5d074cb19afd.md) · *ft*
 - [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](0e07461f-6d19-4831-9cbe-bb7588351f56.md) · *ft*
-- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](0f5bccd3-791b-4d13-a24e-15e9a866c913.md) · *ft*
-- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](12b50e4f-1b11-4dfa-97c2-7a81c419eefd.md) · *ft*
-- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](143673b0-0d08-43d8-897a-c6f00009fa6b.md) · *ft*
-- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](2080700e-ebe3-40ef-a779-7d6a026963ca.md) · *ft*
-- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](2865db7c-5996-45fd-9ea7-3ef80bba828d.md) · *ft*
-- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](2a04c3f9-ea54-4f1a-a00b-3054bf69e594.md) · *ft*
-- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](2be24dd2-0ca6-4ad2-93ea-78db73181bc3.md) · *ft*
-- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](30445949-1489-47b3-a4ac-bcb5f3338e3d.md) · *ft*
-- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](31f3f2df-27f2-495e-bdf2-4e7c96424586.md) · *ft*
-- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](3f816d0f-0288-4ac3-a07f-31b15ca4dfb8.md) · *ft*
-- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](44be2a25-8018-4264-8162-3326903bab0f.md) · *ft*
-- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](481eaeb2-a204-4cf2-8965-8b3428ac8dd0.md) · *ft*
-- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](48e80954-4f6e-46d7-a48a-345e336d535f.md) · *ft*
-- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](57a3ef01-1bce-42bc-9e77-22cbbb2bf92f.md) · *ft*
-- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](5a02dff4-774a-44ef-8c79-6cf48e2ced76.md) · *ft*
-- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](71b3444d-3b59-48a9-9423-e27da072005f.md) · *ft*
-- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](763bc803-8a1f-45cf-b007-61b7ae4ceaa7.md) · *ft*
-- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](7e2554ce-592b-44cf-8dd9-98b25767a951.md) · *ft*
-- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](7ee84fed-0cce-406f-b36f-80f0275ea9e4.md) · *ft*
-- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](802fe0e0-93d9-4b20-86c6-68dab64005da.md) · *ft*
-- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](8394741d-fedd-434b-9022-64c596f96c9f.md) · *ft*
-- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](83963eee-abb8-48d0-8d90-e46c2a124fd6.md) · *ft*
-- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](8e1f7d4d-8547-4d51-a55f-89148ac79a0f.md) · *ft*
-- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](9619b358-d01d-4cc9-b2bb-54310f5a2d4b.md) · *ft*
-- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](98b6f1e7-abba-4bdc-8b4e-c2d9736f42eb.md) · *ft*
-- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](a299440c-8308-4b62-93d4-af2f31471e5f.md) · *ft*
-- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](a3358cdc-be25-4a7c-8e51-2dcc99ebcff1.md) · *ft*
-- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](acb10844-95d9-4b1c-8a68-764263f78728.md) · *ft*
-- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](b164a478-db67-469a-a791-8f547e51d653.md) · *ft*
-- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](b936c5a0-4cc1-4011-9525-a6f3b08ff944.md) · *ft*
-- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](bd397c29-51d5-48f7-9e99-9bef9e6c67e3.md) · *ft*
-- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](c242aafa-cd33-46d4-a0fd-dc848d90da1d.md) · *ft*
-- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](cc174fef-275f-4887-8281-87a887347a3e.md) · *ft*
-- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](d3ffad0d-7d88-4769-babb-e5e8971471ce.md) · *ft*
-- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](d58da5d6-7557-4b39-b561-8cf9d1afe8ca.md) · *ft*
-- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](de31830f-42ec-4cf5-bf7e-d5ad5bcd5339.md) · *ft*
-- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](ea620c92-7f76-4210-af46-f90566c3287f.md) · *ft*
-- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](eb429fc6-4701-4884-a64c-51a407cbe523.md) · *ft*
-- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](f5c5250b-69ab-4b16-9dc0-5a498ea0637e.md) · *ft*
-- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](fa471932-6530-4c54-9fe0-8a0e1fb1e58a.md) · *ft*
 - [Kazakhs shine a light on Putin’s weakness — at the worst possible time](aab644cd-f8e9-4351-9147-c699eae1e896.md) · *ft*

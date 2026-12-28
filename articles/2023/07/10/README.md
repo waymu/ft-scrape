@@ -1,6 +1,6 @@
 # 2023-07-10
 
-155 articles · [July 2023](../README.md)
+114 articles · [July 2023](../README.md)
 
 - [Correction: Jacque Abron](d219cb30-799e-40b6-87db-6f99a33eddfb.md) · *ft*
 - [Correction: Insulation panels](a8c7f42a-dfe3-4c31-9513-64f254499053.md) · *ft*
@@ -106,48 +106,7 @@
 - [FirstFT: Turkey backs Sweden’s Nato bid](b213ea38-b81f-4f3e-970e-0db4d0073b67.md) · *ft*
 - [How to master the art of schmoozing](d48dbda7-aff3-4f73-9268-7e3956bd638b.md) · *ft*
 - [Covid-19 inquiry still waiting for Boris Johnson phone messages](85759e7d-89f8-4b27-9eb3-37335626283f.md) · *ft*
-- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](016043f8-96bf-44f7-aefb-9eb8adcb1fe5.md) · *ft*
-- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](0903e9f0-7893-4f52-b709-e9a2b2097d32.md) · *ft*
-- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](108f0603-f37f-4a6a-bc5f-43de78beaa7a.md) · *ft*
-- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](12a6c0e0-2c9b-482f-8388-e2da3a0b6db9.md) · *ft*
-- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](14320a6f-42d7-4319-9766-926477f4f30a.md) · *ft*
-- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](3407c39f-555a-4867-8f6a-4e99dd366163.md) · *ft*
-- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](37fdf4e0-1739-46ab-adc3-76ccb1a23c54.md) · *ft*
-- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](39e4aefc-5484-47a9-a0bd-4c91f71699cf.md) · *ft*
-- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](3ab26338-c23c-45d7-a7d8-e1315deaadac.md) · *ft*
-- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](4c3cbe06-65f6-45f9-aca6-ad249f757b34.md) · *ft*
-- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](4c577326-f7d5-42c7-9931-4a7fd8537b2a.md) · *ft*
-- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](5f44f785-62fd-4f61-aaa3-c94e824a5ad7.md) · *ft*
-- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](6236384a-cbe7-41fb-b436-f5f026b9f90c.md) · *ft*
-- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](6264d610-a1ff-4164-81c3-7caeb9733ad7.md) · *ft*
-- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](68347d28-8e74-4688-aaae-527d1de253bc.md) · *ft*
-- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](694ced66-f1e4-480f-a0cc-310125bc102e.md) · *ft*
-- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](6e0e9941-ec2c-4d80-9e5a-7d7a31e77176.md) · *ft*
-- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](6fa137a3-b282-4be2-b52f-41fd9996a9c4.md) · *ft*
-- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](715134cb-bd25-45cd-be9b-decfa2827655.md) · *ft*
-- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](7b923cc9-d47c-4905-bbb4-de25c8baffb7.md) · *ft*
-- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](876a9fb6-4fce-4300-9cdd-79d7f08e2e1e.md) · *ft*
-- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](8c048f27-6e0c-4fc9-b785-0130a2bc7c5d.md) · *ft*
-- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](9118d6b4-b57e-4e39-b1b3-a2df2205a66c.md) · *ft*
-- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](91f1e453-92f6-4505-a423-3dedc03d2fff.md) · *ft*
-- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](9595ba09-c949-438f-beff-71b4e4fb2a6d.md) · *ft*
-- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](97822136-1661-451d-a9de-f5d1924b2b48.md) · *ft*
-- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](9a71e374-f084-4aea-8db4-da5e5121d310.md) · *ft*
-- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](9c7ab687-230f-4723-95d3-eb3aa1794e3b.md) · *ft*
-- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](a8afdb4b-32ed-4a8d-8890-a7c1fbb26cec.md) · *ft*
 - [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](b057227b-885e-4d9d-8163-b212d99faf2e.md) · *ft*
-- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](b2c131d8-e717-41ca-8b09-7f17a3764543.md) · *ft*
-- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](b917b657-c521-425d-9930-6b26a1df3a79.md) · *ft*
-- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](c136bb95-f206-471c-9d4d-aaebd4eee83f.md) · *ft*
-- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](d66d328b-f23a-41b7-9f12-416a016d299d.md) · *ft*
-- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](dd0d1963-6b2b-417e-9442-279d692c73da.md) · *ft*
-- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](dff88674-243a-4632-ad96-fa66eefdcb9d.md) · *ft*
-- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](e1d23d70-02ba-4f05-95e0-e3de12a0ff60.md) · *ft*
-- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](ebb2fbd5-4334-4937-a2f1-9e67799a007d.md) · *ft*
-- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](f05d07e0-4ad4-44af-b3f6-38bdc90a1450.md) · *ft*
-- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](f680a0ab-e926-42c6-96ef-15df6132c46e.md) · *ft*
-- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](f7471a9d-8c68-43dd-95b9-ff16513fbecd.md) · *ft*
-- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](fcc0eed8-e702-4c6a-bd8e-e5dd05e22b17.md) · *ft*
 - [FT Crossword: Number 17,465](fb156c29-e1e1-4df5-9e85-ab8a1d98838d.md) · *ft*
 - [Letter: Silence on nuclear should prompt Treasury reaction](645c27d4-08e5-40ab-84e2-3314d6cab382.md) · *ft*
 - [Letter: COP28 president must incentivise climate action](8c379414-4519-42c0-a9ad-db3cd562c681.md) · *ft*

@@ -1,6 +1,6 @@
 # 2023-12-07
 
-148 articles · [December 2023](../README.md)
+113 articles · [December 2023](../README.md)
 
 - [FT Crossword: Number 17,594](b9122052-8878-4967-87b1-0c20e90b6780.md) · *ft*
 - [Correction: Antonin Scalia](61b34544-9db4-454c-8157-c2d76fc0e002.md) · *ft*
@@ -114,39 +114,4 @@
 - [FirstFT: Hunter Biden indicted on tax evasion charges](91b6b757-fc8d-4eca-b4e1-f211d90b7680.md) · *ft*
 - [UK class-action targets mobile phone operators with £3.3bn damages claim](bffb737c-5a26-4853-8197-2e46e4d764ac.md) · *technology*
 - [Only rates markets are pricing in recession](78eacd4a-5001-4eba-9df6-34bb657f2227.md) · *alphaville* (markets, equities)
-- [News updates from December 8: US adds 199,000 jobs in November, UK competition watchdog examining Microsoft-OpenAI ties](01b42ebb-ae5b-4da0-a546-4ee61cd9800f.md) · *ft*
-- [News updates from December 8: US adds 199,000 jobs in November, UK competition watchdog examining Microsoft-OpenAI ties](15a6b13a-aeb8-4b0d-b9b8-98f5fb6d3937.md) · *ft*
-- [News updates from December 8: US adds 199,000 jobs in November, UK competition watchdog examining Microsoft-OpenAI ties](27e2cba8-ae41-4158-a5c3-571be6336c4e.md) · *ft*
-- [News updates from December 8: US adds 199,000 jobs in November, UK competition watchdog examining Microsoft-OpenAI ties](2d2ea389-3f4e-4981-b449-cf56f5e022ec.md) · *ft*
-- [News updates from December 8: US adds 199,000 jobs in November, UK competition watchdog examining Microsoft-OpenAI ties](3369380e-dff1-4afd-8c0c-13d142092c4e.md) · *ft*
-- [News updates from December 8: US adds 199,000 jobs in November, UK competition watchdog examining Microsoft-OpenAI ties](3f9a5a10-5315-4463-b03d-a4c62d68f6bf.md) · *ft*
-- [News updates from December 8: US adds 199,000 jobs in November, UK competition watchdog examining Microsoft-OpenAI ties](403ffc7f-f99e-465c-b90e-4e2c44b34b4f.md) · *ft*
-- [News updates from December 8: US adds 199,000 jobs in November, UK competition watchdog examining Microsoft-OpenAI ties](417c0d61-6c4e-4b44-9ab7-f02b84c1c147.md) · *ft*
-- [News updates from December 8: US adds 199,000 jobs in November, UK competition watchdog examining Microsoft-OpenAI ties](42110b72-f998-419c-ab8a-10089e3ae28e.md) · *ft*
-- [News updates from December 8: US adds 199,000 jobs in November, UK competition watchdog examining Microsoft-OpenAI ties](434daec1-99a6-403c-9013-eec350b3d639.md) · *ft*
-- [News updates from December 8: US adds 199,000 jobs in November, UK competition watchdog examining Microsoft-OpenAI ties](45c028db-f8d8-4d19-bd27-030ae3d10c8d.md) · *ft*
-- [News updates from December 8: US adds 199,000 jobs in November, UK competition watchdog examining Microsoft-OpenAI ties](462d772b-5fc2-438f-ba5a-84d0c6347c81.md) · *ft*
-- [News updates from December 8: US adds 199,000 jobs in November, UK competition watchdog examining Microsoft-OpenAI ties](49248d3c-df57-40f9-be96-470ba539763d.md) · *ft*
-- [News updates from December 8: US adds 199,000 jobs in November, UK competition watchdog examining Microsoft-OpenAI ties](4b97456d-9b77-484b-a38c-fe8e30d94d34.md) · *ft*
-- [News updates from December 8: US adds 199,000 jobs in November, UK competition watchdog examining Microsoft-OpenAI ties](63d94add-e809-480a-8663-6d2788de6545.md) · *ft*
-- [News updates from December 8: US adds 199,000 jobs in November, UK competition watchdog examining Microsoft-OpenAI ties](69f2e915-4725-44a4-939d-3c1e7ffbcd65.md) · *ft*
-- [News updates from December 8: US adds 199,000 jobs in November, UK competition watchdog examining Microsoft-OpenAI ties](6aef3aab-5d06-471b-ba85-b42096142960.md) · *ft*
-- [News updates from December 8: US adds 199,000 jobs in November, UK competition watchdog examining Microsoft-OpenAI ties](774127a8-6c2e-410a-8c20-a718e337f4d7.md) · *ft*
-- [News updates from December 8: US adds 199,000 jobs in November, UK competition watchdog examining Microsoft-OpenAI ties](7adf2635-7030-4edd-893a-fd0f0c64b5cf.md) · *ft*
-- [News updates from December 8: US adds 199,000 jobs in November, UK competition watchdog examining Microsoft-OpenAI ties](8204a3af-acf4-4094-b20f-55938ceb88bf.md) · *ft*
-- [News updates from December 8: US adds 199,000 jobs in November, UK competition watchdog examining Microsoft-OpenAI ties](8db7fcaa-eac6-43fa-8f46-6875a703fc14.md) · *ft*
-- [News updates from December 8: US adds 199,000 jobs in November, UK competition watchdog examining Microsoft-OpenAI ties](91c4609f-9099-46d9-8664-38a50e864e12.md) · *ft*
-- [News updates from December 8: US adds 199,000 jobs in November, UK competition watchdog examining Microsoft-OpenAI ties](9652a11d-0e0c-4466-b536-5b484926a2ac.md) · *ft*
-- [News updates from December 8: US adds 199,000 jobs in November, UK competition watchdog examining Microsoft-OpenAI ties](9bf4ea4e-9545-4511-99de-4227af6e5e40.md) · *ft*
-- [News updates from December 8: US adds 199,000 jobs in November, UK competition watchdog examining Microsoft-OpenAI ties](9d21c1ca-f787-4960-84c7-76fb6a479066.md) · *ft*
-- [News updates from December 8: US adds 199,000 jobs in November, UK competition watchdog examining Microsoft-OpenAI ties](9da4d61d-1c5a-4fdc-9163-dbc952933efc.md) · *ft*
-- [News updates from December 8: US adds 199,000 jobs in November, UK competition watchdog examining Microsoft-OpenAI ties](9e7adbd6-e3aa-4fe5-b865-73c78a0e6a7d.md) · *ft*
-- [News updates from December 8: US adds 199,000 jobs in November, UK competition watchdog examining Microsoft-OpenAI ties](a4d773d8-ba71-486f-923c-f44f5b7835bb.md) · *ft*
-- [News updates from December 8: US adds 199,000 jobs in November, UK competition watchdog examining Microsoft-OpenAI ties](b6179c39-e525-40e4-927a-39bc95c0027f.md) · *ft*
-- [News updates from December 8: US adds 199,000 jobs in November, UK competition watchdog examining Microsoft-OpenAI ties](ccdff32b-b2ff-4206-8710-3f0d9bf9fd69.md) · *ft*
-- [News updates from December 8: US adds 199,000 jobs in November, UK competition watchdog examining Microsoft-OpenAI ties](ce3b85e5-0b93-476c-8ebb-fd2fa123899e.md) · *ft*
-- [News updates from December 8: US adds 199,000 jobs in November, UK competition watchdog examining Microsoft-OpenAI ties](d191e930-04e1-4e2f-9b81-2198cc8cac28.md) · *ft*
-- [News updates from December 8: US adds 199,000 jobs in November, UK competition watchdog examining Microsoft-OpenAI ties](d6f64f7b-a3f3-4e08-a5ca-46ea881c69cc.md) · *ft*
 - [News updates from December 8: US adds 199,000 jobs in November, UK competition watchdog examining Microsoft-OpenAI ties](e7e5afb3-4927-4ef5-975a-55edad50563b.md) · *ft*
-- [News updates from December 8: US adds 199,000 jobs in November, UK competition watchdog examining Microsoft-OpenAI ties](f1e311ac-9158-4d36-ad80-a101fa1eb30e.md) · *ft*
-- [News updates from December 8: US adds 199,000 jobs in November, UK competition watchdog examining Microsoft-OpenAI ties](f9c3c7c7-bb30-4123-ac37-396d965b6988.md) · *ft*

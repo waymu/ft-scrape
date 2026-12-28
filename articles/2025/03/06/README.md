@@ -1,6 +1,6 @@
 # 2025-03-06
 
-160 articles · [March 2025](../README.md)
+120 articles · [March 2025](../README.md)
 
 - [FT Crossword: Number 17,992](0a5ea9fc-9b4a-4875-8f44-6f009eaebf2b.md) · *ft*
 - [Freezing health benefit would save UK £1bn a year by 2029, says think-tank](6e8561b4-1591-4b45-b945-dffbf75b2d47.md) · *ft*
@@ -54,47 +54,7 @@
 - [High-rise flats could help Labour hit its housing target](3adacbee-c0c5-4029-bc7b-a1486e246358.md) · *ft*
 - [FX traders find silver lining in geopolitical grey clouds](6df625c1-9122-4407-8d96-bdae935d9c4b.md) · *lex*
 - [Financial Times chief executive John Ridding steps down after two decades](cfc250fc-e3f8-4495-8896-2e95ebcb54c7.md) · *ft*
-- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](02caf509-ae9e-4065-b01f-619810d45589.md) · *ft*
-- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](08e7d405-772c-462b-a3ac-396b763c5bf7.md) · *ft*
-- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](0d637130-eaec-4c4a-9233-d734d20dcc98.md) · *ft*
 - [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](0ede2e02-d0ac-4dea-90d2-05b122a8a886.md) · *ft*
-- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](17469bc0-51bd-4d4b-9060-50d7e03dc069.md) · *ft*
-- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](17a772cd-7b37-4c6f-af12-d0b3c12e2e91.md) · *ft*
-- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](1cccf513-f636-44ee-bf86-0bc059d42723.md) · *ft*
-- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](26c739ef-c1d6-47a6-b410-2c04e533ee82.md) · *ft*
-- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](2e9a2ac6-1b7c-4eef-a481-f2a24dcecbaa.md) · *ft*
-- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](3b40ceba-22e0-435d-a953-1da232451806.md) · *ft*
-- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](4375e191-d59c-4184-8123-ae101700c6b2.md) · *ft*
-- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](47d77735-8172-4a64-b55c-ba1be6046a83.md) · *ft*
-- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](5ed10318-9b36-4034-ba15-9826ee995f47.md) · *ft*
-- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](61c4d21d-9e1c-4ad4-b0d4-991ec41af053.md) · *ft*
-- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](62064577-9208-467c-a95c-a139e1c90977.md) · *ft*
-- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](65fe6276-6517-4f4d-8a85-b2127ccc6919.md) · *ft*
-- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](66ad3cf1-c6c2-49aa-b39d-0173e738ce51.md) · *ft*
-- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](68413d9b-0682-4d95-b2b9-50705f9c4c56.md) · *ft*
-- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](6e1de653-b8f1-4f2c-8c43-512f688e0063.md) · *ft*
-- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](7898f2d1-2c9c-4b97-b3ae-8f8ead23c541.md) · *ft*
-- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](7ab9172b-fb8d-4b55-837e-3e1bf964377c.md) · *ft*
-- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](870445f4-0aa3-443b-98ab-a76ed5d9fb8f.md) · *ft*
-- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](959e43a9-9b12-4bcb-9075-4734caf8abcb.md) · *ft*
-- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](99d87f57-9cfa-4e18-90cc-3bf1fb0f9fbd.md) · *ft*
-- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](9e6bcb96-0d10-4e8c-b02b-f7731f660eab.md) · *ft*
-- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](a70c6fb5-fa01-46ec-a6d2-f827a3dcaab2.md) · *ft*
-- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](a83fa1f0-e0c9-47da-b134-a6eecf5bffbb.md) · *ft*
-- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](accd348a-ebdc-41c3-bea8-c1372d266304.md) · *ft*
-- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](ad0f5f70-0c19-47fd-b68e-446c4bc2e363.md) · *ft*
-- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](ae26c042-7696-41a1-8348-bbe366c45208.md) · *ft*
-- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](b5816507-3863-45a3-a26b-624099a7db41.md) · *ft*
-- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](c4441cef-5966-4a8e-87f4-3d38d4d179e5.md) · *ft*
-- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](c4c5dcf4-1e51-49ef-a215-a81c44f1532d.md) · *ft*
-- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](cc9e36f2-d57b-41dd-a55d-09f8b56a04e4.md) · *ft*
-- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](d4cbd99a-79e0-40b6-9541-b36244ac8431.md) · *ft*
-- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](d52944d2-6d48-45a2-9966-36cf0fd33254.md) · *ft*
-- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](e59f83b4-3c0c-49f4-9021-e2f7bd8f4055.md) · *ft*
-- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](faa7406f-0e2c-47d6-99cc-8e9a0f2297e2.md) · *ft*
-- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](fb66e175-5394-4828-825e-4ee74352eccd.md) · *ft*
-- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](fb701079-78dd-4d0d-a16b-22203aeb329e.md) · *ft*
-- [EU defence summit as it happened: Bloc leaders endorse new defence funding initiatives; Macron says EU defence funding initiatives are ‘not enough’](fd1ab46c-c4c2-4478-9431-921a230431b3.md) · *ft*
 - [UK construction activity falls at fastest pace since 2020](af921f96-aabf-4cc7-8b1d-10292fb6d7d2.md) · *ft*
 - [Benjamin Netanyahu’s government seeks to remove Israel’s attorney-general](b1bbedea-f793-4dc6-a5c1-906f4a687492.md) · *ft*
 - [BP chief paid £2.4mn less last year after failure to meet targets](4cc986e5-369d-4df1-add0-f600b6f93e37.md) · *markets*

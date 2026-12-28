@@ -1,6 +1,6 @@
 # 2026-06-08
 
-113 articles · [June 2026](../README.md)
+93 articles · [June 2026](../README.md)
 
 - [Chips, ships and guns: South Korea booms on AI race and global conflict](208d2ed8-78f3-471f-839a-55d69a3a8a9b.md) · *technology*
 - [Letter: Past lessons on helping young people into work](225658f1-05c5-4e31-9366-91cdc3546c2b.md) · *ft*
@@ -54,27 +54,7 @@
 - [Elon Musk’s SpaceX courts retail investors](08b662ba-8bcc-4f62-af93-8fef21803ce2.md) · *markets*
 - [Armenians back pivot from Moscow in Pashinyan election win](ca11d1cc-086d-4d2e-b837-1118692a19a4.md) · *ft*
 - [Raiding infrastructure budgets to fund defence stores up trouble](a1a0b1c0-cf5a-4285-baee-68edb01f0c5f.md) · *ft*
-- [Middle East conflict day 101 as it happened: Iran and Israel call halt to military operations](0d7b1537-da47-497f-9721-786b2f181f91.md) · *ft*
-- [Middle East conflict day 101 as it happened: Iran and Israel call halt to military operations](0f71b2ab-dce3-45b9-9679-bf899f264270.md) · *ft*
-- [Middle East conflict day 101 as it happened: Iran and Israel call halt to military operations](2172613a-d6bc-420c-b6d6-6a7bdd1a617c.md) · *ft*
-- [Middle East conflict day 101 as it happened: Iran and Israel call halt to military operations](292a8feb-a25a-4dd0-b9b3-7f82961cb018.md) · *ft*
-- [Middle East conflict day 101 as it happened: Iran and Israel call halt to military operations](2c916bfe-b956-43ea-83db-b43c0dd5143c.md) · *ft*
-- [Middle East conflict day 101 as it happened: Iran and Israel call halt to military operations](3515e90a-1600-4bea-9832-92cb12c1f190.md) · *ft*
-- [Middle East conflict day 101 as it happened: Iran and Israel call halt to military operations](38815a5a-9f08-4e46-b967-7a41755074f9.md) · *ft*
-- [Middle East conflict day 101 as it happened: Iran and Israel call halt to military operations](5c7ec710-e208-4a4d-b137-3776af711975.md) · *ft*
-- [Middle East conflict day 101 as it happened: Iran and Israel call halt to military operations](7999c308-f59c-4afe-a404-538457c666eb.md) · *ft*
-- [Middle East conflict day 101 as it happened: Iran and Israel call halt to military operations](8fab8266-b4dd-436b-b082-871cbc68f887.md) · *ft*
-- [Middle East conflict day 101 as it happened: Iran and Israel call halt to military operations](8fd3f468-1b9c-499d-9cca-c71b1358d8e5.md) · *ft*
-- [Middle East conflict day 101 as it happened: Iran and Israel call halt to military operations](aaa6f3c5-2997-4496-b6d4-5db78e9d77ea.md) · *ft*
-- [Middle East conflict day 101 as it happened: Iran and Israel call halt to military operations](b781785a-a2ad-4b1f-9353-18c67d5f9230.md) · *ft*
-- [Middle East conflict day 101 as it happened: Iran and Israel call halt to military operations](c7846f62-9972-429a-9c4a-44474ed94125.md) · *ft*
 - [Middle East conflict day 101 as it happened: Iran and Israel call halt to military operations](d97c7243-19a2-49da-9e10-a565a2204bc0.md) · *ft*
-- [Middle East conflict day 101 as it happened: Iran and Israel call halt to military operations](e1a6d80e-afdd-4e9f-a3d2-618ff990b481.md) · *ft*
-- [Middle East conflict day 101 as it happened: Iran and Israel call halt to military operations](e24e0756-c31c-43fc-b5da-835bc1eb04dc.md) · *ft*
-- [Middle East conflict day 101 as it happened: Iran and Israel call halt to military operations](e5724bae-b49a-4147-9ccf-56962a11a4e8.md) · *ft*
-- [Middle East conflict day 101 as it happened: Iran and Israel call halt to military operations](e59540c2-ddd9-49c4-ab43-882c460a4fb3.md) · *ft*
-- [Middle East conflict day 101 as it happened: Iran and Israel call halt to military operations](ec44ec56-3ddd-4c9f-92d9-bceb6ef2f891.md) · *ft*
-- [Middle East conflict day 101 as it happened: Iran and Israel call halt to military operations](efe3ee1b-acc0-4721-813a-a13b327d9d09.md) · *ft*
 - [Blackstone looks to sell $2bn of stakes in private investment funds](98ccabf5-229f-4a47-b125-7c4538a6ee3f.md) · *markets*
 - [Five ways to boost your motoring experience](3923b862-702e-42fc-9f05-991759e0db45.md) · *technology*
 - [Canada tries to edge back into US trade talks with Trumpian sales pitch](f59a4a99-6eef-4b42-b3eb-a70136d9e887.md) · *ft*

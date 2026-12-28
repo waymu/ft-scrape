@@ -1,6 +1,6 @@
 # 2024-12-16
 
-144 articles · [December 2024](../README.md)
+102 articles · [December 2024](../README.md)
 
 - [Letter: Labour protestations at courts backlog ring hollow](9a009c15-fb26-47b8-bd6d-34e5c421b3c2.md) · *ft*
 - [UK manufacturing confidence slumps after Rachel Reeves’ Budget](b04024bd-57ff-45cd-8afe-75b6f1a8828d.md) · *ft*
@@ -103,46 +103,4 @@
 - [Argentina’s economy exits recession in milestone for Javier Milei](c92c1c71-99e7-49c1-b885-253033e26ea5.md) · *ft*
 - [FirstFT: Dollar set to extend Trump rally, says Wall Street](0e427c88-db80-4a87-870a-a8a3c4dd6dc4.md) · *martin-wolf*
 - [‘Libel warfare’: ABC’s payout to Donald Trump sends a chill across US media](130ad58d-4b26-4a5d-86da-17a17de19709.md) · *ft*
-- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](03daccfe-590a-48f1-a109-5db9e4428565.md) · *ft*
-- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](04df7bf1-d8b1-482f-aa29-94d2578f2cdd.md) · *ft*
-- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](1785f5b6-b42b-4d73-9ab8-41fac12a0cc9.md) · *ft*
-- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](17ac2574-3273-4b12-b034-2643a68787df.md) · *ft*
-- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](2eb26a47-858e-41a1-a3ac-c963beb4afe0.md) · *ft*
-- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](2fbd16b0-1b5f-478e-bf49-0d06c3893f41.md) · *ft*
-- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](3e576151-0a28-48c6-8eea-31957cfd5e2b.md) · *ft*
-- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](40ac7f60-9e68-43d4-8a08-1715605a7da6.md) · *ft*
-- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](41fd1958-fd3f-469a-94c8-23346b81c5c3.md) · *ft*
-- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](518016bc-b5a6-489a-b5b4-1cf1f60863cd.md) · *ft*
-- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](5a4a549a-633b-4c4b-9e67-912c0c52e3b8.md) · *ft*
-- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](5d8f5749-b13b-4a2e-ae76-a8856e584e0a.md) · *ft*
-- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](6641ccdf-7702-49db-aa83-cd38732d0483.md) · *ft*
-- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](700b65ac-43d4-4f59-b9f2-f45c0e14796c.md) · *ft*
-- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](7134aa71-2b01-447c-b8f5-6b372aa8482f.md) · *ft*
-- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](7174d342-d208-4e9a-8c6d-fc7e84059422.md) · *ft*
-- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](7763a2f2-297e-4210-98ff-00c08e5e1126.md) · *ft*
-- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](795fc9c8-5ee5-4aca-b1f8-5a0d347ccf2a.md) · *ft*
-- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](7eeba732-6edc-4fb6-b4c8-10a41a686105.md) · *ft*
-- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](7f1e827d-fa75-4efa-92ef-c96e3a88affb.md) · *ft*
-- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](856fec26-b5b1-4354-9088-e2946a8c2be2.md) · *ft*
-- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](89985876-c3e4-42c0-bb0b-07efe6bd10ad.md) · *ft*
-- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](8f609faa-95cd-4ea0-80c7-0cd3520e9526.md) · *ft*
-- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](94a95ea4-5dc4-41e0-b2a6-2ec20bf78344.md) · *ft*
-- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](9f6d2f34-827a-41ca-82dd-13df8c1ef368.md) · *ft*
-- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](a24005bf-a786-465f-a886-d2f24424031d.md) · *ft*
-- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](aa1db6d0-169f-4792-af7a-e696f66a8f92.md) · *ft*
-- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](aacce63d-f55f-4235-abbf-1fbe7b514def.md) · *ft*
-- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](b4a4a2a3-eaae-42eb-aa73-d908ee6d134c.md) · *ft*
-- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](b92d4a15-e3ce-448f-8794-93bfdfe2a89b.md) · *ft*
-- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](bb51ac73-31ba-4d0f-8ad6-b04fd84fd7a6.md) · *ft*
-- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](c342fa6e-99f9-408b-b047-3369823b3b75.md) · *ft*
-- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](c5607ac8-1073-48c9-a6e6-90d52ef27fd9.md) · *ft*
-- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](c6fcf824-a840-4f47-b815-75b68eede66b.md) · *ft*
-- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](c84bd66c-332d-4dc3-b531-7d16aed30834.md) · *ft*
-- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](ca35c360-26c7-45e0-a8b1-6109b7300089.md) · *ft*
-- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](d076475b-9024-46fe-9fdd-2c99db481608.md) · *ft*
-- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](e1ec8851-f296-4d22-81a5-d78ab3e930c4.md) · *ft*
-- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](e3971986-ce14-4076-be92-782537b1e069.md) · *ft*
 - [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](ee32a639-e302-4618-8332-318141b50aa0.md) · *ft*
-- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](f41d2f86-ceda-4166-b150-534e1882de80.md) · *ft*
-- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](f851b6a6-015b-49d6-b04f-b12f07fd364b.md) · *ft*
-- [News updates from December 17: Nissan and Honda hold talks about a merger; Top Russian general killed in Moscow apartment blast](fdb5ce04-c345-41cd-b1f1-1df38393c52e.md) · *ft*

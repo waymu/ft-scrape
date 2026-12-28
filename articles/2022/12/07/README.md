@@ -1,6 +1,6 @@
 # 2022-12-07
 
-146 articles · [December 2022](../README.md)
+114 articles · [December 2022](../README.md)
 
 - [FT Crossword: Number 17,271](995b56b3-ab1d-457d-b188-744b98f83353.md) · *ft*
 - [Baroness Mone takes leave of absence following PPE fraud inquiry](237dc80f-47f2-4763-a985-7a2f74a5de8d.md) · *ft*
@@ -114,37 +114,5 @@
 - [Former Theranos executive Sunny Balwani sentenced to nearly 13 years for fraud](c456dfb5-34d2-4b65-a580-92b23181a358.md) · *ft*
 - [Thai silk company Jim Thompson vows Covid comeback as a global brand](19d9164a-4d78-4d9e-949e-5bd8c26d4dd6.md) · *ft*
 - [TikTok faces growing Republican backlash over security concerns](402e5e24-5ed3-44d9-95bc-893c48f582a4.md) · *technology*
-- [Live news updates from December 8: FTC sues over Microsoft-Activision deal, Griner released from prison](01048517-4d6d-466c-8b74-b848aa3b9df2.md) · *ft*
-- [Live news updates from December 8: FTC sues over Microsoft-Activision deal, Griner released from prison](0c4c4683-b018-41d7-a5fa-c9f47cff4918.md) · *ft*
-- [Live news updates from December 8: FTC sues over Microsoft-Activision deal, Griner released from prison](0f16dcb3-6dc7-43a8-88c4-642d1a20991a.md) · *ft*
-- [Live news updates from December 8: FTC sues over Microsoft-Activision deal, Griner released from prison](1920d7f7-5e20-490c-8bcb-b141ad6e521e.md) · *ft*
-- [Live news updates from December 8: FTC sues over Microsoft-Activision deal, Griner released from prison](1b3e4b5c-79cb-43eb-9a15-2bbfdb9d232c.md) · *ft*
-- [Live news updates from December 8: FTC sues over Microsoft-Activision deal, Griner released from prison](1b51fb28-3907-497c-8e92-265dd8fe8cdf.md) · *ft*
-- [Live news updates from December 8: FTC sues over Microsoft-Activision deal, Griner released from prison](1ce29b53-47a0-4449-99f9-8affdefea4c7.md) · *ft*
-- [Live news updates from December 8: FTC sues over Microsoft-Activision deal, Griner released from prison](21a98eb8-296e-46c0-ab03-704456c839e2.md) · *ft*
-- [Live news updates from December 8: FTC sues over Microsoft-Activision deal, Griner released from prison](5146dfa9-6516-4e5e-945c-62d36a59b455.md) · *ft*
-- [Live news updates from December 8: FTC sues over Microsoft-Activision deal, Griner released from prison](584f85f5-9567-4284-adc7-ecaefe64d0a7.md) · *ft*
-- [Live news updates from December 8: FTC sues over Microsoft-Activision deal, Griner released from prison](5edaac53-028b-45e0-aeae-aafd38b2bf77.md) · *ft*
-- [Live news updates from December 8: FTC sues over Microsoft-Activision deal, Griner released from prison](756f562f-b2db-42b9-b82d-0a753dc18ac1.md) · *ft*
-- [Live news updates from December 8: FTC sues over Microsoft-Activision deal, Griner released from prison](7fedf6c7-3d0a-45fd-a0b5-4a4b08f56b5d.md) · *ft*
-- [Live news updates from December 8: FTC sues over Microsoft-Activision deal, Griner released from prison](8565b8eb-1929-489b-8cf5-b5331c39e32d.md) · *ft*
-- [Live news updates from December 8: FTC sues over Microsoft-Activision deal, Griner released from prison](8c3f296d-448b-451c-ab81-543e0683e038.md) · *ft*
-- [Live news updates from December 8: FTC sues over Microsoft-Activision deal, Griner released from prison](9022e828-7ee0-4fdf-b342-02fb07b26bf7.md) · *ft*
-- [Live news updates from December 8: FTC sues over Microsoft-Activision deal, Griner released from prison](91d8a138-041a-43d1-81f9-be9a9a4d6484.md) · *ft*
-- [Live news updates from December 8: FTC sues over Microsoft-Activision deal, Griner released from prison](977ddbde-3b20-4711-a67b-41bf340fbc2b.md) · *ft*
-- [Live news updates from December 8: FTC sues over Microsoft-Activision deal, Griner released from prison](a5ffb159-ad6f-4391-b13f-21150442d25a.md) · *ft*
-- [Live news updates from December 8: FTC sues over Microsoft-Activision deal, Griner released from prison](a70f6a8a-6188-439d-8705-2f037144f2f2.md) · *ft*
-- [Live news updates from December 8: FTC sues over Microsoft-Activision deal, Griner released from prison](a7d4e211-0bb9-495b-b862-0fceb324739d.md) · *ft*
-- [Live news updates from December 8: FTC sues over Microsoft-Activision deal, Griner released from prison](ab499ceb-a5bb-47cc-850e-7f5199382a4e.md) · *ft*
-- [Live news updates from December 8: FTC sues over Microsoft-Activision deal, Griner released from prison](b2b1ba8f-2781-4837-bdad-e3ffc3a923ac.md) · *ft*
-- [Live news updates from December 8: FTC sues over Microsoft-Activision deal, Griner released from prison](b4394a0b-48fc-40ff-b6b2-8b21f8d8db6f.md) · *ft*
-- [Live news updates from December 8: FTC sues over Microsoft-Activision deal, Griner released from prison](bb4aeb0f-5718-4987-b394-600ee2fe9d66.md) · *ft*
-- [Live news updates from December 8: FTC sues over Microsoft-Activision deal, Griner released from prison](c7b6180e-ff56-4114-8a7b-4e648214a9be.md) · *ft*
-- [Live news updates from December 8: FTC sues over Microsoft-Activision deal, Griner released from prison](cd6d0a7f-cf82-4eb7-9ef1-b6b89f13576f.md) · *ft*
-- [Live news updates from December 8: FTC sues over Microsoft-Activision deal, Griner released from prison](d033d8a0-160c-42bc-a0e1-be2b20ea1142.md) · *ft*
-- [Live news updates from December 8: FTC sues over Microsoft-Activision deal, Griner released from prison](d0343c67-6701-46db-aeae-869d05ecda6c.md) · *ft*
-- [Live news updates from December 8: FTC sues over Microsoft-Activision deal, Griner released from prison](da82b8f3-71c0-4918-a743-2c4bfa0a8b61.md) · *ft*
 - [Live news updates from December 8: FTC sues over Microsoft-Activision deal, Griner released from prison](e0bb1bac-c74b-4cf2-9242-d5a4784c51d6.md) · *ft*
-- [Live news updates from December 8: FTC sues over Microsoft-Activision deal, Griner released from prison](f7f3c5d1-0de2-47ce-ad43-ea749c13abd4.md) · *ft*
-- [Live news updates from December 8: FTC sues over Microsoft-Activision deal, Griner released from prison](f8850bf3-4e2b-4479-8efe-05b034d726ac.md) · *ft*
 - [Pentagon splits $9bn cloud computing contract among tech giants](55e5675c-6803-48c0-85d9-2097af69c16e.md) · *technology*

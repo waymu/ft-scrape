@@ -1,6 +1,6 @@
 # 2024-07-25
 
-165 articles · [July 2024](../README.md)
+122 articles · [July 2024](../README.md)
 
 - [Macau’s Portuguese strive to preserve their cultural heritage](06acb500-ec09-4fba-a1d4-c0f258c15226.md) · *ft*
 - [Letter: Britain’s climate activist sentencing casts a pall](dbe5d766-cb73-418d-82c7-d880fc57c332.md) · *ft*
@@ -116,50 +116,7 @@
 - [FirstFT: Top Mexican cartel operatives arrested](b87cab25-97d2-4bf7-ae47-43531b3a50e0.md) · *ft*
 - [Rachel Reeves set to disclose £20bn shortfall in UK government funding plans](7c908637-a365-4c27-bb15-f62dfe12fa6e.md) · *ft*
 - [David Rubenstein’s daughter resigns from Alaska fund post after cronyism claims](39435836-0242-4aa2-ad50-b532e26bc5b4.md) · *ft*
-- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](069cca04-f6c5-450f-af0b-2476c1f36353.md) · *ft*
-- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](06e1328f-e28f-4b49-8261-af7144f4c031.md) · *ft*
-- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](0f4cbd34-d338-4b40-91dd-aa497cc90a19.md) · *ft*
-- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](197934be-4328-4d72-8d50-e73374bcd79e.md) · *ft*
-- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](1bbc0f0f-d12d-42af-b2dd-c8fa6fb9504b.md) · *ft*
-- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](2aed46c8-c6a0-419d-b87b-53a858a372f1.md) · *ft*
-- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](2bbf55d5-4468-4f7f-8943-f44fd791195d.md) · *ft*
-- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](2c287178-223b-4b38-9545-872ce1a3e9b6.md) · *ft*
-- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](2d7709f4-4aa9-4add-8042-df2d19950518.md) · *ft*
-- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](2e0d89d9-b945-4036-94c8-853bf0e7d36a.md) · *ft*
-- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](3869e0c0-6d76-4c2d-a84e-162533395bfb.md) · *ft*
-- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](399f5c4b-07ad-4242-8edf-cd87bc139408.md) · *ft*
-- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](3ef4dc38-e8e9-4420-a944-946bfa3a51ba.md) · *ft*
-- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](3fc88fba-77ba-4031-bddc-0d59938c3cc2.md) · *ft*
-- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](46b0ecd8-1c0e-418d-ae00-992145153f4a.md) · *ft*
-- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](48ab913b-a8a8-4e52-a408-33fadb35b508.md) · *ft*
-- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](4f3ba244-5a6e-4f4e-8068-8c4e21b5795d.md) · *ft*
 - [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](50985749-f817-474e-82a4-428f0ac3f8e2.md) · *ft*
-- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](51c093e6-8062-42a1-86a1-f9e8e7a953e2.md) · *ft*
-- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](5a62a2e1-62be-409e-9982-e50f9196704a.md) · *ft*
-- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](6f1504a5-4456-4f3a-891f-ea4a94c42551.md) · *ft*
-- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](72943af9-128e-4e3d-b32a-1b91f437ce2d.md) · *ft*
-- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](73a81291-4bc6-4290-a7bb-b42e3878d1d0.md) · *ft*
-- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](741f28f0-47da-4e31-b328-0ab9256af3ed.md) · *ft*
-- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](759ab58f-8ffe-4e3e-bd6e-3de23eb1ddcb.md) · *ft*
-- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](783a7996-212a-421a-9c20-3550dd7350d8.md) · *ft*
-- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](8f63100a-b1f2-4958-b5b8-519ee545e48c.md) · *ft*
-- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](92410fda-6fea-4060-9e53-a78352f85548.md) · *ft*
-- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](99b3606f-3128-4b4e-bdad-99da9f558038.md) · *ft*
-- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](9bdd6b31-fcf2-4841-84a6-1ce06a313a9f.md) · *ft*
-- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](9c02be25-32b4-4072-9e96-f73824030391.md) · *ft*
-- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](a23d1598-5f04-4e95-ac55-0850097a0c0e.md) · *ft*
-- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](a5d3e95e-54fd-42b1-88fc-54309943f5ea.md) · *ft*
-- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](adbcaf21-ba59-435c-926d-a76fa77e7704.md) · *ft*
-- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](b108addc-01af-435e-9dd2-417318972326.md) · *ft*
-- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](b8e0b326-c731-4808-8c0f-90895863cf37.md) · *ft*
-- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](c17784df-5374-4157-b1c5-f4fa21a26ef4.md) · *ft*
-- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](c2d392cd-6005-41a8-8f79-2363e2192384.md) · *ft*
-- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](c97fd966-625d-4118-b692-1f4bb0a215f7.md) · *ft*
-- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](d2f41a09-da6c-4d1c-98fe-d8fb35639da3.md) · *ft*
-- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](e3ce8e4c-a6c0-4ada-9d75-290bf9eeb65c.md) · *ft*
-- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](f07bd994-eaa4-4cdb-9784-f56fcecc973c.md) · *ft*
-- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](fa9ea7b5-8c60-425e-806e-844891e6f5a2.md) · *ft*
-- [News updates from July 26: Sabotage hits French railways before opening ceremony; Ackman postpones Pershing Square IPO](fbb341a8-f489-41b8-b320-0618807da5ba.md) · *ft*
 - [Banco Sabadell boss warns of antitrust threat to takeover by BBVA](82c0be45-c056-44af-abaa-920aaa05176a.md) · *ft*
 - [FT Crossword: Number 17,798](8ba4225b-9052-4ce4-be39-3dfb1ba19c8c.md) · *ft*
 - [Letter: Computer-made data is no substitute for the real thing](a14c1938-96ed-4f89-8e5e-26a64100ffaa.md) · *ft*

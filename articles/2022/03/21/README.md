@@ -1,6 +1,6 @@
 # 2022-03-21
 
-144 articles · [March 2022](../README.md)
+110 articles · [March 2022](../README.md)
 
 - [Letter: Putin risks fragmentation if he resorts to plebiscites](43457a96-ade2-4c70-9507-969396d8e534.md) · *ft*
 - [FT Crossword: Number 17,048](2dd0451b-f2ee-4197-a261-87faa0b578d6.md) · *ft*
@@ -111,38 +111,4 @@
 - [UK nuclear task force proposed to fast track building power plants](f97ffa0c-adce-4657-b37d-840b21f3b628.md) · *ft*
 - [Prologis enters hunt for Blackstone’s €21bn warehouse portfolio](d20553d4-2fe8-4f5b-9b58-66657aba1979.md) · *ft*
 - [FirstFT: Biden warns of chemical attack threat](fe2f7b73-6c99-46d2-af1b-f84132b0d5d8.md) · *ft*
-- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](0328690b-fc72-4a01-b09b-f8a757b463b6.md) · *ft*
-- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](0e2ff9f1-0369-4b53-89bf-47273d925095.md) · *ft*
-- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](164c3fe2-9c35-43ce-ab4f-cea584b2c2b2.md) · *ft*
-- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](23833fbb-7c53-45b8-a0cd-46dd81650d9f.md) · *ft*
-- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](34c57249-92e9-483a-94e4-77c5852dd31c.md) · *ft*
-- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](3683c69b-7083-4e8c-849f-9122616b98c7.md) · *ft*
-- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](3de129c5-52de-4d50-9714-81427f8dbd82.md) · *ft*
-- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](42121ab5-018c-4aff-a7a3-c456b08d3330.md) · *ft*
-- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](425bc1aa-6400-4ac9-9ed6-7f2a9f842620.md) · *ft*
-- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](46382d8f-8e05-4fa9-b380-69650992c492.md) · *ft*
-- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](625f9431-cf97-4c46-9ce2-6498dcea4fdc.md) · *ft*
-- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](69df8870-8665-4614-adcb-7b3507f39c9e.md) · *ft*
-- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](6c1e6aab-6969-4ed2-aa41-de3601cc8386.md) · *ft*
-- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](75df5b31-7885-4505-951a-e064187c2877.md) · *ft*
 - [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](795b432f-b189-4c91-b202-bbcb2c8b655a.md) · *ft*
-- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](7f926e93-e579-426d-82fd-5cee0fc1fe67.md) · *ft*
-- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](7fa13011-10ad-4daa-b12e-ceb6027fd34c.md) · *ft*
-- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](840b80f6-dd82-4f4a-80b7-0b8a0839e05b.md) · *ft*
-- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](86a9b7ea-65db-4cd1-950b-caeb067847ab.md) · *ft*
-- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](87ec6159-9bdb-48d4-a806-ebf7b96edbed.md) · *ft*
-- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](894dac0b-1f8c-4d7e-b3e1-32d4dee6fcc7.md) · *ft*
-- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](8bf0c9c1-8422-4784-bcdb-74350e877af8.md) · *ft*
-- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](8d62bd72-a0d5-4601-8cce-0dee4e3e29e7.md) · *ft*
-- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](9c4bc4a6-57cd-43d5-8ea8-caa7577265d5.md) · *ft*
-- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](9ea9353c-4ec7-40cc-bf3a-8e75dfd61b39.md) · *ft*
-- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](a2ed7fa8-f082-4aae-97c5-f02ec082d30a.md) · *ft*
-- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](a75bdd98-289c-4ab2-a6b8-5a1d384603af.md) · *ft*
-- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](b7d9f66c-8b99-4425-b9ae-d45b6c21b257.md) · *ft*
-- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](d8658ced-c5d7-4bd7-a4c5-96e5f962f636.md) · *ft*
-- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](dbeb2e59-5e17-4d79-8078-1209366fc865.md) · *ft*
-- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](dd5aa09b-4233-40ad-9516-9ea3a31a4bb5.md) · *ft*
-- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](e6b45296-50fd-4ab5-b920-57837d246591.md) · *ft*
-- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](e8efa6d0-0e2b-42ee-91a3-8f2bd41678b4.md) · *ft*
-- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](f00df98e-914c-4e3e-a3a0-76c2cc9822b6.md) · *ft*
-- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](f3f72c4f-8ac8-4739-b6f6-e5b7e66f5609.md) · *ft*

@@ -1,6 +1,6 @@
 # 2022-03-05
 
-76 articles · [March 2022](../README.md)
+36 articles · [March 2022](../README.md)
 
 - [FT Crossword: Number 17,035](723600df-184f-4f4e-ac4f-63aad2aeddfe.md) · *ft*
 - [FT Crossword: Polymath number 1168](4a3ba7ca-f17d-41b8-bf60-d19b241eeb04.md) · *ft*
@@ -22,47 +22,7 @@
 - [Turbulent times upend hedge funds](3c781fdc-3e37-4748-bb1c-d688e6883f20.md) · *markets* (equities)
 - [The stories we tell, with Elif Shafak](130025b5-1f22-4921-84f5-26db2dcd16c1.md) · *ft*
 - [FT Weekend: The stories we tell, with Elif Shafak](aee9b15f-fc01-4ee8-8e8a-76f463121e38.md) · *ft*
-- [Ukraine war news from March 5: Ukraine accuses Russia of violating Mariupol ceasefire, Putin warns west against no-fly zone](01a0df22-8548-4be5-9469-6b325897e878.md) · *ft*
-- [Ukraine war news from March 5: Ukraine accuses Russia of violating Mariupol ceasefire, Putin warns west against no-fly zone](07a9f57d-3cd5-4ca8-8c6a-b1fc165a56f9.md) · *ft*
-- [Ukraine war news from March 5: Ukraine accuses Russia of violating Mariupol ceasefire, Putin warns west against no-fly zone](2133dce4-5144-4b9b-84fa-97c66e60609e.md) · *ft*
-- [Ukraine war news from March 5: Ukraine accuses Russia of violating Mariupol ceasefire, Putin warns west against no-fly zone](232e5373-0071-4933-bf7f-a8a8991364b3.md) · *ft*
-- [Ukraine war news from March 5: Ukraine accuses Russia of violating Mariupol ceasefire, Putin warns west against no-fly zone](2779419c-2b26-48c7-b9c0-f80fa757e9e9.md) · *ft*
-- [Ukraine war news from March 5: Ukraine accuses Russia of violating Mariupol ceasefire, Putin warns west against no-fly zone](2eecee6b-ebd4-4188-a58e-bc22342a6380.md) · *ft*
-- [Ukraine war news from March 5: Ukraine accuses Russia of violating Mariupol ceasefire, Putin warns west against no-fly zone](38afb40f-262c-453c-a8b9-8a86af11ad40.md) · *ft*
-- [Ukraine war news from March 5: Ukraine accuses Russia of violating Mariupol ceasefire, Putin warns west against no-fly zone](482aabe9-2935-4060-a85d-41025d9163c9.md) · *ft*
-- [Ukraine war news from March 5: Ukraine accuses Russia of violating Mariupol ceasefire, Putin warns west against no-fly zone](4a5df535-908d-43d7-80c1-acf8c4d08181.md) · *ft*
-- [Ukraine war news from March 5: Ukraine accuses Russia of violating Mariupol ceasefire, Putin warns west against no-fly zone](516f702a-b270-4a91-980f-c449c6aaf35d.md) · *ft*
-- [Ukraine war news from March 5: Ukraine accuses Russia of violating Mariupol ceasefire, Putin warns west against no-fly zone](536f6406-0fd8-41d5-8c27-b084cd9b2b80.md) · *ft*
-- [Ukraine war news from March 5: Ukraine accuses Russia of violating Mariupol ceasefire, Putin warns west against no-fly zone](53cafffc-f37b-4c3d-9e61-1bfb43927622.md) · *ft*
-- [Ukraine war news from March 5: Ukraine accuses Russia of violating Mariupol ceasefire, Putin warns west against no-fly zone](5bace313-9e95-4215-aec2-047108bdd858.md) · *ft*
-- [Ukraine war news from March 5: Ukraine accuses Russia of violating Mariupol ceasefire, Putin warns west against no-fly zone](62c49d97-184a-4195-91a5-2a566415d889.md) · *ft*
-- [Ukraine war news from March 5: Ukraine accuses Russia of violating Mariupol ceasefire, Putin warns west against no-fly zone](660eb95a-5e8d-48c7-883b-6fb33665ad32.md) · *ft*
-- [Ukraine war news from March 5: Ukraine accuses Russia of violating Mariupol ceasefire, Putin warns west against no-fly zone](6bd38957-5fbf-49e2-8324-2ed72ffc48ad.md) · *ft*
-- [Ukraine war news from March 5: Ukraine accuses Russia of violating Mariupol ceasefire, Putin warns west against no-fly zone](6c871b40-ddc4-40ad-9116-abec3ac16b7a.md) · *ft*
-- [Ukraine war news from March 5: Ukraine accuses Russia of violating Mariupol ceasefire, Putin warns west against no-fly zone](70c719e6-c5f4-4a99-a22f-2d375c852e39.md) · *ft*
-- [Ukraine war news from March 5: Ukraine accuses Russia of violating Mariupol ceasefire, Putin warns west against no-fly zone](8207d97d-fad9-48a8-a643-8c2cb8b2f03b.md) · *ft*
-- [Ukraine war news from March 5: Ukraine accuses Russia of violating Mariupol ceasefire, Putin warns west against no-fly zone](84f16e63-00e5-42b7-a6fd-7c37350fda84.md) · *ft*
-- [Ukraine war news from March 5: Ukraine accuses Russia of violating Mariupol ceasefire, Putin warns west against no-fly zone](8d0bc2e0-3386-4e63-a9ef-e35854b04165.md) · *ft*
-- [Ukraine war news from March 5: Ukraine accuses Russia of violating Mariupol ceasefire, Putin warns west against no-fly zone](8d3ae192-3a28-4f7c-a78c-d9b7d69882f7.md) · *ft*
-- [Ukraine war news from March 5: Ukraine accuses Russia of violating Mariupol ceasefire, Putin warns west against no-fly zone](9f1ee9e6-32e2-4512-a344-cfa066f1dcc9.md) · *ft*
-- [Ukraine war news from March 5: Ukraine accuses Russia of violating Mariupol ceasefire, Putin warns west against no-fly zone](a6d8ff42-d46f-4f55-b4de-d5600a2274f3.md) · *ft*
-- [Ukraine war news from March 5: Ukraine accuses Russia of violating Mariupol ceasefire, Putin warns west against no-fly zone](aaece704-015d-4241-a13c-cf6d3b3ce0ee.md) · *ft*
-- [Ukraine war news from March 5: Ukraine accuses Russia of violating Mariupol ceasefire, Putin warns west against no-fly zone](ad8a0410-77d0-4da2-bf0f-55f9fee90110.md) · *ft*
-- [Ukraine war news from March 5: Ukraine accuses Russia of violating Mariupol ceasefire, Putin warns west against no-fly zone](af622c81-fd1c-4fee-9dd5-6c91c5464e8c.md) · *ft*
-- [Ukraine war news from March 5: Ukraine accuses Russia of violating Mariupol ceasefire, Putin warns west against no-fly zone](b044c6ad-c6be-49ba-94d5-80c7d65a296e.md) · *ft*
-- [Ukraine war news from March 5: Ukraine accuses Russia of violating Mariupol ceasefire, Putin warns west against no-fly zone](b849af92-3b7b-45af-bd0d-a556604a4e95.md) · *ft*
-- [Ukraine war news from March 5: Ukraine accuses Russia of violating Mariupol ceasefire, Putin warns west against no-fly zone](c53d49d0-a8e5-4670-8ac0-318bdb19e5af.md) · *ft*
-- [Ukraine war news from March 5: Ukraine accuses Russia of violating Mariupol ceasefire, Putin warns west against no-fly zone](c65abdad-afef-474e-bf57-d341e680291d.md) · *ft*
-- [Ukraine war news from March 5: Ukraine accuses Russia of violating Mariupol ceasefire, Putin warns west against no-fly zone](c8310c97-3622-498c-a663-3191d079395d.md) · *ft*
-- [Ukraine war news from March 5: Ukraine accuses Russia of violating Mariupol ceasefire, Putin warns west against no-fly zone](d18085af-ac83-436e-bfa2-dcfa358325b2.md) · *ft*
-- [Ukraine war news from March 5: Ukraine accuses Russia of violating Mariupol ceasefire, Putin warns west against no-fly zone](d1a9f69c-dcd5-49d2-9151-7d5a0eac84bc.md) · *ft*
-- [Ukraine war news from March 5: Ukraine accuses Russia of violating Mariupol ceasefire, Putin warns west against no-fly zone](d5b5218c-f820-472d-8f5c-316c8a4d84c8.md) · *ft*
-- [Ukraine war news from March 5: Ukraine accuses Russia of violating Mariupol ceasefire, Putin warns west against no-fly zone](d93f2db2-95fb-4f79-8b58-17381ac0e319.md) · *ft*
-- [Ukraine war news from March 5: Ukraine accuses Russia of violating Mariupol ceasefire, Putin warns west against no-fly zone](dc53f224-3c4c-4932-92a4-5560b9401b60.md) · *ft*
 - [Ukraine war news from March 5: Ukraine accuses Russia of violating Mariupol ceasefire, Putin warns west against no-fly zone](e315f100-1de9-42c4-a5a3-8a1245664641.md) · *ft*
-- [Ukraine war news from March 5: Ukraine accuses Russia of violating Mariupol ceasefire, Putin warns west against no-fly zone](e4ba7bbd-f47a-4c49-be73-00a2c22b3495.md) · *ft*
-- [Ukraine war news from March 5: Ukraine accuses Russia of violating Mariupol ceasefire, Putin warns west against no-fly zone](f0c66ee3-1da3-47c9-a462-955d83f07a6d.md) · *ft*
-- [Ukraine war news from March 5: Ukraine accuses Russia of violating Mariupol ceasefire, Putin warns west against no-fly zone](fb58e429-d147-4112-be5a-f7dda4a3294f.md) · *ft*
 - [Ukraine calls off Mariupol evacuation and accuses Russia of violating ceasefire](67c41711-027e-4bc3-b94a-cf220d1e8243.md) · *ft*
 - [Staveley defends Abramovich, everyone attacks Agnelli](05d2470a-31b5-498c-b6c2-918e6d1f4e31.md) · *ft*
 - [SMBC Nikko executives arrested for alleged market manipulation](d4c71489-2401-4968-a79d-6f2731c41b9a.md) · *ft*

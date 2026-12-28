@@ -1,6 +1,6 @@
 # 2022-12-13
 
-157 articles · [December 2022](../README.md)
+118 articles · [December 2022](../README.md)
 
 - [FT Crossword: Number 17,276](6b4ba986-9ac0-4d49-918a-2a0315477c07.md) · *ft*
 - [100,000 newborn babies set to have their DNA fully decoded](4792c3b1-c57c-49d5-a027-03bcfe65220e.md) · *ft*
@@ -119,43 +119,4 @@
 - [Badenoch refuses to set deadline for India trade deal](6c37d90c-e826-4294-86ed-5997e0724790.md) · *ft*
 - [The best business books to read now](56a2f9ba-4800-4f09-8d69-850757fd71e5.md) · *ft*
 - [The best business books to read now](2a0a5b1b-eb15-4d59-86d0-da77846c94f3.md) · *ft*
-- [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](02879483-47f4-4ced-8b0e-e88432144c97.md) · *ft*
-- [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](08650a03-2a2f-4c8b-9709-6ee26275cd89.md) · *ft*
-- [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](09ffd83d-da1c-4530-974f-85e027fb0c0d.md) · *ft*
-- [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](0e0162b4-9835-4c02-b4f6-d81509a35516.md) · *ft*
-- [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](1619b495-317b-4225-8a0e-9184b5f90afe.md) · *ft*
-- [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](186dfc99-0381-4716-8b0a-059bf9c65af0.md) · *ft*
-- [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](24b0bc55-3b87-4ffc-8c5a-17b7116263f9.md) · *ft*
-- [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](25b9fb04-1574-4286-b5a4-64acb51df1ba.md) · *ft*
-- [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](2b2aeab5-c5e2-4a0b-bd44-955e7e49a616.md) · *ft*
-- [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](327b778d-7fa8-4fa7-95e4-e6fba3866d86.md) · *ft*
-- [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](32c16d7c-f7fd-4c3d-925d-432423700983.md) · *ft*
-- [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](37392049-f523-40d8-9603-efdd76ca8eb3.md) · *ft*
-- [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](38b86fb6-9ca3-49e8-a442-c4e9fb5c933f.md) · *ft*
-- [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](40a6c81e-f2dd-415e-9389-be3017583d56.md) · *ft*
-- [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](472a2b00-2ef0-4fd5-b52f-fe25fd6d3200.md) · *ft*
-- [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](4f263e0d-f4d5-4c0d-a28c-fd9e66f5d9ed.md) · *ft*
-- [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](4f890671-cc75-4ad7-99b3-7c8297a974d6.md) · *ft*
-- [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](63d097a8-396e-4e4b-93d3-b59df0ea6e61.md) · *ft*
 - [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](63f90432-283a-4179-9004-a2ca09584adc.md) · *ft*
-- [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](7352aa37-5537-40eb-83f5-fa9d5ff88a76.md) · *ft*
-- [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](7646d1d0-318d-40d8-815a-115174811679.md) · *ft*
-- [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](7add6207-d1de-46b9-b47a-e182397b36af.md) · *ft*
-- [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](8d9c5f7a-7e6c-4302-8e4b-4a12d7b1e7b5.md) · *ft*
-- [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](928a781c-c2c7-4c70-9cc6-b5d1275772ee.md) · *ft*
-- [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](9465d9a0-8e72-4e69-83b3-25ceaac1f7f4.md) · *ft*
-- [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](9a327901-326e-403b-9be9-891a8b954695.md) · *ft*
-- [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](9aca3730-ee06-47b6-80fc-9b9401bdfc43.md) · *ft*
-- [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](9d3f0191-9e19-4c2a-93a9-2a2ba3e1c134.md) · *ft*
-- [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](a1c15976-e3f2-4f1a-b94f-836ef2a48888.md) · *ft*
-- [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](a6282798-4512-4788-b8c3-9dd85d804622.md) · *ft*
-- [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](c0530728-d879-4119-b8f7-848a5cb9de4d.md) · *ft*
-- [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](c0f0a562-369f-4fe9-8922-8a10e129f598.md) · *ft*
-- [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](cbef0dbd-c1f7-4a9a-9367-94ed706f9ebb.md) · *ft*
-- [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](cf591ead-5597-4b5d-9c84-906aabffe8fa.md) · *ft*
-- [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](dce7ddc4-978d-4ed0-bfd5-c2270f939297.md) · *ft*
-- [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](dffe704c-0e58-4025-9a1b-9807930ac2c7.md) · *ft*
-- [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](e3a75f7d-f637-49ec-ba2d-b6a4960dd1f8.md) · *ft*
-- [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](e62fc6e1-8632-4e1d-a3f0-706fa49865a5.md) · *ft*
-- [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](eb3e84df-3b47-4fe9-ab8c-100b6b0f37c8.md) · *ft*
-- [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](ffd6a962-e0ab-42be-ba33-efe4de0948c5.md) · *ft*

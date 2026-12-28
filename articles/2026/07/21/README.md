@@ -1,6 +1,6 @@
 # 2026-07-21
 
-133 articles · [July 2026](../README.md)
+102 articles · [July 2026](../README.md)
 
 - [Letter: AI can lend a hand, but it will struggle to replace one](0464934b-090e-4b3b-b2dc-f83ffd7456be.md) · *ft*
 - [Letter: ‘Buy now, pay later’ rules risk punishing consumers](e0a826e3-6b39-4b83-8451-4561f0d9a1de.md) · *ft*
@@ -45,38 +45,7 @@
 - [EU tech tsar spars with justice chief over new online rule book](7ab44cbc-95cd-4c4e-835c-bf5a58c82b53.md) · *technology*
 - [Adnoc to invest in $6.2bn natural gas schemes as UAE bids for self-sufficiency](9384bfba-55d3-4280-b8a0-85f7cdbeeb5c.md) · *markets*
 - [Broken valuation metrics?](552e32c1-a75a-40fe-a5af-2eba0bebff31.md) · *unhedged*
-- [As it happened: Burnham backs away from income tax changes in second day as PM](0256a57c-0deb-45b8-a681-2a818b979002.md) · *ft*
-- [As it happened: Burnham backs away from income tax changes in second day as PM](22d21b0e-05e7-451e-8f2f-897cdd370914.md) · *ft*
-- [As it happened: Burnham backs away from income tax changes in second day as PM](274adcd2-98ae-44a0-b7d3-aa40f1cf757e.md) · *ft*
-- [As it happened: Burnham backs away from income tax changes in second day as PM](380e60ea-f674-44a3-95f7-1442727c16f8.md) · *ft*
-- [As it happened: Burnham backs away from income tax changes in second day as PM](4a11251c-cb16-40a8-8583-0925564cccbe.md) · *ft*
-- [As it happened: Burnham backs away from income tax changes in second day as PM](50711c37-cb17-4681-bb52-406cb5a53732.md) · *ft*
-- [As it happened: Burnham backs away from income tax changes in second day as PM](564d3fa3-2c4b-43e0-9fd7-4eff10b48277.md) · *ft*
-- [As it happened: Burnham backs away from income tax changes in second day as PM](63faac30-1b1b-40c3-ac1a-cf85732e7f6a.md) · *ft*
-- [As it happened: Burnham backs away from income tax changes in second day as PM](69e22e2e-9547-4afc-a05c-b5b9243b3cab.md) · *ft*
-- [As it happened: Burnham backs away from income tax changes in second day as PM](6e14f2a5-7de2-4514-95df-73fb78e1ef97.md) · *ft*
-- [As it happened: Burnham backs away from income tax changes in second day as PM](73ae32df-f254-4826-9e17-fb059b0ae5a5.md) · *ft*
 - [As it happened: Burnham backs away from income tax changes in second day as PM](7700d94a-d204-439a-92c8-027f67320b73.md) · *ft*
-- [As it happened: Burnham backs away from income tax changes in second day as PM](78302fd2-ed81-42d5-9fc8-bf55fcf04b45.md) · *ft*
-- [As it happened: Burnham backs away from income tax changes in second day as PM](78427e09-00ac-4290-9ead-6d939f606f8c.md) · *ft*
-- [As it happened: Burnham backs away from income tax changes in second day as PM](7881a243-b0d3-490e-b50b-2df77098cee8.md) · *ft*
-- [As it happened: Burnham backs away from income tax changes in second day as PM](927bc747-0445-48f6-944f-8e8289b54de5.md) · *ft*
-- [As it happened: Burnham backs away from income tax changes in second day as PM](93ba37e1-092e-4bdc-97e3-c083baa7a6a9.md) · *ft*
-- [As it happened: Burnham backs away from income tax changes in second day as PM](9a0ea823-cc63-43e3-a3d1-c184345e153e.md) · *ft*
-- [As it happened: Burnham backs away from income tax changes in second day as PM](9ebc34b4-661d-43a0-8f13-50019b07f557.md) · *ft*
-- [As it happened: Burnham backs away from income tax changes in second day as PM](a019d2bc-bf78-48a3-b971-4384006f27ca.md) · *ft*
-- [As it happened: Burnham backs away from income tax changes in second day as PM](b17eceb5-cdc7-4ef0-9892-e05aa9dfe9f7.md) · *ft*
-- [As it happened: Burnham backs away from income tax changes in second day as PM](b61d37a9-b2fa-4aff-b228-b43543578c4f.md) · *ft*
-- [As it happened: Burnham backs away from income tax changes in second day as PM](b7f5f976-add5-4da3-b03a-84833c9911e2.md) · *ft*
-- [As it happened: Burnham backs away from income tax changes in second day as PM](be5585f4-11ca-4871-afa1-383fa4e5369d.md) · *ft*
-- [As it happened: Burnham backs away from income tax changes in second day as PM](cf267bfe-c465-47c9-a8a9-83f3ea9def80.md) · *ft*
-- [As it happened: Burnham backs away from income tax changes in second day as PM](d250cb28-ce71-4e96-b55e-de93015f7ad6.md) · *ft*
-- [As it happened: Burnham backs away from income tax changes in second day as PM](e120a308-a5c1-4a27-bcde-ff908ef9831f.md) · *ft*
-- [As it happened: Burnham backs away from income tax changes in second day as PM](e1f0f68e-3862-41b8-8150-723aae18c985.md) · *ft*
-- [As it happened: Burnham backs away from income tax changes in second day as PM](ee039fba-682a-43fb-9dd2-467a5b294143.md) · *ft*
-- [As it happened: Burnham backs away from income tax changes in second day as PM](eea397f2-b38b-4313-be86-f14fe2566ab1.md) · *ft*
-- [As it happened: Burnham backs away from income tax changes in second day as PM](f32ffff4-495a-47c4-8a0c-20ee63e9a07a.md) · *ft*
-- [As it happened: Burnham backs away from income tax changes in second day as PM](fbc737e6-3351-4270-beb9-10e35e1435de.md) · *ft*
 - [Brazil faces unforgiving economics after election](d47f9b39-9e78-4034-97a2-1ca8e07e27e8.md) · *ft*
 - [Mitie agrees £3.1bn takeover by rival outsourcer OCS](aaee5340-68c3-40a3-840c-3bcbb88edd42.md) · *ft*
 - [Indian asset manager’s debut revives hopes for local IPO market](6320b91d-9eda-41ff-ae76-bb68a52886f9.md) · *markets*

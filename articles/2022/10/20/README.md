@@ -1,6 +1,6 @@
 # 2022-10-20
 
-160 articles · [October 2022](../README.md)
+123 articles · [October 2022](../README.md)
 
 - [Tencent steps up buybacks as share price sinks](6af6724b-0fb2-4798-9f94-90bf23914269.md) · *markets* (equities, technology)
 - [Iranian climber faces ire of morality police as she competes in Seoul without hijab](54a9a6cf-b951-4e40-bef6-b46681306431.md) · *ft*
@@ -118,44 +118,7 @@
 - [Snap shares plunge on widening losses and advertising woes](d5b7519f-1845-4f80-970f-8ebb7d679583.md) · *technology*
 - [Hans Niemann sues over chess cheating claims](f7b00ee7-08f2-48cd-9a3d-00bf5690d5f7.md) · *ft*
 - [FirstFT: Succession battle begins after Truss quits as UK prime minister](cb67adc2-6f66-434f-86da-ef56ff4795df.md) · *ft*
-- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](12599a99-dfb5-4126-afd0-e1558ec5300c.md) · *ft*
-- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](37e96925-2f3c-4111-874b-0c647c41e887.md) · *ft*
-- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](3c039154-c82c-4229-aec5-96d009aa77dd.md) · *ft*
-- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](3f0146a4-641f-47ea-b9b9-a544e9877e08.md) · *ft*
-- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](42e43318-6860-4a93-8efe-fd0e36a1ca65.md) · *ft*
-- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](4512bd11-8489-4bec-8ad0-2d48e893260a.md) · *ft*
-- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](4519dcfb-0a6b-4efe-8635-4c28a92b7a59.md) · *ft*
-- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](4e374d32-0d6f-4eca-b717-727cd743c2dd.md) · *ft*
-- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](4f5af669-a380-4f7f-bd9c-93aab4313adb.md) · *ft*
-- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](543e3152-6d8b-49d4-ad5e-a6fba4eabdb1.md) · *ft*
-- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](5cf7f1c0-3dc3-4856-a42b-cf2fa88f58ab.md) · *ft*
-- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](5e85be8b-bac4-4f50-9653-e3bc01731100.md) · *ft*
-- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](66906560-870c-4536-982d-1206c57b5310.md) · *ft*
-- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](6796af55-9c84-4805-bab6-094a39d2eab2.md) · *ft*
-- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](6f7d1339-863a-4393-9456-045126cb06b6.md) · *ft*
-- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](78024718-79cb-4446-bd6f-5d4427e950b6.md) · *ft*
-- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](78ef907f-e98b-41ad-a205-d46200c194f3.md) · *ft*
-- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](7a05e3f1-8b25-4475-8fad-1bc1a6c684c6.md) · *ft*
 - [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](853e9320-c029-4e6b-b9ef-6d958c44a62d.md) · *ft*
-- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](8c766253-7a59-4b93-ad8b-0ac7c062dad7.md) · *ft*
-- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](90778eba-61ad-40eb-a650-fc0a37568a83.md) · *ft*
-- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](91bac53d-422a-4c54-a1b6-0e7ca9c6d83e.md) · *ft*
-- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](97af508d-a00f-4794-9b25-aebea2d6d860.md) · *ft*
-- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](98ab367a-c391-456f-9670-b2a4fd929b07.md) · *ft*
-- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](a0b11850-b140-476f-b0e9-f3e1ca62170c.md) · *ft*
-- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](aba3e03a-c3c5-4987-a68b-9042ddf4a748.md) · *ft*
-- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](b072b21e-ebd0-4e1d-b4ea-09a067efa967.md) · *ft*
-- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](c6179006-af71-4dc2-9b86-90e4a279d710.md) · *ft*
-- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](d60c680e-da36-4d14-acd1-b59a176defd2.md) · *ft*
-- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](d997b73b-4721-4680-ba06-9a5616877d2c.md) · *ft*
-- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](da0f9b97-54cd-4831-915a-2d5990178475.md) · *ft*
-- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](e9f31dcf-762b-4069-8e81-3b8a95b4228e.md) · *ft*
-- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](ebaaf4d8-56ce-48ac-839a-28789e504de4.md) · *ft*
-- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](f30ba36b-430e-4d83-861c-67c08bcfbafc.md) · *ft*
-- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](f6f0d207-9597-4f11-86eb-fc1b0a74cd90.md) · *ft*
-- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](fa7b8988-be65-4c5f-890a-b874f5a703ae.md) · *ft*
-- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](fae8738a-f3c7-484e-990a-4a98de2b25b9.md) · *ft*
-- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](fe97c8f8-ba3f-46fb-b456-5f528f60ed0c.md) · *ft*
 - [Letter: Children are the variable ignored in your sleep piece](be6babf0-c5b6-4c14-981c-214b6075be1b.md) · *ft*
 - [Letter: Investors should take their ‘Mary Poppins’ medicine](9e4e679a-853b-470b-84e9-45b0088115c0.md) · *ft*
 - [Letter: Xi also has a claim to Vladivostok, by this logic](0824fb6e-4041-4905-8c75-ac15c7d8830e.md) · *ft*

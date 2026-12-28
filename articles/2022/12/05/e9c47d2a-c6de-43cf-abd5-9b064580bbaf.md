@@ -9,7 +9,7 @@ rss_pub_date: "2022-12-05T23:36:45.422Z"
 barrier: null
 word_count: null
 paragraphs: 5
-fetched_at: "2026-12-17T02:37:19.252Z"
+fetched_at: "2026-12-17T02:23:13.484Z"
 sections: []
 tags: []
 source: "sweep"
@@ -19,7 +19,7 @@ source: "sweep"
 
 *[ft.com](https://www.ft.com/content/e9c47d2a-c6de-43cf-abd5-9b064580bbaf?syn-25a6b1a6=1) · Published 2022-12-05T23:36:45.422Z*
 
-![image](https://images.ft.com/v3/image/raw/ftcms%3A00ab08b7-86bd-457a-bc7a-963fd6631260?source=next-article&fit=scale-down&quality=highest&width=700&dpr=1)
+![image](https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F00ab08b7-86bd-457a-bc7a-963fd6631260.jpg?source=next-article&fit=scale-down&quality=highest&width=700&dpr=1)
 *© Bloomberg*
 
 The final voters headed to the polls in Georgia on Tuesday afternoon for a runoff election that will determine the size of the Democratic party’s majority in the US Senate and shape the next two years of Joe Biden’s presidency.

@@ -1,6 +1,6 @@
 # 2025-10-14
 
-138 articles · [October 2025](../README.md)
+106 articles · [October 2025](../README.md)
 
 - [Macron appoints Sébastien Lecornu as PM — again](a9cd3a54-3b5b-4f75-b454-b2ba9ef468d9.md) · *ft*
 - [India to ease rules for diaspora investments in stocks](a02a1101-fe6c-4f0e-b457-13db1f1c86cb.md) · *ft*
@@ -52,39 +52,7 @@
 - [UK private sector wage growth slows, but not enough for BoE to cut in November](f40d1a3f-7caa-456b-93e9-211b47dbfa90.md) · *ft*
 - [Westminster’s Sinoscepticism complicates Keir Starmer’s China ambitions](e270b37f-b7d3-44b6-8c31-969ad6be2667.md) · *ft*
 - [Leveraged ETFs are bad for your wealth. Tesla’s can be deadly](f34c6b4c-f9d7-4358-9356-bdba477b33fd.md) · *alphaville*
-- [US bank results as it happened: Goldman Sachs, JPMorgan and Citi CEOs warn on markets reaching bubble territory: Wall Street drive bumper profits for banks](13e3dcc1-a26c-40cc-b4b8-4ad0f9fe0654.md) · *ft*
-- [US bank results as it happened: Goldman Sachs, JPMorgan and Citi CEOs warn on markets reaching bubble territory: Wall Street drive bumper profits for banks](1b4cfd79-a28a-43a0-abc9-c7f0ccf6bc91.md) · *ft*
-- [US bank results as it happened: Goldman Sachs, JPMorgan and Citi CEOs warn on markets reaching bubble territory: Wall Street drive bumper profits for banks](1b791c45-a96e-4d8d-81fc-4f24d4e3a2de.md) · *ft*
 - [US bank results as it happened: Goldman Sachs, JPMorgan and Citi CEOs warn on markets reaching bubble territory: Wall Street drive bumper profits for banks](1cc61e0f-c06e-46ee-9b16-df551a6b1d2e.md) · *ft*
-- [US bank results as it happened: Goldman Sachs, JPMorgan and Citi CEOs warn on markets reaching bubble territory: Wall Street drive bumper profits for banks](1ecff65f-1354-4b29-8196-38919272c61a.md) · *ft*
-- [US bank results as it happened: Goldman Sachs, JPMorgan and Citi CEOs warn on markets reaching bubble territory: Wall Street drive bumper profits for banks](22f43452-26d4-435f-bf80-547add665a6a.md) · *ft*
-- [US bank results as it happened: Goldman Sachs, JPMorgan and Citi CEOs warn on markets reaching bubble territory: Wall Street drive bumper profits for banks](2669dbb2-5e83-42c4-a9b1-47c23f789431.md) · *ft*
-- [US bank results as it happened: Goldman Sachs, JPMorgan and Citi CEOs warn on markets reaching bubble territory: Wall Street drive bumper profits for banks](30c77ed7-e855-4457-b522-9dc7ce121df3.md) · *ft*
-- [US bank results as it happened: Goldman Sachs, JPMorgan and Citi CEOs warn on markets reaching bubble territory: Wall Street drive bumper profits for banks](410e6e1e-d66b-498e-b515-56ee901ce2dc.md) · *ft*
-- [US bank results as it happened: Goldman Sachs, JPMorgan and Citi CEOs warn on markets reaching bubble territory: Wall Street drive bumper profits for banks](45596024-ce0e-4259-9c40-5481b6413cf2.md) · *ft*
-- [US bank results as it happened: Goldman Sachs, JPMorgan and Citi CEOs warn on markets reaching bubble territory: Wall Street drive bumper profits for banks](45d48f24-779b-4203-8424-b28f53789aad.md) · *ft*
-- [US bank results as it happened: Goldman Sachs, JPMorgan and Citi CEOs warn on markets reaching bubble territory: Wall Street drive bumper profits for banks](5995d31f-819c-467f-baa8-229c6cadcec0.md) · *ft*
-- [US bank results as it happened: Goldman Sachs, JPMorgan and Citi CEOs warn on markets reaching bubble territory: Wall Street drive bumper profits for banks](59b50713-dddd-441d-b040-f215f259ede8.md) · *ft*
-- [US bank results as it happened: Goldman Sachs, JPMorgan and Citi CEOs warn on markets reaching bubble territory: Wall Street drive bumper profits for banks](626722ed-2da8-4be8-ae85-cfded6704edc.md) · *ft*
-- [US bank results as it happened: Goldman Sachs, JPMorgan and Citi CEOs warn on markets reaching bubble territory: Wall Street drive bumper profits for banks](69eaf7e4-8ad6-4530-a090-69b51141558f.md) · *ft*
-- [US bank results as it happened: Goldman Sachs, JPMorgan and Citi CEOs warn on markets reaching bubble territory: Wall Street drive bumper profits for banks](74ae9464-77cb-469a-b5b1-f0647e8b6852.md) · *ft*
-- [US bank results as it happened: Goldman Sachs, JPMorgan and Citi CEOs warn on markets reaching bubble territory: Wall Street drive bumper profits for banks](77793039-c652-4fbd-8b53-d71ddd6c7628.md) · *ft*
-- [US bank results as it happened: Goldman Sachs, JPMorgan and Citi CEOs warn on markets reaching bubble territory: Wall Street drive bumper profits for banks](820bbe3b-81ef-4c3a-a484-8116a1b380ef.md) · *ft*
-- [US bank results as it happened: Goldman Sachs, JPMorgan and Citi CEOs warn on markets reaching bubble territory: Wall Street drive bumper profits for banks](891d20f4-eab8-4501-a453-57861d4e6332.md) · *ft*
-- [US bank results as it happened: Goldman Sachs, JPMorgan and Citi CEOs warn on markets reaching bubble territory: Wall Street drive bumper profits for banks](9c0f5d39-456c-4e33-87cd-63cb5ffcf305.md) · *ft*
-- [US bank results as it happened: Goldman Sachs, JPMorgan and Citi CEOs warn on markets reaching bubble territory: Wall Street drive bumper profits for banks](9e2c3814-8a10-4af0-b26a-a513067b67ba.md) · *ft*
-- [US bank results as it happened: Goldman Sachs, JPMorgan and Citi CEOs warn on markets reaching bubble territory: Wall Street drive bumper profits for banks](b641bd4b-e223-43f3-8f3b-4b6b487b4974.md) · *ft*
-- [US bank results as it happened: Goldman Sachs, JPMorgan and Citi CEOs warn on markets reaching bubble territory: Wall Street drive bumper profits for banks](b9aadf73-b8ad-43ec-ac24-9e34a92c2614.md) · *ft*
-- [US bank results as it happened: Goldman Sachs, JPMorgan and Citi CEOs warn on markets reaching bubble territory: Wall Street drive bumper profits for banks](c0a1bd3c-0d86-48c9-9cba-4e2cdbe2a97e.md) · *ft*
-- [US bank results as it happened: Goldman Sachs, JPMorgan and Citi CEOs warn on markets reaching bubble territory: Wall Street drive bumper profits for banks](de223788-2bf3-4919-86ba-b28c71fad7a1.md) · *ft*
-- [US bank results as it happened: Goldman Sachs, JPMorgan and Citi CEOs warn on markets reaching bubble territory: Wall Street drive bumper profits for banks](de694232-86cf-4e96-a410-f7dacdadc8b2.md) · *ft*
-- [US bank results as it happened: Goldman Sachs, JPMorgan and Citi CEOs warn on markets reaching bubble territory: Wall Street drive bumper profits for banks](df0310f8-803d-4c56-82de-f3e64f94131f.md) · *ft*
-- [US bank results as it happened: Goldman Sachs, JPMorgan and Citi CEOs warn on markets reaching bubble territory: Wall Street drive bumper profits for banks](e11d0d8c-1c97-4892-9793-74f0c79555f7.md) · *ft*
-- [US bank results as it happened: Goldman Sachs, JPMorgan and Citi CEOs warn on markets reaching bubble territory: Wall Street drive bumper profits for banks](e42e0cd2-3f4a-45e5-b1b1-6a4b3eea88be.md) · *ft*
-- [US bank results as it happened: Goldman Sachs, JPMorgan and Citi CEOs warn on markets reaching bubble territory: Wall Street drive bumper profits for banks](e661da57-87bc-4045-b389-5355beff89c9.md) · *ft*
-- [US bank results as it happened: Goldman Sachs, JPMorgan and Citi CEOs warn on markets reaching bubble territory: Wall Street drive bumper profits for banks](e7eb9cdb-ba01-47c4-ab55-ae18a3e45a15.md) · *ft*
-- [US bank results as it happened: Goldman Sachs, JPMorgan and Citi CEOs warn on markets reaching bubble territory: Wall Street drive bumper profits for banks](f3132976-d99a-41eb-9d73-77d3310b4996.md) · *ft*
-- [US bank results as it happened: Goldman Sachs, JPMorgan and Citi CEOs warn on markets reaching bubble territory: Wall Street drive bumper profits for banks](fc24ba3e-0ac8-4f7c-8105-43e02575b414.md) · *ft*
 - [Dutch seizure of chipmaker followed US ultimatum over Chinese chief](db019842-01a9-4488-a6a0-45d0e102536b.md) · *technology*
 - [New radical ways with wood](71dab565-8953-4617-ae27-54158c2d1505.md) · *ft*
 - [UK moves to allow tokenisation of investment funds](b26f13bd-516f-40f8-b995-332e933fc9b9.md) · *markets*

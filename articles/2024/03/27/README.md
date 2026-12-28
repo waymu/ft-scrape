@@ -1,6 +1,6 @@
 # 2024-03-27
 
-145 articles · [March 2024](../README.md)
+109 articles · [March 2024](../README.md)
 
 - [Letter: Electronic FT transforms this subscriber’s reading](370920cd-a48b-4cb0-9101-20e9b82d3cef.md) · *ft*
 - [Letter: Under-representation is a male phenomenon too](3d31724a-1e0e-413d-8b6b-b0d8af7e66df.md) · *ft*
@@ -110,40 +110,4 @@
 - [MJ the Musical, Prince Edward Theatre review — tedious Michael Jackson jukebox show can’t get started](8039a7c3-1383-46b7-912a-090681c3afb8.md) · *ft*
 - [Small investors power Trump Media’s market valuation above $13bn](5fdd8a48-ce51-4e3b-b450-49fce86f37d9.md) · *equities*
 - [Thames Water board locked in crisis talks about £3bn funding plan](6c806ec8-2124-47eb-b8e2-67fc6b76ea8d.md) · *ft*
-- [News updates from March 28: Sam Bankman-Fried sentenced to 25 years; US GDP growth in Q4 revised higher](12415f65-52d9-4ed3-bcba-dc2736bbe4cd.md) · *ft*
-- [News updates from March 28: Sam Bankman-Fried sentenced to 25 years; US GDP growth in Q4 revised higher](13f5e728-7b4a-44cb-bf92-612f73b942b3.md) · *ft*
-- [News updates from March 28: Sam Bankman-Fried sentenced to 25 years; US GDP growth in Q4 revised higher](17605d87-f476-49de-a537-847d733388b6.md) · *ft*
-- [News updates from March 28: Sam Bankman-Fried sentenced to 25 years; US GDP growth in Q4 revised higher](1d45e532-fef1-46a7-81cd-0f2c54627a57.md) · *ft*
-- [News updates from March 28: Sam Bankman-Fried sentenced to 25 years; US GDP growth in Q4 revised higher](1f5f9bf2-276e-4fc7-ba31-fffcf9f6d486.md) · *ft*
-- [News updates from March 28: Sam Bankman-Fried sentenced to 25 years; US GDP growth in Q4 revised higher](297332fa-fa5a-4dbe-9ab7-3aa2a2fb4d22.md) · *ft*
-- [News updates from March 28: Sam Bankman-Fried sentenced to 25 years; US GDP growth in Q4 revised higher](35f3a5e4-c453-4404-aac7-c147aad2fb91.md) · *ft*
-- [News updates from March 28: Sam Bankman-Fried sentenced to 25 years; US GDP growth in Q4 revised higher](3a800b4e-e37f-4607-85a8-adbd78aca2b5.md) · *ft*
-- [News updates from March 28: Sam Bankman-Fried sentenced to 25 years; US GDP growth in Q4 revised higher](4153e5fe-7bdc-427e-8839-d786fb119584.md) · *ft*
-- [News updates from March 28: Sam Bankman-Fried sentenced to 25 years; US GDP growth in Q4 revised higher](4461df75-b74e-4d22-a447-ca2f5f0a7e29.md) · *ft*
-- [News updates from March 28: Sam Bankman-Fried sentenced to 25 years; US GDP growth in Q4 revised higher](4d9f6a1d-84c1-4a36-a3f2-82f70fed80c3.md) · *ft*
-- [News updates from March 28: Sam Bankman-Fried sentenced to 25 years; US GDP growth in Q4 revised higher](4e70d4c0-f808-4d9a-aa80-5f53b2106452.md) · *ft*
-- [News updates from March 28: Sam Bankman-Fried sentenced to 25 years; US GDP growth in Q4 revised higher](503c4628-1f25-46ab-a14d-71d264bd5a16.md) · *ft*
-- [News updates from March 28: Sam Bankman-Fried sentenced to 25 years; US GDP growth in Q4 revised higher](53a15f22-b61f-47c6-9e81-ce9965c91b14.md) · *ft*
-- [News updates from March 28: Sam Bankman-Fried sentenced to 25 years; US GDP growth in Q4 revised higher](584102ca-5615-4beb-9459-2b9bd8259baa.md) · *ft*
-- [News updates from March 28: Sam Bankman-Fried sentenced to 25 years; US GDP growth in Q4 revised higher](617dfd5e-b1a7-47d8-a74b-978c421b9f7d.md) · *ft*
-- [News updates from March 28: Sam Bankman-Fried sentenced to 25 years; US GDP growth in Q4 revised higher](8516bbd1-a732-4cf1-8e19-03b3dbcd80ff.md) · *ft*
-- [News updates from March 28: Sam Bankman-Fried sentenced to 25 years; US GDP growth in Q4 revised higher](8bbda129-e2b3-4149-8fc1-4320920a80ce.md) · *ft*
-- [News updates from March 28: Sam Bankman-Fried sentenced to 25 years; US GDP growth in Q4 revised higher](8d7f5877-c1ae-4552-8441-0417a4a515ab.md) · *ft*
-- [News updates from March 28: Sam Bankman-Fried sentenced to 25 years; US GDP growth in Q4 revised higher](94f28719-3beb-46ce-acc6-fde6c2f88696.md) · *ft*
-- [News updates from March 28: Sam Bankman-Fried sentenced to 25 years; US GDP growth in Q4 revised higher](9c03cb37-ef16-431f-ab38-b05e42dae0e5.md) · *ft*
-- [News updates from March 28: Sam Bankman-Fried sentenced to 25 years; US GDP growth in Q4 revised higher](ac489336-dd98-4f14-840e-3a2aaae5a169.md) · *ft*
-- [News updates from March 28: Sam Bankman-Fried sentenced to 25 years; US GDP growth in Q4 revised higher](b4171f6c-8fe6-4b04-9169-d313ddaae3e8.md) · *ft*
-- [News updates from March 28: Sam Bankman-Fried sentenced to 25 years; US GDP growth in Q4 revised higher](b5aed654-1815-448e-bd8c-9cdb00b0d8f9.md) · *ft*
-- [News updates from March 28: Sam Bankman-Fried sentenced to 25 years; US GDP growth in Q4 revised higher](b950d629-702b-44fc-85ec-3bd8e252e706.md) · *ft*
-- [News updates from March 28: Sam Bankman-Fried sentenced to 25 years; US GDP growth in Q4 revised higher](c9d1c70b-057b-4814-9b0f-e575f64eccf7.md) · *ft*
-- [News updates from March 28: Sam Bankman-Fried sentenced to 25 years; US GDP growth in Q4 revised higher](ce249aab-3101-435a-bae5-a89538d32edf.md) · *ft*
-- [News updates from March 28: Sam Bankman-Fried sentenced to 25 years; US GDP growth in Q4 revised higher](d0227a22-a4b3-4dc7-82f8-3d33eae04450.md) · *ft*
-- [News updates from March 28: Sam Bankman-Fried sentenced to 25 years; US GDP growth in Q4 revised higher](d317d051-5770-411d-b4a0-c9e0f63b3938.md) · *ft*
-- [News updates from March 28: Sam Bankman-Fried sentenced to 25 years; US GDP growth in Q4 revised higher](d62812bd-d9fb-407e-a558-f1ffc58ce038.md) · *ft*
-- [News updates from March 28: Sam Bankman-Fried sentenced to 25 years; US GDP growth in Q4 revised higher](e0d6fb0a-82bd-4fea-aa21-f5725ee6fe7b.md) · *ft*
 - [News updates from March 28: Sam Bankman-Fried sentenced to 25 years; US GDP growth in Q4 revised higher](e19c64fe-6661-4f10-bde6-6cb4a5e97667.md) · *equities*
-- [News updates from March 28: Sam Bankman-Fried sentenced to 25 years; US GDP growth in Q4 revised higher](ee7d20e2-e665-4330-943e-55214a41b5de.md) · *ft*
-- [News updates from March 28: Sam Bankman-Fried sentenced to 25 years; US GDP growth in Q4 revised higher](f2cbdcbc-0db3-4eb8-a075-708740b74002.md) · *ft*
-- [News updates from March 28: Sam Bankman-Fried sentenced to 25 years; US GDP growth in Q4 revised higher](f6cfb7fa-5b33-4620-b573-52a566d88c29.md) · *ft*
-- [News updates from March 28: Sam Bankman-Fried sentenced to 25 years; US GDP growth in Q4 revised higher](f7062dfd-d92f-4b18-bca1-441e4484dd9b.md) · *ft*
-- [News updates from March 28: Sam Bankman-Fried sentenced to 25 years; US GDP growth in Q4 revised higher](fcaa794f-8709-4a95-94e6-761952b26f8e.md) · *ft*

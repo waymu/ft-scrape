@@ -1,6 +1,6 @@
 # 2021-12-14
 
-149 articles · [December 2021](../README.md)
+111 articles · [December 2021](../README.md)
 
 - [Letter: Neutrality would answer the Ukraine question](241e09b4-0030-4e82-b5fd-0c98a7b7e08a.md) · *ft*
 - [Letter: In defence of cheese and wine Covid office parties](80db8d47-5799-4d8f-80e6-ff0896b71d0c.md) · *ft*
@@ -111,43 +111,5 @@
 - [China and Russia threaten ‘free and open’ internet, UK warns](561fe2ec-1a89-47dc-ba29-c902746ee6bc.md) · *technology*
 - [Say goodbye to the weekend](fb340a38-6157-494b-8eb5-ceecf2ba6bd4.md) · *ft*
 - [Apple’s nightmare before Christmas: supply chain crisis delays gift deliveries](a74d722c-103e-42f0-a62c-9f17b7f72656.md) · *technology*
-- [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](00ef8f73-a066-4abd-a61d-2a06e88a0e69.md) · *ft*
-- [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](05dfd3ae-9e52-419e-a3cc-ec2538e1e41f.md) · *ft*
-- [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](0bc4282a-d501-40a6-bd6c-3be8d7e0b3b2.md) · *ft*
-- [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](0d4417a6-9b36-4ab7-8cde-8166addff68a.md) · *ft*
-- [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](0d50d10a-83c0-4a67-a362-33fd65570a45.md) · *ft*
-- [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](143fd0b9-adeb-414c-9f1a-5692298d1053.md) · *ft*
-- [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](181811aa-049d-4a0a-8f01-8a12e9a1155b.md) · *ft*
-- [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](1bc491f5-2416-43bf-a97e-f2590ec7a620.md) · *ft*
-- [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](2adb11b7-d93b-4edc-9aa1-0d0412a084b2.md) · *ft*
-- [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](42e8f856-637f-4d61-9220-85a3d4be0943.md) · *ft*
-- [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](49c327a1-b1b9-455b-a5fd-44e00f11c976.md) · *ft*
-- [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](4e8468fe-c83c-4324-88e5-f9761485d0bc.md) · *ft*
-- [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](5c9aea8d-3b28-4285-91a4-f75cd1d23618.md) · *ft*
-- [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](6e957f77-dd1c-47a2-b7bd-dae4a832fc1f.md) · *ft*
-- [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](730f62e3-b86e-46bf-8f48-3459cccd2bad.md) · *ft*
-- [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](7c6af7e2-d9f9-4506-86ac-6f0f7dcaeaf1.md) · *ft*
-- [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](83da7af1-79af-4c64-b0dd-046de0a571b2.md) · *ft*
-- [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](84c227c9-9766-4af7-b784-f94265d6258f.md) · *ft*
-- [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](8f1bee03-8668-494b-b91e-b51bde84862a.md) · *ft*
-- [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](90935891-363e-44bf-9a49-00089db744f3.md) · *ft*
-- [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](91b779b0-948f-4248-9150-10c98f144b6c.md) · *ft*
-- [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](9514d692-09f2-432e-92a7-420bb53252b8.md) · *ft*
-- [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](95c768bb-8c51-4128-8d30-a6c26aedd2be.md) · *ft*
-- [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](99d43ac4-ac27-40d6-8ba5-605f76e0e3d2.md) · *ft*
 - [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](9a391174-3d4e-4735-831d-f7b0059b5c96.md) · *ft*
-- [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](9c553f19-13e2-40ec-9772-0181ed8aaff3.md) · *ft*
-- [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](9f65102c-d7dd-40b1-97ba-9bf5ea23e139.md) · *ft*
-- [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](b2fff933-d2c6-4f68-85bf-425a2834a124.md) · *ft*
-- [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](cb2d5cdd-2871-4955-af6f-a2bfdb771c3a.md) · *ft*
-- [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](cc66fdd1-eca0-4085-adf2-227b3ef48eed.md) · *ft*
-- [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](cf31422a-59db-4e21-b48b-7834b4c578da.md) · *ft*
-- [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](d5c665b4-cb00-4ef2-88e1-499fe8c40062.md) · *ft*
-- [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](d7054552-2bb0-4736-aa08-49d63cd6184e.md) · *ft*
-- [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](dc27acfe-7857-454a-9787-488b28e4d4b7.md) · *ft*
-- [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](e8f9747c-9fe7-4297-b691-bb8405f250cf.md) · *ft*
-- [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](f5a454c6-cc08-4760-b654-e750f55d33c4.md) · *ft*
-- [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](f69c9c67-6686-4405-8e5a-426b90969e2c.md) · *ft*
-- [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](fc218219-5242-4a11-837a-3cd40055bc02.md) · *ft*
-- [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](fc409973-c73d-4df6-a50e-6f1bda7d86d4.md) · *ft*
 - [Lockdown Christmas party photo puts Tories under renewed pressure](6f1c2410-f50f-438f-81c8-6e17bfa8c569.md) · *ft*

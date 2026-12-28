@@ -1,6 +1,6 @@
 # 2022-10-09
 
-91 articles · [October 2022](../README.md)
+49 articles · [October 2022](../README.md)
 
 - [Cathay Pacific expects reduced flying for at least two more years](f5d7fb8b-7112-4d75-bb1f-2ebecd5f2658.md) · *ft*
 - [Indonesia plans to list unit of flagship oil group Pertamina this year](2fc71ec8-0502-428d-9aa3-63c75df043e1.md) · *markets*
@@ -44,49 +44,7 @@
 - [US Republicans pull $1bn from BlackRock over ESG investing concerns](41de28af-a487-473e-bc17-5e8cb71f4ced.md) · *markets*
 - [France reassures UK on maintaining winter electricity flows](97dd8bf7-3c32-45b6-8d5f-9e191e6d0532.md) · *ft*
 - [FirstFT: Transatlantic jobs market ‘coming off the boil’](e802d37b-4337-4eaf-8dce-95276a2160af.md) · *ft*
-- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](00f456b4-371d-4ef7-9e2c-95e6e892bb17.md) · *ft*
-- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](096d4bc0-2a22-40b2-a3ed-1e020023d61b.md) · *ft*
 - [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](0ba55444-f616-4722-9808-954de7c6dc03.md) · *ft*
-- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](1ad300d2-2c3d-45ce-87b6-dce04d321426.md) · *ft*
-- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](2118e08a-ceae-432d-8374-8f652691a61b.md) · *ft*
-- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](298c49fb-1e36-4e1c-a2b8-e2ad88ef1237.md) · *ft*
-- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](32a6d66b-5227-4a9c-ad8e-d96818865c40.md) · *ft*
-- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](33205487-8d93-4055-93e5-380208edaa44.md) · *ft*
-- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](39920879-a52b-4975-b0bd-64bf14a68900.md) · *ft*
-- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](43e79d23-1eef-4bd7-9602-b35cce68b9e0.md) · *ft*
-- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](47e8ff4a-c1f4-4e78-92f3-1b441a1b924d.md) · *ft*
-- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](48468d09-1080-4e52-8a2c-ce190627837f.md) · *ft*
-- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](4e5aec92-767a-41c7-b45f-bd2b103e033c.md) · *ft*
-- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](4ef7b971-aa5f-46fe-bd7e-6544d9e34059.md) · *ft*
-- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](530f7533-dbb4-46bc-8746-fb5761778d09.md) · *ft*
-- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](543929a3-cf3a-49f1-bc7b-93f23f117db4.md) · *ft*
-- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](64a3ea1b-a639-42a8-8cef-4eb26fc2e43e.md) · *ft*
-- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](6d8d500e-4cbe-4d0c-ab66-3281553fb832.md) · *ft*
-- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](708df8c2-ae3c-40c7-a8c9-7a1be6ea48a8.md) · *ft*
-- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](79df2686-9b38-472c-bda3-6f7a34f0db3d.md) · *ft*
-- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](7ac0977d-84fc-42bb-9a0e-be9393d0cc4f.md) · *ft*
-- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](7b2d0583-5856-4c5a-8abe-2f67a8de37b4.md) · *ft*
-- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](813a26a5-42cb-4d3c-ab44-4a513fc5c049.md) · *ft*
-- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](8840c67f-9a7d-4bd8-bc30-ff1331a633df.md) · *ft*
-- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](8aac3046-e39f-40e2-abab-e932b9384d26.md) · *ft*
-- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](923d3ab9-202f-47c1-92fd-61996015541d.md) · *ft*
-- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](97cfab82-06c6-41cc-bc25-fe84b41ef76b.md) · *ft*
-- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](a1da7cc7-ef1d-4dc2-9b2e-c28a0cd6100b.md) · *ft*
-- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](a92a2641-f776-444f-a031-4df29c8060fe.md) · *ft*
-- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](ac118930-e94f-4635-bfaa-52f23f05a883.md) · *ft*
-- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](b7243165-5679-4357-9906-6a325960d35f.md) · *ft*
-- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](ba5d2cf0-4463-4041-a46e-f4e54548d0ab.md) · *ft*
-- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](bca559bf-0fee-4b1e-bdf8-a829b2e5383a.md) · *ft*
-- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](c03ba13e-b2df-4688-9022-4bdbdb8bd9ce.md) · *ft*
-- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](c566848a-ac6d-40d2-afb3-68268703c25c.md) · *ft*
-- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](c80b10b1-62c8-453d-9551-687ae8a1bae2.md) · *ft*
-- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](cf557971-4a33-4a57-8df3-a25691b6bbc9.md) · *ft*
-- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](e3d0b9f6-c228-4780-b199-a313e4173cc0.md) · *ft*
-- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](f670c539-d0ef-4c43-9c25-398320f54b7a.md) · *ft*
-- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](f886ec18-e7eb-4f15-94bf-9a37327a0395.md) · *ft*
-- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](fb8df22a-3adb-40e7-9f8b-0004b6ba2d9b.md) · *ft*
-- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](fd1ed37e-e3d1-48ed-ae16-02dd4f991ca9.md) · *ft*
-- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](fdcf91db-463f-4822-9661-ecce422677d6.md) · *ft*
 - [Letter: A Europe ‘forged in crisis’ — as Monnet predicted](1bf561d9-9786-4cbb-89c8-49bbfeaf91af.md) · *ft*
 - [Letter: Church architecture fan makes dazzling discovery](d6811674-a03d-41b7-9c0d-e5e4d1c897e6.md) · *ft*
 - [Letter: Bartenders and farmers are what US politics needs](7ab53dcb-7713-4bac-8c7d-5dde665876ae.md) · *ft*

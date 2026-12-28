@@ -1,6 +1,6 @@
 # 2024-09-12
 
-157 articles · [September 2024](../README.md)
+125 articles · [September 2024](../README.md)
 
 - [Letter: Complying with pesky EU rules is small price to pay](9b34bd9a-6d4d-4853-9d53-912378f5e5f6.md) · *ft*
 - [Letter: House insurance, another north-south inequality](b5881f79-45cd-4c58-b8e4-ce997b0020dc.md) · *ft*
@@ -121,39 +121,7 @@
 - [How Ireland got too much money](63ec0c0d-4522-4356-9035-d94bf203d7c8.md) · *markets*
 - [Donald Trump rules out another US presidential debate](23930de5-93a5-4a87-a4c2-452afcaa3493.md) · *ft*
 - [FirstFT: Boeing workers back strike action](cba50ae8-42d6-43e1-bed7-cf23f34b85ba.md) · *gillian-tett*
-- [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](03cd233b-00ce-4851-b179-f062fd37a460.md) · *ft*
-- [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](0df6279e-88de-45a9-9d26-aceed250fdd4.md) · *ft*
-- [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](104ee374-115d-4d78-91e4-29cae9b197ad.md) · *ft*
-- [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](1a3371f0-651f-4c15-aca5-bc2bd4da3ede.md) · *ft*
-- [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](1d774a9c-8040-42dd-ae63-d2044703c543.md) · *ft*
-- [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](25192649-9d8a-4be2-a881-e66df2381b43.md) · *ft*
-- [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](25229c4f-1f0d-4038-a608-3a4675259b27.md) · *ft*
-- [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](2d98df0e-3336-40de-afcf-efc1f367b978.md) · *ft*
-- [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](39fb0804-3a0e-4998-882b-593d6d1853b0.md) · *ft*
-- [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](4de44a04-8898-4eac-998b-bbea9a5eb3fb.md) · *ft*
-- [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](5a57413d-09dd-4e3a-b0a1-39037328a31a.md) · *ft*
 - [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](607cf847-e85a-49c0-8062-6cc12b144117.md) · *ft*
-- [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](632dbc4c-066d-42ba-bf19-ea706f640198.md) · *ft*
-- [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](6347ed3e-d0fa-460f-9e64-13d87fe217b4.md) · *ft*
-- [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](6541f5dc-298d-4e01-bbd4-e12304fb886b.md) · *ft*
-- [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](67a8590e-fd72-4ce6-b719-90c8d3309b98.md) · *ft*
-- [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](6be684d5-6454-4f57-b39f-7c376d552131.md) · *ft*
-- [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](73a7fc94-15a6-42cf-854a-f1ee310fe8e6.md) · *ft*
-- [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](7a42b672-2dfe-43a5-8212-1c7d4e52c880.md) · *ft*
-- [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](7e4f4bca-c294-4e49-b296-9ceff898bb88.md) · *ft*
-- [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](88462350-9875-4af9-9eb5-62965219ff4d.md) · *ft*
-- [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](8895fb56-6dc8-4558-a44b-489a207331b8.md) · *ft*
-- [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](968359de-11ea-4de1-b20b-51d4ae6b599c.md) · *ft*
-- [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](9aca2cb4-30ac-4c95-bbc2-fb474f3192f1.md) · *ft*
-- [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](9e95ba7a-2181-424a-a79a-a743782c1433.md) · *ft*
-- [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](a8c01f3c-a08a-4b63-b288-64ea516036e7.md) · *ft*
-- [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](b6f7422d-e980-4e3e-9a29-f58eab27a453.md) · *ft*
-- [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](c474db98-1b9e-459f-9bbe-011be24a4657.md) · *ft*
-- [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](cc204626-064a-41d3-824a-ccb81638c54f.md) · *ft*
-- [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](cf1f26b5-a5d4-4102-a8d4-1466794d0c97.md) · *ft*
-- [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](d6820dba-aa36-4ef8-b02c-caf45589576d.md) · *ft*
-- [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](f322595b-de89-4df2-b66d-d51c1e5a77ba.md) · *ft*
-- [News updates from September 13: Investors raise bets on half-point Fed rate cut; Boeing at risk of cash crunch](f6d3fb7d-0728-4921-a4cd-c68e9dfac5ea.md) · *ft*
 - [Keir Starmer to ban TV junk food ads before 9pm in UK public health drive](c3cf15e3-6e6b-4a90-a883-7fb3619454a6.md) · *ft*
 - [FT Crossword: Number 17,841](14dc1d89-ae63-4ecd-af88-8a5dee11443b.md) · *ft*
 - [New rail line needed between Midlands and northern England, study says](ab701668-1955-4ff9-b884-e2d9f4f271c6.md) · *ft*

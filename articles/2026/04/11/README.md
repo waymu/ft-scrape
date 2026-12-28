@@ -1,6 +1,6 @@
 # 2026-04-11
 
-79 articles · [April 2026](../README.md)
+54 articles · [April 2026](../README.md)
 
 - [Historic Nasa Moon mission returns safely to Earth](8f92c5ae-49af-4a63-a5e6-66a571ea990c.md) · *ft*
 - [Transcript: A shaky ceasefire](3da33df8-75bb-494f-b1f7-01867afc6c07.md) · *ft*
@@ -47,32 +47,7 @@
 - [Isa season flops as UK retail investors shun falling stock market](f103289e-d76e-4314-b225-6305b506b9a0.md) · *markets*
 - [Only two events have mattered in my 30 years of investing](2b6a532b-236f-472b-b386-cc7d30f8453c.md) · *markets*
 - [The damage wrought to the Middle East’s oil and gas supplies](f7e61ecd-59cb-4be0-92c4-94198e60ba76.md) · *markets*
-- [Middle East war day 43 as it happened: US-Iran talks at a ‘stalemate’ over Strait of Hormuz, negotiators say](06939f16-c0af-4143-86ad-3b6621caa996.md) · *ft*
-- [Middle East war day 43 as it happened: US-Iran talks at a ‘stalemate’ over Strait of Hormuz, negotiators say](07c31500-f447-435f-9635-b36d9a240f4d.md) · *ft*
-- [Middle East war day 43 as it happened: US-Iran talks at a ‘stalemate’ over Strait of Hormuz, negotiators say](084c7f12-bdd4-49a6-9c88-56454a1c6eb9.md) · *ft*
-- [Middle East war day 43 as it happened: US-Iran talks at a ‘stalemate’ over Strait of Hormuz, negotiators say](1f233893-998a-4c98-9821-7dab7ef9f8e3.md) · *ft*
-- [Middle East war day 43 as it happened: US-Iran talks at a ‘stalemate’ over Strait of Hormuz, negotiators say](2b2dd984-36e6-4f61-bdb7-c11f1a923dd3.md) · *ft*
-- [Middle East war day 43 as it happened: US-Iran talks at a ‘stalemate’ over Strait of Hormuz, negotiators say](2e156dbd-4293-42a9-b6ad-e9ff79624362.md) · *ft*
-- [Middle East war day 43 as it happened: US-Iran talks at a ‘stalemate’ over Strait of Hormuz, negotiators say](3fc85d8a-3033-4123-9ab4-fabe046e553f.md) · *ft*
-- [Middle East war day 43 as it happened: US-Iran talks at a ‘stalemate’ over Strait of Hormuz, negotiators say](46e97b71-b743-44c0-8b29-6037dd77fe32.md) · *ft*
-- [Middle East war day 43 as it happened: US-Iran talks at a ‘stalemate’ over Strait of Hormuz, negotiators say](4891a0d2-a49c-4cb8-b107-679b3a4a7f1d.md) · *ft*
-- [Middle East war day 43 as it happened: US-Iran talks at a ‘stalemate’ over Strait of Hormuz, negotiators say](4c02bfc0-2e98-4ec2-aee5-0dec3076059b.md) · *ft*
-- [Middle East war day 43 as it happened: US-Iran talks at a ‘stalemate’ over Strait of Hormuz, negotiators say](4e6cb925-eecf-4bd5-badf-295a4c944b93.md) · *ft*
-- [Middle East war day 43 as it happened: US-Iran talks at a ‘stalemate’ over Strait of Hormuz, negotiators say](5c932081-2e51-4b23-b032-074f282413d5.md) · *ft*
-- [Middle East war day 43 as it happened: US-Iran talks at a ‘stalemate’ over Strait of Hormuz, negotiators say](5cf5c929-140f-4974-89cd-ea44807ceb10.md) · *ft*
-- [Middle East war day 43 as it happened: US-Iran talks at a ‘stalemate’ over Strait of Hormuz, negotiators say](61198e73-a9f6-4df5-a629-7cfac6bbc9fe.md) · *ft*
-- [Middle East war day 43 as it happened: US-Iran talks at a ‘stalemate’ over Strait of Hormuz, negotiators say](6ab0e6c4-bfab-4b43-ad78-61d1fb0d734f.md) · *ft*
-- [Middle East war day 43 as it happened: US-Iran talks at a ‘stalemate’ over Strait of Hormuz, negotiators say](74c1a9b7-fba9-4fed-9031-fef61a48c8d5.md) · *ft*
-- [Middle East war day 43 as it happened: US-Iran talks at a ‘stalemate’ over Strait of Hormuz, negotiators say](8c2927f8-5a2f-44c7-8e1a-499e4bdd1e88.md) · *ft*
-- [Middle East war day 43 as it happened: US-Iran talks at a ‘stalemate’ over Strait of Hormuz, negotiators say](91755af9-9626-48dd-9f94-f15424be3c9f.md) · *ft*
-- [Middle East war day 43 as it happened: US-Iran talks at a ‘stalemate’ over Strait of Hormuz, negotiators say](9ab1ca1b-a468-4bf2-8d04-856d05ba0e54.md) · *ft*
-- [Middle East war day 43 as it happened: US-Iran talks at a ‘stalemate’ over Strait of Hormuz, negotiators say](a53964a0-e2ae-4ea3-98cf-20859606f967.md) · *ft*
-- [Middle East war day 43 as it happened: US-Iran talks at a ‘stalemate’ over Strait of Hormuz, negotiators say](beb75691-5f03-490c-b566-8823c73f84c9.md) · *ft*
-- [Middle East war day 43 as it happened: US-Iran talks at a ‘stalemate’ over Strait of Hormuz, negotiators say](c529bee9-3333-4ab7-b0bf-16e8edef00fb.md) · *ft*
-- [Middle East war day 43 as it happened: US-Iran talks at a ‘stalemate’ over Strait of Hormuz, negotiators say](cb6d76b1-4352-468e-a741-20059b155bd8.md) · *ft*
-- [Middle East war day 43 as it happened: US-Iran talks at a ‘stalemate’ over Strait of Hormuz, negotiators say](d5c00c1b-0807-4f94-b181-4f3a50937540.md) · *markets*
-- [Middle East war day 43 as it happened: US-Iran talks at a ‘stalemate’ over Strait of Hormuz, negotiators say](f0550810-df8d-40bf-acc9-684207e95d9b.md) · *ft*
-- [Middle East war day 43 as it happened: US-Iran talks at a ‘stalemate’ over Strait of Hormuz, negotiators say](f67c12bc-114d-4fb8-9bfc-e4210b4cd250.md) · *ft*
+- [Middle East war day 43 as it happened: US-Iran talks at a ‘stalemate’ over Strait of Hormuz, negotiators say](d5c00c1b-0807-4f94-b181-4f3a50937540.md) · *ft*
 - [Superyacht hyper-personalisation helps Sanlorenzo sustain sales boom](61930c9a-ebb2-4a64-bc50-b984de443a7c.md) · *ft*
 - [NFL’s media rights stand-off hits a plot twist](7db28af4-2bd2-4a38-a887-0d979089a32b.md) · *ft*
 - [South Africa’s ANC looks to shore up power as local elections loom](6e9da11a-ecaa-4e7b-9a45-31e001fedac6.md) · *ft*

@@ -1,6 +1,6 @@
 # 2026-01-15
 
-125 articles · [January 2026](../README.md)
+100 articles · [January 2026](../README.md)
 
 - [FT Crossword: Number 18,268](e66d285f-aceb-4394-828f-22dd8d4f1b00.md) · *ft*
 - [Labour makes yet another policy U-turn](d6656d32-f55e-4230-a8a5-04aab04423c7.md) · *ft*
@@ -57,32 +57,7 @@
 - [Oil prices tumble as fears of US action in Iran ease](9cbf6010-3e10-4806-a889-6ecf216fd136.md) · *markets*
 - [Beige Book confirms US tension between inflation and jobs persists](29a2b2b1-6b65-4c16-9d5a-02ca0a35d8be.md) · *ft*
 - [Fundsmashed](caf7486a-4e33-4fb9-82e5-48bb6768419a.md) · *alphaville*
-- [US bank results as it happened: Goldman’s equities traders recapture Wall Street crown, Morgan Stanley’s client assets top $9tn for first time](0249ff58-2d7b-450b-bb7e-a2c33f7249c5.md) · *ft*
-- [US bank results as it happened: Goldman’s equities traders recapture Wall Street crown, Morgan Stanley’s client assets top $9tn for first time](050bbb80-ee8d-4460-ad50-b1e06f954d19.md) · *ft*
-- [US bank results as it happened: Goldman’s equities traders recapture Wall Street crown, Morgan Stanley’s client assets top $9tn for first time](0b537981-b047-4029-8e2e-5954af1a0ec7.md) · *ft*
-- [US bank results as it happened: Goldman’s equities traders recapture Wall Street crown, Morgan Stanley’s client assets top $9tn for first time](0e5cf9e5-961f-4f23-b5f2-294fcb55fe72.md) · *ft*
 - [US bank results as it happened: Goldman’s equities traders recapture Wall Street crown, Morgan Stanley’s client assets top $9tn for first time](0f7f76f8-d108-4e29-9166-eab372e76d26.md) · *ft*
-- [US bank results as it happened: Goldman’s equities traders recapture Wall Street crown, Morgan Stanley’s client assets top $9tn for first time](1534aa4d-4d10-4937-aaaa-2e382811875f.md) · *ft*
-- [US bank results as it happened: Goldman’s equities traders recapture Wall Street crown, Morgan Stanley’s client assets top $9tn for first time](25103c0c-d685-4756-9a3f-6c8451dd9b31.md) · *ft*
-- [US bank results as it happened: Goldman’s equities traders recapture Wall Street crown, Morgan Stanley’s client assets top $9tn for first time](316f0a35-3843-478d-aeb9-7a76c5370438.md) · *ft*
-- [US bank results as it happened: Goldman’s equities traders recapture Wall Street crown, Morgan Stanley’s client assets top $9tn for first time](37f23d2b-6b45-4e83-91c7-ed5058dfe902.md) · *ft*
-- [US bank results as it happened: Goldman’s equities traders recapture Wall Street crown, Morgan Stanley’s client assets top $9tn for first time](3a1fa438-3e72-430d-bdda-bee225899e6e.md) · *ft*
-- [US bank results as it happened: Goldman’s equities traders recapture Wall Street crown, Morgan Stanley’s client assets top $9tn for first time](462a81b4-cba3-4a7c-bad3-1a3703d75b01.md) · *ft*
-- [US bank results as it happened: Goldman’s equities traders recapture Wall Street crown, Morgan Stanley’s client assets top $9tn for first time](524cfbe4-9d6c-4440-a4fe-b7f29b42dd50.md) · *ft*
-- [US bank results as it happened: Goldman’s equities traders recapture Wall Street crown, Morgan Stanley’s client assets top $9tn for first time](5d02a4e2-d9c2-4fc4-b995-98e7c87ac8ba.md) · *ft*
-- [US bank results as it happened: Goldman’s equities traders recapture Wall Street crown, Morgan Stanley’s client assets top $9tn for first time](5d36c6e2-cd2f-471c-ad23-5e246b0ae45c.md) · *ft*
-- [US bank results as it happened: Goldman’s equities traders recapture Wall Street crown, Morgan Stanley’s client assets top $9tn for first time](6298b827-032d-4d0d-86f4-2e5fbfa78612.md) · *ft*
-- [US bank results as it happened: Goldman’s equities traders recapture Wall Street crown, Morgan Stanley’s client assets top $9tn for first time](6e556ab8-8f11-4b7a-9a76-3e5332bed881.md) · *ft*
-- [US bank results as it happened: Goldman’s equities traders recapture Wall Street crown, Morgan Stanley’s client assets top $9tn for first time](7096564f-afbe-471c-a7b7-4b87bbf338ba.md) · *ft*
-- [US bank results as it happened: Goldman’s equities traders recapture Wall Street crown, Morgan Stanley’s client assets top $9tn for first time](90e74a0f-34fb-4dd8-b2e4-a84d071ba683.md) · *ft*
-- [US bank results as it happened: Goldman’s equities traders recapture Wall Street crown, Morgan Stanley’s client assets top $9tn for first time](9b1c3115-191f-4eb6-bd31-2e65f5d306b3.md) · *ft*
-- [US bank results as it happened: Goldman’s equities traders recapture Wall Street crown, Morgan Stanley’s client assets top $9tn for first time](ac5e2871-da32-45fe-af64-4346c6c3c704.md) · *ft*
-- [US bank results as it happened: Goldman’s equities traders recapture Wall Street crown, Morgan Stanley’s client assets top $9tn for first time](b74695ba-6928-493e-be61-2d856d88e256.md) · *ft*
-- [US bank results as it happened: Goldman’s equities traders recapture Wall Street crown, Morgan Stanley’s client assets top $9tn for first time](cda5fcb1-1e7a-41ad-9649-aec2e0a15d17.md) · *ft*
-- [US bank results as it happened: Goldman’s equities traders recapture Wall Street crown, Morgan Stanley’s client assets top $9tn for first time](e808054c-e28c-4077-b369-50bbca9b6f12.md) · *ft*
-- [US bank results as it happened: Goldman’s equities traders recapture Wall Street crown, Morgan Stanley’s client assets top $9tn for first time](ecb8736e-abb0-4d47-8989-b734dac3bd86.md) · *ft*
-- [US bank results as it happened: Goldman’s equities traders recapture Wall Street crown, Morgan Stanley’s client assets top $9tn for first time](f37cb1f8-8dcb-4065-bf25-2432ceff5b3c.md) · *ft*
-- [US bank results as it happened: Goldman’s equities traders recapture Wall Street crown, Morgan Stanley’s client assets top $9tn for first time](f6e041b2-6771-48df-9b92-ac83758e22ce.md) · *ft*
 - [The impotence of Europe’s governing elite](b387e2b9-7606-44ff-ba6c-ca70092e8817.md) · *ft*
 - [Europe must turn the tables on Putin before talking](74097e42-6d10-48d2-a8ae-e9744e056161.md) · *ft*
 - [Rich countries’ greater use of AI risks deepening inequality, Anthropic warns](3ad44e30-c738-4356-91fb-8bb2368685c4.md) · *technology*

@@ -1,6 +1,6 @@
 # 2022-11-23
 
-144 articles · [November 2022](../README.md)
+112 articles · [November 2022](../README.md)
 
 - [Letter: And pheasant is more Christmassy than turkey](92263daf-0ee1-4656-a957-52f1eaf0643c.md) · *ft*
 - [FT Crossword: Number 17,259](4fc4eae6-d416-464d-8676-bddc0a830de0.md) · *ft*
@@ -112,37 +112,5 @@
 - [Kering to replace creative director Alessandro Michele at Gucci](bdc6ad9b-242a-471a-b023-221dedaf716d.md) · *ft*
 - [UK business and unions demand scrapping of planned bonfire of EU rules](b894b195-6adc-48eb-80c3-efe7f818d452.md) · *markets*
 - [FirstFT: Most Fed officials back slower rate rises ‘soon’](4e7fd382-dd71-4de6-ad7d-570bbea9957c.md) · *gillian-tett*
-- [Live news updates from November 24: Hopes rise for UK rail settlement, Net migration to UK hits record 504,000](015c7209-7528-47e4-9231-31322b0b7150.md) · *ft*
-- [Live news updates from November 24: Hopes rise for UK rail settlement, Net migration to UK hits record 504,000](0238de06-eace-472c-9d53-c859892da456.md) · *ft*
-- [Live news updates from November 24: Hopes rise for UK rail settlement, Net migration to UK hits record 504,000](0ad43128-49ff-4e45-885d-8bfd5ee8b328.md) · *ft*
-- [Live news updates from November 24: Hopes rise for UK rail settlement, Net migration to UK hits record 504,000](0ccde31d-16f5-4abf-b887-3837eae36501.md) · *ft*
-- [Live news updates from November 24: Hopes rise for UK rail settlement, Net migration to UK hits record 504,000](25e4541f-b345-4eda-a9e0-6d3e70bae4b7.md) · *ft*
-- [Live news updates from November 24: Hopes rise for UK rail settlement, Net migration to UK hits record 504,000](30869d8e-18eb-414a-8536-db7e87a6b055.md) · *ft*
-- [Live news updates from November 24: Hopes rise for UK rail settlement, Net migration to UK hits record 504,000](380ecef2-11cb-4292-a668-e19fbd20b0b4.md) · *ft*
-- [Live news updates from November 24: Hopes rise for UK rail settlement, Net migration to UK hits record 504,000](3915139e-e0d4-4cab-a90b-f9d32d3cff18.md) · *ft*
-- [Live news updates from November 24: Hopes rise for UK rail settlement, Net migration to UK hits record 504,000](3fabdc8a-9464-4010-a887-a460ce6cea20.md) · *ft*
-- [Live news updates from November 24: Hopes rise for UK rail settlement, Net migration to UK hits record 504,000](4e87d073-e00d-4804-9a83-ee0202145fcc.md) · *ft*
-- [Live news updates from November 24: Hopes rise for UK rail settlement, Net migration to UK hits record 504,000](5019ad2b-cefb-416a-ab9a-bf513f963710.md) · *ft*
-- [Live news updates from November 24: Hopes rise for UK rail settlement, Net migration to UK hits record 504,000](52383000-fd0d-4511-80fd-3ef0676635cb.md) · *ft*
-- [Live news updates from November 24: Hopes rise for UK rail settlement, Net migration to UK hits record 504,000](55eda8b3-fe4e-41f3-9d5d-a95215dbf6e3.md) · *ft*
-- [Live news updates from November 24: Hopes rise for UK rail settlement, Net migration to UK hits record 504,000](6242ebb4-e827-4360-8b36-ff9f27f97fba.md) · *ft*
-- [Live news updates from November 24: Hopes rise for UK rail settlement, Net migration to UK hits record 504,000](91a23ef2-7c06-4568-ad74-131a55e5916a.md) · *ft*
-- [Live news updates from November 24: Hopes rise for UK rail settlement, Net migration to UK hits record 504,000](9c3f4f97-d1d4-4e08-8b4c-110277f2a1d3.md) · *ft*
 - [Live news updates from November 24: Hopes rise for UK rail settlement, Net migration to UK hits record 504,000](9eede120-9b49-4225-86c5-5f3ac5b56546.md) · *ft*
-- [Live news updates from November 24: Hopes rise for UK rail settlement, Net migration to UK hits record 504,000](a1b1d777-4c1b-42ea-aebc-17acd312fff9.md) · *ft*
-- [Live news updates from November 24: Hopes rise for UK rail settlement, Net migration to UK hits record 504,000](af769892-d6ed-4d53-93e9-a8247c802ea3.md) · *ft*
-- [Live news updates from November 24: Hopes rise for UK rail settlement, Net migration to UK hits record 504,000](afd967b0-b9df-4fa0-b5e3-2280986b676d.md) · *ft*
-- [Live news updates from November 24: Hopes rise for UK rail settlement, Net migration to UK hits record 504,000](b5ccd4c1-3ee2-4bbb-8b78-3c615ee520b9.md) · *ft*
-- [Live news updates from November 24: Hopes rise for UK rail settlement, Net migration to UK hits record 504,000](bc61889f-92c9-44ad-ac2c-421a1cd6637a.md) · *ft*
-- [Live news updates from November 24: Hopes rise for UK rail settlement, Net migration to UK hits record 504,000](c4024353-b6d3-4537-9bd9-372a7f11cda6.md) · *ft*
-- [Live news updates from November 24: Hopes rise for UK rail settlement, Net migration to UK hits record 504,000](c7284a1d-bc32-4bd1-8bac-963110f55f0d.md) · *ft*
-- [Live news updates from November 24: Hopes rise for UK rail settlement, Net migration to UK hits record 504,000](d26b34e3-ae01-4f5b-84d4-12dd6d4872a1.md) · *ft*
-- [Live news updates from November 24: Hopes rise for UK rail settlement, Net migration to UK hits record 504,000](d28f9f96-ef37-40e4-ba07-ef13aa8bab26.md) · *ft*
-- [Live news updates from November 24: Hopes rise for UK rail settlement, Net migration to UK hits record 504,000](d5e76df4-d100-4aba-9340-a5b6e62be414.md) · *ft*
-- [Live news updates from November 24: Hopes rise for UK rail settlement, Net migration to UK hits record 504,000](d60bfb2c-f6d9-427b-8470-8ab14e78059c.md) · *ft*
-- [Live news updates from November 24: Hopes rise for UK rail settlement, Net migration to UK hits record 504,000](d80b9bdf-252b-4cff-8298-b795639aba8f.md) · *ft*
-- [Live news updates from November 24: Hopes rise for UK rail settlement, Net migration to UK hits record 504,000](db20775c-325c-417a-841b-a85182d041a6.md) · *ft*
-- [Live news updates from November 24: Hopes rise for UK rail settlement, Net migration to UK hits record 504,000](dc471797-e8f4-48d9-a407-d2e181d3d530.md) · *ft*
-- [Live news updates from November 24: Hopes rise for UK rail settlement, Net migration to UK hits record 504,000](e7fe7266-a32d-4fc6-baab-f7cb954ce2f6.md) · *ft*
-- [Live news updates from November 24: Hopes rise for UK rail settlement, Net migration to UK hits record 504,000](f927c5ef-730a-4b91-8db2-50e2d921213f.md) · *ft*
 - [Serbia and Kosovo avert threat of violence with deal on car plates](57e9e9c9-af0c-4cba-b809-9996ccd3ccc7.md) · *ft*

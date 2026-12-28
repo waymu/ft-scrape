@@ -1,6 +1,6 @@
 # 2022-08-14
 
-70 articles · [August 2022](../README.md)
+42 articles · [August 2022](../README.md)
 
 - [Poland’s army of volunteers flags as Ukraine ‘refugee fatigue’ sets in](5af8ac1a-2310-41ea-bdd7-d5573b6144d5.md) · *ft*
 - [How science is getting closer to a world without animal testing](7c35e08a-4931-4401-b27e-acabf974bff8.md) · *technology*
@@ -43,32 +43,4 @@
 - [Letter: Energy plan for poorest and most vulnerable](1fa04c82-b85f-46f1-a9ed-5dcfd77a129b.md) · *ft*
 - [FT Crossword: Number 17,173](eaa954ff-9110-4f49-bda5-f0fa32daead2.md) · *ft*
 - [Brexit intensifies labour shortages as companies struggle to hire](a9677ee4-281d-4d0d-8456-661982890304.md) · *ft*
-- [Live news updates from August 15: China’s central bank lowers rates, Third Point pushes for Disney overhaul](01869f95-236e-4fed-b730-f2b69b6ecdc5.md) · *ft*
-- [Live news updates from August 15: China’s central bank lowers rates, Third Point pushes for Disney overhaul](089843b4-90d7-4947-99c7-9195b3434e88.md) · *ft*
-- [Live news updates from August 15: China’s central bank lowers rates, Third Point pushes for Disney overhaul](18480ff0-ceec-46f3-993a-6859435bacac.md) · *ft*
-- [Live news updates from August 15: China’s central bank lowers rates, Third Point pushes for Disney overhaul](1cdf9943-0ab0-4c4c-a4cf-3746031c8929.md) · *ft*
-- [Live news updates from August 15: China’s central bank lowers rates, Third Point pushes for Disney overhaul](1ffe4d83-b83e-4819-a04f-11b1a3b19a26.md) · *ft*
-- [Live news updates from August 15: China’s central bank lowers rates, Third Point pushes for Disney overhaul](329ed39b-0f95-4bca-9ac6-ad7cfb5e44f3.md) · *ft*
-- [Live news updates from August 15: China’s central bank lowers rates, Third Point pushes for Disney overhaul](436402b8-3f8e-413a-bb4a-e3949865f715.md) · *ft*
-- [Live news updates from August 15: China’s central bank lowers rates, Third Point pushes for Disney overhaul](5333c9c5-5124-4de4-864d-13b1db3019da.md) · *ft*
-- [Live news updates from August 15: China’s central bank lowers rates, Third Point pushes for Disney overhaul](5fb9f821-4548-4387-9fa0-fa95c10fc75b.md) · *ft*
-- [Live news updates from August 15: China’s central bank lowers rates, Third Point pushes for Disney overhaul](66737032-8574-4a2d-a8b6-dc9db8fd8e2c.md) · *ft*
-- [Live news updates from August 15: China’s central bank lowers rates, Third Point pushes for Disney overhaul](6a277ddf-88e5-4138-b938-9cd23523c061.md) · *ft*
-- [Live news updates from August 15: China’s central bank lowers rates, Third Point pushes for Disney overhaul](6e58d3e3-a373-4ba8-b515-fe7caf9b78f5.md) · *ft*
-- [Live news updates from August 15: China’s central bank lowers rates, Third Point pushes for Disney overhaul](6f5bf6d2-3944-463a-b6f0-a038a7a6917f.md) · *ft*
-- [Live news updates from August 15: China’s central bank lowers rates, Third Point pushes for Disney overhaul](7af0e17c-0d9e-4ab4-9f40-8708ca4bc3fd.md) · *ft*
-- [Live news updates from August 15: China’s central bank lowers rates, Third Point pushes for Disney overhaul](80840e1f-cac6-4f81-98e3-ca0595fb53bb.md) · *ft*
-- [Live news updates from August 15: China’s central bank lowers rates, Third Point pushes for Disney overhaul](94952e6d-8e51-475b-aa55-5807f7ed112c.md) · *ft*
-- [Live news updates from August 15: China’s central bank lowers rates, Third Point pushes for Disney overhaul](97df655f-9bfb-4a28-bce2-8bd6eba5cb3d.md) · *ft*
-- [Live news updates from August 15: China’s central bank lowers rates, Third Point pushes for Disney overhaul](9c691ee3-f6f5-41d3-8b14-289702f55712.md) · *ft*
-- [Live news updates from August 15: China’s central bank lowers rates, Third Point pushes for Disney overhaul](a07b5b07-fce7-4a13-af69-4060c209ecdb.md) · *ft*
 - [Live news updates from August 15: China’s central bank lowers rates, Third Point pushes for Disney overhaul](c21f7309-1c37-4fe8-9941-4205fab5549b.md) · *ft*
-- [Live news updates from August 15: China’s central bank lowers rates, Third Point pushes for Disney overhaul](c95c143a-dd19-40fb-ba7b-1a465bb5c9ac.md) · *ft*
-- [Live news updates from August 15: China’s central bank lowers rates, Third Point pushes for Disney overhaul](cdaa62d7-1688-44c4-b426-42a33ea02159.md) · *ft*
-- [Live news updates from August 15: China’s central bank lowers rates, Third Point pushes for Disney overhaul](cfa9ec5a-2521-4433-9d8f-24e8ff9224a8.md) · *ft*
-- [Live news updates from August 15: China’s central bank lowers rates, Third Point pushes for Disney overhaul](d4d8d4e1-56a0-4e21-bb51-0a8d1776140f.md) · *ft*
-- [Live news updates from August 15: China’s central bank lowers rates, Third Point pushes for Disney overhaul](d7e38b3a-63ea-41a9-bb65-1c93b3f87b84.md) · *ft*
-- [Live news updates from August 15: China’s central bank lowers rates, Third Point pushes for Disney overhaul](dfff790b-5218-4f62-afa3-12a28f75c387.md) · *ft*
-- [Live news updates from August 15: China’s central bank lowers rates, Third Point pushes for Disney overhaul](ec5916e4-ba84-4d4f-9b44-a0842fc74ea7.md) · *ft*
-- [Live news updates from August 15: China’s central bank lowers rates, Third Point pushes for Disney overhaul](f932c7c1-6a1b-4b82-96d7-cd8425c601b8.md) · *ft*
-- [Live news updates from August 15: China’s central bank lowers rates, Third Point pushes for Disney overhaul](fb69d0d8-7028-4474-b343-bb70ba68bc71.md) · *ft*

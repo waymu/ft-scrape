@@ -1,6 +1,6 @@
 # 2023-04-16
 
-77 articles · [April 2023](../README.md)
+49 articles · [April 2023](../README.md)
 
 - [Steelmaker JSW ‘bullish’ on grabbing share of India’s infrastructure boom](213e6f6a-08e7-447b-b5a9-b5429c6729f6.md) · *ft*
 - [Training boost for older UK workers fuels fears young are missing out](399c0e7c-d19f-45a5-b2ab-e50a2e9790c6.md) · *ft*
@@ -50,32 +50,4 @@
 - [FirstFT: Global regulators set sights on stricter banking rules](c293c4a3-6187-403d-b180-3a6acbc1b001.md) · *ft*
 - [FT Crossword: Number 17,389](dea41c47-fe52-4bbd-8197-12d2e07358e9.md) · *ft*
 - [UK aviation group says cutting emissions will raise ticket prices](997e9913-8486-4981-b4d8-2836728e98e1.md) · *ft*
-- [Live news updates from April 17: Corporate defaults surge, Treasury bills sell at 22-year yield high](015b8314-9b65-46e7-882d-138b174616ca.md) · *ft*
-- [Live news updates from April 17: Corporate defaults surge, Treasury bills sell at 22-year yield high](0608ed27-6df4-4863-b295-b8167a3f1358.md) · *ft*
-- [Live news updates from April 17: Corporate defaults surge, Treasury bills sell at 22-year yield high](0990c3df-664b-424a-a951-26e02e520dd7.md) · *ft*
-- [Live news updates from April 17: Corporate defaults surge, Treasury bills sell at 22-year yield high](0dab6bb8-a5a0-4863-bf1b-c23f5be26c02.md) · *ft*
-- [Live news updates from April 17: Corporate defaults surge, Treasury bills sell at 22-year yield high](0ddc3fd6-d497-420d-88fd-b4f9be70c32d.md) · *ft*
-- [Live news updates from April 17: Corporate defaults surge, Treasury bills sell at 22-year yield high](11dd2ac8-afcd-4060-92ae-b3e79780c2de.md) · *ft*
-- [Live news updates from April 17: Corporate defaults surge, Treasury bills sell at 22-year yield high](136dff1f-4b86-47b8-b16f-0b180ffc2aea.md) · *ft*
-- [Live news updates from April 17: Corporate defaults surge, Treasury bills sell at 22-year yield high](19de0583-1cca-4b55-8e22-41883809e714.md) · *ft*
-- [Live news updates from April 17: Corporate defaults surge, Treasury bills sell at 22-year yield high](1bb67475-36a7-40da-a9b4-bdfb7562f1d6.md) · *ft*
-- [Live news updates from April 17: Corporate defaults surge, Treasury bills sell at 22-year yield high](285cae72-426d-4f98-bbbe-e0b18489e745.md) · *ft*
-- [Live news updates from April 17: Corporate defaults surge, Treasury bills sell at 22-year yield high](2e1387a8-c2fa-4b80-aa84-d3d189aa46f8.md) · *ft*
-- [Live news updates from April 17: Corporate defaults surge, Treasury bills sell at 22-year yield high](3e759e5e-a53e-47a6-9646-8ddb65edbe57.md) · *ft*
 - [Live news updates from April 17: Corporate defaults surge, Treasury bills sell at 22-year yield high](49de40b1-a70e-4501-9bed-2a08992c0be1.md) · *ft*
-- [Live news updates from April 17: Corporate defaults surge, Treasury bills sell at 22-year yield high](4e2d1c1a-1ee0-4fa4-aa3e-72d2f9909d6d.md) · *ft*
-- [Live news updates from April 17: Corporate defaults surge, Treasury bills sell at 22-year yield high](522338f7-3054-407a-9cfb-fe6e6a4a4eb6.md) · *ft*
-- [Live news updates from April 17: Corporate defaults surge, Treasury bills sell at 22-year yield high](53cbfbe8-42c6-4e1f-b90f-67a2bfa62581.md) · *ft*
-- [Live news updates from April 17: Corporate defaults surge, Treasury bills sell at 22-year yield high](6588806d-0900-493f-bc00-2a14d37a5b2a.md) · *ft*
-- [Live news updates from April 17: Corporate defaults surge, Treasury bills sell at 22-year yield high](806a663e-d61b-4a02-9a7d-fcc8847fa55c.md) · *ft*
-- [Live news updates from April 17: Corporate defaults surge, Treasury bills sell at 22-year yield high](82cfb361-035b-4ee8-a62a-77f5aba5c754.md) · *ft*
-- [Live news updates from April 17: Corporate defaults surge, Treasury bills sell at 22-year yield high](8b7bdfca-b8a2-4c9d-80ea-d9feeee6dc49.md) · *ft*
-- [Live news updates from April 17: Corporate defaults surge, Treasury bills sell at 22-year yield high](8dc9ca7a-b4c4-4c3b-80a3-ef410ab080d7.md) · *ft*
-- [Live news updates from April 17: Corporate defaults surge, Treasury bills sell at 22-year yield high](8f75b2eb-b010-4295-9f6d-60fe0f0e9b99.md) · *ft*
-- [Live news updates from April 17: Corporate defaults surge, Treasury bills sell at 22-year yield high](bfc8cfc4-7055-49e6-868c-1ba0508b0d2a.md) · *ft*
-- [Live news updates from April 17: Corporate defaults surge, Treasury bills sell at 22-year yield high](c2af07c9-cb73-4392-b3ea-fe0b3b0f0df3.md) · *ft*
-- [Live news updates from April 17: Corporate defaults surge, Treasury bills sell at 22-year yield high](cdff6a19-2071-4820-b616-82dd8ea67e22.md) · *ft*
-- [Live news updates from April 17: Corporate defaults surge, Treasury bills sell at 22-year yield high](d33cd370-fe87-43a7-841e-c0dfd10e8d5f.md) · *ft*
-- [Live news updates from April 17: Corporate defaults surge, Treasury bills sell at 22-year yield high](dda20568-77d1-47f0-9fff-206a59b1beeb.md) · *ft*
-- [Live news updates from April 17: Corporate defaults surge, Treasury bills sell at 22-year yield high](fa8ed377-2899-44de-8d73-6e71408336d6.md) · *ft*
-- [Live news updates from April 17: Corporate defaults surge, Treasury bills sell at 22-year yield high](fd7117cb-cefb-4f61-b4c9-3d5972b57908.md) · *ft*

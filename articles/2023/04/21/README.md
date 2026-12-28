@@ -1,6 +1,6 @@
 # 2023-04-21
 
-173 articles · [April 2023](../README.md)
+150 articles · [April 2023](../README.md)
 
 - [Chinese publishers ditch US books as geopolitical tensions mount](8194d0ce-2410-40bc-8a98-89cfe7dbcf72.md) · *ft*
 - [Letter: The satirical headline that greeted Obama’s election](d784c0e0-9a28-46d5-8787-bd093f20e86a.md) · *ft*
@@ -79,30 +79,7 @@
 - [Debanking Schwab](89200af2-774b-4ff1-ac7e-543c54554b58.md) · *alphaville*
 - [Strong eurozone business activity raises prospect of rate rise in May](93dadbf6-3680-4bf0-868f-72918a154778.md) · *ft*
 - [Louvre director Laurence des Cars: ‘We have to face all the dark spots of our history’](f684d608-da22-4e22-9181-aa98e9f0d5ae.md) · *ft*
-- [UK business and politics: NatWest, EY and BMW quit CBI; Dowden named deputy prime minister](03ef4680-b478-4059-ba57-de89df3b942e.md) · *ft*
-- [UK business and politics: NatWest, EY and BMW quit CBI; Dowden named deputy prime minister](1b7eac13-4025-48b4-a7d1-e86c7ed9f5b1.md) · *ft*
-- [UK business and politics: NatWest, EY and BMW quit CBI; Dowden named deputy prime minister](24d647a6-9dae-4cbc-9e61-dc241a456c02.md) · *ft*
-- [UK business and politics: NatWest, EY and BMW quit CBI; Dowden named deputy prime minister](2e7eeba0-ddf5-4046-95dd-8f41c83698b2.md) · *ft*
-- [UK business and politics: NatWest, EY and BMW quit CBI; Dowden named deputy prime minister](41f5588f-e3c5-451a-b9a4-b146b1ab8121.md) · *ft*
-- [UK business and politics: NatWest, EY and BMW quit CBI; Dowden named deputy prime minister](4420fb1f-447b-477a-8ddd-e31c3a2f28c7.md) · *ft*
-- [UK business and politics: NatWest, EY and BMW quit CBI; Dowden named deputy prime minister](4952bcbc-6f4a-457e-82f1-c6b8e1407b28.md) · *ft*
-- [UK business and politics: NatWest, EY and BMW quit CBI; Dowden named deputy prime minister](69bd33da-a3d6-44d9-8336-d9cb9877ae05.md) · *ft*
-- [UK business and politics: NatWest, EY and BMW quit CBI; Dowden named deputy prime minister](6a5b26f5-59e1-4d9a-87f6-ec70fd675513.md) · *ft*
-- [UK business and politics: NatWest, EY and BMW quit CBI; Dowden named deputy prime minister](70795ff3-55fd-467e-b4eb-d0b0374679aa.md) · *ft*
-- [UK business and politics: NatWest, EY and BMW quit CBI; Dowden named deputy prime minister](7c170f60-7186-4a59-8d96-eb371a5d8e4b.md) · *ft*
-- [UK business and politics: NatWest, EY and BMW quit CBI; Dowden named deputy prime minister](894cbc1c-17bc-437c-9bc1-fbd4c4d2bc18.md) · *ft*
-- [UK business and politics: NatWest, EY and BMW quit CBI; Dowden named deputy prime minister](8d10ea96-2b47-4c8c-b1f1-cce942bf43d7.md) · *ft*
-- [UK business and politics: NatWest, EY and BMW quit CBI; Dowden named deputy prime minister](a2c5d517-b580-4f04-8086-195a5d284e6d.md) · *ft*
-- [UK business and politics: NatWest, EY and BMW quit CBI; Dowden named deputy prime minister](a505ea60-62dc-49df-97f0-390cdcc4a589.md) · *ft*
-- [UK business and politics: NatWest, EY and BMW quit CBI; Dowden named deputy prime minister](a5c6df6a-60dd-41db-b995-c16fb42bca37.md) · *ft*
-- [UK business and politics: NatWest, EY and BMW quit CBI; Dowden named deputy prime minister](aa3c0751-f9ab-4063-bf65-c2fd9f3ca343.md) · *ft*
-- [UK business and politics: NatWest, EY and BMW quit CBI; Dowden named deputy prime minister](b17cd2f2-c508-4dc6-a8e1-3dec24aa7e71.md) · *ft*
-- [UK business and politics: NatWest, EY and BMW quit CBI; Dowden named deputy prime minister](b9db02f4-7ca3-4ea2-926c-f02d0ae865e6.md) · *ft*
-- [UK business and politics: NatWest, EY and BMW quit CBI; Dowden named deputy prime minister](c4f481c6-950e-46bf-91c1-5720e0f0e7ba.md) · *ft*
-- [UK business and politics: NatWest, EY and BMW quit CBI; Dowden named deputy prime minister](cbbc06e4-66d6-44ad-9027-5f5645fc0bfe.md) · *ft*
-- [UK business and politics: NatWest, EY and BMW quit CBI; Dowden named deputy prime minister](d91e302e-0a36-4081-8a93-e8d2ec88ee76.md) · *ft*
 - [UK business and politics: NatWest, EY and BMW quit CBI; Dowden named deputy prime minister](e9625d81-bf94-4722-b00b-2a4aaf156054.md) · *ft*
-- [UK business and politics: NatWest, EY and BMW quit CBI; Dowden named deputy prime minister](ece4921c-2d28-4bbf-9608-8e016853da92.md) · *ft*
 - [Procter & Gamble counters ‘greedflation’ claims after margins rise](caec37ea-bab5-44ac-a106-dcb8045457c2.md) · *ft*
 - [Britain’s economy is not back in the 1970s — yet](9d0ab216-e83f-404d-9a45-b2df5ef7be34.md) · *ft*
 - [Rakuten Bank: parent’s woes detract from Japan’s largest listing in five years](0268bd87-f4c1-4960-9672-467466316599.md) · *lex*

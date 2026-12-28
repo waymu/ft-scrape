@@ -1,6 +1,6 @@
 # 2024-05-08
 
-160 articles · [May 2024](../README.md)
+119 articles · [May 2024](../README.md)
 
 - [Letter: Emerging economies and smart industrial policies](93359b89-fdff-4d7a-81f4-6a583e0a2c85.md) · *gillian-tett*
 - [Letter: Global trade problems — the Swiss current account](ad95f62e-6c27-4574-9315-9cd32eaacf52.md) · *ft*
@@ -115,48 +115,7 @@
 - [The great pandemic vaccine bubble, charted](b0074dfc-42ef-40b1-adcc-f5c59e350fd5.md) · *alphaville*
 - [Arm shares drop as revenue forecast falls short despite AI boom](7e4541d1-6736-40cc-a5e9-fb2550894e22.md) · *markets* (equities, technology)
 - [FirstFT: US will stop sending weapons to Israel if it invades Rafah, warns Biden](deafb37c-96a5-4a47-b914-a91da95d2872.md) · *ft*
-- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](0c25d00d-e4b7-4386-bec3-18c90a85c60d.md) · *ft*
-- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](12016031-6cc2-4bdf-b1db-a3518ee18070.md) · *ft*
-- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](17828d4e-c5fd-4487-a805-b5876181d6be.md) · *ft*
-- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](1937f3d0-62bc-49dc-b3c0-7e1defa09ed5.md) · *ft*
-- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](243403bc-4505-4738-b089-14b441016526.md) · *ft*
-- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](24838a36-6d89-4641-bf00-a36c02523010.md) · *ft*
-- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](249afd9b-6496-42d7-838d-f214261ed850.md) · *ft*
-- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](2971887d-cd02-4388-81f3-3381aadd4288.md) · *ft*
-- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](30635300-fc39-4757-aee1-ce0043db4461.md) · *ft*
-- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](30d99ae7-7624-4645-943f-1e6f76b89b40.md) · *ft*
-- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](322df624-f80f-4618-a754-efe79c2d5cc0.md) · *ft*
-- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](4da5cddc-4f67-4951-bf07-11f991c606f4.md) · *ft*
-- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](54acfa06-baaf-46fd-8f86-6ee0e3902584.md) · *ft*
-- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](59095508-7fc1-4abd-8b51-a572f9dbcec3.md) · *ft*
-- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](5de51c67-ba16-4935-8de1-1fa60af3330c.md) · *ft*
-- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](5f6a2b98-794e-450a-9d2b-5b5fb04dd901.md) · *ft*
-- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](6074f12b-e6f7-40b7-990a-8739689298a5.md) · *ft*
-- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](721d2531-fa6e-44a2-b9e8-a92e9b51cee1.md) · *ft*
-- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](72244ca4-9d7f-449d-911d-58edcc383ab7.md) · *ft*
-- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](779ac4b1-2308-4a24-b7a6-bcab0cd8efeb.md) · *ft*
-- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](7967ea04-af9e-47e9-922a-30b6775dc74e.md) · *ft*
-- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](7e0959f5-b452-4c71-ada4-b4df4a309a36.md) · *ft*
-- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](84b7ceb6-b629-4370-8de6-761290b2838a.md) · *ft*
-- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](9e197e34-b68e-43c6-9133-b0b99023f232.md) · *ft*
-- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](a6f5366d-36c3-4911-bc35-e30047a7605e.md) · *ft*
-- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](a8587cce-25ed-4c3a-ab6e-22fccf137944.md) · *ft*
-- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](ac0cb2ce-76a7-4fcb-8faa-9c86d89a49d2.md) · *ft*
 - [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](b05191a9-af85-44dd-9688-91e02b681300.md) · *ft*
-- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](c29db7ee-fcb8-43fb-91e2-1d9d9cbf11e4.md) · *ft*
-- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](c89c7ac4-4f20-4673-86e8-9c53c79121bb.md) · *ft*
-- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](d002befe-afe4-4f34-b06f-046039adaeb4.md) · *ft*
-- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](d3cf5212-9078-4c01-8bc2-3c4470fc638b.md) · *ft*
-- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](d956076b-e085-4761-9a47-fe93a8ac8cd8.md) · *ft*
-- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](dd2bb6bb-abd7-4ba9-a704-cb1c3aa34f85.md) · *ft*
-- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](ddde766b-ad23-46e6-9df0-5554d91addcb.md) · *ft*
-- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](e5572f31-572a-4257-8d44-c5b191c89810.md) · *ft*
-- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](e77ec846-526c-4f0c-a932-19840f84d14a.md) · *ft*
-- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](ee23d0fd-6ee2-4fc1-9289-4fcbb2885c60.md) · *ft*
-- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](f22a1399-2dda-4d6e-bf04-4dd7f8207892.md) · *ft*
-- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](f3c71040-aa09-4f69-8686-0a0fe5645623.md) · *ft*
-- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](f6f389a5-c5a5-4b3a-b5a4-6a7de4989831.md) · *ft*
-- [News updates from May 9: BoE signals summer interest rate cut; US jobless claims hit highest level since August](f8804cd6-b6a6-463d-a544-e142d94eb3ac.md) · *ft*
 - [FT Crossword: Number 17,730](591c11d2-5be9-4878-9119-29a2fcb6b8e1.md) · *ft*
 - [Ministers have failed to implement laws on water quality in England, says watchdog](24ab43b9-b62b-46ea-903b-305d43e6cd15.md) · *ft*
 - [University students in England face ‘cost of learning crisis’, data suggests](4270fc96-f4b4-4d66-9b29-0e9162c21523.md) · *ft*

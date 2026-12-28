@@ -1,6 +1,6 @@
 # 2023-12-06
 
-162 articles · [December 2023](../README.md)
+118 articles · [December 2023](../README.md)
 
 - [FT Crossword: Number 17,593](45825276-29fb-4de2-b896-7390a1939b2b.md) · *ft*
 - [Letter: Kyiv will be keeping a close eye on US elections](cc883d66-ab3f-4f61-b67b-1630a3ed65ef.md) · *ft*
@@ -118,49 +118,5 @@
 - [AMD rolls out new rival to Nvidia’s AI chip](fa0c97af-c20f-461e-96c9-f2357496c599.md) · *technology*
 - [FirstFT: Republican rivals turn on Haley](b882c063-f5c3-4b14-9113-8beebd5b9543.md) · *ft*
 - [UK court battles still lie ahead over revamped Rwanda removal scheme](7d290d6c-b92d-47c1-802f-632f234fe881.md) · *ft*
-- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](06881318-c470-4332-8d8a-eccdae835d5d.md) · *ft*
-- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](0c0c4285-29ed-4086-a431-d58ee4504bca.md) · *ft*
-- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](0cc55347-d5a7-4e0e-a525-45f9a2779602.md) · *ft*
-- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](15839a12-8cb4-4050-82d3-252cfa0c2752.md) · *ft*
-- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](3030fef9-2d12-4367-b9f8-4659940a0dc1.md) · *ft*
-- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](34286ac5-b744-4045-a57c-b3d977efc85f.md) · *ft*
-- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](37ca3be8-cff9-4604-a3ae-64a4ec0b926f.md) · *ft*
-- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](40354df9-90ea-42d1-bb3b-b1141c2368b6.md) · *ft*
-- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](40c85073-b013-4628-89fe-f3c45a60b864.md) · *ft*
-- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](412bc7a9-8661-4cc3-9678-8d30dde4703f.md) · *ft*
-- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](43b80416-e225-452d-8fb6-ab24d54537d6.md) · *ft*
-- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](44eef9f9-4340-4d30-a57e-943fd9c86699.md) · *ft*
-- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](550413f9-039d-4cb9-b128-f86434241148.md) · *ft*
-- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](5a654fb2-b74a-4e8d-a8b2-835c43d41d46.md) · *ft*
-- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](5cacc310-4b4f-4197-ae48-77ea90c87cff.md) · *ft*
-- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](5dc9c17a-c336-4d4a-af41-037676efc50e.md) · *ft*
-- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](6992b52b-0b00-4ca3-b4b9-10ba8f3ca4d6.md) · *ft*
-- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](6ee11d17-4f82-480d-b8b8-1cb58bd8c208.md) · *ft*
-- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](71e96d98-8096-4d13-98ae-abec4eeeb395.md) · *ft*
 - [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](74589618-c837-4641-a2f4-ae4c303e15b2.md) · *ft*
-- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](7605688c-80de-49cb-82bd-921e61b4d322.md) · *ft*
-- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](7b06fec1-da7d-4066-bb80-e914c8d8485f.md) · *ft*
-- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](7b17840d-4e04-4c68-b385-8a445ded9838.md) · *ft*
-- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](7d8b54fa-fc2b-43a3-846a-8bf660c9a30c.md) · *ft*
-- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](7f13dbb3-a34a-4ecd-a37a-85b8f8aaf300.md) · *ft*
-- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](8741a46d-3095-4302-9fa0-334545bf8e4e.md) · *ft*
-- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](87adca42-1fd4-458c-bf2e-422acb712bd8.md) · *ft*
-- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](8f5ec382-a7df-4b9a-8f83-3f8c631d70e1.md) · *ft*
-- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](9414e5ce-5438-424a-b87c-63d82bc0d76d.md) · *ft*
-- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](983df4e0-375a-434d-ab2e-99f15d34ac3d.md) · *ft*
-- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](aa353972-3e8a-431a-bca2-b767462ebaab.md) · *ft*
-- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](b04e6527-232f-459b-ac2b-921c6222fefb.md) · *ft*
-- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](b35cc01a-92aa-4d97-987b-119b5f029790.md) · *ft*
-- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](b7f8fa63-6546-486e-b4cc-98da757eb4fd.md) · *ft*
-- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](b882a246-3e9c-40fe-9b25-1104b90d1ab3.md) · *ft*
-- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](bd026d43-b7a8-4c8d-9e82-cd72b154515b.md) · *ft*
-- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](c49ad0bf-dc53-4b32-b807-0d68f39d713f.md) · *ft*
-- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](c948be0b-0e68-41cc-b417-129adc6f865c.md) · *ft*
-- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](dbb31733-5b67-48e1-aed4-824dbe66981f.md) · *ft*
-- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](ec9cba79-dfd7-4396-8d34-1c7ac89f02ce.md) · *ft*
-- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](ef52973c-7280-411c-ac7d-188e2069fcac.md) · *ft*
-- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](f231c581-4b76-4178-a582-d9f2fd50f2d4.md) · *ft*
-- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](f5a05bef-3645-4bd5-844f-f59f96a34563.md) · *ft*
-- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](f9a37a22-30d6-4cdb-b16b-0da0b846edeb.md) · *ft*
-- [News updates from December 7: Yen hits 3-month high, Australia’s two biggest oil companies start $52bn merger talks](fb408251-88e0-4dc8-93a4-8b4f53906b4a.md) · *ft*
 - [KPMG plans merger of UK and Swiss businesses](30bff45d-643e-4eb7-8852-96c79de0ca92.md) · *ft*

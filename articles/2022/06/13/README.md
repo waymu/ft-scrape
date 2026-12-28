@@ -1,6 +1,6 @@
 # 2022-06-13
 
-152 articles · [June 2022](../README.md)
+114 articles · [June 2022](../README.md)
 
 - [Letter: An auditing change the UK can’t blame on Brussels](d12cdf6c-0e8c-4029-a2bf-3433344a6451.md) · *ft*
 - [Letter: Singapore stands by its record on migrant workers](3e91a1d1-80c2-4061-87d6-cfd7b932bf02.md) · *ft*
@@ -108,45 +108,7 @@
 - [FirstFT: Fed meets as S&P 500 enters bear market](872ff572-dcd0-412b-818d-536b5eb4f824.md) · *ft*
 - [Wall Street braced for sharp Fed rate rise to fight soaring inflation](422cebd8-edda-4de3-abc2-185bc253dbd2.md) · *ft*
 - [US senator seeks answers from HSBC over banker’s suspension](30dd4235-ab6a-4717-9764-7a08c1173dcf.md) · *markets*
-- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](0d7d1761-4bb0-435f-bc24-105f64aeaad0.md) · *ft*
-- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](1db7fe33-b445-4c52-9098-c4aeec7110d5.md) · *ft*
-- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](25577721-b1dd-432d-bc4d-b1ee77565aff.md) · *ft*
-- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](351d8338-8a87-457e-bf2a-d78e0842908f.md) · *ft*
-- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](37a40cf9-a13c-4786-98fd-bcfe2a1de862.md) · *ft*
-- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](40b85aa3-deff-4412-9578-6a0044207b1a.md) · *ft*
-- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](46726b8d-6320-4201-a6d2-63bdeba487eb.md) · *ft*
 - [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](4ae49946-7ad5-4921-910f-5e28502332da.md) · *ft*
-- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](59c0325d-8432-45eb-ac6f-5eba839d947c.md) · *ft*
-- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](6a7200e3-a7e0-4283-8db0-4e330b62d130.md) · *ft*
-- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](7ee41ba5-cdd7-4c98-9944-3a2e100fc7e7.md) · *ft*
-- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](8154ff99-1468-4fdb-b85e-16791693e2d8.md) · *ft*
-- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](8ab67533-e182-4da4-9782-b94aa4514132.md) · *ft*
-- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](8d0b629b-0cf6-4e4a-af39-44d30d34c000.md) · *ft*
-- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](8d9d5804-686c-4ab2-b56d-005d6e94db82.md) · *ft*
-- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](9b7ad2f9-6f15-4a4c-a347-e51f8e25faa9.md) · *ft*
-- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](a54bdc20-faae-42af-9e84-8d6f254f1d54.md) · *ft*
-- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](a637aefe-2317-4543-b27f-af1863ce15db.md) · *ft*
-- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](a764872b-28a0-4478-a8ec-3e24512dea2c.md) · *ft*
-- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](ae77dfe6-e456-46d2-a7dd-5b816361b52f.md) · *ft*
-- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](af9dc0e4-70a9-4fdf-926e-7373ec89e57c.md) · *ft*
-- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](b11391b0-f680-4d1c-99e9-30e2518546a0.md) · *ft*
-- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](b1327afb-89d6-405f-a9b4-a2a210396c34.md) · *ft*
-- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](b274e8b9-a306-4ad3-a23a-809b10653b56.md) · *ft*
-- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](b3bc6144-8770-4427-9e8b-1748a792745f.md) · *ft*
-- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](b6bc3373-4d36-4fe1-a4fe-cb9572cb50cc.md) · *ft*
-- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](c34835c6-eb82-42a8-a7e5-db9189fbf6dc.md) · *ft*
-- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](c3d80326-0344-4a4f-9f77-1c9cf79f006b.md) · *ft*
-- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](cd1ca141-075d-407b-9617-42d37e0bb773.md) · *ft*
-- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](d63fbbad-853e-41fb-a69e-7baad795eff8.md) · *ft*
-- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](d89577c7-ca99-4c64-8bf3-360b058252b3.md) · *ft*
-- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](ddba95ac-cd47-45a3-83e4-bd252f7a106f.md) · *ft*
-- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](def7aed5-7a61-4ac0-9496-42afac6e39b4.md) · *ft*
-- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](e559b098-6196-4bda-b25e-8e317dc1b471.md) · *ft*
-- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](e9861745-c4ad-449a-b28f-5c15381f00f8.md) · *ft*
-- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](ebc0cf47-6af7-4c95-9d82-2f1cb8a4377f.md) · *ft*
-- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](ebefac46-f3e5-42c9-9826-001892266885.md) · *ft*
-- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](f55e69f5-f64f-4ff3-913e-a42d1df7c394.md) · *ft*
-- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](fcb084df-b404-419a-9b54-1dedaf938281.md) · *ft*
 - [Clarification: UK’s gold reserves](3145e367-2838-4922-b98f-98b382a69388.md) · *ft*
 - [Letter: Entrepreneurs create jobs without inflation hangover](e754bc42-3693-4085-b43b-25da62ca8e86.md) · *ft*
 - [FT Crossword: Number 17,120](2e8067e4-2a4a-4919-aeec-b1a75e78065f.md) · *ft*

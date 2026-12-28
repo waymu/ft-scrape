@@ -1,6 +1,6 @@
 # 2026-10-29
 
-158 articles · [October 2026](../README.md)
+123 articles · [October 2026](../README.md)
 
 - [Debt woes throttle European commercial property market](b63e7df7-b135-42ed-98ce-417802cd935f.md) · *ft*
 - [Flávio Bolsonaro claims fraud in Brazil’s presidential election](040c71ac-cef9-46b6-9ca1-aeaa01420d64.md) · *ft*
@@ -47,41 +47,6 @@
 - [Hello Kitty gets caught up in Japan-China spat](3ab3e4bb-1fca-42ce-ba8e-f145f8577574.md) · *ft*
 - [FTAV’s further reading](580fd746-85a1-42a8-801c-5fd1993d228c.md) · *alphaville*
 - [The Fed plays for time (but doesn’t have much)](65d84258-7b04-4064-ab76-6610bd522d65.md) · *unhedged*
-- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](155ffbb1-0372-44c5-9e30-d7705de2c355.md) · *ft*
-- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](1cd29d33-b3f3-4beb-907e-0fe3b46b1d3a.md) · *ft*
-- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](33043fa3-2fe6-4770-a9db-b2a8e7f4358a.md) · *ft*
-- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](359cad45-de58-4944-b532-d14e332ea8bd.md) · *ft*
-- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](38bcadcf-5e5e-4d5e-9489-c1add5770c30.md) · *ft*
-- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](3bd75bf0-4c69-452b-87c2-e9b5649ee65c.md) · *ft*
-- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](3cac7073-faae-4805-a2f1-99f9c9c12114.md) · *ft*
-- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](3cca5aba-84b7-4718-aa01-30248f24c3ac.md) · *ft*
-- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](465d5c8e-2e97-42e8-b16d-854e3f96bbfa.md) · *ft*
-- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](54787a70-e69f-4607-bed6-805c3541a0fc.md) · *ft*
-- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](54f99786-c8ff-4d90-9750-d7c16c790ad0.md) · *ft*
-- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](55c2d3e2-25ac-4ae5-81f0-5ae18a452f95.md) · *ft*
-- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](581f0e97-cea7-44b2-9925-ec19f4bba079.md) · *ft*
-- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](5874caa0-1055-4c75-abf6-5cf26dbed999.md) · *ft*
-- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](5cb1c35b-b493-466b-a895-d7192363af84.md) · *ft*
-- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](6bc5379c-1330-4cf3-adf2-267e11725515.md) · *ft*
-- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](71573ba3-592a-44e1-aaea-89a6e01d422e.md) · *ft*
-- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](72aa072d-dd2d-4659-b1ac-ecfdeb3dabd7.md) · *ft*
-- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](739062fa-0bf7-45d0-a1a3-3d49e7ff4278.md) · *ft*
-- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](785f9741-d5f0-461e-adc5-5f77f944beaf.md) · *ft*
-- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](8826188b-b26a-49de-b3b0-7749367a7aba.md) · *ft*
-- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](a58d3aee-4b7d-4b45-a9ec-1c95e0c14b6f.md) · *ft*
-- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](a7768152-ec37-4118-94cc-63053dfc0db6.md) · *ft*
-- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](a93dbb5e-0987-4975-8da5-05030923050d.md) · *ft*
-- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](b16125cf-705e-4919-be66-2697ed91c9b8.md) · *ft*
-- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](b41fa7d3-3a94-476a-a524-043d420c7aee.md) · *ft*
-- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](bbe69f0a-9cef-4ade-a57b-5f2d767d9f46.md) · *ft*
-- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](bd296573-16df-4f17-939c-b2065f872512.md) · *ft*
-- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](c58207cc-d90b-4eef-90cc-a80a92ebae4e.md) · *ft*
-- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](c769b49f-7ecd-49ae-b363-dbfec5255e32.md) · *ft*
-- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](ca3bfe0f-1aca-45e4-bdd6-141c279671e9.md) · *ft*
-- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](cb9cc394-27a7-4e31-9fbc-fa2cb932dc74.md) · *ft*
-- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](ce0768bf-1730-4ef4-9c2b-b4e95e151661.md) · *ft*
-- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](dda73c58-544e-4b6a-b719-abc22f32a015.md) · *ft*
-- [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](e134b8d6-0b04-461f-b3d7-5b4674305205.md) · *ft*
 - [UK Budget 2026 as it happened: Healey defends Budget as economic warnings grow](f169fb77-95c4-4545-861a-75a53313c261.md) · *ft*
 - [Hong Kong leader apologises for fire that killed 168 people](7f8eb778-80bc-446a-8e03-4c694bca2240.md) · *ft*
 - [Volkswagen warns mounting losses threaten its ability to compete](9ab04dab-9e44-44bc-a8d7-8e888a0cd474.md) · *ft*

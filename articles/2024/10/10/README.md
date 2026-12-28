@@ -1,6 +1,6 @@
 # 2024-10-10
 
-162 articles · [October 2024](../README.md)
+124 articles · [October 2024](../README.md)
 
 - [Letter: Why does awareness of flood risk remain so low?](780cdc81-a3e9-4142-90e5-729289c49d0b.md) · *ft*
 - [Ex-PM Johnson’s biography in shops](f908e9a4-cfc2-4d37-b096-c78b8400efb3.md) · *ft*
@@ -121,45 +121,7 @@
 - [FirstFT: Musk unveils ‘Cybercab’ but no word on budget Tesla](3ba6fdb9-ca46-4eb1-869a-ef3d727417be.md) · *ft*
 - [CD&R beats rivals in pursuit of €15.5bn Sanofi consumer health unit](7f300ac9-8057-4766-8c46-e64fd04f3864.md) · *markets*
 - [Transcript: Novo Nordisk, Eli Lilly and the GLP-1 economy](dcdb1169-d020-4e3f-987c-321b5910c1d1.md) · *ft*
-- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](0301fec6-f571-44bc-974c-5247e6076387.md) · *ft*
-- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](09b2e923-4d32-4989-afe2-bbaf10b8965a.md) · *ft*
-- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](153ba18d-26d0-489e-9faf-13645e3ecbd5.md) · *ft*
-- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](24225081-dbec-42d4-adc8-0c6da2073722.md) · *ft*
-- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](287ee20f-b2ac-4489-a5d1-c7e2c2d23006.md) · *ft*
-- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](2a792888-53ad-4f26-bf4c-eef205aa3805.md) · *ft*
-- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](32add559-06ce-4b02-9bc1-3b64fbd94502.md) · *ft*
-- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](37cf48d9-85b0-422f-be33-cbf6bc8d974f.md) · *ft*
-- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](3a899612-bdd4-481b-8793-bec0e0dcc4ae.md) · *ft*
-- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](3af07aee-4828-4794-b524-022903c2b5c7.md) · *ft*
-- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](43d7591d-165b-4e29-b2b3-74ae6ddfbf95.md) · *ft*
-- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](4408841a-e85b-480e-8f82-f4e623ee6f05.md) · *ft*
-- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](44d4b134-f78b-498b-882f-25356dfc9d4a.md) · *ft*
-- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](4b2868a1-a28c-4879-916a-86ee3b67e460.md) · *ft*
-- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](4b65bfda-c8a1-4ea1-973f-adfa80c719a3.md) · *ft*
-- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](4cd85a2d-d7b5-4909-ab89-e28137973616.md) · *ft*
-- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](4ffc6626-d127-42c4-9ba6-2d63a22ff17a.md) · *ft*
-- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](59540dbe-0d64-4459-9e7b-6fc17784b789.md) · *ft*
-- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](646c6233-421d-4bab-b6c2-1b5693e93d95.md) · *ft*
-- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](70cccbd0-eca1-472c-bb47-32b6209c5026.md) · *ft*
-- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](741c784e-a0d0-4e76-b62c-402c8d484eb3.md) · *ft*
-- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](78595ddf-e457-41ed-8a0d-c0d4dfb8f29a.md) · *ft*
-- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](81b744a9-544d-4fce-9d8e-96ece8f88a28.md) · *ft*
-- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](8578c04e-ad2e-4c8b-8906-6ae09c6cade5.md) · *ft*
-- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](951e98d2-f9ff-441f-a02a-658c985ef653.md) · *ft*
-- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](95e2fd4c-018b-46a9-b4d2-d60d8d17009c.md) · *ft*
-- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](9987df67-e0fb-4ee2-9de3-3722ef55c5a0.md) · *ft*
-- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](a4507a4d-fa36-4175-891a-757fef0ed042.md) · *ft*
-- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](a5802426-6195-4eea-b4ae-14b8ee7c6a11.md) · *ft*
-- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](b564c185-7144-4d4a-a64b-12aa20e30956.md) · *ft*
-- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](b67834fc-6f59-4a2d-bf77-e59e84858cde.md) · *ft*
-- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](b6a1abb4-b676-4e26-8eb3-9be7adad5766.md) · *ft*
 - [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](b71ea88c-23a7-4bdb-b2e2-846c4495529b.md) · *ft*
-- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](c9152fd9-f825-45fc-9987-8a8d7e9e615a.md) · *ft*
-- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](cd70bb5c-b357-453a-8665-414a6dc12ed0.md) · *ft*
-- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](dc5bdd72-5f16-49d5-9c63-77f01696dd23.md) · *ft*
-- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](dd98be77-da98-48e6-bcd7-d07c566e8723.md) · *ft*
-- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](df8ec377-acb6-4dfb-9dfa-6bdc5dcfd22a.md) · *ft*
-- [News updates from October 11: Boeing to cut 10% of workforce; S&P 500 hits record high as financial stocks power rally](e5300477-8873-4ad0-811a-15cbddb64787.md) · *ft*
 - [Stellantis announces management shake-up at global car brands](c1c698c4-040f-4059-9a03-1d3ba19fa114.md) · *ft*
 - [FT Crossword: Number 17,865](65a5defc-4503-4266-bb0c-696f20d4eca3.md) · *ft*
 - [China’s real intent behind its stimulus inflection](008443cd-bb44-4b4f-b60e-17894fdba221.md) · *equities*

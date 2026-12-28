@@ -1,6 +1,6 @@
 # 2024-06-14
 
-152 articles · [June 2024](../README.md)
+132 articles · [June 2024](../README.md)
 
 - [Euro 2024 kicks off in Munich](4ffda688-7323-4018-b0ea-18d0384c4e91.md) · *ft*
 - [Letter: There’s more to economic interest than just selling](b0b15494-e9d9-495b-938c-3e23818fa018.md) · *ft*
@@ -43,27 +43,7 @@
 - [Dan Davies: ‘finance is a tool of control’](d12553c0-00a6-4698-8383-29a45fd2f29a.md) · *unhedged* (markets)
 - [Bank of Japan to ‘significantly’ scale back bond buying in shift on ultra-loose policy](b7a30ddb-b415-4f49-8803-7d83628511f8.md) · *markets*
 - [UK homebuilder Crest Nicholson rejects £667mn bid from rival Bellway](743f9f9e-7d3e-4f15-b174-236397528d14.md) · *ft*
-- [UK election latest: Farage sets sights on ‘red wall’ and declares himself opposition leader](0019610a-2080-489d-b214-cc02273e2756.md) · *ft*
-- [UK election latest: Farage sets sights on ‘red wall’ and declares himself opposition leader](02463d42-80aa-4d82-b6f6-464c7f8710a1.md) · *ft*
-- [UK election latest: Farage sets sights on ‘red wall’ and declares himself opposition leader](02b053da-c61e-4e7c-a4fe-b3cb0b701130.md) · *ft*
-- [UK election latest: Farage sets sights on ‘red wall’ and declares himself opposition leader](0b272abb-b4f3-4d93-904c-90b575156b8a.md) · *ft*
-- [UK election latest: Farage sets sights on ‘red wall’ and declares himself opposition leader](3498c45d-a352-419e-af24-bf611fa79de0.md) · *ft*
-- [UK election latest: Farage sets sights on ‘red wall’ and declares himself opposition leader](4046c95e-b39d-4400-bb45-fbb72922ed96.md) · *ft*
-- [UK election latest: Farage sets sights on ‘red wall’ and declares himself opposition leader](498d7c61-6611-45c8-bac0-b9e8afecdfb0.md) · *ft*
-- [UK election latest: Farage sets sights on ‘red wall’ and declares himself opposition leader](521cf4fe-b4e0-4cee-9736-a08893fbe0df.md) · *ft*
-- [UK election latest: Farage sets sights on ‘red wall’ and declares himself opposition leader](55dbaf34-6f0d-43d9-9b2f-6fce024761f1.md) · *ft*
-- [UK election latest: Farage sets sights on ‘red wall’ and declares himself opposition leader](6201b01b-c591-4d98-8b39-9cfd1cdd9299.md) · *ft*
-- [UK election latest: Farage sets sights on ‘red wall’ and declares himself opposition leader](681b5479-0d32-4d69-81ff-c141f6750426.md) · *ft*
-- [UK election latest: Farage sets sights on ‘red wall’ and declares himself opposition leader](68bc81d1-8f6b-4430-9824-846cc6224135.md) · *ft*
-- [UK election latest: Farage sets sights on ‘red wall’ and declares himself opposition leader](6d771d1c-a9a9-408c-95d9-b7c2a9c37bf3.md) · *ft*
-- [UK election latest: Farage sets sights on ‘red wall’ and declares himself opposition leader](74157abe-157f-47ac-944c-e8d7bd2146eb.md) · *ft*
-- [UK election latest: Farage sets sights on ‘red wall’ and declares himself opposition leader](77b65bbc-b9bd-4eac-93f8-e6abbb4002f6.md) · *ft*
 - [UK election latest: Farage sets sights on ‘red wall’ and declares himself opposition leader](7c3e0833-dbe8-4901-9ce6-246eebdf0c42.md) · *ft*
-- [UK election latest: Farage sets sights on ‘red wall’ and declares himself opposition leader](88c35ca6-9867-4a3d-b356-2c78eca13222.md) · *ft*
-- [UK election latest: Farage sets sights on ‘red wall’ and declares himself opposition leader](88f98348-1bd1-47bf-bd05-51a48299ab0e.md) · *ft*
-- [UK election latest: Farage sets sights on ‘red wall’ and declares himself opposition leader](91f2e207-4d8d-4e55-8de8-e6596abc29f4.md) · *ft*
-- [UK election latest: Farage sets sights on ‘red wall’ and declares himself opposition leader](ce948d28-2ebf-49db-a6c2-44a1cb05c1a0.md) · *ft*
-- [UK election latest: Farage sets sights on ‘red wall’ and declares himself opposition leader](d98eac50-774f-44a2-8a47-b4810e1e5541.md) · *ft*
 - [Rishi Sunak warns voting for Reform will hand ‘blank cheque’ to Labour](a7766442-cc88-41a5-988e-5859c549a920.md) · *ft*
 - [The sublime kitsch of tourist Italy](ca7eac83-a9cb-4abb-9114-dad5b82332b7.md) · *ft*
 - [The twin sensibilities of Castello di Reschio](caa99d3a-1a5e-4a87-95c7-6b96123a57ed.md) · *ft*

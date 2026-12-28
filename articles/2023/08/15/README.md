@@ -1,6 +1,6 @@
 # 2023-08-15
 
-115 articles · [August 2023](../README.md)
+85 articles · [August 2023](../README.md)
 
 - [Traders are not pricing in a policy of benign neglect on US inflation](ac8300ce-9456-44c9-a763-42dd65df0e0a.md) · *ft*
 - [Donald Trump and 18 others charged in 2020 Georgia election interference case](7fa26c57-db05-4875-b676-2fc404cff3de.md) · *ft*
@@ -78,37 +78,7 @@
 - [FirstFT: US presses Iran to stop selling drones to Russia](fa140f55-d02c-4c64-8176-b5530599e836.md) · *ft*
 - [Why diversity strategies fail – and how to fix them](966fe2ee-31d5-400b-956d-108766ba86c2.md) · *ft*
 - [Why diversity strategies fail — and how to fix them](987f3462-e8e4-47fd-9ad2-2e1137e36d83.md) · *ft*
-- [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](01c5d759-f728-4b56-b37b-e71ac4b229ed.md) · *ft*
-- [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](1e4081ea-7b9c-49a5-990a-6e7c1d927eca.md) · *ft*
-- [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](1e53084f-6736-470f-95a8-65cf175c0b69.md) · *ft*
-- [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](3142bca6-3018-4d0a-b982-a9791fef4e7b.md) · *ft*
-- [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](3c0d099a-0878-41db-819a-b06e331542d5.md) · *ft*
-- [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](46176662-a2b8-4682-94ae-92519324b441.md) · *ft*
-- [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](48cb5026-afd3-4d7e-8f48-d1e8167d7679.md) · *ft*
-- [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](48d432d4-5793-469b-8fda-f071223fa57f.md) · *ft*
-- [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](50c2136c-0070-4b23-8ee4-e3ddb025c077.md) · *ft*
-- [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](51c3b556-727c-4adc-b40b-3f8235435dda.md) · *ft*
 - [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](5638c0ca-c50d-4e1b-852f-b7753a569d2b.md) · *ft*
-- [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](5737ff9d-dd75-4fa2-b153-60f542d92208.md) · *ft*
-- [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](5968b1ae-724d-406e-99ce-d6aafebaea7e.md) · *ft*
-- [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](5ffcc623-580f-47b9-a82d-61b402015bc5.md) · *ft*
-- [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](7171309c-b318-4a9b-98b7-6844c6093062.md) · *ft*
-- [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](7831541a-188a-4abb-87d9-78acdbcb7289.md) · *ft*
-- [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](a36e7cca-6f0c-4f91-9660-e9f0ed3cd63d.md) · *ft*
-- [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](afef6c98-c1c9-49c4-8d61-0ea5ebfd895e.md) · *ft*
-- [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](b04de8e8-7f9a-4733-a981-35741d10353b.md) · *ft*
-- [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](b0a9c9f1-3209-4e77-8217-da1bb65127ec.md) · *ft*
-- [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](cdc8e5d8-046b-4aa8-9585-4072a7fe8099.md) · *ft*
-- [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](d0fe4251-a006-4940-b714-474ff370bbfc.md) · *ft*
-- [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](db2f9c5e-be5a-4dcf-b378-ffc76c5734c4.md) · *ft*
-- [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](db67969c-32f6-4542-bc52-0276dad15043.md) · *ft*
-- [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](de8c9ada-332c-488c-9803-19563f55d4af.md) · *ft*
-- [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](e384e63d-5751-487c-a78e-287969f2cb5d.md) · *ft*
-- [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](e85494c1-1cd1-47e2-8d95-a1312368efd2.md) · *ft*
-- [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](f3fd8e3b-72b8-4330-be40-91f1403db181.md) · *ft*
-- [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](fa8a7847-9e94-492f-9b3c-960aa686ecdc.md) · *ft*
-- [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](fd18d965-576f-4e19-9e13-caebf93ef5ac.md) · *ft*
-- [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](fdac48c8-8ba3-4b73-b492-80ec85c47ae7.md) · *ft*
 - [FT Crossword: Number 17,496](3b48d5ab-51c0-415b-8d63-bdadb315ab0d.md) · *ft*
 - [Letter: Column articulates what we all experience every day](f02c6ed1-3677-476d-ab28-09a95ad64c2b.md) · *ft*
 - [Letter: Britain’s pensions review must avoid past errors](db487d2c-6c24-4355-af5a-ec110ff87a4b.md) · *martin-wolf*

@@ -1,6 +1,6 @@
 # 2026-09-08
 
-122 articles · [September 2026](../README.md)
+102 articles · [September 2026](../README.md)
 
 - [Letter: Supply chain expert’s take on the new technology](50cce7f2-b0ce-4408-9a8e-ffd5228f5040.md) · *ft*
 - [Letter: How to end the discontent over sharing the spoils](213c0bb9-d4bf-4a4f-8d33-4b0ffc9901fe.md) · *ft*
@@ -63,27 +63,7 @@
 - [7 things to know about Christopher Kane at Mulberry](9a02361c-658b-4c85-bee4-741f29159bb4.md) · *ft*
 - [The counterfeit cigarettes made inside the EU](a5092cb2-1625-47b8-b0b2-7bafefdd05da.md) · *ft*
 - [Europe plays catch-up in space](e8273e59-36e9-42a0-a7f0-8df556480c75.md) · *technology*
-- [As it happened: BoE governor warns UK inflation risks ‘on the upside’](21c1610f-7b82-458b-bf6c-17308c0eb3c0.md) · *ft*
-- [As it happened: BoE governor warns UK inflation risks ‘on the upside’](2324133b-6901-4424-8acf-779580595660.md) · *ft*
-- [As it happened: BoE governor warns UK inflation risks ‘on the upside’](2e691ef7-6728-4399-a500-1cf99e2fe20f.md) · *ft*
-- [As it happened: BoE governor warns UK inflation risks ‘on the upside’](35000493-77ed-4d13-971c-491eae71e1a7.md) · *ft*
 - [As it happened: BoE governor warns UK inflation risks ‘on the upside’](359e9dac-cc19-4a93-8155-3d087adf4103.md) · *ft*
-- [As it happened: BoE governor warns UK inflation risks ‘on the upside’](4f70f0ab-3a3e-488a-bc57-b5b21129af92.md) · *ft*
-- [As it happened: BoE governor warns UK inflation risks ‘on the upside’](55685b0a-45f1-477c-ab9b-d78c3501c592.md) · *ft*
-- [As it happened: BoE governor warns UK inflation risks ‘on the upside’](57b32dda-f275-4857-99ee-4d5ed0d30883.md) · *ft*
-- [As it happened: BoE governor warns UK inflation risks ‘on the upside’](5a57549f-d67d-4352-b15f-f8a5a2c87953.md) · *ft*
-- [As it happened: BoE governor warns UK inflation risks ‘on the upside’](5ad0e4c8-1e0c-4b14-a5ec-9d5a5575d69d.md) · *ft*
-- [As it happened: BoE governor warns UK inflation risks ‘on the upside’](624d0939-e012-4e91-aa05-403ff31ec657.md) · *ft*
-- [As it happened: BoE governor warns UK inflation risks ‘on the upside’](6da75e1c-395e-406d-ba15-6eabb6f0e21a.md) · *ft*
-- [As it happened: BoE governor warns UK inflation risks ‘on the upside’](879de504-0906-4c4b-8c7d-5eb412992c50.md) · *ft*
-- [As it happened: BoE governor warns UK inflation risks ‘on the upside’](941a3e51-a6aa-4a8d-907b-5c6e948c9134.md) · *ft*
-- [As it happened: BoE governor warns UK inflation risks ‘on the upside’](a69a5586-d8da-4cd0-9ba9-78d11f44130e.md) · *ft*
-- [As it happened: BoE governor warns UK inflation risks ‘on the upside’](addd254f-e72d-45d3-a14a-6c70d2a8bef8.md) · *ft*
-- [As it happened: BoE governor warns UK inflation risks ‘on the upside’](b4d93453-6ced-43c8-be2b-db7fe6124f9c.md) · *ft*
-- [As it happened: BoE governor warns UK inflation risks ‘on the upside’](c7a35335-6f6c-42b6-8d38-71194f13665a.md) · *ft*
-- [As it happened: BoE governor warns UK inflation risks ‘on the upside’](d88760f7-839d-4b8c-9e94-86e98436069e.md) · *ft*
-- [As it happened: BoE governor warns UK inflation risks ‘on the upside’](db2ce56c-cd8c-4e98-8bb3-f69a046ad70c.md) · *ft*
-- [As it happened: BoE governor warns UK inflation risks ‘on the upside’](f8e86421-c351-40d1-9b69-b0f07c35fef4.md) · *ft*
 - [Innovation is the answer to Britain’s elusive growth problem](53d6b648-ea21-43a9-ba89-f1102462ff9b.md) · *technology*
 - [Inside a Sydney sanctuary built ‘upside down and back to front’](4a28cf31-6d3b-49bd-ba3e-5b6c1155b395.md) · *ft*
 - [The yawning gap between ambition and action on nuclear energy](4320e779-73ab-4e56-ad13-9d5e9aa48b3c.md) · *ft*

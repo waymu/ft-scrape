@@ -1,6 +1,6 @@
 # 2026-02-09
 
-136 articles · [February 2026](../README.md)
+98 articles · [February 2026](../README.md)
 
 - [FT Crossword: Number 18,289](14489fd3-4bf5-4860-b39c-3fdbdb8b065d.md) · *ft*
 - [UK universities told to step up defences against intimidation by China](888a441e-4969-4a68-8af6-873d04a4439b.md) · *ft*
@@ -65,45 +65,7 @@
 - [A post-Trump restoration is still possible](b491c7a9-dd82-4752-a2f0-36454c729c61.md) · *ft*
 - [The market meltdown in data companies is profoundly wrong](da5eef0b-68c0-45ba-946e-68477d0cc103.md) · *technology*
 - [King Charles says he will help UK police investigate brother’s links to Jeffrey Epstein](647dc3f4-a45b-43e3-9b7a-1f58d3b12c9f.md) · *ft*
-- [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](04061c80-1365-48ae-8cc3-3ca131236e4d.md) · *ft*
-- [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](05848246-fa0d-443f-b467-7396ebb8638b.md) · *ft*
-- [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](0b59cf3a-4ff3-493b-b164-7e8fe69d0b6f.md) · *ft*
-- [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](14dac9a9-6398-47eb-b47f-c1807ae6d752.md) · *ft*
-- [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](173fc5fd-b8c0-4855-97b0-ddc6f13c5f47.md) · *ft*
-- [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](18663e16-dcd5-4716-8f20-8b9a1cc455b8.md) · *ft*
-- [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](27679a55-d22b-42a6-a28d-55e371b46029.md) · *ft*
-- [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](27ba27b5-295a-40bd-ad72-aaeb9ca73186.md) · *ft*
-- [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](310afcd0-6ec6-48ee-b39a-cf3783484d0d.md) · *ft*
 - [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](343c2231-0f40-46de-aa01-025d81a7936d.md) · *ft*
-- [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](39773cd8-57ca-4057-af10-01a22b3e33a4.md) · *ft*
-- [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](3afa4262-a4d3-4666-a617-2458101f2ad2.md) · *ft*
-- [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](43339163-9443-4995-9eda-7a9ecca31982.md) · *ft*
-- [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](43d15c34-4a18-4170-8baa-3d9bcdea82fe.md) · *ft*
-- [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](464123b0-382d-4560-b4e7-c17856d06e07.md) · *ft*
-- [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](4a436be8-4faf-4504-9391-4e233332ddc2.md) · *ft*
-- [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](5b0e4aa9-bb44-4b1d-9977-cdba5f16903d.md) · *ft*
-- [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](66471655-d6f9-409c-99f3-4339aae9f114.md) · *ft*
-- [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](717add0a-78f4-4efb-8a66-20368f563d6d.md) · *ft*
-- [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](71ca1ce5-378f-4228-bad1-c0e041e57bfd.md) · *ft*
-- [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](740a9238-7712-4789-932d-3ef8f0b32925.md) · *ft*
-- [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](752b275a-101f-4d0c-9502-6af6b0e467bc.md) · *ft*
-- [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](7d880571-d6ea-4244-b0ab-d5417fc9ba27.md) · *ft*
-- [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](90a38ecc-cab1-4f42-a4bc-50906709cbf9.md) · *ft*
-- [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](93132b62-78a5-436a-8203-deebc8afb273.md) · *ft*
-- [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](a48ba3bd-efa0-4500-b3f6-26d9056578d3.md) · *ft*
-- [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](af585a47-e3e9-487e-bb24-9821dd78cebe.md) · *ft*
-- [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](b934bb69-f28e-4836-94fe-cba4ff0a9f59.md) · *ft*
-- [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](bb6ca5fd-dc43-44e6-8a2a-10834ce8c6b6.md) · *ft*
-- [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](bd9dc88d-7614-4645-ae40-97bfd3a62696.md) · *ft*
-- [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](c2a8b510-23c0-49c9-9a4b-31bedd266d0c.md) · *ft*
-- [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](d0cbcc49-e4e0-48ed-ab06-e71b36174915.md) · *ft*
-- [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](e3a8dc48-4e10-4b65-9389-1fb259c90b07.md) · *ft*
-- [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](e7e0c43a-0996-478e-96dd-d7472b414bdf.md) · *ft*
-- [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](f0b0db67-5f41-449d-8768-4552a2f92437.md) · *ft*
-- [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](f43e44b2-9b3a-41e1-bc4e-f5b067706713.md) · *ft*
-- [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](f447f93f-4cae-43f5-8a9f-22adc56928a3.md) · *ft*
-- [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](fa4686b3-e1e5-4bb7-a6bd-32942e6fb5ce.md) · *ft*
-- [Starmer crisis as it happened: Labour MPs back premier as he asks for more time to deliver on party manifesto](fd21388a-e2d2-40ec-9520-dcda23009dfd.md) · *ft*
 - [French central bank governor to step down early](f7207116-a485-431e-9a8a-163e2d92cde5.md) · *ft*
 - [Shipping giants have learned right lessons from past storms](36101f12-d27f-440a-9e44-6000484599b5.md) · *lex*
 - [America must follow China in treating data as an asset](897fca33-0505-4f68-972d-e0191ef4629a.md) · *technology*

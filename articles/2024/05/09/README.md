@@ -1,6 +1,6 @@
 # 2024-05-09
 
-147 articles · [May 2024](../README.md)
+114 articles · [May 2024](../README.md)
 
 - [Letter: A 99-year-old recalls when the UK customer was king](8a8aec9b-e9b6-44da-92bb-1bdd0a0510c1.md) · *ft*
 - [Alibaba to build Vietnam data centre to comply with local storage law](3b609f11-7810-4954-82ec-f3bfaed07294.md) · *technology*
@@ -112,40 +112,7 @@
 - [Transcript: Live special — Who will win the UK general election?](82bee7c6-cc09-4f23-9186-4564eaa1f97f.md) · *ft*
 - [Nadhim Zahawi’s lawyer at risk of sanction over alleged use of ‘Slapp’](aa538de1-525d-4d12-b64a-b0b8e05ce0a7.md) · *ft*
 - [FirstFT: Donors favour Marco Rubio to be Trump’s running mate](534ceb08-a563-4235-9454-2b2b676883f3.md) · *ft*
-- [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](040ce5e5-caa0-4a78-9a83-aa09df810b80.md) · *ft*
-- [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](0707a4a5-5c53-49ed-bf09-7987fc3b8827.md) · *ft*
-- [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](0b04d195-978c-4e25-be1c-c328e19464e9.md) · *ft*
-- [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](32f62bff-a344-42b0-9626-9e1be5fb97b8.md) · *ft*
-- [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](4002479c-f57d-4b8c-af34-7892f99d9233.md) · *ft*
-- [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](42d8a749-42b9-4e5d-82df-3b18b4bdbc02.md) · *ft*
-- [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](42f3eccd-13fe-4461-b887-80dea0037ee0.md) · *ft*
-- [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](4595870f-7a60-4f7b-ad2c-b5971c23395d.md) · *ft*
-- [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](4ac3c621-28b3-4854-ac74-cfdb3b2ad26b.md) · *ft*
-- [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](5b7cee07-5652-475e-a675-42425b8b22af.md) · *ft*
-- [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](5caaa1f6-d92d-43a9-9c0a-68c8eaed7bb4.md) · *ft*
-- [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](7682ba64-01d0-44b4-acbc-8c43e7814755.md) · *ft*
-- [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](78a24dc3-f895-4b49-9fcb-7f3f322cb435.md) · *ft*
-- [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](9fb08d12-09db-4482-85c4-5323d66df90e.md) · *ft*
-- [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](a500e98d-28f0-4fb3-9e32-94c2f9ad1406.md) · *ft*
-- [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](a767fc67-6f09-43ae-aad7-32ff0a0113bd.md) · *ft*
-- [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](ae74e447-dcd7-4210-86f5-7f8e4b7d6106.md) · *ft*
-- [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](b1961804-5c70-491c-aaa9-6bd0ef56a132.md) · *ft*
-- [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](b1b29f29-2145-475b-9d9f-5b434205603a.md) · *ft*
-- [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](bbf6e5e4-347f-422d-87da-c152ee98a384.md) · *ft*
-- [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](bce107ec-d607-4773-8c21-8b3274e64841.md) · *ft*
-- [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](c039508d-1877-4b2c-8c6e-148098cafc3a.md) · *ft*
-- [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](c51a922f-4fad-48fe-8f36-8e8e1d194feb.md) · *ft*
-- [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](d40ba7fa-df7e-45b2-8742-04080407aba7.md) · *ft*
 - [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](d8ec3955-d45f-435a-912a-5d12bb556a5b.md) · *equities*
-- [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](dc2df7ad-295b-4f0a-8b71-df89ca9c1e48.md) · *ft*
-- [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](de8b52d6-4b31-464f-b118-56e4e0bf9816.md) · *ft*
-- [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](e15ef8d7-26c7-4618-9d9b-3e0d5c6f20d7.md) · *ft*
-- [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](e17a0ad3-24fe-4fd3-8323-23c970df277f.md) · *ft*
-- [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](e2f85e1e-39fe-40b3-9281-6fd4847e7544.md) · *ft*
-- [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](e5464c85-a8a1-4437-88f8-109d630b7b87.md) · *ft*
-- [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](ed9d1085-fb62-4d1b-80eb-2f50674acfa9.md) · *ft*
-- [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](fa87af23-959e-4e4b-8b1c-40f3ebe5f8de.md) · *ft*
-- [News updates from May 10: US says Israel’s use of its arms may have violated humanitarian law; Jim Simons dies](fa94209d-6364-4314-89b2-706fe2ffb0cd.md) · *ft*
 - [FT Crossword: Number 17,731](721970bd-42fc-4e5b-8ece-be21e3a4e834.md) · *ft*
 - [Hard right-winger Natalie Elphicke crosses the floor to join Labour](71d08c2c-c1c9-4bc0-a090-839245ed4b5d.md) · *ft*
 - [Transcript: The fight for Paramount](9cae070a-6904-47f6-9125-d1126c0e0288.md) · *ft*

@@ -1,6 +1,6 @@
 # 2024-04-08
 
-145 articles · [April 2024](../README.md)
+107 articles · [April 2024](../README.md)
 
 - [Letter: Snake steak](52abdc8a-f403-49d1-9f10-1a22dfe9218c.md) · *ft*
 - [Letter: Net zero’s leading edge isn’t a comfortable place to be](94f7dc95-8447-400d-87b4-c0c0c2030b0b.md) · *ft*
@@ -109,41 +109,3 @@
 - [Senior MP quits Tory parliamentary party amid sexting scandal](8a91d7fe-e90b-49e4-b882-d242be4c85f6.md) · *ft*
 - [David Cameron says Ukraine aid is in US interest after meeting Donald Trump](a92a5289-0b87-4ac3-a155-5cd961dcaac9.md) · *ft*
 - [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](2567d83f-4bd5-4266-92aa-3422a5956eca.md) · *ft*
-- [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](260d1f85-d21c-47e6-91c7-fdf4c1a2a74a.md) · *ft*
-- [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](26bbbba9-d27f-426f-a3de-291df83b0dd3.md) · *ft*
-- [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](32415b5d-ec98-42cd-aeb7-49abd1cd6506.md) · *ft*
-- [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](3c01c4ef-868a-45db-96ac-689dad05c8e6.md) · *ft*
-- [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](545cf5be-ba6a-45a2-abc5-5f5aa0c5d495.md) · *ft*
-- [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](5bd0f104-74c4-4bf6-8a57-ce94d139f44c.md) · *ft*
-- [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](600970c1-e8c3-4a24-8d38-6b395a7fd0cb.md) · *ft*
-- [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](6b11466b-ed99-4e7b-8cb1-3c1d7eae4b4b.md) · *ft*
-- [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](7eaa240d-3d5f-45a6-85d3-44e60f542e5a.md) · *ft*
-- [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](80443522-e6a9-4169-9839-a483fb37ecc0.md) · *ft*
-- [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](8d7e452c-d3ec-479e-8187-0d8d27b56802.md) · *ft*
-- [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](8e067c18-ea06-4a5e-bbb3-0539121b440e.md) · *ft*
-- [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](8f29f038-628e-4411-a358-809ea8df9f05.md) · *ft*
-- [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](90f0c7f7-e1ba-443e-a86d-6da6dfe86073.md) · *ft*
-- [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](9a8f1be4-a1af-4432-9e82-609445b07273.md) · *ft*
-- [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](a4a6ef5c-4b90-44ef-b011-c59beb5fa4d4.md) · *ft*
-- [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](a5b33f55-6f58-400c-8132-b5f29b76e81e.md) · *ft*
-- [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](ad5e1a5d-f938-42ba-8750-6314e5ad60df.md) · *ft*
-- [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](af097063-994c-4bfd-bb7c-52fd7eed51ea.md) · *ft*
-- [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](af466b0b-4a81-4e88-ad3c-6a16e66f5081.md) · *ft*
-- [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](b000bd1a-9e54-4e40-aee5-31cf9b1306a7.md) · *ft*
-- [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](b0b209f2-d032-4ff9-ad8a-ddac3a6b9d84.md) · *ft*
-- [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](b71470c6-4a48-40e8-ac31-b31758db8d02.md) · *ft*
-- [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](be7f76bb-217d-4c68-ac9c-16e508d76e2e.md) · *ft*
-- [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](c87860f8-4954-4ea1-a38d-e6a2c1447ba8.md) · *ft*
-- [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](cfb95077-b3ab-41b6-bc49-6aab9dc9401f.md) · *ft*
-- [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](d322a2d1-39a8-452a-8d38-9ff439a56be8.md) · *ft*
-- [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](d72f4b13-863a-4417-931a-1ccf8032bbbb.md) · *ft*
-- [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](d8537acb-ac95-4487-bcb1-b20df2f3e99b.md) · *ft*
-- [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](db1df189-85bb-47c9-b089-09af1704357c.md) · *ft*
-- [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](e15c9f18-6d3a-4ec1-ba6e-1ba8713bfa8d.md) · *ft*
-- [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](e9777e90-afd6-4d2c-a7a3-0d51729b17de.md) · *ft*
-- [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](e98dc463-9aa9-4bf4-8870-3479ba8d4ff0.md) · *ft*
-- [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](ead428b6-6398-404d-bb93-26496fb541f5.md) · *ft*
-- [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](f32b7bcf-db88-4244-b861-c0cccc577b46.md) · *ft*
-- [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](f6a82f80-8ff8-4f03-9c1a-d993f827ed8a.md) · *ft*
-- [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](fa35a054-a395-45a5-876a-066d96960ca7.md) · *ft*
-- [News updates from April 9: OpenAI and Meta ready new AI models; EU launches probe into Chinese wind turbine companies](fce78f58-73e4-4448-8fb2-ab7ed1671510.md) · *ft*

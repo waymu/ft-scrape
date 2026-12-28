@@ -1,6 +1,6 @@
 # 2022-01-06
 
-153 articles · [January 2022](../README.md)
+122 articles · [January 2022](../README.md)
 
 - [FT Crossword: Number 16,985](dd18e91d-9e74-436b-8e95-3e6ab2a038e8.md) · *ft*
 - [Letter: MacArthur’s unsinkable aircraft carrier 70 years on](22471013-a931-4e60-a8ee-29efba846ab4.md) · *ft*
@@ -122,36 +122,5 @@
 - [Tech start-ups: record funding sets the stage for a busy year of IPOs](b0b3d644-887d-4576-a5b6-808dccccaf77.md) · *markets* (lex, technology)
 - [Correction: Anselm Kiefer](71b33731-9ccc-480c-8291-9dcadbcc4743.md) · *ft*
 - [Ex-Treasury official emerges as frontrunner for top Fed regulatory job](c314657d-d806-41bd-8e6e-e6bb31352b3c.md) · *markets*
-- [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](028d35c9-4526-45b0-9a9a-ac1d9768335c.md) · *ft*
-- [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](15e1f257-9a5a-4702-9c25-44c3743177cb.md) · *ft*
-- [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](2214e008-7266-40f0-abfc-c3e56dccd62a.md) · *ft*
-- [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](2725168a-7039-4e82-8396-69aec9afe758.md) · *ft*
-- [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](39fa95a9-b710-4674-a603-383cdde6bdf9.md) · *ft*
-- [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](4b14fd1e-07cf-40ab-9689-b46e78e2bb20.md) · *ft*
-- [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](528ce78a-5485-4814-a0ab-38587377c1b7.md) · *ft*
-- [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](54d4f9ec-8bed-467c-af6d-8d83b37176c5.md) · *ft*
-- [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](56a23b55-b52d-4520-bb16-aec0aa6ad693.md) · *ft*
-- [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](6a571eb9-66f6-4e17-a5c2-c19193669342.md) · *ft*
-- [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](7018766e-94c2-4af0-9e4a-3ac84b2dc612.md) · *ft*
-- [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](72635a1a-7c86-49ad-982c-2ca1da5d7e23.md) · *ft*
-- [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](7610bfd5-e12f-4b25-833e-a7661b48701c.md) · *ft*
-- [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](782d873a-b0ee-4b8c-8665-e6b19e2ecd23.md) · *ft*
-- [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](82a39fe3-078f-4129-8e1c-279cc568383e.md) · *ft*
-- [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](8a2df1a1-739f-4240-a922-0b934ebac33a.md) · *ft*
-- [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](8b18e2f6-eb35-450e-9ab5-c0fdcaeedb45.md) · *ft*
-- [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](8fb8a25d-12de-4b6d-ad6a-107bd652b05a.md) · *ft*
-- [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](91cf1c35-b7cd-497f-a46f-105d84354fcf.md) · *ft*
-- [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](98d825c2-7a72-4747-86b0-30d1b3ed481d.md) · *ft*
-- [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](9ccbcbbe-7f63-4edc-a736-13cc67222808.md) · *ft*
 - [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](a0af46cc-ced2-4c79-981e-8710e6eef922.md) · *ft*
-- [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](a2b53f57-cd42-4816-9953-ec9794d086bd.md) · *ft*
-- [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](a90ac3f0-efc0-40a8-99f3-b352f3804bf1.md) · *ft*
-- [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](b457b017-b7ae-40ac-ba2e-1f57905a3897.md) · *ft*
-- [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](be3713ee-c900-477a-b1a5-0d6f9d34e583.md) · *ft*
-- [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](c6e061d0-af6a-4f0e-ac0d-aa252f1e878e.md) · *ft*
-- [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](cf562712-880a-4fb4-87fa-59a46e451b4a.md) · *ft*
-- [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](e6fc89c6-2590-4bf7-a77a-1363f7539c98.md) · *ft*
-- [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](f5427121-7a01-4af0-a096-b4e8049958c2.md) · *ft*
-- [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](f66ee680-26c5-49a8-9917-8e5a8f0850d8.md) · *ft*
-- [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](f9993000-640f-4171-be75-de4b45857d10.md) · *ft*
 - [Correction: FortemTechnologies](6f88724c-5e7f-422b-b2b7-6b689969c3fd.md) · *ft*

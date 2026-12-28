@@ -1,6 +1,6 @@
 # 2026-05-13
 
-155 articles · [May 2026](../README.md)
+122 articles · [May 2026](../README.md)
 
 - [Rift in Labour Party as calls for PM Starmer’s resignation increase](a7ee2fe8-7da4-42b4-9798-ab602dc461f0.md) · *ft*
 - [Donald Trump’s plan to discuss Taiwan arms sales with Xi Jinping rattles Asian allies](156bf437-b5a8-40de-98c5-1ffe47d88b70.md) · *ft*
@@ -65,40 +65,7 @@
 - [Disinflation disappears](2e3f38a8-4415-4349-845f-c67425178863.md) · *unhedged*
 - [India more than doubles tariffs on gold imports](99e57544-97a6-4a39-aa2f-13dce681038b.md) · *markets*
 - [Transcript: Why money is the biggest shared hallucination in human history](122b53cc-98b1-4cff-9051-40feb5568d07.md) · *gillian-tett*
-- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](01d1bcf7-e809-4543-80d9-57ee87edd127.md) · *ft*
-- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](0b6a250a-b2a6-47eb-9e6d-5ef918ee4cb6.md) · *ft*
-- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](2adc217b-103c-4f0a-aaaa-9da2c2043eed.md) · *ft*
-- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](30ea8b45-9185-4f42-a89b-a00af91ea2e7.md) · *ft*
-- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](31c3ecb0-07b8-4a41-a6aa-8598bb3bd1bf.md) · *ft*
-- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](36f0d5ed-529f-4116-8b82-30ca746bce84.md) · *ft*
-- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](44438bb4-5a04-40af-8cd8-a1620cef868f.md) · *ft*
-- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](4a55e159-639a-478d-a9ec-cebf55502d62.md) · *ft*
 - [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](4fd36a51-0244-45da-b07b-4d3f3b587c0d.md) · *ft*
-- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](502bdf6e-ed7f-4a3c-93cd-0337b24ac98b.md) · *ft*
-- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](5239e338-311c-47f3-9131-7c21bff99bc9.md) · *ft*
-- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](6615f26d-546c-4942-be55-c7c9bb3eb348.md) · *ft*
-- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](6a14a630-cb95-4938-85e6-55527df956d8.md) · *ft*
-- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](6e1107ec-ffce-40a0-b686-e810ce07ae3f.md) · *ft*
-- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](713e6bf3-3607-45b1-978b-f16454859982.md) · *ft*
-- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](72684cb4-4298-4b40-bd7d-4f52d54c6678.md) · *ft*
-- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](7a068472-fb8d-4251-83d8-467e90be0f38.md) · *ft*
-- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](7d67f6be-1e35-4585-8271-99434fccc422.md) · *ft*
-- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](843fc2b8-a0b1-460e-bfbd-feacbb68cf94.md) · *ft*
-- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](8667785f-6e16-4eb8-89f5-2dcf7263c8aa.md) · *ft*
-- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](9148e014-8b7e-4e38-817a-5c2f8510977f.md) · *ft*
-- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](9d786e1f-8c61-498d-b36d-4486af4bc305.md) · *ft*
-- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](a9cc7598-08e4-46f2-abdf-5255522c170e.md) · *ft*
-- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](b904ce54-5f5f-4de8-8b9b-840f69007370.md) · *ft*
-- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](c5d57246-8669-4844-93ac-89e4fd123d0d.md) · *ft*
-- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](c8ea8859-6a36-4b46-82d9-d184a204e31f.md) · *ft*
-- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](c9d0b60f-af94-488d-8f46-d05f512f3dbd.md) · *ft*
-- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](ce6afe2b-5823-4fa3-8246-a9fff18455fb.md) · *ft*
-- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](cf17ef01-029e-4b46-b495-a0ff80050e49.md) · *ft*
-- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](cf4af00d-98d5-4950-bf54-31a7c107fc4c.md) · *ft*
-- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](dd555714-aae2-4e1b-b7d6-b798a15a8cf0.md) · *ft*
-- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](e5749694-8749-4350-97a1-703f92a3546e.md) · *ft*
-- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](fa43abfb-c301-4ce9-b005-fef9adab10c1.md) · *ft*
-- [Starmer crisis day 3 as it happened: Manchester MPs refuse to stand aside for Burnham](fa456f8e-9e08-4556-ab4b-577a09f944b2.md) · *ft*
 - [Intertek set to agree £10.6bn takeover by private equity group EQT](eed61c87-d37d-4a05-8239-c814165688c1.md) · *markets*
 - [Defence tech start-up Anduril doubles valuation to over $60bn](000673dd-1832-438d-b5e7-b3ec17944b17.md) · *technology*
 - [SoftBank profits surge on $25bn gain for OpenAI stake](85b9fe04-0d70-482e-bd27-9c87c1ebfc01.md) · *technology*

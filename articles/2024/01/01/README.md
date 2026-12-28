@@ -1,6 +1,6 @@
 # 2024-01-01
 
-72 articles · [January 2024](../README.md)
+42 articles · [January 2024](../README.md)
 
 - [FT Crossword: Number 17,617](bd49827b-b91d-43e9-b84b-6f018d68fc61.md) · *ft*
 - [Merck bid for Japanese chip materials maker triggers state-backed fund deal](14a563a2-5169-4b35-af19-1490b4270315.md) · *technology*
@@ -43,34 +43,4 @@
 - [Israel must curb spending to avoid market backlash, warns central bank](eb0d73ec-f6cf-495c-a09a-86acc8e131a0.md) · *ft*
 - [Israel’s top court strikes down law overhauling the judiciary](d8065b6f-4c7e-450b-aafd-3c78924e70b5.md) · *ft*
 - [Transcript: The year ahead, according to AI, and humans](7f774f86-5230-400b-b9db-45330b8037a1.md) · *ft*
-- [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](0c9c8811-d7b3-4634-871f-2e176d1e80b2.md) · *ft*
-- [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](0de1f53e-0e68-46eb-a390-6515d39e4c2e.md) · *ft*
-- [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](0fb08608-b8f5-4b57-acc2-ceee364b2319.md) · *ft*
-- [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](110f5393-418b-472a-8f6a-c3a18b69b0ce.md) · *ft*
-- [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](158a656c-53b3-4572-a0be-e53e7ecf0b5a.md) · *ft*
-- [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](1d699687-3ba9-4b87-955a-b83037fa81fb.md) · *ft*
-- [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](23583e2f-4a79-434f-bd25-6869418ee6ff.md) · *ft*
-- [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](236906e2-1b41-4284-92b0-cc84c2390fe5.md) · *ft*
-- [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](2d523143-de98-48f4-ae7e-ef9911fbe7fb.md) · *ft*
-- [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](3ff3eec0-2b0a-4a3d-a4bb-e8e3fab1a693.md) · *ft*
-- [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](47556cd9-2a30-4e15-95fb-394c4f2fcf71.md) · *ft*
 - [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](553a9d6b-6c8f-4abf-b88b-c3a82ee14f4f.md) · *ft*
-- [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](5c48b68d-1853-42dd-ae06-abc085229f57.md) · *ft*
-- [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](6068b478-a53e-46fb-8df1-85ecedc45248.md) · *ft*
-- [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](620e80f1-9b40-4061-a6b6-8c11411184fe.md) · *ft*
-- [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](6c8b32af-f9e3-4659-9221-0eaffcb9e6f3.md) · *ft*
-- [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](8af50c8a-3dc0-4cf4-a372-d66555ac53c3.md) · *ft*
-- [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](8e2f9161-1c76-4ae8-aa7b-df35bf2d53f8.md) · *ft*
-- [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](a1b5eebd-5311-4237-8a54-dd772ea908b5.md) · *ft*
-- [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](a4388d51-fbd6-4ba4-95c1-501be508447e.md) · *ft*
-- [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](abee6411-d845-4b8a-bb83-b661589293a6.md) · *ft*
-- [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](bba79070-763c-4b7e-8cab-47efc510678d.md) · *ft*
-- [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](c9a537a2-0429-4f04-89e5-48725461a94c.md) · *ft*
-- [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](d1b99ffe-99af-4c62-8f53-b0d7e6162519.md) · *ft*
-- [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](d2203f81-bcf1-4d94-8c63-70dd62651e0a.md) · *ft*
-- [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](d2b4515a-ae4c-4358-9ae1-5027deeeb74b.md) · *ft*
-- [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](d971d200-e8de-45b4-a77f-4f1246df8ad0.md) · *ft*
-- [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](e80ff91e-543e-42b7-a92a-ea5478cdab96.md) · *ft*
-- [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](f330820c-19d7-473d-a4c0-c87e1e7d5a6f.md) · *ft*
-- [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](f97d0656-cbe4-4ec7-83fa-889cc99add7d.md) · *ft*
-- [News updates from January 2: Drone strike kills senior Hamas leader, Tesla overtaken as biggest EV maker](fc1c162e-f4bb-458c-acb8-9d573c4fdf2e.md) · *ft*

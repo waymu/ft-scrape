@@ -1,6 +1,6 @@
 # 2023-04-11
 
-140 articles · [April 2023](../README.md)
+96 articles · [April 2023](../README.md)
 
 - [Junior doctors strike for more pay](e8f1eee6-1957-4dc1-8034-be6a954da0c2.md) · *ft*
 - [Is HS2 still worth building after all the UK government cuts and delays?](1fbe8818-5fb2-426d-89d8-3fc4b0ea55fe.md) · *ft*
@@ -90,51 +90,7 @@
 - [Correction: Zoopla](2ef1cc40-3abc-4b4a-843b-3af1a11400cd.md) · *ft*
 - [Correction: Clifford Chance](efd2e3e0-5c79-4bc6-82ed-279e31edb914.md) · *ft*
 - [Correction: gender pay gap](68d7d06d-0484-43f9-9118-77cfc1b00cc6.md) · *ft*
-- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](019b1d2e-de1d-4fce-bf20-463455906732.md) · *ft*
-- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](09b20ee3-f96f-4e86-ac24-2a0286c7cecb.md) · *ft*
-- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](1219d460-25bd-4e55-b207-acc0643a704a.md) · *ft*
-- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](261670a0-6bf7-44af-8f9e-f23e459fc3be.md) · *ft*
-- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](2990c6cf-747e-4f0b-81c5-740f55708f05.md) · *ft*
-- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](32bcfe63-fab0-4c6a-89f8-12c8d0968996.md) · *ft*
-- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](3abb82d8-2194-4419-ab7c-04bbfaf9bf5b.md) · *ft*
-- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](430ac0ae-660a-4671-bccd-88dac3e684de.md) · *ft*
-- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](4f2bc3be-0661-4cbe-8534-074b9fc1e650.md) · *ft*
-- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](4fb6c38e-6a40-4a4e-b686-e827dc0c4dc7.md) · *ft*
-- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](588da195-43b3-4060-bbba-ced0d8ad890f.md) · *ft*
-- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](5ec08a35-5eb2-4fc1-b717-bc5743f1076d.md) · *ft*
-- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](61771667-0845-4283-9aaf-ac54d2195949.md) · *ft*
-- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](6634ac79-dd04-49cb-9c12-0c9fe27c6f96.md) · *ft*
-- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](6919a2ec-b1a9-4445-9db2-aa83c4ac8264.md) · *ft*
-- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](6a45e1fd-b620-4f86-bdc8-a8ae10890f8d.md) · *ft*
-- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](6d427dda-311f-4bff-8f6e-c3daa4d4ec45.md) · *ft*
-- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](727501df-a4bd-4094-b773-8b41a4baaaf5.md) · *ft*
-- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](766f5ba7-a38f-4f4d-bf22-b134bad1294c.md) · *ft*
-- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](7af0d5b2-6159-4a1d-96d3-63fb576859e6.md) · *ft*
-- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](863652c9-a951-4221-bfc2-c5667709a63c.md) · *ft*
-- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](89ce5d90-b125-4628-992a-40f62e934a45.md) · *ft*
-- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](8c2d0550-6348-48af-b8cc-d48977510e81.md) · *ft*
-- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](90e4ca26-2227-4776-8a14-07aa8016c62b.md) · *ft*
-- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](92fbf4c7-be6a-4fb3-8dbf-4acfa7f6b071.md) · *ft*
-- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](93d6639e-285d-4f40-805b-17805b1c9971.md) · *ft*
-- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](9646e712-a384-4f89-bf7e-56610b0781c3.md) · *ft*
-- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](96c7305b-97b3-4815-be3f-1471e4c9efc7.md) · *ft*
-- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](96d52994-e462-4be2-a676-80df8bd2a423.md) · *ft*
-- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](972989f8-d515-48ca-aeb5-82cb5e1d649d.md) · *ft*
-- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](9918bc2e-55a7-4ca4-bfc3-d1b46d97daaf.md) · *ft*
-- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](9d173db1-c3d3-4afb-a5b7-e2d92ee3f2b4.md) · *ft*
-- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](a16fd800-fd93-4d88-a7d9-a42ad35167eb.md) · *ft*
-- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](a4c9f94c-2e5a-4cf4-af74-3c18558ec5c9.md) · *ft*
-- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](a7807ea3-5ebf-40cb-a715-20e5d3c54ed2.md) · *ft*
 - [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](a7c1ebfc-8e80-45e6-9c4e-0aa4da418786.md) · *ft*
-- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](aa840a8d-4918-4a8c-a0fb-177b19ad1743.md) · *ft*
-- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](b5437a63-0ff6-47e8-bbdb-2f9b6626f807.md) · *ft*
-- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](b707d7dd-d6c3-46c6-b542-5a26b3819d78.md) · *ft*
-- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](bbba164c-0cba-4e19-84a2-211246c12f97.md) · *ft*
-- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](c718bb30-ab36-489d-8db3-dc53023301c1.md) · *ft*
-- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](dba9baf4-e95d-46af-959c-5aa48b9ab88e.md) · *ft*
-- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](e57b1475-0317-46ac-a6c5-a1769cc526a8.md) · *ft*
-- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](e7621bbf-82c4-4735-8110-efbf8a8ca07b.md) · *ft*
-- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](f97e5c04-e015-4028-835b-c0c4cda2cf55.md) · *ft*
 - [IMF report puts UK's economic growth at bottom of G20](44141f92-00e1-447d-9942-d5303bad3d06.md) · *ft*
 - [Letter: Society’s relations with innovation need a rethink](e49c0df3-3ad6-4ee7-81ba-55d7c423c658.md) · *ft*
 - [Letter: Hugo’s three principles of poetry apply to politics too](9f431cd6-fa59-450c-a2a8-00aa7e14ca7e.md) · *ft*

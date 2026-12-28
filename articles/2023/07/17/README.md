@@ -1,6 +1,6 @@
 # 2023-07-17
 
-149 articles · [July 2023](../README.md)
+105 articles · [July 2023](../README.md)
 
 - [Correction: Elon Musk’s China trip](a834a15e-bd5b-49da-ae19-6f7ff0710d6d.md) · *ft*
 - [Letter: An AI in play can keep the doctor’s mistakes away](29e10b2f-dfab-4f27-8a34-f7a9c7920ae0.md) · *ft*
@@ -97,51 +97,7 @@
 - [Why is sexual harassment and assault still happening at work?](5d125801-789b-4c13-9ddf-c0e8ce14d1bc.md) · *ft*
 - [Economics class: Why China is flirting with deflation as the west battles rising prices](9f9ba4a2-4604-49c6-98e8-9c979f5af8be.md) · *ft*
 - [Emmanuel Macron opts for ‘stability’ as Élisabeth Borne stays on as PM](179ce994-d8fe-46ac-97ca-c09a449e1852.md) · *ft*
-- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](00154ff1-8e7e-448c-adf5-055b9929c2d9.md) · *ft*
-- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](00c4ce45-431f-4150-bc37-8fc6409ae565.md) · *ft*
-- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](00ebfdc1-3f20-4cfb-a91a-4598689e65bd.md) · *ft*
-- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](05c64cab-e668-4164-a190-45bd4fa496c4.md) · *ft*
-- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](0e3afd56-a25a-4bba-9302-5604bda630c1.md) · *ft*
-- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](13460e50-30ec-40de-b2b1-41a2dff84f90.md) · *ft*
-- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](13c1e02e-c027-4f91-88f2-d81f558a58e1.md) · *ft*
-- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](1baea02e-6cce-4861-8eb2-0a5f74168111.md) · *ft*
-- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](259c7679-a07a-47a2-8f9c-0376cd27431d.md) · *ft*
-- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](26d2d9e3-a27e-48c4-98df-687646f54880.md) · *ft*
-- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](297482dc-d3e3-4c51-a86e-501439c63189.md) · *ft*
-- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](459491df-78ee-4f73-94c0-c1459334524f.md) · *ft*
-- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](49b3b1b6-cddc-456a-a89a-6fb50b485c94.md) · *ft*
-- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](520c4e5f-4b35-43d9-9cdf-731f813a8fcd.md) · *ft*
-- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](5eecdde9-a276-4466-b3dd-afa7a0923dad.md) · *ft*
-- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](61c1d980-67cc-4901-8be4-41ba98026c06.md) · *ft*
-- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](69827b97-b36c-4008-b8d4-08759f884093.md) · *ft*
-- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](75442185-1679-4a5e-aa03-a377935265cc.md) · *ft*
-- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](7563f7b3-e26e-4e74-9113-be84434776a8.md) · *ft*
-- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](75e741db-455b-4415-b372-8d7e11286f55.md) · *ft*
-- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](7784d58f-74b8-4abc-83f2-7e8bfa59f040.md) · *ft*
-- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](7a9153aa-c4e2-45aa-9101-2dd795a4bfb4.md) · *ft*
-- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](7c3d9dc1-5b84-42fd-b2d7-e274230aca82.md) · *ft*
-- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](7e4650df-4968-48b8-bd46-96e8115f3acd.md) · *ft*
 - [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](81e19347-6d00-4a0b-88eb-0ac61fa17eaa.md) · *ft*
-- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](83bec717-3d54-4d95-8ccc-3597e1849dab.md) · *ft*
-- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](9c614737-e675-481a-af86-d1503b25faa9.md) · *ft*
-- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](a539214f-d89f-4e26-b7cd-3574f8c414a5.md) · *ft*
-- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](ad17d108-9ce5-49bb-b5fb-481fea06cdc6.md) · *ft*
-- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](b0de6109-c988-460a-be45-c972e56deee7.md) · *ft*
-- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](b3b12c39-8c20-486b-897c-1b322b1d5ed7.md) · *ft*
-- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](c4e59317-5077-4f7a-8b3b-442adc4f15aa.md) · *ft*
-- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](c92e00a7-449d-4d81-9c16-4b1e4ab3831a.md) · *ft*
-- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](c93de15d-7370-4ebf-9237-6649a713ec5d.md) · *ft*
-- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](cbc23209-af56-485b-a100-153665a1481b.md) · *ft*
-- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](cd5f9ba0-0762-453a-92ff-8677a7133b3f.md) · *ft*
-- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](d18f248a-2700-4af6-8b1d-781c950c97be.md) · *ft*
-- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](d3326f7c-ab52-42ca-8c33-fb4eb9a29c1a.md) · *ft*
-- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](da484a30-2da5-4117-88ea-a63beaa9eb43.md) · *ft*
-- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](dd4bf273-fa70-4868-8023-a4e309b4c372.md) · *ft*
-- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](ed11f494-fa76-4173-96e3-7765efcd9608.md) · *ft*
-- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](ed5dce8a-9622-41dc-9258-62aae09cbb73.md) · *ft*
-- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](f0e397d3-9094-411e-a441-9a8a78699943.md) · *ft*
-- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](f194dd6f-796a-4bde-9887-610e6ab64e9c.md) · *ft*
-- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](ffd09fda-3d32-40c4-bde9-b8cc3ff13b28.md) · *ft*
 - [FT Crossword: Number 17,471](b160988f-6a5c-42b7-8fc7-07955d87aca5.md) · *ft*
 - [UK to boost ammunition stockpiles by £2.5bn](03aae823-779a-4b65-9f75-0f388f7372ea.md) · *technology*
 - [Rolls-Royce in a ‘good position’ to develop small nuclear power plants](abf86513-424f-4759-bfdf-171e59f0df3c.md) · *ft*

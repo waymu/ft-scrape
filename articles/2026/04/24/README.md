@@ -1,6 +1,6 @@
 # 2026-04-24
 
-166 articles · [April 2026](../README.md)
+135 articles · [April 2026](../README.md)
 
 - [Donald Trump suggests US could buy Spirit amid bailout talks](b3ea70f0-dfe0-4da2-8a40-66d36405c376.md) · *ft*
 - [Energy prices rise in wake of Iran war](54a74f9a-fe60-4f36-a41b-af1c51653feb.md) · *ft*
@@ -12,38 +12,7 @@
 - [Letter: The stablecoin template in Belfast and Edinburgh](d748780b-8f76-4474-b9a9-35b932913313.md) · *ft*
 - [Letter: The questions I would put to Trump’s Fed chair pick](1254375b-f544-4235-9dbb-dc51fc5db766.md) · *ft*
 - [Letter: Former UK envoys warn on Israeli West Bank annexations](e44df3c8-3641-4b18-b412-50ef4b83f6e5.md) · *ft*
-- [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](077770ae-a319-45cb-9a61-179af10f93cf.md) · *ft*
-- [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](089d8e87-bf2b-46b0-b47c-bd5d747081c5.md) · *ft*
-- [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](14ec881c-6a22-4967-9e27-90281c468074.md) · *ft*
-- [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](168e5ca0-6ff3-4ddd-923a-0b6d440daa52.md) · *ft*
-- [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](1b3ad9c7-1644-4d9b-a154-2f9d9451723f.md) · *ft*
-- [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](1c63d90f-30ab-4e00-bb7a-b62a833c40ac.md) · *ft*
-- [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](3844801b-ac84-4fd9-b434-f9744377bc98.md) · *ft*
-- [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](3921925c-3012-4dc3-8a1e-d7d9fec75e4d.md) · *ft*
-- [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](3a9dbc60-7a3d-4d97-aa35-1d3cecca44af.md) · *ft*
-- [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](3bf35050-3600-44de-a6a0-b1da86bd3ebf.md) · *ft*
-- [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](4d897d62-889f-4199-a2d5-c54457107642.md) · *ft*
-- [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](4f4ab6b9-d278-43dd-887c-1b3c80bff75e.md) · *ft*
-- [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](55fc0d05-992f-469f-97bd-0995efa4aea8.md) · *ft*
-- [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](61f6580d-f40f-4e73-a9e2-f4e087c7d111.md) · *ft*
-- [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](6fe02e97-0158-4037-98b1-65876cecccb2.md) · *ft*
-- [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](7da29bb2-1909-405e-a429-edee96cb0b7f.md) · *ft*
-- [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](7e019c89-fb68-4d15-9502-b78f217c6903.md) · *ft*
-- [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](80e3f8d4-6d14-4196-a43c-372efa568462.md) · *ft*
-- [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](91a8e344-a86b-4067-b6d8-fdce6af6d5e6.md) · *ft*
-- [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](99911f98-4769-440a-9f1f-c8526abca7f2.md) · *ft*
-- [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](9d064e86-61ef-4e22-90b4-376ad06d7aad.md) · *ft*
 - [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](a0b83a1d-78d3-4097-a5a7-fbc11b250f5e.md) · *markets*
-- [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](a55c70da-a087-42f9-9335-8c20913fe518.md) · *ft*
-- [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](a703f621-7759-4250-aee7-040a1d47f6af.md) · *ft*
-- [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](a7187fa1-a651-4033-b068-ba80cf3e2494.md) · *ft*
-- [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](aaa6a76c-9a18-4601-8222-0497d4e65cbf.md) · *ft*
-- [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](d708966f-d18e-4fa0-a2e9-577d909a27bf.md) · *ft*
-- [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](db5703dd-8952-495f-a917-8ccacc14fb99.md) · *ft*
-- [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](e9af6b49-905c-4589-ac5d-315803b5423d.md) · *ft*
-- [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](f150de96-19d8-44e5-94e1-47718a1d1f96.md) · *ft*
-- [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](f1bf3294-46c0-45c6-b131-7c151d8b4685.md) · *ft*
-- [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](f2bafd7d-b2ef-439e-a97a-8ee72e0c084c.md) · *ft*
 - [Weak monsoon to deliver double economic blow for India](5a3139c1-6048-4fc5-8d96-31963c9a9874.md) · *gillian-tett*
 - [Transcript: China Shock 2.0](bc3d0cb2-1f3a-4dee-83cf-74ccf3a7f6b1.md) · *ft*
 - [BP’s major setback](ac1d4299-7946-4501-80f8-214e7d7081f5.md) · *ft*

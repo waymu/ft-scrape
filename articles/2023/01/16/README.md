@@ -1,6 +1,6 @@
 # 2023-01-16
 
-151 articles · [January 2023](../README.md)
+106 articles · [January 2023](../README.md)
 
 - [FT Crossword: Number 17,306](c196aef3-9da7-4488-acfd-d25766e142ae.md) · *ft*
 - [Taiwan presidential contender sparks US concerns over China tensions](073c1abc-b230-48df-986e-42002b817e6a.md) · *ft*
@@ -107,49 +107,4 @@
 - [UK tax billions go uncollected as staff tackle Covid fraud and Brexit](63ce3722-56bd-46d2-9aad-0ae666e69b3c.md) · *ft*
 - [FirstFT: China’s population drops in historic shift](3f1e1278-b9a7-4193-aeae-b7acb75e2099.md) · *martin-wolf*
 - [UK worker shortfall due to Brexit curbs estimated at 330,000](11414939-5fb6-48bd-8b84-baa0819fe821.md) · *ft*
-- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](0583b21e-32f3-4891-ab9d-fbfbcc89c3f5.md) · *ft*
-- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](0defe034-d23c-4ecb-96bc-dd8949711f60.md) · *ft*
-- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](1039812e-d8f0-492e-bdc3-56a90cc1c641.md) · *ft*
-- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](259a7e8b-75a6-405a-9985-e29c54ecaffd.md) · *ft*
-- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](28d8b07c-acb2-4d11-bdd6-8ce657a60025.md) · *ft*
-- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](2c99c70c-d764-4236-a2bd-519e77035e83.md) · *ft*
-- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](2ca8b62a-5fcc-4000-823c-0be028df5e4f.md) · *ft*
-- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](31d3e6ee-5e76-4c28-be80-5f9f2bc20030.md) · *ft*
-- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](3b33574f-5cf9-45b1-b15d-2e64e4368bba.md) · *ft*
-- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](4767eeed-763e-41f4-8d4a-97760f40ead4.md) · *ft*
-- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](49fa1200-6f68-4740-8f4e-876623a723e2.md) · *ft*
-- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](500a76fb-d83c-4566-8a1b-5c2c3c755057.md) · *ft*
-- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](50def077-1706-4660-8c50-7e289bc779f6.md) · *ft*
-- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](53c2108d-9897-403e-9203-c4196a7963fa.md) · *ft*
-- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](53d89198-112a-4db1-aff6-df3c68a1b9c1.md) · *ft*
-- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](55695e05-e58d-4c22-9334-5418529b6597.md) · *ft*
-- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](60663403-291d-482a-bf38-958854cb5144.md) · *ft*
-- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](664b49d4-11ac-4acc-89ec-de18d0e45db2.md) · *ft*
-- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](6d41c69a-d6a8-4b0c-9938-d536dc4f4532.md) · *ft*
-- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](739b59b0-077d-4d15-a9aa-75591802d510.md) · *ft*
-- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](7447ca98-2468-4127-89ed-9b69405595e6.md) · *ft*
-- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](794f45db-51f0-4362-bf0d-4b0289ee58ea.md) · *ft*
-- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](8a9260f7-4767-4dc2-a51c-99d12b6e3b8b.md) · *ft*
-- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](90cc0393-c191-4b81-b0af-94e39a540b26.md) · *ft*
-- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](91068017-722a-40bb-8be5-fb4fa81f999e.md) · *ft*
-- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](93499eb6-7d4e-404b-9384-acc00cff9137.md) · *ft*
-- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](99e7a505-9f3b-4370-9f2b-de30d95b623f.md) · *ft*
-- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](a33aa3d5-7fd2-4c7a-b6bd-3f917faff603.md) · *ft*
-- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](a7a4d9c0-9620-4407-9043-e0e9694b271a.md) · *ft*
-- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](ac5acfde-4e9f-47e8-8518-53ba8da2a217.md) · *ft*
-- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](bd8006a2-958c-469f-aaa9-6c56fa0cd15c.md) · *ft*
-- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](c66a10a6-f7c7-4a3f-bd3e-4273e1f26572.md) · *ft*
-- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](c949f686-1e6f-4577-aba6-4c7ef984d410.md) · *ft*
-- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](c964b704-11b5-4fc4-8a8b-c517a08e2507.md) · *ft*
-- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](d46c4f69-bd1c-4bc4-871e-d6fd25d5b9e7.md) · *ft*
-- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](d51b81b5-2e61-4015-b7ef-0a9c009be50f.md) · *ft*
-- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](d6804fdf-8769-43d5-870d-41bc8f5bb0e0.md) · *ft*
-- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](daaea109-9af9-4c81-838f-c75128715e37.md) · *ft*
-- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](db4205be-8b53-446d-b470-070ac28eaef5.md) · *ft*
-- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](df211bd0-89ce-4c41-814c-98be1e169fbf.md) · *ft*
 - [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](ec3e4c31-63bf-4804-b8ec-cd1bf17f2739.md) · *ft*
-- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](f1840299-1768-4167-a3c1-f7205a02a7f9.md) · *ft*
-- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](f732bd11-6ad1-4f50-aea2-376f69f20fe1.md) · *ft*
-- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](f7f3c507-a440-44c7-9f3e-ef86d5251730.md) · *ft*
-- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](f86f6f90-d6db-49e6-a860-4dbba1bc8e08.md) · *ft*
-- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](fe40862f-01fb-420f-a359-22470e94e75b.md) · *ft*

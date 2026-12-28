@@ -1,6 +1,6 @@
 # 2023-08-20
 
-75 articles · [August 2023](../README.md)
+41 articles · [August 2023](../README.md)
 
 - [Japan’s high standards of service face ‘shrinkflation’](2eb9182d-088c-4f00-ab47-192ae996602b.md) · *ft*
 - [India to expand digital payments with AI-powered voice transactions](a9a11275-a0f5-4f40-99e2-4c532afd77d4.md) · *markets* (technology)
@@ -36,41 +36,7 @@
 - [China urges Brics to become geopolitical rival to G7](40f7cd4d-66f2-4e4d-876d-a0c7aa7097e1.md) · *ft*
 - [FirstFT: Trump announces he’ll skip primary debates](599e4c0d-2c11-4976-92ef-d3bc8f676bcb.md) · *ft*
 - [Donald Trump says he will not appear in Republican primary debates](598f408e-107e-4df5-b144-8460648801b1.md) · *ft*
-- [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](0d1c9279-58f4-441c-b17a-0988d5a6d310.md) · *ft*
-- [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](11e6a6ac-58e6-473e-9b06-8927bb29a9ea.md) · *ft*
-- [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](210d1d6e-b68e-4802-bb7e-4ceef65e67f3.md) · *ft*
-- [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](274a55a8-513c-44c9-bb1b-1f69179a769a.md) · *ft*
-- [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](2d933322-b764-4356-bc07-014c9343e3a0.md) · *ft*
-- [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](2e968d0c-4ae2-47cd-80a0-d2371fd17450.md) · *ft*
-- [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](3516b6fe-54d7-4b6f-b81f-84edd8f46563.md) · *ft*
-- [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](3535e611-c240-42c1-ade0-04d5aae03967.md) · *ft*
 - [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](3c459fa6-dfdd-40f7-ab3e-47d8a6838cbf.md) · *ft*
-- [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](43b3ed28-61c3-44b0-a8cb-85219eba7846.md) · *ft*
-- [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](453ce6fb-4a3e-49eb-904d-86499cf43e8f.md) · *ft*
-- [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](5008843e-9208-4acc-9863-071eaa5f1d63.md) · *ft*
-- [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](72586184-ed4d-4bf0-a4ee-2f56fb5daef7.md) · *ft*
-- [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](7d48ce1a-4dee-4fdf-afa3-46aa9e84d8e5.md) · *ft*
-- [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](8cfd17dc-6476-472a-bb51-ebca20ec58cb.md) · *ft*
-- [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](8da24307-a245-4063-945a-efb2352d35b3.md) · *ft*
-- [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](8f36dbdd-3b1a-463f-8902-19a3e80ebeca.md) · *ft*
-- [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](904bc340-df87-4be2-9aa8-d4cf57cf2566.md) · *ft*
-- [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](99041f2d-f9ff-4fdf-8f1c-60bf309ba185.md) · *ft*
-- [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](a63df4be-2422-450c-bfa0-e727dfe0f0ab.md) · *ft*
-- [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](b052e001-5379-4424-ae0f-d9ddbfae1c31.md) · *ft*
-- [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](b48dbcfa-85de-4ebf-856c-d8d53a9bdf90.md) · *ft*
-- [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](b6314194-0ca7-45ed-bddc-b908ca5385b0.md) · *ft*
-- [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](bc4b324a-9e68-4008-b915-fd3f2ea1ce50.md) · *ft*
-- [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](c4e7d1a0-10ae-4a64-94ad-0d38218d34ff.md) · *ft*
-- [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](d383e693-b3c4-4fcd-9a7b-ab2963c489fd.md) · *ft*
-- [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](ded136d1-90ca-4467-bfd1-103ec17ea7ab.md) · *ft*
-- [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](e8de726c-1293-4972-88d4-e7fc4ebfdbc7.md) · *ft*
-- [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](e9c0fc74-0530-495b-86db-3c192b1628fc.md) · *ft*
-- [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](ec8c7a13-4e46-4cf9-a704-ccb7be9ba05f.md) · *ft*
-- [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](eda8afae-71f9-46cb-98f2-7c20a472ec8e.md) · *ft*
-- [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](eef0c769-f8d5-411c-8585-15e72a590534.md) · *ft*
-- [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](f1bd294d-e7ec-468f-a2cd-19fb9c479309.md) · *ft*
-- [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](f2ca9d66-63f3-4af0-b927-41910dca9cb5.md) · *ft*
-- [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](fff6f398-ddf1-4a64-b80c-766066e29acd.md) · *ft*
 - [Letter: An old trick — but you can always use the phone](5491b224-80d8-49f8-ad26-7627d3d3484b.md) · *ft*
 - [Letter: It’s no surprise that ESG investment ratings unravel](e6338989-7295-4c9e-b08f-99ed19145004.md) · *ft*
 - [Letter: One advantage of gender labels on sports stories](f8bce685-bf6b-452b-be9f-9217f662d979.md) · *ft*

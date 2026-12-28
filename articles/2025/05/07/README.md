@@ -1,6 +1,6 @@
 # 2025-05-07
 
-140 articles · [May 2025](../README.md)
+112 articles · [May 2025](../README.md)
 
 - [Letter: Fascinating and depressing](0133ff7c-ac7b-4e28-81a0-3c04e4abd114.md) · *ft*
 - [Letter: We would all be worse off without the dollar](856ecfec-42ae-4bcd-ac51-36c38f664a56.md) · *ft*
@@ -49,35 +49,7 @@
 - [Transcript: The FTC commissioner fired by Trump](35040d9e-fd6f-406c-9286-9e5c785fd19f.md) · *ft*
 - [FTAV’s further reading](9a817bc5-9ba0-46a9-b237-8970fed2c3da.md) · *alphaville*
 - [Where will the US economy be at year end?](cd52a525-86f3-471f-9a83-850424315e86.md) · *unhedged*
-- [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](015eed01-7708-4bd0-a654-e77cd6320b70.md) · *ft*
-- [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](0b1c6350-c023-45bc-a3ad-e73123be2864.md) · *ft*
-- [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](0d38460f-2235-46a2-aa7b-d2696f0dc4b9.md) · *ft*
 - [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](0ebc22ac-ea47-41a2-962d-c6a47c12480f.md) · *ft*
-- [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](1f15be53-ca64-407e-a23a-e7c2d8c3f50d.md) · *ft*
-- [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](27aca8f0-b58f-4e7f-8913-5bf955e8a00f.md) · *ft*
-- [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](330e4151-616f-42d3-9e07-44445ca46f8d.md) · *ft*
-- [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](5473d1e3-b968-4c53-bf06-ad85681df058.md) · *ft*
-- [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](5a5ad46b-bcae-444a-9db2-d78c1001066e.md) · *ft*
-- [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](5c67dd70-59fa-4372-a9a3-7b88ccbdaa04.md) · *ft*
-- [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](609722f2-effb-4c91-aa1c-308c2e3e6110.md) · *ft*
-- [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](60b79e01-4616-4232-b868-a45600fe9af0.md) · *ft*
-- [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](77a27b57-439d-4239-be7b-a595c814b805.md) · *ft*
-- [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](7a6ed093-e2c8-40b9-80c6-23f5d634a452.md) · *ft*
-- [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](7f7738e7-c666-4952-a7fc-2131dcc908da.md) · *ft*
-- [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](8cffb83d-ba08-43ab-a486-728c7b895efb.md) · *ft*
-- [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](8e123001-d897-4419-bafe-6ae047832a89.md) · *ft*
-- [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](a8ca7d32-8391-45b7-a01e-ffc28f90f539.md) · *ft*
-- [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](b0277e32-0211-4714-8a27-b07de34495ad.md) · *ft*
-- [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](b3308114-e9a2-464e-96aa-a89d356be716.md) · *ft*
-- [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](b6429c96-c8b0-4b51-90c3-682aad392529.md) · *ft*
-- [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](bc84fca0-813f-4dd2-893e-b6b37d91a58f.md) · *ft*
-- [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](c3d7d05b-7a8a-4181-bbf0-c23a15fc92bd.md) · *ft*
-- [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](c6ca5615-42d7-402a-b391-3de93f99ee43.md) · *ft*
-- [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](d3382975-0df6-4d9c-94cf-f25da656728b.md) · *ft*
-- [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](dc370fa2-a91c-463c-9214-6c950bbf6b7a.md) · *ft*
-- [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](e637c95f-ba5f-4e55-8768-9be1c79afad9.md) · *ft*
-- [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](e921981a-91c3-4bcf-9369-91fc32d6a845.md) · *ft*
-- [Kashmir crisis as it happened: India launches air strikes on Pakistan; Islamabad vows to respond to ‘act of war’](f23766ed-094a-48d8-9c35-30ec31236513.md) · *ft*
 - [Novo Nordisk cuts forecasts after replica obesity drugs hit US take-up](05f66fc0-5438-48c1-87af-c6ca845e2564.md) · *ft*
 - [BMW chief predicts lower tariffs from July](f00c4b41-ca32-4586-8606-e14f644c2318.md) · *ft*
 - [Ørsted halts work on vast UK wind farm citing rising costs](7015e906-6415-4c35-a992-88f5f3e60e07.md) · *ft*

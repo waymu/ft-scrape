@@ -1,6 +1,6 @@
 # 2023-02-16
 
-158 articles · [February 2023](../README.md)
+118 articles · [February 2023](../README.md)
 
 - [Letter: Applauding the launch of ‘clean government’ ETFs](d31b1fbc-9d2e-45d5-9882-de62e33e732d.md) · *ft*
 - [FT Crossword: Number 17,334](49551cd0-cf1f-4c35-b1be-3e23fc124678.md) · *ft*
@@ -118,45 +118,5 @@
 - [SEC sues stablecoin operator Terraform and chief Do Kwon](eec3993a-5613-482f-a8a4-3d640c7c9e20.md) · *markets*
 - [Pentagon’s top China official visits Taiwan](b6b4a624-212b-408b-8cdf-82118ed1da26.md) · *ft*
 - [Switzerland helps China Inc satisfy its itch for overseas listings](83275ac1-0c83-44aa-9d6b-9e1019c05f0f.md) · *ft*
-- [Live news updates from February 17: Qatari banker bids for Man U, European gas hits 18-month low](04da9328-ebe2-4f2a-a2f9-d502a2bf58ec.md) · *ft*
-- [Live news updates from February 17: Qatari banker bids for Man U, European gas hits 18-month low](0ae1698f-6075-49bc-9f24-32a716a8dd6c.md) · *ft*
-- [Live news updates from February 17: Qatari banker bids for Man U, European gas hits 18-month low](0fcec886-6c96-40fd-80b6-54d5e5f8550b.md) · *ft*
-- [Live news updates from February 17: Qatari banker bids for Man U, European gas hits 18-month low](21129e15-310f-4bd1-b259-3d44e50fd87e.md) · *ft*
-- [Live news updates from February 17: Qatari banker bids for Man U, European gas hits 18-month low](23645280-a8c9-44f1-ac40-8cce6b456949.md) · *ft*
-- [Live news updates from February 17: Qatari banker bids for Man U, European gas hits 18-month low](2621c6f7-69a2-4037-b83e-2c7541f72a57.md) · *ft*
-- [Live news updates from February 17: Qatari banker bids for Man U, European gas hits 18-month low](2977caae-9739-46a4-a03f-4575bc8be12c.md) · *ft*
-- [Live news updates from February 17: Qatari banker bids for Man U, European gas hits 18-month low](2c8c6f18-3799-464f-bb92-122c6abb6fe4.md) · *ft*
-- [Live news updates from February 17: Qatari banker bids for Man U, European gas hits 18-month low](309d26c8-b64e-403f-b9cc-448964e752fa.md) · *ft*
-- [Live news updates from February 17: Qatari banker bids for Man U, European gas hits 18-month low](37c21cc0-d22b-4867-a719-0e5183b16b68.md) · *ft*
-- [Live news updates from February 17: Qatari banker bids for Man U, European gas hits 18-month low](38f06e19-85a5-48f6-a285-61368f85faa7.md) · *ft*
-- [Live news updates from February 17: Qatari banker bids for Man U, European gas hits 18-month low](3ac8e7fb-6274-4bf5-8dbe-e7b72e219cf7.md) · *ft*
-- [Live news updates from February 17: Qatari banker bids for Man U, European gas hits 18-month low](3b691253-30c5-4888-9b19-2c466a787eea.md) · *ft*
-- [Live news updates from February 17: Qatari banker bids for Man U, European gas hits 18-month low](41d1e8f1-57ff-4b92-95c6-be7a0317278e.md) · *ft*
-- [Live news updates from February 17: Qatari banker bids for Man U, European gas hits 18-month low](43ef03a6-ed94-4b24-9929-a29cf2f09d91.md) · *ft*
-- [Live news updates from February 17: Qatari banker bids for Man U, European gas hits 18-month low](4fad368f-5775-4853-8097-7adcf9a7186c.md) · *ft*
-- [Live news updates from February 17: Qatari banker bids for Man U, European gas hits 18-month low](582f4432-3efa-4e60-9153-579d76a90ab8.md) · *ft*
-- [Live news updates from February 17: Qatari banker bids for Man U, European gas hits 18-month low](6a4ff386-613b-436e-90a2-60190e4ca79c.md) · *ft*
-- [Live news updates from February 17: Qatari banker bids for Man U, European gas hits 18-month low](6d067026-c59b-4c20-a4b7-e22ed4041d09.md) · *ft*
-- [Live news updates from February 17: Qatari banker bids for Man U, European gas hits 18-month low](6db7fa5f-0741-475d-b9a9-f2b3706f46fd.md) · *ft*
-- [Live news updates from February 17: Qatari banker bids for Man U, European gas hits 18-month low](79a24069-63f0-4f64-8127-4f6f88472ebc.md) · *ft*
-- [Live news updates from February 17: Qatari banker bids for Man U, European gas hits 18-month low](79a564c2-0296-4d8d-ab35-1c577b3c00a0.md) · *ft*
-- [Live news updates from February 17: Qatari banker bids for Man U, European gas hits 18-month low](8556c5bf-32f4-4dc2-8275-4976fbee2e49.md) · *ft*
-- [Live news updates from February 17: Qatari banker bids for Man U, European gas hits 18-month low](85eb5268-0e18-4cf5-a1b4-f99a24dc3b30.md) · *ft*
-- [Live news updates from February 17: Qatari banker bids for Man U, European gas hits 18-month low](86842cc3-efbb-4110-aeb2-88f595739200.md) · *ft*
-- [Live news updates from February 17: Qatari banker bids for Man U, European gas hits 18-month low](8ea2ae01-1142-4f2d-92c4-5bbe675776ff.md) · *ft*
-- [Live news updates from February 17: Qatari banker bids for Man U, European gas hits 18-month low](9098458b-c891-4523-b049-2f386641c61c.md) · *ft*
 - [Live news updates from February 17: Qatari banker bids for Man U, European gas hits 18-month low](98e7b486-1071-488a-b55e-66e1d6f5618d.md) · *ft*
-- [Live news updates from February 17: Qatari banker bids for Man U, European gas hits 18-month low](9927ef5e-8438-489f-bdc1-1020b0f4e6d8.md) · *ft*
-- [Live news updates from February 17: Qatari banker bids for Man U, European gas hits 18-month low](bdbfb9d2-d9f2-456f-b1a5-f2cf8c37c097.md) · *ft*
-- [Live news updates from February 17: Qatari banker bids for Man U, European gas hits 18-month low](bde98404-98bf-49ff-9cc8-025ced063b47.md) · *ft*
-- [Live news updates from February 17: Qatari banker bids for Man U, European gas hits 18-month low](be05d399-8851-4e76-9076-ceedcd3d1142.md) · *ft*
-- [Live news updates from February 17: Qatari banker bids for Man U, European gas hits 18-month low](c45c9e89-96cc-4830-a8c4-2fafc4997345.md) · *ft*
-- [Live news updates from February 17: Qatari banker bids for Man U, European gas hits 18-month low](cce8352b-de41-4d22-bf53-5b278e5d0718.md) · *ft*
-- [Live news updates from February 17: Qatari banker bids for Man U, European gas hits 18-month low](cecc0545-0973-453d-a341-fb1597e21838.md) · *ft*
-- [Live news updates from February 17: Qatari banker bids for Man U, European gas hits 18-month low](d05dafa5-bae8-43ab-ae83-5423fc60c897.md) · *ft*
-- [Live news updates from February 17: Qatari banker bids for Man U, European gas hits 18-month low](d604716b-7a0f-4081-83ca-57aadf9e91bd.md) · *ft*
-- [Live news updates from February 17: Qatari banker bids for Man U, European gas hits 18-month low](d72f4a08-58c5-41a1-a8be-f7e36c904d15.md) · *ft*
-- [Live news updates from February 17: Qatari banker bids for Man U, European gas hits 18-month low](dba421eb-002b-42a1-9d82-c5a27ccd3939.md) · *ft*
-- [Live news updates from February 17: Qatari banker bids for Man U, European gas hits 18-month low](e5d301f2-88a6-4a90-95aa-4a6c87e01e2e.md) · *ft*
-- [Live news updates from February 17: Qatari banker bids for Man U, European gas hits 18-month low](ebe6f329-97b5-4342-bf2a-350040f5feb6.md) · *ft*
 - [Portugal joins clampdown on ‘golden visas’ for wealthy](3a5b00a0-fb24-4216-9c7e-4fb1413e1f88.md) · *ft*

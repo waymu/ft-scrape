@@ -1,6 +1,6 @@
 # 2023-10-22
 
-85 articles · [October 2023](../README.md)
+49 articles · [October 2023](../README.md)
 
 - [US High School Economics class: How can we defuse the household debt time bomb?](98c6024d-b95e-4e38-af65-b24be4abac4d.md) · *ft*
 - [US High School Economics class: Late payments rise on US loans tied to inflated pandemic credit scores](f0e10c69-e9cc-469e-a947-7df74c8a221f.md) · *ft*
@@ -50,40 +50,4 @@
 - [Former UK prime ministers back cross-party approach to regional mayors](69570200-37da-4b10-9c3c-384b37c1027f.md) · *ft*
 - [FirstFT: American troops at risk across Middle East, US warns](09c81710-218d-4357-8477-cb0bbca52fa8.md) · *ft*
 - [FT Crossword: Number 17,555](cde71659-33dd-4c8d-b865-cb8465baa034.md) · *ft*
-- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](02269d95-7700-4d9c-85d1-ed10a21d7468.md) · *ft*
-- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](04d07c78-fdee-46b0-8a93-c12297a92506.md) · *ft*
-- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](07ebd555-07b8-447e-bdcc-536b51958d4f.md) · *ft*
-- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](0b9e183d-07a0-43a9-8787-418766ec2450.md) · *ft*
-- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](0bfc46e5-8e01-4bb0-b6c4-6ce014857749.md) · *ft*
-- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](0c32f210-4b51-48ee-a2f7-b34cca6d3684.md) · *ft*
-- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](2717c0fa-8d27-4d27-b18a-ccfdeda8fd9e.md) · *ft*
-- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](2ce9e992-a1b4-4124-a828-bc99f9bdeed1.md) · *ft*
-- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](34f38345-0257-4ac2-851e-83ac5a87cfa8.md) · *ft*
-- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](3bcdd787-1f5e-43dd-8cad-ace1c86ccd06.md) · *ft*
-- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](53f66866-a16a-4987-9ed1-5470f10ca5be.md) · *ft*
-- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](5ed03814-b9ea-4a10-bd41-456cef033df1.md) · *ft*
-- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](61460396-7b61-45c6-8c03-1e34cc0a49f7.md) · *ft*
-- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](67cf41b5-6734-4dbf-9d5c-0dc6fcc57a7a.md) · *ft*
-- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](6d601532-d88d-4ebd-ab7b-ac1f26d10a5a.md) · *ft*
-- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](82a49038-f43e-4800-bae7-5733656ce7e7.md) · *ft*
-- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](86e1c56b-e330-496f-a820-d1e5aa69c1e8.md) · *ft*
-- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](88b59c2a-0218-4fb7-b68e-5d199b811e37.md) · *ft*
-- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](8bfeed8d-ed84-4510-b15f-2bdb7cdcb35e.md) · *ft*
-- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](8cb77174-094f-450d-a2ae-41c2ef043701.md) · *ft*
-- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](91c7e079-a104-4717-b796-64c87e2ab206.md) · *ft*
-- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](97d67c5c-0fe4-400d-9268-e1e5fdbdcfe7.md) · *ft*
-- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](9ad8fe40-199c-4a1b-8934-8481feaae9c0.md) · *ft*
-- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](a13865fa-3eff-4eab-b906-9202c678c49d.md) · *ft*
-- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](a5ea310d-3b00-486f-a34a-0e805f388327.md) · *ft*
-- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](b0bcda82-3463-42bd-a0d4-25c8a826b99b.md) · *ft*
-- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](bf9af2f3-b37f-4311-884f-c4138b8bd764.md) · *ft*
-- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](c6f2dc17-5893-46a3-999b-41b8203a0608.md) · *ft*
-- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](c71d8635-c987-4575-ba60-c707648e7315.md) · *ft*
-- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](d1c79f54-4f4c-4fa1-8b71-7f18b409968d.md) · *ft*
-- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](d4aea24b-095c-420b-ba09-74d61bcd16a6.md) · *ft*
 - [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](e9fd66f6-6e7b-4374-b84a-77ffa89d8547.md) · *ft*
-- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](f48c1b14-eda1-41fd-82e6-53577042c8fc.md) · *ft*
-- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](f678322f-d89a-4dd7-8c02-93c37edfe100.md) · *ft*
-- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](f74c2920-3b6b-431b-93a5-99220a2aead7.md) · *ft*
-- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](fcefc6b7-6591-48e9-80b2-3e81f096abc1.md) · *ft*
-- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](fe2a2305-8412-498d-9ae9-61fbaf56d4ea.md) · *ft*

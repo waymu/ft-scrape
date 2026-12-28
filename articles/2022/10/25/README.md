@@ -1,6 +1,6 @@
 # 2022-10-25
 
-146 articles · [October 2022](../README.md)
+102 articles · [October 2022](../README.md)
 
 - [China’s wealthy activate escape plans as Xi Jinping extends rule](3e2376bf-24ef-407f-b0b0-c60bed4ec97b.md) · *ft*
 - [India’s IT outsourcers crack down on moonlighting employees](a9b154ab-835a-42f4-8125-6825b49dc772.md) · *technology*
@@ -93,51 +93,7 @@
 - [FirstFT: Tech tremor](bb8d5806-a3dc-4648-b5cc-b9e604fbb2e9.md) · *ft*
 - [So, your boss is a narcissist…](fbb48c29-81c6-4793-ae9a-446b7159db5c.md) · *ft*
 - [So, your boss is a narcissist . . .](6d570993-b3c2-4235-afe0-ebe5ba03bd98.md) · *ft*
-- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](00e9d273-eca2-42b5-ab7b-bb7bf2eac642.md) · *ft*
-- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](03f226d1-b2d2-4781-8790-e868d38ae977.md) · *ft*
-- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](0ae61527-7768-479d-8f4f-1ad8ac5b21a5.md) · *ft*
-- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](0d84d3fc-edfe-426e-9633-ea5cdd6e703b.md) · *ft*
-- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](14c1f4c7-8c9f-4d1f-b9ba-bbfc38c6cfbf.md) · *ft*
-- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](2347b2d3-6339-4461-9926-e6d856a3eb67.md) · *ft*
-- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](2636896f-ac12-4432-9934-6b805392d444.md) · *ft*
-- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](2cff7868-3ef1-40bd-9312-58e9ec75251c.md) · *ft*
-- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](2ff0df10-73b9-4f6e-8520-a71eed8d3f3b.md) · *ft*
-- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](3198cd95-06eb-424f-9b50-785e76eb5ae3.md) · *ft*
-- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](3ae9b6d9-7b90-4bd4-8266-a4112e47e068.md) · *ft*
-- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](44d8ac77-f2c7-414f-9f49-995d960eaef2.md) · *ft*
-- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](4a18b6e5-283b-4d15-9e09-36a62f6ec3df.md) · *ft*
-- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](4adabbd1-c30f-4f76-836b-fe35d720049d.md) · *ft*
-- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](4c7b573d-21c7-48fd-bf01-d6bb4e8751f1.md) · *ft*
-- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](5d4f676d-ac5e-4551-8e8b-79d9626e0387.md) · *ft*
-- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](6110c9fa-7aae-425b-a230-b2739f25c396.md) · *ft*
-- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](67b91a19-553e-4a30-b3f7-083b321d2a2e.md) · *ft*
-- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](69140d7f-d265-430a-b907-a92e329cd9e2.md) · *ft*
-- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](6b91c8fd-2054-4c7c-875e-b317e93142f5.md) · *ft*
-- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](6fed6154-418a-4d82-b788-9efe17b6b36a.md) · *ft*
-- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](7b7b38fa-984e-4a81-9533-1ecb486c8a1c.md) · *ft*
-- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](84419220-afe5-4184-9592-4a89823cd5a7.md) · *ft*
-- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](84f9394d-a1a8-4f27-b5c4-ae4f507b51a7.md) · *ft*
-- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](8984a35a-e65a-4d43-aeaa-47ef79fb9ed8.md) · *ft*
-- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](89a0942f-16f0-4f1e-898d-811d4d616a98.md) · *ft*
-- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](8cd43ca7-ba04-46d8-b278-6c35661b592b.md) · *ft*
-- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](98a085f1-27e4-4798-b4ec-2d2d49def532.md) · *ft*
-- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](a171797f-7a4b-4028-9a3c-4f919d76b6dc.md) · *ft*
 - [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](a42f15f0-40cc-4efb-8cc7-b3227b71434b.md) · *ft*
-- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](a460d1eb-4ef3-4714-8272-765d767c2647.md) · *ft*
-- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](a4f6d16c-4a8e-41ad-bf9d-76628347eb5c.md) · *ft*
-- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](b9d13e95-b47c-488f-ad80-ee69267e6de8.md) · *ft*
-- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](bc0e8bfb-10bc-419f-b591-b89e412a8e67.md) · *ft*
-- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](bdd48869-abd4-48a6-82f3-8ddb7e4655c4.md) · *ft*
-- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](c078f737-2ecc-4f38-b478-e893af3d2dab.md) · *ft*
-- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](cf42e49b-a8bb-468b-9f4a-e93c47e7482b.md) · *ft*
-- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](e83af554-00aa-4be2-b1e8-97b2e4c1ac7c.md) · *ft*
-- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](f0e42592-ce0c-4013-bc4d-734b208af6ca.md) · *ft*
-- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](f14f4975-c3d3-4e44-8cc3-7d359804fd92.md) · *ft*
-- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](f55b2c19-2ae3-492b-a005-a806cfa9dd3f.md) · *ft*
-- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](f83c934e-51b4-4d23-9505-ffb4412914bd.md) · *ft*
-- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](fa362ae3-b197-4d0f-8fea-134752ed4f78.md) · *ft*
-- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](fc56a59e-50ed-4b00-b56b-3da253c98cf2.md) · *ft*
-- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](ff618502-ed53-4e60-b7c0-e2e9a56129db.md) · *ft*
 - [FT Crossword: Number 17,235](386cdc4a-9148-42c8-8088-05bb259ddce5.md) · *ft*
 - [Hit film Return to Dust has vanished from China’s cinemas. Why?](e1cc4df7-b671-4a15-b417-48f18b722b34.md) · *ft*
 - [Why the yen will rally from its current pain point](ed63bdfc-0c23-4b70-890c-21650e398e55.md) · *markets*

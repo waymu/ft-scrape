@@ -1,6 +1,6 @@
 # 2023-06-20
 
-141 articles · [June 2023](../README.md)
+105 articles · [June 2023](../README.md)
 
 - [China’s ‘trinket town’ at heart of push for renminbi trade](8a884315-9340-4633-ad0c-fa27141c2570.md) · *markets*
 - [Will a Bank of England rate rise be enough to calm UK markets?](e82b72f5-7540-4733-8875-146d778b7adb.md) · *ft*
@@ -95,43 +95,7 @@
 - [FirstFT: US corporate borrowing plans hit by slowdown](688b4344-3ade-45a0-9a8c-f3e509a4ffad.md) · *martin-wolf*
 - [Singapore bargain-hunters target distressed Chinese properties](5ec8ba04-6a17-4e13-ac9b-344c881eef72.md) · *ft*
 - [Why investors hate this bull market](abc76540-1ae9-4d34-800f-6184ab61e133.md) · *ft*
-- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](03a73c2a-49c4-45eb-8aef-8d8585d2e6a0.md) · *ft*
-- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](0555ed82-98be-479a-8930-b0dd4aaf3a0b.md) · *ft*
-- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](11de1507-584d-4e92-b505-11537cf653ab.md) · *ft*
-- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](1dc5c4ba-3dd4-4b19-b529-7144fc0a7602.md) · *ft*
-- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](1e53a764-6b6b-4319-ab96-d9599fdcfa2e.md) · *ft*
-- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](24184360-73dc-4681-b3fa-5d52d9a98cad.md) · *ft*
-- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](24a544fe-ab73-4a93-b033-8c80d2e702e8.md) · *ft*
-- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](2576a360-05a3-4a25-b611-20dd1228b827.md) · *ft*
-- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](2c0b4f9b-1a4f-439e-97c1-cba8e9bfd1d4.md) · *ft*
-- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](35a934b9-eb40-4126-9f49-229a41641cdf.md) · *ft*
-- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](4867ffa3-135a-45bf-87f5-fe5a108e45fe.md) · *ft*
-- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](520baae9-d24c-4757-a008-3012d776c018.md) · *ft*
-- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](54f95da7-ff99-4b7b-b44d-cb98a2a532e1.md) · *ft*
-- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](578a5cfc-0fc6-48c0-b591-d109ade72576.md) · *ft*
-- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](5d158c87-1e28-40ba-aedd-ed3dd417f039.md) · *ft*
-- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](6b32057b-f8e9-4f0e-a7a2-56985faea8d9.md) · *ft*
-- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](7de38dae-90a2-406e-afd4-f6c33e32507a.md) · *ft*
-- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](88f39ae7-e25c-4362-a88c-ce1317f65664.md) · *ft*
-- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](909e01bf-32e4-4501-bb14-56af19e8b517.md) · *ft*
-- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](9c4ba4b9-de7f-45ee-b070-1a1fff87cb9f.md) · *ft*
-- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](a15abc40-2d2a-44df-8ced-a1a33e261015.md) · *ft*
-- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](b11a8f48-33be-4bee-828b-8f1d1f21bbf8.md) · *ft*
-- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](b4777911-3cc9-476c-b204-b67184732b5d.md) · *ft*
-- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](b5679fa5-8ff2-4da8-8aab-88634b0c6cfd.md) · *ft*
-- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](bee1cd60-b196-4623-8d28-eb0ca3dd0705.md) · *ft*
-- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](c0a6035d-d326-47ee-a020-cb84aa4e8786.md) · *ft*
-- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](c376539a-aeae-4c56-a5bc-27777417cb1f.md) · *ft*
-- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](c71c3189-b59e-4fcc-8f53-ad271084ecc6.md) · *ft*
-- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](c84261fa-9398-4f1e-b1cb-bad745166623.md) · *ft*
-- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](d2601db1-a968-4b4a-98a2-86e40b32c633.md) · *ft*
-- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](d3c43e28-c9a7-464e-8575-edbb3ee0db20.md) · *ft*
 - [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](d84d93cd-108a-4845-977b-cad3f403ba81.md) · *ft*
-- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](e0f7ac13-38d5-4043-8a5c-6b4ade8aede4.md) · *ft*
-- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](e5c2c69c-ce39-4f1e-ad83-a858970905c0.md) · *ft*
-- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](e654b68d-06aa-4ca7-ae05-a1c74167f8c8.md) · *ft*
-- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](ed2411e8-c9ae-4342-9af3-ab49dd68ad59.md) · *ft*
-- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](f298a785-9b7f-4efe-b005-bcd9c1f323c1.md) · *ft*
 - [Letter: How to sustain American hegemony in Eurasia](39c4409d-648f-4ace-813a-12c862514f5c.md) · *martin-wolf*
 - [Letter: It’s a ‘green light’ from Brussels on antitrust rules](188df01c-d28c-4d3b-ab56-f130f5de1cae.md) · *ft*
 - [Letter: Recalling chancellors and attempts at witty analogy](f3f6557f-3350-4803-bafc-43aa932acdf7.md) · *ft*

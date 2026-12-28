@@ -1,6 +1,6 @@
 # 2022-01-20
 
-154 articles · [January 2022](../README.md)
+118 articles · [January 2022](../README.md)
 
 - [Letter: China’s main problem is its shrinking workforce](10512acb-3337-44ff-b86d-8381a85cbe61.md) · *ft*
 - [Letter: Russia’s desire for a buffer state is not a bad outcome](e7700af7-2525-490b-ac6d-a4e52dcf2c12.md) · *ft*
@@ -117,42 +117,6 @@
 - [Netflix warning on subscriber growth sends stock plummeting](fea461d6-e3e0-4016-a641-fca87e59d019.md) · *markets* (equities, technology)
 - [Correction: GlaxoSmithKline](c4e4618c-f68d-4656-9eba-dce3a994bddb.md) · *ft*
 - [Correction: Frances Haugen](8fb8f96f-de06-4b79-8d62-353a57a3dc7b.md) · *ft*
-- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](09a33989-f7c4-455a-aae1-a3f9b89da7ac.md) · *ft*
-- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](0d5ca423-11b1-4e42-b437-1dfd43faae73.md) · *ft*
-- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](10f7f851-6125-4f01-94db-9b7260a01775.md) · *ft*
-- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](2c3671cd-5f28-4609-b501-4e94d41e3f9c.md) · *ft*
-- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](33cafe54-3f58-4c57-801d-1ede78e003bb.md) · *ft*
-- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](3a395f24-8631-4f01-9f33-92fee4af0bdc.md) · *ft*
-- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](3c7fa683-874e-45ec-b240-4c8598be1481.md) · *ft*
-- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](47fc5695-4e79-4416-89e0-eb5e804e1036.md) · *ft*
-- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](4dce8de2-20f6-49f9-b3b5-0faf8e320bca.md) · *ft*
-- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](4e379504-4d01-4a33-99aa-c82ec76858aa.md) · *ft*
-- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](4f2abc96-6b0b-48d1-b440-7b53451b0490.md) · *ft*
-- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](5017ea4c-3388-44ec-8def-c00969de0f2a.md) · *ft*
-- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](56b5f7e9-1e98-4099-90a4-9d3ce37107e1.md) · *ft*
-- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](5aa6a509-da94-4218-b89c-802de3712207.md) · *ft*
-- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](6057fd48-eaaa-402a-b3c1-1a21e685cb05.md) · *ft*
-- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](61a6c9fa-1bf3-4d48-8b7a-5635ccee9ac2.md) · *ft*
-- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](72c62161-7e5d-43d8-ba50-507caceca0dc.md) · *ft*
 - [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](7a37d891-db34-43a6-9ec9-ac9e0a5a1477.md) · *ft*
-- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](9851b933-c2ea-45e5-89a9-a7e9136c801f.md) · *ft*
-- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](a6c53ae7-f195-4ae5-a1b3-9885fdcb3805.md) · *ft*
-- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](b4450088-f5ca-4418-a6c1-126046b170e1.md) · *ft*
-- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](b8a3c00c-9d01-4a9c-8835-b77709983029.md) · *ft*
-- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](b9eedf30-0851-480f-b13d-4900918a83ef.md) · *ft*
-- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](c08f08b3-863c-4303-9e55-6922cc03f4d8.md) · *ft*
-- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](c14813d1-5657-4e05-82bf-5378ede49cdd.md) · *ft*
-- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](c5443772-c7c2-4750-9cf5-626d34ffc4bc.md) · *ft*
-- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](c58b1925-bdcd-408f-9ca8-4e3b8eb2b1c7.md) · *ft*
-- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](cb024d76-e911-458b-a4b5-54eac4d392bd.md) · *ft*
-- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](cc5e5ca9-4d3a-4384-b89c-1398f0d7d509.md) · *ft*
-- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](ce3729f4-cfcb-43e9-9010-5484c198142a.md) · *ft*
-- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](d125aba8-f84e-4734-bffc-ff93e80ec2fa.md) · *ft*
-- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](d1a5c70d-622b-4287-8b8d-e06fb7b669df.md) · *ft*
-- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](d1fb848d-cd24-4448-a85f-a90e8c1ae32f.md) · *ft*
-- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](e492b60e-78d3-44f9-9fa5-29320b5100a8.md) · *ft*
-- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](e6e7f163-eb4f-4c23-9f48-d8b4eddd0b54.md) · *ft*
-- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](ec493919-a5c7-410c-910b-3c3524f732fe.md) · *ft*
-- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](fa228b1e-053a-4684-80c6-6c257dc9cb3f.md) · *ft*
 - [JPMorgan pays chief Jamie Dimon $34.5m after record profits in 2021](409aed5f-4bc2-46d7-b518-799108310b03.md) · *ft*
 - [UK government mired in more scandal as PM Johnson denies blackmail allegations](7858c95b-89b3-42b3-ba41-a8484a8f9e75.md) · *ft*

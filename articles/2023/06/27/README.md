@@ -1,6 +1,6 @@
 # 2023-06-27
 
-142 articles · [June 2023](../README.md)
+106 articles · [June 2023](../README.md)
 
 - [Labour covertly met US Democrats during Sunak’s Washington visit](5af11638-2189-4f25-8333-a3360d348725.md) · *ft*
 - [Peak social media: Trouble at Twitter](c0593485-77b7-41c8-8e0b-bb6f91d29e1c.md) · *technology*
@@ -97,43 +97,7 @@
 - [ASML says decoupling chip supply chain is practically impossible](317be8b3-48d9-411e-b763-261a179c9d0d.md) · *technology*
 - [FirstFT: Biden’s push to promote economic successes](1835b957-6854-4435-8b02-f0cc49e8a5a2.md) · *martin-wolf*
 - [Correction: British Retail Consortium](7ef016d4-9582-4910-9c55-f9f4d81a6e7a.md) · *ft*
-- [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](06cddcca-a1a9-451a-b990-5f3e2b0a388a.md) · *ft*
-- [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](06fb3043-0042-4219-a050-d8e200a3aae0.md) · *ft*
-- [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](0710e11d-6378-4b40-8ca9-14093f19268a.md) · *ft*
-- [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](09a4bd60-88de-4f53-9559-d407d3e288bd.md) · *ft*
-- [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](15db6cfc-8ade-4ad8-bdb4-afafdc0e42ec.md) · *ft*
-- [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](29da7a74-2f86-4f13-bf65-db8e3d3443f3.md) · *ft*
-- [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](2edaee96-9d2e-44cf-83bc-8b47f5d6271f.md) · *ft*
-- [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](3318cbc5-a197-4689-a780-ccb1035ae61c.md) · *ft*
-- [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](3ea43551-6c9c-487a-83f6-3defc7dbce5b.md) · *ft*
-- [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](55a5ad7c-c84d-4946-becc-f92c38957027.md) · *ft*
 - [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](589d8428-79b3-413c-9232-1f73bc0a5357.md) · *ft*
-- [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](59f434f5-4b00-4442-a0e3-05b26983828c.md) · *ft*
-- [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](5cbb54f8-50b1-45ec-a16c-1a2d30c3fcc7.md) · *ft*
-- [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](5d38b527-b9c3-4803-aaa8-5df3a53a1d65.md) · *ft*
-- [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](5e30f702-6631-47a5-b3c8-0fd2a0c97cd8.md) · *ft*
-- [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](64727bd8-ff97-44a1-803a-24a01aff2978.md) · *ft*
-- [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](6c07092b-165c-43de-9425-9c8d543c15be.md) · *ft*
-- [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](76d6f28b-2c4d-4938-9a6b-b5e447ae7bf3.md) · *ft*
-- [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](7a53be4a-87c1-409e-866a-b0d341bd4b16.md) · *ft*
-- [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](876c9d92-ee07-4c8b-97de-1a3c5e21c102.md) · *ft*
-- [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](90556718-3834-4b98-beaf-a4c0474226d8.md) · *ft*
-- [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](92671e2a-7b7f-4c53-b255-898dce9752cc.md) · *ft*
-- [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](986898f9-bd91-4338-89f1-ab6ed21f2d4b.md) · *ft*
-- [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](99163671-9818-401b-b531-8a417788f3ad.md) · *ft*
-- [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](a1a97845-084a-4895-b0f4-e13f8cb2a7bf.md) · *ft*
-- [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](a487f98c-2fe3-423c-8743-3590420ff467.md) · *ft*
-- [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](a657386f-3904-4e41-a9c6-083ba32e5d40.md) · *ft*
-- [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](af034586-a3be-48e5-a303-4da8fe5e4f0e.md) · *ft*
-- [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](cd72e829-1bf3-4716-9550-f00fc16f89e3.md) · *ft*
-- [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](d557ca25-bee9-4816-9f90-783c51b9af00.md) · *ft*
-- [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](d647baf9-7bc1-4056-8893-45d44e5ec226.md) · *ft*
-- [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](d8801174-f3b9-456a-ab0b-52f83ba09998.md) · *ft*
-- [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](db045c14-e65b-48bd-9c3d-ae2f80bad4ab.md) · *ft*
-- [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](ddbead94-3349-4358-9be4-379b3fe59242.md) · *ft*
-- [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](deefcf10-c56e-41b3-9693-242fd2a847e3.md) · *ft*
-- [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](e87c2779-259a-4f94-8ff5-d9dba192977c.md) · *ft*
-- [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](f36b0a92-a66f-445f-a72b-b7a383904fdf.md) · *ft*
 - [Letter: Open data can halt threat to ESG research freedom](2ebca647-3721-4b9d-932b-52a3d828505f.md) · *ft*
 - [Letter: Indian curbs on media started long before Modi](ea796ec6-49f4-48cc-9a63-019499a1dfce.md) · *ft*
 - [Letter: Who incurs pension risk?](dd9434e2-7b32-47a2-9f0d-61c62eca5766.md) · *ft*

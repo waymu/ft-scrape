@@ -1,6 +1,6 @@
 # 2022-12-14
 
-154 articles · [December 2022](../README.md)
+112 articles · [December 2022](../README.md)
 
 - [FT Crossword: Number 17,277](1185de40-29f4-4318-aa5d-7751aed85b0d.md) · *ft*
 - [Correction: Silvergate Exchange Network launch](313a6811-caac-4bda-8a4f-9e1bc5fcabc1.md) · *ft*
@@ -113,46 +113,4 @@
 - [Bahamian authorities were tipped off by top Bankman-Fried associate](921d0727-4c6e-48fd-a93b-5234940fe620.md) · *markets*
 - [Binance: crypto exchange could land with a FUD](e188a435-97a8-4ce1-9200-4136c3c0b171.md) · *markets* (lex)
 - [Correction: Bahrain’s Covid vaccine rollout](c7d65b9c-aa16-4f14-8fac-9cf46564f4a4.md) · *ft*
-- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](012574fd-8dbb-41e4-9c33-a0959a2666fc.md) · *ft*
-- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](06a762ef-6521-48da-8287-254ac27d04dc.md) · *ft*
-- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](0e3a68cf-7ca5-4c0f-ad5d-ce7471e33e6a.md) · *ft*
-- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](108531e1-e9f1-4b40-a384-741f8d50c20e.md) · *ft*
-- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](1126114c-b625-46e9-a704-cae22b9fdbe7.md) · *ft*
-- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](121f2245-3b98-4e2b-94ee-e7648aa194bf.md) · *ft*
-- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](23c16fab-f278-4db6-9494-0a30e1ce1588.md) · *ft*
-- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](25dcb88f-531d-4491-800e-601666e6fd8d.md) · *ft*
-- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](28b48090-5fba-4786-bb7b-4d3dc7d7c052.md) · *ft*
-- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](343d0109-8483-4a89-9108-49522fae0364.md) · *ft*
-- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](355b79c8-0acc-46d7-9048-24f166a9482c.md) · *ft*
-- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](3a9cda43-9a39-4628-8be1-3834761660ce.md) · *ft*
-- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](41697e8a-454a-49b1-9f72-f5453177339b.md) · *ft*
 - [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](49e323be-2aa3-4958-9b9d-af960797a7ad.md) · *ft*
-- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](4dce73d6-6bd8-4fd6-854f-a78b767997fe.md) · *ft*
-- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](5583e19c-3d89-4b98-8588-43a71f116df5.md) · *ft*
-- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](63ac2681-2022-420d-bac4-bb1e225929b7.md) · *ft*
-- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](6479572b-eff8-44c8-8b3b-771d0b9f0a3e.md) · *ft*
-- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](659bd6a5-8f5d-427f-9c87-aed518f216cf.md) · *ft*
-- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](6cfa3613-9def-4587-a479-18aa237080e0.md) · *ft*
-- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](6d3af153-b3bb-4554-acdd-205a05829d33.md) · *ft*
-- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](6f1d129a-6b40-442b-bb0f-15a51bc771f0.md) · *ft*
-- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](880511fc-b4e4-4d9d-9a92-6ea2908a09aa.md) · *ft*
-- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](96b85f0a-f58f-4ce1-9a4a-d38539834b7c.md) · *ft*
-- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](9d02ef8c-fdef-4471-91a8-b77e7afc4c35.md) · *ft*
-- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](9df43670-b702-426a-ac8f-9b2b04662e26.md) · *ft*
-- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](9f2222cd-2d67-4414-b65e-97b95f432cea.md) · *ft*
-- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](9fbb57bd-6c81-4cd0-93aa-e663136df9dd.md) · *ft*
-- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](a03d0ba1-a08e-4f81-8094-7fb488834c6d.md) · *ft*
-- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](a29e2624-1147-4c81-9a73-2e92ccf5ce90.md) · *ft*
-- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](a43c72c0-838c-4b29-8b3c-6690b8d34c02.md) · *ft*
-- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](aed16815-44f0-4b2a-bdf0-f136254686f3.md) · *ft*
-- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](bfbd9119-1417-4d33-993a-537f81965720.md) · *ft*
-- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](ccfa2244-ac6d-4b1b-9c6d-4f57d152fc9b.md) · *ft*
-- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](d12ac64e-4e4b-4b11-8070-4cc26f9b7300.md) · *ft*
-- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](d2a14e13-25b3-4f96-8f9e-8f28dfb9e4d1.md) · *ft*
-- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](d3f390e2-2103-4f78-aeae-785a365e1ed9.md) · *ft*
-- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](d5f3805f-05af-43b4-9410-5cfd44397461.md) · *ft*
-- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](e324bef3-723c-4bdf-889a-e8174c5ca50f.md) · *ft*
-- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](ef3b3a8f-9cf7-4b74-9359-7877108708bc.md) · *ft*
-- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](f0520bbe-ff06-47d5-8544-b177bb627cd7.md) · *ft*
-- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](f761240d-1ce3-46e8-9ec9-0c77fc651476.md) · *ft*
-- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](fe01ca60-64c7-440b-9d99-139d8efdea08.md) · *ft*

@@ -1,6 +1,6 @@
 # 2023-09-04
 
-169 articles · [September 2023](../README.md)
+132 articles · [September 2023](../README.md)
 
 - [Geography class: The Nimby tax on Britain and America](4e0aec12-68f4-4e43-8803-c070513fc32f.md) · *ft*
 - [Economics class podcast: Rishi Sunak’s dash for oil and gas](0945c234-4e5e-4bfe-b699-642caba474c1.md) · *ft*
@@ -125,44 +125,7 @@
 - [US High School Economics class: Internet ratings get only three stars from me](d3ebc2a6-2088-4ec7-8ca9-17a29135b169.md) · *ft*
 - [FirstFT: Apple and Microsoft deny iMessage and Bing are ‘gatekeepers’ under new EU law](85c40982-8a5e-4a67-9f7c-5d82297a31cc.md) · *ft*
 - [US High School Economics class: Why United Airlines’ huge bet on Newark airport is not paying off](f467369e-9fd8-43e4-b5fd-58af961b8f54.md) · *ft*
-- [News updates from September 5: Oil rises above $90 a barrel, Spanish women’s football manager sacked](0064f9e8-5b48-418f-b886-2842d8ee9f79.md) · *ft*
-- [News updates from September 5: Oil rises above $90 a barrel, Spanish women’s football manager sacked](0075b54f-d764-4b60-99b4-b3e7a5a3ec36.md) · *ft*
-- [News updates from September 5: Oil rises above $90 a barrel, Spanish women’s football manager sacked](0631b4dd-54d9-49a3-8ef3-a41584712b55.md) · *ft*
-- [News updates from September 5: Oil rises above $90 a barrel, Spanish women’s football manager sacked](07b5b432-a710-4a34-96f4-fcab56ec0090.md) · *ft*
-- [News updates from September 5: Oil rises above $90 a barrel, Spanish women’s football manager sacked](0a41730b-358e-4b27-b7bd-659f9f83ee2c.md) · *ft*
-- [News updates from September 5: Oil rises above $90 a barrel, Spanish women’s football manager sacked](0e4878e0-4a22-4cc1-986f-e116b69350aa.md) · *ft*
-- [News updates from September 5: Oil rises above $90 a barrel, Spanish women’s football manager sacked](11e273bd-96b7-4795-bbb5-98c5df48f3f7.md) · *ft*
-- [News updates from September 5: Oil rises above $90 a barrel, Spanish women’s football manager sacked](1aa7ef6f-b907-4f8d-8d1b-a14344626394.md) · *ft*
-- [News updates from September 5: Oil rises above $90 a barrel, Spanish women’s football manager sacked](26ca9234-d8e7-4d0f-9717-647d270391ee.md) · *ft*
-- [News updates from September 5: Oil rises above $90 a barrel, Spanish women’s football manager sacked](34b408a5-f2a2-4219-a083-0d67112a58ac.md) · *ft*
-- [News updates from September 5: Oil rises above $90 a barrel, Spanish women’s football manager sacked](3637fb96-eff7-4294-9eea-af656c42e014.md) · *ft*
-- [News updates from September 5: Oil rises above $90 a barrel, Spanish women’s football manager sacked](3d07b1cd-48b9-4cea-a0c5-00435e90364a.md) · *ft*
-- [News updates from September 5: Oil rises above $90 a barrel, Spanish women’s football manager sacked](3f3e0acc-203f-42d0-8d66-bfb47e3ec525.md) · *ft*
-- [News updates from September 5: Oil rises above $90 a barrel, Spanish women’s football manager sacked](49861cb8-c551-4343-a776-abebe229b0ea.md) · *ft*
-- [News updates from September 5: Oil rises above $90 a barrel, Spanish women’s football manager sacked](4bfffefb-8875-4cc2-9d7e-ef5e10b2502e.md) · *ft*
-- [News updates from September 5: Oil rises above $90 a barrel, Spanish women’s football manager sacked](51232b72-6cef-458b-9777-0f72f33d1af2.md) · *ft*
-- [News updates from September 5: Oil rises above $90 a barrel, Spanish women’s football manager sacked](6e8afa92-9768-4513-94ad-1a8d07f07bfe.md) · *ft*
-- [News updates from September 5: Oil rises above $90 a barrel, Spanish women’s football manager sacked](74b6d894-71fe-4398-b724-5a49957072d4.md) · *ft*
-- [News updates from September 5: Oil rises above $90 a barrel, Spanish women’s football manager sacked](7f0b4c60-24e2-42f8-9008-53e94d0b3362.md) · *ft*
-- [News updates from September 5: Oil rises above $90 a barrel, Spanish women’s football manager sacked](8b0278e5-d27b-4261-a53c-2cd1fdbafdaa.md) · *ft*
-- [News updates from September 5: Oil rises above $90 a barrel, Spanish women’s football manager sacked](94c6694a-a952-48eb-8a50-e017c31df0b1.md) · *ft*
-- [News updates from September 5: Oil rises above $90 a barrel, Spanish women’s football manager sacked](9680d830-2361-4ce2-9654-6fb648bed9c8.md) · *ft*
-- [News updates from September 5: Oil rises above $90 a barrel, Spanish women’s football manager sacked](a00749c8-1170-4897-b7a9-821f9e6cc5f7.md) · *ft*
-- [News updates from September 5: Oil rises above $90 a barrel, Spanish women’s football manager sacked](a2fada4b-ad77-48d5-bfe5-b7a0f5307b04.md) · *ft*
-- [News updates from September 5: Oil rises above $90 a barrel, Spanish women’s football manager sacked](a5f08a2e-0880-4941-9451-0fb711ad551f.md) · *ft*
 - [News updates from September 5: Oil rises above $90 a barrel, Spanish women’s football manager sacked](aadb43b2-3a66-4c72-afcc-7f3e9c95a390.md) · *ft*
-- [News updates from September 5: Oil rises above $90 a barrel, Spanish women’s football manager sacked](baedda03-400a-4402-9015-a7e2e0a11f4d.md) · *ft*
-- [News updates from September 5: Oil rises above $90 a barrel, Spanish women’s football manager sacked](bb896f39-9415-464c-a10e-4a21413bdbe4.md) · *ft*
-- [News updates from September 5: Oil rises above $90 a barrel, Spanish women’s football manager sacked](c05bc63d-c0e6-44fb-963a-51d38f897a46.md) · *ft*
-- [News updates from September 5: Oil rises above $90 a barrel, Spanish women’s football manager sacked](c484e440-202d-4608-bf42-1c492f6f274c.md) · *ft*
-- [News updates from September 5: Oil rises above $90 a barrel, Spanish women’s football manager sacked](ca304415-bcae-42d3-ae2f-30b0c1b6976c.md) · *ft*
-- [News updates from September 5: Oil rises above $90 a barrel, Spanish women’s football manager sacked](cff4cf97-a140-48df-9ad7-d3e08b70c711.md) · *ft*
-- [News updates from September 5: Oil rises above $90 a barrel, Spanish women’s football manager sacked](d33b29a9-f355-4c30-9607-4a563cc23b81.md) · *ft*
-- [News updates from September 5: Oil rises above $90 a barrel, Spanish women’s football manager sacked](d69a0b3e-d88b-46cc-bf4c-ba5d01521a11.md) · *ft*
-- [News updates from September 5: Oil rises above $90 a barrel, Spanish women’s football manager sacked](d6eb9a21-0ae1-4731-8a38-f2e8e34ca369.md) · *ft*
-- [News updates from September 5: Oil rises above $90 a barrel, Spanish women’s football manager sacked](e0d50d7d-9ec1-4780-a2d2-febde24c1a47.md) · *ft*
-- [News updates from September 5: Oil rises above $90 a barrel, Spanish women’s football manager sacked](e17ecb4c-d10e-49be-b421-35dc2b0b8853.md) · *ft*
-- [News updates from September 5: Oil rises above $90 a barrel, Spanish women’s football manager sacked](e2b3de4b-0464-4e85-b9b6-14065d08d686.md) · *ft*
 - [Letter: Fragmented approach to EU water will not wash](b5cb6b77-fbba-4462-87de-b9614214a9d1.md) · *ft*
 - [Letter: The UK has no excuse to further delay audit reform](c63f5964-54b4-409c-b176-cc815b52bcb6.md) · *ft*
 - [FT Crossword: Number 17,514](16fda8ae-5f0e-4e1f-baac-2883496443ad.md) · *ft*

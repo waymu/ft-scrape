@@ -1,6 +1,6 @@
 # 2022-04-07
 
-170 articles · [April 2022](../README.md)
+128 articles · [April 2022](../README.md)
 
 - [Elon Musk takes 9% stake in Twitter](798458e0-b624-496b-9cc0-091926bf685f.md) · *ft*
 - [Blackstone weighs takeover bid for Italian infrastructure group Atlantia](09de4d16-c52b-4956-a108-39a7b1e46fd6.md) · *markets*
@@ -128,47 +128,5 @@
 - [Letter: Trump in wartime — that’s a thought to conjure with!](d456f677-6146-415f-84c4-0cfd0c2c49d1.md) · *ft*
 - [Letter: Holding the FT to its word on non-executive directors](a87ddb66-bc41-4dc3-b8c2-1a12e105e8ce.md) · *ft*
 - [Letter: A philosopher’s choice and the case for intervention](013a305b-96cf-472b-be75-081098e82e8a.md) · *ft*
-- [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](01a52acb-cc27-4625-ad50-cb05337c146c.md) · *ft*
-- [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](0356f0b4-8219-4590-b7df-72d8bc5b22f0.md) · *ft*
-- [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](04e549de-5aca-4da5-9e8f-8df06272cbe2.md) · *ft*
-- [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](051cdbeb-cb2c-4a79-b968-48fdac3b4126.md) · *ft*
-- [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](0a56eeb0-ce68-4226-b324-976de60ebebb.md) · *ft*
-- [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](109b5a03-d6e9-413c-8aaa-b1fe741d6340.md) · *ft*
-- [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](1aa2f107-34c6-4035-8ce9-60d0677f1fc2.md) · *ft*
-- [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](1e3b03fc-33f5-4d2d-91b1-66e360fdf428.md) · *ft*
-- [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](228c1889-41d8-4be7-8091-91e9d5b3f215.md) · *ft*
-- [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](24900204-35d9-4385-8209-03cbfa0ee00c.md) · *ft*
-- [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](2a8faf9b-7c1f-43f6-989c-de9765fa34c0.md) · *ft*
-- [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](32bff842-fbf4-438e-8ec3-cea4d41f7ec8.md) · *ft*
-- [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](387dcebe-ff47-4ef5-b1c3-5cb59ae98c70.md) · *ft*
-- [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](3d50679a-f72c-49b2-a2be-266b354fa3d1.md) · *ft*
-- [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](44bdff30-27b0-46da-879b-0b0d781ade5e.md) · *ft*
-- [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](489935ab-f431-44e0-a110-ee5432f73a41.md) · *ft*
-- [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](4b6780b9-2c3b-4295-af21-dc5b1ddf3a1f.md) · *ft*
-- [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](4c659210-09b5-42e2-98ec-de7ca6e847ea.md) · *ft*
-- [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](5941aad9-6eb4-4bbe-aeec-c7ef379fbb83.md) · *ft*
-- [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](68b3cf81-6262-439b-9556-f10ff8846163.md) · *ft*
-- [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](7550ee26-5240-4a0c-bc51-981d679603c4.md) · *ft*
-- [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](89fb3dfd-fb4f-4bef-ba5c-560f6ef031c5.md) · *ft*
-- [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](98734f53-6c41-4f06-a44c-cee4fb622a4a.md) · *ft*
-- [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](9a1fdb27-da57-4344-928b-491bb0dcebf9.md) · *ft*
-- [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](a55a4f8d-addc-499f-a47e-d7c48717f860.md) · *ft*
-- [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](a64f59cb-c641-4972-99f5-9f341706c109.md) · *ft*
-- [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](b2f65339-476a-46c9-baaa-8b2842b5a5a5.md) · *ft*
-- [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](b802117b-e3ce-442f-92f9-957ed3ad7989.md) · *ft*
-- [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](b99e5e2b-08f5-4f14-a5ad-ee4f38d017c1.md) · *ft*
-- [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](bdba1ef7-500b-40bc-bc6f-19fbf7d09160.md) · *ft*
-- [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](c180affe-3cb3-425a-a683-edb613117ab2.md) · *ft*
 - [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](c45cbce9-741a-4934-9918-3fc4dfb82346.md) · *ft*
-- [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](ca1ceaa5-56ca-43f5-83f9-9fc067eecda7.md) · *ft*
-- [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](cb5b72f2-1d5f-478a-92ab-8d148086c6f3.md) · *ft*
-- [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](cde64817-1c1c-4961-b673-237abb9853c1.md) · *ft*
-- [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](cf2410be-7752-4b43-946c-5b773959b6a8.md) · *ft*
-- [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](de2e0e0f-f851-4798-ad7f-72d601cb08c0.md) · *ft*
-- [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](df40e461-177b-43ef-b3ff-67f157f8424b.md) · *ft*
-- [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](e765f730-dfc6-41a8-a81e-b3cdacf460c8.md) · *ft*
-- [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](ef721d7e-a0e8-4866-8cb6-dacc31400efc.md) · *ft*
-- [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](f023ddb1-fde4-448d-b459-498faaecacc3.md) · *ft*
-- [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](f920af98-8129-4345-b181-93c82aead19c.md) · *ft*
-- [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](ff02d332-b6c7-48fa-bfea-570f17fa83f8.md) · *ft*
 - [Mexico’s top court hands López Obrador a win on electricity reform](c62154f8-aae1-4478-ba24-5a65034bfe70.md) · *ft*

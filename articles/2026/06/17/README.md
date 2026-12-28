@@ -1,6 +1,6 @@
 # 2026-06-17
 
-138 articles · [June 2026](../README.md)
+101 articles · [June 2026](../README.md)
 
 - [Letter: Why Britain needs a national commission on electoral reform](2faf925b-4ef4-42cb-a68b-cdf900938d68.md) · *ft*
 - [Mukesh Ambani’s Jio set to file for IPO as hopes grow for end to India’s listings drought](446baa8e-100b-4530-b53f-b3ba993025ed.md) · *markets*
@@ -89,44 +89,7 @@
 - [To avoid backlash, tech giants must share their AI wealth before it’s too late](588ad229-1874-46dc-ad60-87f62b259fd3.md) · *technology*
 - [Five things to know about the high-stakes Makerfield by-election](f0cc7070-863f-4042-b9b4-818a6259ca0c.md) · *ft*
 - [Activist investor Toms Capital targets Devon Energy after landmark merger](0bf1aef6-d2a3-4a60-a6f8-d47c993f1c02.md) · *markets*
-- [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](0563ac59-51d8-42c8-a0e8-2f38057c6089.md) · *ft*
-- [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](057d4382-edd0-4cb5-b95f-5a09d0eb30a5.md) · *ft*
-- [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](057f6465-7b4c-49f9-9852-6c4c5909088f.md) · *ft*
-- [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](131441a5-3fb9-45e8-8282-9f6741deccfd.md) · *ft*
-- [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](159e38a1-9efc-4ad9-90f6-694b27c895c2.md) · *ft*
-- [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](2085a1eb-6b5b-40af-bb53-b9728bceb2cd.md) · *ft*
-- [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](2132dbfd-e94a-4908-8c98-e64989ac7c2a.md) · *ft*
-- [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](24ce41a3-be3b-47ff-befe-92483981f078.md) · *ft*
-- [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](2a2bac33-ddf3-4fb7-a88a-dc2bb54a7db7.md) · *ft*
-- [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](2aa526a9-17b1-4d3c-a251-3be6b494bf34.md) · *ft*
-- [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](2b07baaf-5d3b-4eb1-8842-8190efd0d8db.md) · *ft*
-- [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](393e7689-b655-41b1-b6c9-74b86787a646.md) · *ft*
-- [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](3cd03b0f-25c8-4edb-979f-cc2cd20cf65d.md) · *ft*
-- [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](3ceb30a3-24f0-4add-8ee0-47bfde7ccbdf.md) · *ft*
-- [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](4a2235f3-0de1-466e-aaa7-1c1c39d06fd8.md) · *ft*
-- [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](4b7ff148-2cec-4073-b877-63fc1feb81ee.md) · *ft*
-- [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](4f37c89e-989e-4e4d-8d90-c6a61dec53c7.md) · *ft*
-- [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](511a43f8-e75b-4a6d-8e43-83dc171e5b3f.md) · *ft*
-- [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](5376631a-b1bd-4ba7-a3d4-a11313a203cb.md) · *ft*
-- [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](5f2d042c-ac35-4ff8-b156-4cef24114695.md) · *ft*
-- [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](63719128-b13a-400e-a952-51ed0e473ce2.md) · *ft*
-- [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](6647d710-a001-4e29-87c1-6ec4bc1e67fe.md) · *ft*
 - [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](76c16d57-8546-412d-9b76-0e55e6a79348.md) · *markets*
-- [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](7b003b18-e22e-4f3b-bf3a-59898de73553.md) · *ft*
-- [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](81a33060-143c-437c-845d-8f49de3775e2.md) · *ft*
-- [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](82d4f30e-da33-4e57-bc92-6fddc723ce5e.md) · *ft*
-- [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](832322fc-b8d1-410a-ae86-b12e5c626079.md) · *ft*
-- [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](8cb4609f-532f-4eba-8fa1-d7f07af88d26.md) · *ft*
-- [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](9634ab68-1f84-4be5-bfbd-28f9c8e7317f.md) · *ft*
-- [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](a9bde8ae-bbea-4822-8075-0b38e9ea4739.md) · *ft*
-- [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](aa52fa5e-e427-40d4-8873-c1cee8c38539.md) · *ft*
-- [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](aaf049f2-014e-428a-9543-c3e2c721a896.md) · *ft*
-- [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](b0fd9b65-bd1c-4732-a983-c9f36e38ba32.md) · *ft*
-- [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](b168494c-873a-4a00-a5cb-1622d1119427.md) · *ft*
-- [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](b3a96e69-58b3-4eec-b482-66d1070863de.md) · *ft*
-- [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](b4cab896-5336-43cf-b542-0f0834a987cc.md) · *ft*
-- [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](ba934cff-012a-4a6e-806d-1d72381d772b.md) · *ft*
-- [Fed decision as it happened: US central bank drops bias for rate cuts as Kevin Warsh era begins](de3cc97f-9d47-425e-a838-59162dc85d41.md) · *ft*
 - [Anthropic chief tells G7 leaders to ‘resist the temptation to splinter’ over AI](573925dd-6d41-4185-810d-2b848195903d.md) · *technology*
 - [The risks of borrowing from China’s economic playbook](b5d664c4-88c1-4db4-b198-46db6da94f11.md) · *ft-view*
 - [How the oil market shrugged off the Iran crisis](388d3883-c77a-410b-84ff-80e4971656b0.md) · *markets*

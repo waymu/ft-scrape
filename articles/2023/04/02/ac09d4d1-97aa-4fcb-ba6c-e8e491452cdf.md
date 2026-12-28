@@ -9,7 +9,7 @@ rss_pub_date: "2023-04-02T23:05:41.367Z"
 barrier: null
 word_count: null
 paragraphs: 4
-fetched_at: "2026-12-17T09:40:16.924Z"
+fetched_at: "2026-12-17T09:51:21.424Z"
 sections: []
 tags: []
 source: "sweep"
@@ -19,7 +19,7 @@ source: "sweep"
 
 *[ft.com](https://www.ft.com/content/ac09d4d1-97aa-4fcb-ba6c-e8e491452cdf?syn-25a6b1a6=1) · Published 2023-04-02T23:05:41.367Z*
 
-![image](https://images.ft.com/v3/image/raw/ftcms%3Ac85033ae-127f-4059-877c-c2505e2ad969?source=next-article&fit=scale-down&quality=highest&width=700&dpr=1)
+![image](https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fc85033ae-127f-4059-877c-c2505e2ad969.jpg?source=next-article&fit=scale-down&quality=highest&width=700&dpr=1)
 *© Reuters*
 
 L’Oréal has agreed to buy Australian high-end cosmetics group Aesop from its Brazilian owner, in the largest acquisition for the French company in decades.
