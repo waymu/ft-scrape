@@ -5707,5 +5707,37 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "992fce09-dec7-4c4d-83ca-2202b2c031af": {
+    "firstSeen": "2026-12-28T05:16:33.346Z",
+    "feed": "home",
+    "title": "China puts brakes on infrastructure spending splurge",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "5266486a-b26c-4ea6-8478-fa89359d4866": {
+    "firstSeen": "2026-12-28T05:16:33.346Z",
+    "feed": "home",
+    "title": "The silent epidemic unleashed by heat",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "6015468c-ddd6-43ee-bc3d-a8e295a094fa": {
+    "firstSeen": "2026-12-28T05:16:33.346Z",
+    "feed": "home",
+    "title": "America the unexceptional",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "5fde4b2c-3ccf-4a11-9dc5-293219dd1b50": {
+    "firstSeen": "2026-12-28T05:16:33.346Z",
+    "feed": "home",
+    "title": "Why sleep is a leadership superpower",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
