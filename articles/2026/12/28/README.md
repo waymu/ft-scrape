@@ -1,6 +1,6 @@
 # 2026-12-28
 
-28 articles · [December 2026](../README.md)
+30 articles · [December 2026](../README.md)
 
 - [Voters will not wait another decade for change, union chief warns Burnham](903483be-6f58-4e44-8b86-5d1e6dbbd2c8.md) · *world*
 - [HSBC cracks down on property loans in Hong Kong](4cc65452-7b63-4437-a2aa-cdaa52fc8145.md) · *home*
@@ -30,3 +30,5 @@
 - [Bangladesh’s Sheikh Hasina arrives at Indian border in attempted return](ce88ac63-65c9-454a-8104-867a8dd953ef.md) · *home*
 - [Donald Trump says US has launched ‘precision strike’ on Cuba](ea06101e-e5c6-45a7-847b-5936f5a9525e.md) · *home*
 - [US attack targets Cuba’s drone and missile programme, Trump says](dd340af7-5b38-408c-b66c-db241ef2b1b5.md) · *home*
+- [What the UK’s gin distillers can learn from Scotch](36cc2f04-02ce-429a-a26c-c89f18b24462.md) · *companies*
+- [Trump’s Cuban fireworks are a gamble](320edbf6-935d-4817-ae8b-ada666cb03d5.md) · *home*

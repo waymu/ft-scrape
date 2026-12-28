@@ -5907,5 +5907,21 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "320edbf6-935d-4817-ae8b-ada666cb03d5": {
+    "firstSeen": "2026-12-28T13:16:32.867Z",
+    "feed": "home",
+    "title": "Trump’s Cuban fireworks are a gamble",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "36cc2f04-02ce-429a-a26c-c89f18b24462": {
+    "firstSeen": "2026-12-28T13:16:32.867Z",
+    "feed": "companies",
+    "title": "What the UK’s gin distillers can learn from Scotch",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
