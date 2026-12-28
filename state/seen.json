@@ -5899,5 +5899,13 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "dd340af7-5b38-408c-b66c-db241ef2b1b5": {
+    "firstSeen": "2026-12-28T09:16:31.123Z",
+    "feed": "home",
+    "title": "US attack targets Cuba’s drone and missile programme, Trump says",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
