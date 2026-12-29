@@ -6355,5 +6355,21 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "c4c3cae5-9b4b-4a4f-88e0-4d55421353e8": {
+    "firstSeen": "2026-12-29T23:16:25.742Z",
+    "feed": "world",
+    "title": "Canadian miner with Trump-linked investor seeks to restart operations in Cuba",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "8d3110ff-66ea-49d2-a164-73afe7776481": {
+    "firstSeen": "2026-12-29T23:16:25.742Z",
+    "feed": "world",
+    "title": "FirstFT: Russia, China condemn Trump’s Cuba strikes in emergency UN meeting",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
