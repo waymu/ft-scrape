@@ -1,19 +1,22 @@
 # 2026-12-29
 
-43 articles · [December 2026](../README.md)
+46 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,571](2abe0ab5-73c8-46d6-9161-0a9204ba9138.md) · *ft*
 - [How an Aussie digger became a test case down under](9a76f9fb-48b5-483c-b9ee-180e1e4322c1.md) · *opinion*
 - [Chinese stock markets hit by ‘absolutely brutal’ tech sell-off in 2026](170875c3-557b-4b06-a8a9-0150c325d6c0.md) · *home* (equities)
 - [The six leaders running Cuba](5153bebc-6f3d-48c0-adc4-ad0711c36b72.md) · *home*
+- [An FT podcast pick: Try The Economics Show](e1b4d000-807a-4cf9-9729-ab2bde9b7069.md) · *ft*
 - [Year in a word: Hyperscaler](39c523f4-5ba6-4e07-bb97-d0bd411aa628.md) · *companies*
 - [Drugmakers snap up Chinese medicines in record licensing spree](88bc6cf3-e06d-4402-a435-66ddeba6f7dd.md) · *world*
 - [Shell targeted in series of climate legal test cases](91002361-0c18-452a-bb6f-4acc71f083eb.md) · *world*
 - [UK urged to stockpile critical minerals from old batteries](2b059305-76d0-4a0a-991a-94e54a2a46c1.md) · *world*
 - [Tempted to keep the holiday going — in Costa Rica?](84026622-55ce-4a20-af1d-e1e422f0e2b2.md) · *world*
+- [Believer’s Dilemma — a two-volume life of India’s first Hindu nationalist PM](6f6173d8-72eb-4587-b5a0-2c165f0ab087.md) · *ft*
 - [Tanker profits soar as freight rates hit records amid conflicts and droughts](72d3fbd6-3511-476d-9477-6d137de86b6b.md) · *world*
 - [Filmmaker Marine Atlan on La Gradiva: ‘When I saw 20 teenagers together, I realised my mistake!’](d7402ccd-c328-40fe-a62f-d725e60e642d.md) · *ft*
 - [Why Copenhagen is the coolest place to knit](6ebd4c64-5dfc-4386-baca-1c495d3d1027.md) · *world*
+- [How to shred the slopes in style](89c45500-c372-474b-b04c-5c003f7cab78.md) · *ft*
 - [Civil service numbers hit 21-year high despite Labour’s vow of cuts](1827a37c-a29c-4b38-98df-320791fba715.md) · *world*
 - [10 ‘grey swans’ for markets in 2027](2ec0916f-3e6b-42b9-9f41-86987fb46fc2.md) · *markets* (equities)
 - [Gibraltar’s new leader refuses to negotiate sovereignty with Spain](d321217d-99f2-4c7c-a071-36e114930b6c.md) · *world*
