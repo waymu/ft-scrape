@@ -6307,5 +6307,29 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "29bbd3e7-ae1a-48aa-b99d-6c1759280246": {
+    "firstSeen": "2026-12-29T19:16:34.430Z",
+    "feed": "home",
+    "title": "US attack prompts Cuban clampdown on dissidents",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "95cdc2e7-8a9b-42e8-a7fa-c4ef2da41c7c": {
+    "firstSeen": "2026-12-29T19:16:34.430Z",
+    "feed": "home",
+    "title": "Tech CEOs to testify in Democrats’ first big hearing on AI safety",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "98d1ac2a-1195-48ec-a2e2-8180fc6a2ab8": {
+    "firstSeen": "2026-12-29T19:16:34.430Z",
+    "feed": "world",
+    "title": "‘Doomspending’ gives the US economy a bittersweet boost",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
