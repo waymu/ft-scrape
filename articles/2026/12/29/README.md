@@ -1,6 +1,6 @@
 # 2026-12-29
 
-48 articles · [December 2026](../README.md)
+49 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,571](2abe0ab5-73c8-46d6-9161-0a9204ba9138.md) · *ft*
 - [How an Aussie digger became a test case down under](9a76f9fb-48b5-483c-b9ee-180e1e4322c1.md) · *opinion*
@@ -50,3 +50,4 @@
 - [US attack prompts Cuban clampdown on dissidents](29bbd3e7-ae1a-48aa-b99d-6c1759280246.md) · *home*
 - [FBI investigates theft of Google’s state of the art AI model](85a8f4da-e83f-4b60-8903-e438df930d54.md) · *home*
 - [Top luxury customers ‘must have some kind of illness’, Kering chief says at Gucci event](eac99125-9dc8-45e6-86ef-34589685a4b7.md) · *home*
+- [Death toll climbs as El Niño ravages South America](0a780d37-a83b-442a-894d-78a8cbcc775c.md) · *world*
