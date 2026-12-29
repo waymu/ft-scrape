@@ -6195,5 +6195,37 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "d8df3b47-31d2-483b-aa80-14a75e08e8b0": {
+    "firstSeen": "2026-12-29T12:16:21.571Z",
+    "feed": "home",
+    "title": "Cuba — and Trump’s craving to appear strong",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "900ee9d3-0862-4a01-aced-cdbc61050030": {
+    "firstSeen": "2026-12-29T12:16:21.571Z",
+    "feed": "home",
+    "title": "US takes record share of private capital fundraising despite Trump turbulence",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "0b200d1e-268f-41bc-ac08-eb90c0356588": {
+    "firstSeen": "2026-12-29T12:16:21.571Z",
+    "feed": "world",
+    "title": "Brazil’s corporate defaults reach highest level in a decade",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "2fece22d-2002-4327-afda-dcd588b94f84": {
+    "firstSeen": "2026-12-29T12:16:21.571Z",
+    "feed": "markets",
+    "title": "Liberty Global to sell stake in Belgian unit ahead of Ziggo listing",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
