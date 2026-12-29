@@ -6179,5 +6179,21 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd": {
+    "firstSeen": "2026-12-29T10:17:02.291Z",
+    "feed": "home",
+    "title": "UK cannot support US strikes on Cuba, says Miliband",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "e8cc4d48-c9f2-4b89-bcbe-70c8c79df759": {
+    "firstSeen": "2026-12-29T10:17:02.291Z",
+    "feed": "world",
+    "title": "Indonesia levy on miners’ profits hits shares",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
