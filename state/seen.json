@@ -6331,5 +6331,21 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "85a8f4da-e83f-4b60-8903-e438df930d54": {
+    "firstSeen": "2026-12-29T20:16:17.949Z",
+    "feed": "home",
+    "title": "FBI investigates theft of Google’s state of the art AI model",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "eac99125-9dc8-45e6-86ef-34589685a4b7": {
+    "firstSeen": "2026-12-29T20:16:17.949Z",
+    "feed": "home",
+    "title": "Top luxury customers ‘must have some kind of illness’, Kering chief says at Gucci event",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }

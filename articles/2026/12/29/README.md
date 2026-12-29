@@ -1,6 +1,6 @@
 # 2026-12-29
 
-46 articles · [December 2026](../README.md)
+48 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,571](2abe0ab5-73c8-46d6-9161-0a9204ba9138.md) · *ft*
 - [How an Aussie digger became a test case down under](9a76f9fb-48b5-483c-b9ee-180e1e4322c1.md) · *opinion*
@@ -48,3 +48,5 @@
 - [Democrats have limited options to quickly halt Donald Trump’s Cuba campaign](1ad4101b-8270-4b7b-b359-288cb481b2c1.md) · *home*
 - [Tech CEOs to testify in Democrats’ first big hearing on AI safety](95cdc2e7-8a9b-42e8-a7fa-c4ef2da41c7c.md) · *home*
 - [US attack prompts Cuban clampdown on dissidents](29bbd3e7-ae1a-48aa-b99d-6c1759280246.md) · *home*
+- [FBI investigates theft of Google’s state of the art AI model](85a8f4da-e83f-4b60-8903-e438df930d54.md) · *home*
+- [Top luxury customers ‘must have some kind of illness’, Kering chief says at Gucci event](eac99125-9dc8-45e6-86ef-34589685a4b7.md) · *home*
