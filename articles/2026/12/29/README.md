@@ -1,6 +1,6 @@
 # 2026-12-29
 
-34 articles · [December 2026](../README.md)
+38 articles · [December 2026](../README.md)
 
 - [How an Aussie digger became a test case down under](9a76f9fb-48b5-483c-b9ee-180e1e4322c1.md) · *opinion*
 - [Chinese stock markets hit by ‘absolutely brutal’ tech sell-off in 2026](170875c3-557b-4b06-a8a9-0150c325d6c0.md) · *home* (equities)
@@ -36,3 +36,7 @@
 - [Wall Street banks shrug off IPO trading weakness with fee bonanza](ae8d8fb4-2900-4a9e-9b3c-f12cb0bc8a08.md) · *home* (equities)
 - [What airlines can do to fix the sputtering engine market](f82a2127-aba1-4671-a93d-dc51c44a3930.md) · *opinion*
 - [Ethiopia has a new emperor](3d196191-2a78-4063-93ce-4ee2f0c796ca.md) · *world*
+- [Trump’s reckless trifecta of wars of choice](9888b46f-2f49-4f82-b2ef-042278aa6edc.md) · *home*
+- [Why did the US really attack Cuba?](e2148a65-1d10-4fa3-b307-3aa721a56f18.md) · *home*
+- [Anthropic disables hidden Claude fraud test after spyware accusations](7cd8d8f7-c5e3-4e42-93fa-480dce840b23.md) · *home*
+- [Democrats have limited options to quickly halt Donald Trump’s Cuba campaign](1ad4101b-8270-4b7b-b359-288cb481b2c1.md) · *home*

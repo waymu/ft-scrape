@@ -6275,5 +6275,37 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "1ad4101b-8270-4b7b-b359-288cb481b2c1": {
+    "firstSeen": "2026-12-29T18:16:20.168Z",
+    "feed": "home",
+    "title": "Democrats have limited options to quickly halt Trump’s Cuba campaign",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "e2148a65-1d10-4fa3-b307-3aa721a56f18": {
+    "firstSeen": "2026-12-29T18:16:20.168Z",
+    "feed": "home",
+    "title": "Why did the US really attack Cuba?",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "9888b46f-2f49-4f82-b2ef-042278aa6edc": {
+    "firstSeen": "2026-12-29T18:16:20.168Z",
+    "feed": "home",
+    "title": "Trump’s reckless trifecta of wars of choice",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "7cd8d8f7-c5e3-4e42-93fa-480dce840b23": {
+    "firstSeen": "2026-12-29T18:16:20.168Z",
+    "feed": "home",
+    "title": "Anthropic disables hidden Claude fraud test after spyware accusations",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
