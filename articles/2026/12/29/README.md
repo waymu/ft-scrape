@@ -1,6 +1,6 @@
 # 2026-12-29
 
-28 articles · [December 2026](../README.md)
+30 articles · [December 2026](../README.md)
 
 - [How an Aussie digger became a test case down under](9a76f9fb-48b5-483c-b9ee-180e1e4322c1.md) · *opinion*
 - [Chinese stock markets hit by ‘absolutely brutal’ tech sell-off in 2026](170875c3-557b-4b06-a8a9-0150c325d6c0.md) · *home* (equities)
@@ -30,3 +30,5 @@
 - [Brazil’s corporate defaults reach highest level in a decade](0b200d1e-268f-41bc-ac08-eb90c0356588.md) · *world*
 - [Liberty Global to sell stake in Belgian unit ahead of Ziggo listing](2fece22d-2002-4327-afda-dcd588b94f84.md) · *markets*
 - [Cuba — and Trump’s craving to appear strong](d8df3b47-31d2-483b-aa80-14a75e08e8b0.md) · *home*
+- [Discount retailer Poundstretcher on brink of collapse](e125e56b-3634-4773-a733-35924e84f175.md) · *companies*
+- [Billionaire trader Chris Rokos paid himself £132mn this year](cfae96eb-024c-42cd-9f24-e0a87fdfa625.md) · *companies*
