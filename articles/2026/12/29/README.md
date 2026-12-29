@@ -1,7 +1,8 @@
 # 2026-12-29
 
-41 articles · [December 2026](../README.md)
+43 articles · [December 2026](../README.md)
 
+- [FT Crossword: Number 18,571](2abe0ab5-73c8-46d6-9161-0a9204ba9138.md) · *ft*
 - [How an Aussie digger became a test case down under](9a76f9fb-48b5-483c-b9ee-180e1e4322c1.md) · *opinion*
 - [Chinese stock markets hit by ‘absolutely brutal’ tech sell-off in 2026](170875c3-557b-4b06-a8a9-0150c325d6c0.md) · *home* (equities)
 - [The six leaders running Cuba](5153bebc-6f3d-48c0-adc4-ad0711c36b72.md) · *home*
@@ -11,6 +12,7 @@
 - [UK urged to stockpile critical minerals from old batteries](2b059305-76d0-4a0a-991a-94e54a2a46c1.md) · *world*
 - [Tempted to keep the holiday going — in Costa Rica?](84026622-55ce-4a20-af1d-e1e422f0e2b2.md) · *world*
 - [Tanker profits soar as freight rates hit records amid conflicts and droughts](72d3fbd6-3511-476d-9477-6d137de86b6b.md) · *world*
+- [Filmmaker Marine Atlan on La Gradiva: ‘When I saw 20 teenagers together, I realised my mistake!’](d7402ccd-c328-40fe-a62f-d725e60e642d.md) · *ft*
 - [Why Copenhagen is the coolest place to knit](6ebd4c64-5dfc-4386-baca-1c495d3d1027.md) · *world*
 - [Civil service numbers hit 21-year high despite Labour’s vow of cuts](1827a37c-a29c-4b38-98df-320791fba715.md) · *world*
 - [10 ‘grey swans’ for markets in 2027](2ec0916f-3e6b-42b9-9f41-86987fb46fc2.md) · *markets* (equities)
