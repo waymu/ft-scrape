@@ -6243,5 +6243,37 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "ae8d8fb4-2900-4a9e-9b3c-f12cb0bc8a08": {
+    "firstSeen": "2026-12-29T15:16:22.059Z",
+    "feed": "home",
+    "title": "Wall Street banks shrug off IPO trading weakness with fee bonanza",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "3d196191-2a78-4063-93ce-4ee2f0c796ca": {
+    "firstSeen": "2026-12-29T15:16:22.059Z",
+    "feed": "world",
+    "title": "Ethiopia has a new emperor",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "42597b8f-3f5a-413d-ab12-3b95c2cda3ad": {
+    "firstSeen": "2026-12-29T15:16:22.059Z",
+    "feed": "world",
+    "title": "AI-driven megadeals push global M&A above $5tn",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "f82a2127-aba1-4671-a93d-dc51c44a3930": {
+    "firstSeen": "2026-12-29T15:16:22.059Z",
+    "feed": "opinion",
+    "title": "What airlines can do to fix the sputtering engine market",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }

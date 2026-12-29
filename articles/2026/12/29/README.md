@@ -1,6 +1,6 @@
 # 2026-12-29
 
-30 articles · [December 2026](../README.md)
+34 articles · [December 2026](../README.md)
 
 - [How an Aussie digger became a test case down under](9a76f9fb-48b5-483c-b9ee-180e1e4322c1.md) · *opinion*
 - [Chinese stock markets hit by ‘absolutely brutal’ tech sell-off in 2026](170875c3-557b-4b06-a8a9-0150c325d6c0.md) · *home* (equities)
@@ -32,3 +32,7 @@
 - [Cuba — and Trump’s craving to appear strong](d8df3b47-31d2-483b-aa80-14a75e08e8b0.md) · *home*
 - [Discount retailer Poundstretcher on brink of collapse](e125e56b-3634-4773-a733-35924e84f175.md) · *companies*
 - [Billionaire trader Chris Rokos paid himself £132mn this year](cfae96eb-024c-42cd-9f24-e0a87fdfa625.md) · *companies*
+- [AI-driven megadeals push global M&A above $5tn](42597b8f-3f5a-413d-ab12-3b95c2cda3ad.md) · *world*
+- [Wall Street banks shrug off IPO trading weakness with fee bonanza](ae8d8fb4-2900-4a9e-9b3c-f12cb0bc8a08.md) · *home* (equities)
+- [What airlines can do to fix the sputtering engine market](f82a2127-aba1-4671-a93d-dc51c44a3930.md) · *opinion*
+- [Ethiopia has a new emperor](3d196191-2a78-4063-93ce-4ee2f0c796ca.md) · *world*
