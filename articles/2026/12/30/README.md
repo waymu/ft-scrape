@@ -1,6 +1,6 @@
 # 2026-12-30
 
-36 articles · [December 2026](../README.md)
+43 articles · [December 2026](../README.md)
 
 - [Chinese companies expand R&D despite ‘involution’ crackdown](140fafa8-09cf-4947-909d-e0c228be55a0.md) · *world*
 - [North Korea turns to fences, mines and blockades to fortify border with South](86add59d-c1e9-4d06-bcee-7629b4e07011.md) · *world*
@@ -38,3 +38,10 @@
 - [North Korea’s Kim Jong Un avows ‘good feelings’ for Donald Trump](423e79a3-53aa-46c4-bd8a-68420f36de39.md) · *world*
 - [UK house prices fell this year for first time since 2023, says Nationwide](f74a379d-8591-478a-a71c-1516867e243e.md) · *world*
 - [Russia hits Ukraine’s power and water supply hours before two-day ceasefire](dbae4c55-6e23-4605-9f81-a8155e555f5e.md) · *home*
+- [Tech investors power record year for sports team takeovers](236a090e-fb4d-497c-8bac-1222342a4b0e.md) · *world* (technology)
+- [US solar industry fights back against Trump’s renewables crackdown](088b64d3-0010-493e-9626-eecb4b45d060.md) · *world*
+- [How to thrive in volatile markets](6a94a2ee-cba9-410a-ad85-e7d09ef7e2d9.md) · *opinion* (equities, ft-view)
+- [US debt crisis may be only way to force fiscal reform, warns senator](85182ddc-ec1a-43df-a5f3-0d7d9291bbe5.md) · *home*
+- [Denise Coates payout rises to £275mn even as Bet365 growth stalls](a6081b4c-8b71-4a38-b1d6-4525a47da41d.md) · *companies*
+- [Germany blames Russia for foiled arson attack on key defence supplier](057767b7-7e3d-4bc8-ad5b-579c58d4658d.md) · *home*
+- [British indie films miss out on £1bn cinema revival](e2ae6b2b-227f-4280-964f-a90ed652b7c6.md) · *world*

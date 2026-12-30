@@ -6675,5 +6675,61 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "057767b7-7e3d-4bc8-ad5b-579c58d4658d": {
+    "firstSeen": "2026-12-30T12:02:21.576Z",
+    "feed": "home",
+    "title": "Germany blames Russia for foiled arson attack on key defence supplier",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "85182ddc-ec1a-43df-a5f3-0d7d9291bbe5": {
+    "firstSeen": "2026-12-30T12:02:21.576Z",
+    "feed": "home",
+    "title": "US debt crisis may be only way to force fiscal reform, warns senator",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "e2ae6b2b-227f-4280-964f-a90ed652b7c6": {
+    "firstSeen": "2026-12-30T12:02:21.576Z",
+    "feed": "world",
+    "title": "British indie films miss out on £1bn cinema revival",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "088b64d3-0010-493e-9626-eecb4b45d060": {
+    "firstSeen": "2026-12-30T12:02:21.576Z",
+    "feed": "world",
+    "title": "US solar industry fights back against Trump’s renewables crackdown",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "236a090e-fb4d-497c-8bac-1222342a4b0e": {
+    "firstSeen": "2026-12-30T12:02:21.576Z",
+    "feed": "world",
+    "title": "Tech investors power record year for sports team takeovers",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "a6081b4c-8b71-4a38-b1d6-4525a47da41d": {
+    "firstSeen": "2026-12-30T12:02:21.576Z",
+    "feed": "companies",
+    "title": "Denise Coates payout rises to £275mn even as Bet365 growth stalls",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "6a94a2ee-cba9-410a-ad85-e7d09ef7e2d9": {
+    "firstSeen": "2026-12-30T12:02:21.576Z",
+    "feed": "opinion",
+    "title": "How to thrive in volatile markets",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
