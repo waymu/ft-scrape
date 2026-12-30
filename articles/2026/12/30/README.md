@@ -1,6 +1,6 @@
 # 2026-12-30
 
-54 articles · [December 2026](../README.md)
+56 articles · [December 2026](../README.md)
 
 - [Chinese companies expand R&D despite ‘involution’ crackdown](140fafa8-09cf-4947-909d-e0c228be55a0.md) · *world*
 - [North Korea turns to fences, mines and blockades to fortify border with South](86add59d-c1e9-4d06-bcee-7629b4e07011.md) · *world*
@@ -54,5 +54,7 @@
 - [Documentaries in 2026: you can see everything and still learn nothing](cb8ee4e3-2adb-4422-a483-51e46065acb3.md) · *opinion*
 - [UAE to try Flydubai co-pilot for terrorism](47c1b68c-7286-4cff-a08e-fda5ed9de386.md) · *world*
 - [Kering CEO apologises after describing top Gucci customers as ‘cows to be milked’](8110d108-6e20-4e38-9283-b09c7b2e0463.md) · *home*
+- [China advanced options to assault Taiwan, says Pentagon](552872be-eb20-4701-b502-966645aa9b8d.md) · *world*
 - [Oil shocks, AI jitters and a crypto crash — 2026 in charts](55277b24-a341-446d-aaf7-90c57b4c020e.md) · *home* (equities)
 - [US strikes won’t deliver a brighter future for Cuba](ebb38f9d-05be-4d36-a44c-45fff3ea6fde.md) · *home*
+- [Iran accuses Israel of assassinating scientist](f2d9760e-312f-456b-bc14-cfa251d2a426.md) · *world*

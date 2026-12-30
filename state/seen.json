@@ -6819,5 +6819,21 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "f2d9760e-312f-456b-bc14-cfa251d2a426": {
+    "firstSeen": "2026-12-30T17:02:32.942Z",
+    "feed": "world",
+    "title": "Iran accuses Israel of assassinating scientist",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "552872be-eb20-4701-b502-966645aa9b8d": {
+    "firstSeen": "2026-12-30T17:02:32.942Z",
+    "feed": "world",
+    "title": "China advanced options to assault Taiwan, says Pentagon",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
