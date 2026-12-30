@@ -6651,5 +6651,13 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "423e79a3-53aa-46c4-bd8a-68420f36de39": {
+    "firstSeen": "2026-12-30T07:02:14.255Z",
+    "feed": "world",
+    "title": "North Korea’s Kim avows ‘good feelings’ for Trump as he condemns Cuba strike",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }

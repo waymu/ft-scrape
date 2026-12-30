@@ -1,6 +1,6 @@
 # 2026-12-30
 
-33 articles · [December 2026](../README.md)
+34 articles · [December 2026](../README.md)
 
 - [Chinese companies expand R&D despite ‘involution’ crackdown](140fafa8-09cf-4947-909d-e0c228be55a0.md) · *world*
 - [North Korea turns to fences, mines and blockades to fortify border with South](86add59d-c1e9-4d06-bcee-7629b4e07011.md) · *world*
@@ -35,3 +35,4 @@
 - [Marco Rubio and the political perils of Trump’s Cuba offensive](6bab2bed-ee8f-43be-a235-b0e08339aef5.md) · *home*
 - [Donald Trump is ravaging the Cuban economy — and making it more reliant on the US](7b119ea3-322b-4245-82ff-5978c5077f46.md) · *home*
 - [Bitcoin heads for worst year since FTX collapse over encryption fears](d0437e9e-4a48-422f-8aa9-c0b269c902b7.md) · *markets*
+- [North Korea’s Kim Jong Un avows ‘good feelings’ for Donald Trump](423e79a3-53aa-46c4-bd8a-68420f36de39.md) · *world*
