@@ -1,6 +1,6 @@
 # 2026-12-30
 
-56 articles · [December 2026](../README.md)
+57 articles · [December 2026](../README.md)
 
 - [Chinese companies expand R&D despite ‘involution’ crackdown](140fafa8-09cf-4947-909d-e0c228be55a0.md) · *world*
 - [North Korea turns to fences, mines and blockades to fortify border with South](86add59d-c1e9-4d06-bcee-7629b4e07011.md) · *world*
@@ -58,3 +58,4 @@
 - [Oil shocks, AI jitters and a crypto crash — 2026 in charts](55277b24-a341-446d-aaf7-90c57b4c020e.md) · *home* (equities)
 - [US strikes won’t deliver a brighter future for Cuba](ebb38f9d-05be-4d36-a44c-45fff3ea6fde.md) · *home*
 - [Iran accuses Israel of assassinating scientist](f2d9760e-312f-456b-bc14-cfa251d2a426.md) · *world*
+- [Cuba’s ‘reopening’ trade is not for the faint of heart](63a2e1ad-1f5b-4ed8-b84a-5360de71f20b.md) · *world*
