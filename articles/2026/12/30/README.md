@@ -1,6 +1,6 @@
 # 2026-12-30
 
-43 articles · [December 2026](../README.md)
+44 articles · [December 2026](../README.md)
 
 - [Chinese companies expand R&D despite ‘involution’ crackdown](140fafa8-09cf-4947-909d-e0c228be55a0.md) · *world*
 - [North Korea turns to fences, mines and blockades to fortify border with South](86add59d-c1e9-4d06-bcee-7629b4e07011.md) · *world*
@@ -45,3 +45,4 @@
 - [Denise Coates payout rises to £275mn even as Bet365 growth stalls](a6081b4c-8b71-4a38-b1d6-4525a47da41d.md) · *companies*
 - [Germany blames Russia for foiled arson attack on key defence supplier](057767b7-7e3d-4bc8-ad5b-579c58d4658d.md) · *home*
 - [British indie films miss out on £1bn cinema revival](e2ae6b2b-227f-4280-964f-a90ed652b7c6.md) · *world*
+- [Cuba’s president says he will not ‘kneel before the empire’ after US strikes](aa5e67e8-2f99-41c6-a0a2-dbecb10d1413.md) · *home*
