@@ -6739,5 +6739,45 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "dbfcb8c8-cc6e-4e2b-8559-e4dfa7d7841e": {
+    "firstSeen": "2026-12-30T14:02:24.906Z",
+    "feed": "world",
+    "title": "Turkey removes Russian missiles in bid to secure US F-35 jets",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "6cd08a58-e98e-4795-9ab3-cc37560d3ef0": {
+    "firstSeen": "2026-12-30T14:02:24.906Z",
+    "feed": "world",
+    "title": "Japan’s SMFG to take control of India’s Yes Bank in $5.7bn deal",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "d48689bc-896b-49d0-af7d-1a6423838a2e": {
+    "firstSeen": "2026-12-30T14:02:24.906Z",
+    "feed": "companies",
+    "title": "George Soros gives Open Society Foundations control of family office",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "bd04fe55-0173-41f9-b2aa-ca587ab2e596": {
+    "firstSeen": "2026-12-30T14:02:24.906Z",
+    "feed": "companies",
+    "title": "Wall Street’s elite investment banks leave rivals in the dust",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "cbaea65d-0888-4ee0-a5b6-5f30a07244d9": {
+    "firstSeen": "2026-12-30T14:02:24.906Z",
+    "feed": "companies",
+    "title": "Reckitt settles majority of baby formula claims for $425mn",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }

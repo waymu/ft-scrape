@@ -1,6 +1,6 @@
 # 2026-12-30
 
-44 articles · [December 2026](../README.md)
+49 articles · [December 2026](../README.md)
 
 - [Chinese companies expand R&D despite ‘involution’ crackdown](140fafa8-09cf-4947-909d-e0c228be55a0.md) · *world*
 - [North Korea turns to fences, mines and blockades to fortify border with South](86add59d-c1e9-4d06-bcee-7629b4e07011.md) · *world*
@@ -45,4 +45,9 @@
 - [Denise Coates payout rises to £275mn even as Bet365 growth stalls](a6081b4c-8b71-4a38-b1d6-4525a47da41d.md) · *companies*
 - [Germany blames Russia for foiled arson attack on key defence supplier](057767b7-7e3d-4bc8-ad5b-579c58d4658d.md) · *home*
 - [British indie films miss out on £1bn cinema revival](e2ae6b2b-227f-4280-964f-a90ed652b7c6.md) · *world*
+- [Japan’s SMFG to take control of India’s Yes Bank in $5.7bn deal](6cd08a58-e98e-4795-9ab3-cc37560d3ef0.md) · *world*
 - [Cuba’s president says he will not ‘kneel before the empire’ after US strikes](aa5e67e8-2f99-41c6-a0a2-dbecb10d1413.md) · *home*
+- [Turkey removes Russian missiles in bid to secure US F-35 jets](dbfcb8c8-cc6e-4e2b-8559-e4dfa7d7841e.md) · *world*
+- [Reckitt settles majority of baby formula claims for $425mn](cbaea65d-0888-4ee0-a5b6-5f30a07244d9.md) · *companies*
+- [Wall Street’s elite investment banks leave rivals in the dust](bd04fe55-0173-41f9-b2aa-ca587ab2e596.md) · *companies*
+- [George Soros gives Open Society Foundations control of family office](d48689bc-896b-49d0-af7d-1a6423838a2e.md) · *companies*
