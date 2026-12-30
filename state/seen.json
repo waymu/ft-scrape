@@ -6795,5 +6795,29 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "55277b24-a341-446d-aaf7-90c57b4c020e": {
+    "firstSeen": "2026-12-30T16:02:22.540Z",
+    "feed": "home",
+    "title": "Oil shocks, AI jitters and a crypto crash — 2026 in charts",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "ebb38f9d-05be-4d36-a44c-45fff3ea6fde": {
+    "firstSeen": "2026-12-30T16:02:22.540Z",
+    "feed": "home",
+    "title": "US strikes won’t deliver a brighter future for Cuba",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "8110d108-6e20-4e38-9283-b09c7b2e0463": {
+    "firstSeen": "2026-12-30T16:02:22.540Z",
+    "feed": "home",
+    "title": "Kering CEO apologises after describing top Gucci customers as ‘cows to be milked’",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
