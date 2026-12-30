@@ -6859,5 +6859,21 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "6310144b-27b6-4157-816e-99761d277ee7": {
+    "firstSeen": "2026-12-30T23:02:36.016Z",
+    "feed": "home",
+    "title": "US urges companies to accelerate efforts to upgrade encryption",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "842a22c9-5f6c-45b8-bfcf-2c13a722943b": {
+    "firstSeen": "2026-12-30T23:02:36.016Z",
+    "feed": "world",
+    "title": "Head of ONS and Lloyds chief executive receive New Year honours",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }

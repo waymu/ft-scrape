@@ -1,6 +1,6 @@
 # 2026-12-30
 
-75 articles · [December 2026](../README.md)
+77 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,572](e822b67c-fa87-40e5-9df1-93e74f69089e.md) · *ft*
 - [Chinese companies expand R&D despite ‘involution’ crackdown](140fafa8-09cf-4947-909d-e0c228be55a0.md) · *world*
@@ -77,3 +77,5 @@
 - [Cuba’s ‘reopening’ trade is not for the faint of heart](63a2e1ad-1f5b-4ed8-b84a-5360de71f20b.md) · *world*
 - [Law firm fired lawyer accused of targeting US diplomats for China](5b8c4e9c-73f3-4a28-a268-1627f53329ef.md) · *world*
 - [US stocks slip after Fed minutes hint at further interest rate rises](f68a9c97-3391-4b6b-9108-01383187b6bf.md) · *home* (equities)
+- [US urges companies to accelerate efforts to upgrade encryption](6310144b-27b6-4157-816e-99761d277ee7.md) · *home*
+- [Head of ONS and Lloyds chief executive receive New Year honours](842a22c9-5f6c-45b8-bfcf-2c13a722943b.md) · *world*
