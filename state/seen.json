@@ -6395,5 +6395,21 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "0cda034c-f23b-4298-8b4f-45b21b93f6de": {
+    "firstSeen": "2026-12-30T02:16:31.834Z",
+    "feed": "world",
+    "title": "Japanese stock market suffers worst year for listings in over a decade",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "bf0f2ff4-aa0a-481d-81d5-436d28b20354": {
+    "firstSeen": "2026-12-30T02:16:31.834Z",
+    "feed": "world",
+    "title": "From The Economics Show: The right way to tax the rich",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
