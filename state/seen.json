@@ -6843,5 +6843,13 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "5b8c4e9c-73f3-4a28-a268-1627f53329ef": {
+    "firstSeen": "2026-12-30T19:02:32.579Z",
+    "feed": "world",
+    "title": "Law firm fired lawyer accused of targeting US diplomats for China",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
