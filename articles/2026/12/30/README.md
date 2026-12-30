@@ -1,11 +1,21 @@
 # 2026-12-30
 
-58 articles · [December 2026](../README.md)
+74 articles · [December 2026](../README.md)
 
+- [FT Crossword: Number 18,572](e822b67c-fa87-40e5-9df1-93e74f69089e.md) · *ft*
 - [Chinese companies expand R&D despite ‘involution’ crackdown](140fafa8-09cf-4947-909d-e0c228be55a0.md) · *world*
 - [North Korea turns to fences, mines and blockades to fortify border with South](86add59d-c1e9-4d06-bcee-7629b4e07011.md) · *world*
+- [Letter: Why care services in the Scottish Borders succeed](3fa9c573-1cec-4a51-adfe-c6c6154c1cc9.md) · *ft*
+- [Letter: A cultural label to avoid](7642647d-cb74-4b98-ac72-62510dce5745.md) · *ft*
+- [Letter: A litany of rip-offs, scandals and governance failures](11bd6b16-1e80-4aba-8eef-15756238c947.md) · *ft*
+- [Letter: Treasury did the opposite for mineworkers’ scheme](37a45028-3ddf-4954-baa4-f4fe1f9954b9.md) · *ft*
+- [Letter: How UK involves Africa in its G20 presidency](bfc99be6-ffb4-4b68-8aa6-dad054e7dcc1.md) · *ft*
+- [Letter: Cuban gamble to secure a president’s place in history](362ec76e-3f5b-42a9-a0c1-570a62c2b610.md) · *ft*
+- [Letter: Taking time out: from de Gaulle to Mowgli](9db8e6bc-240c-419b-974a-3bdb118ea82e.md) · *ft*
+- [Letter: Batteries are prime example of how the EU depends on China](6b9a35ba-e131-4aa7-a592-6a74eb1ab34d.md) · *martin-wolf*
 - [Japanese stock market suffers worst year for listings in over a decade](0cda034c-f23b-4298-8b4f-45b21b93f6de.md) · *world* (equities)
 - [Donald Trump says US in ‘extremely good talks’ with Cuba](028b0142-28f4-4926-862e-090b3958622e.md) · *home*
+- [Hiroshi Suzuki: ‘Nobody told me that this is outrageous for an ambassador’](01f749a7-d242-479a-bac7-8ea1d628b38c.md) · *ft*
 - [Revisiting our estimates for the Fed’s neutral rate](7c2b5186-3fde-4e9c-b0d8-00eba6c6a688.md) · *world*
 - [China warns Mongolia over 11-year-old’s elevation as Buddhist leader](5f964324-92e3-4fca-937a-4e2c3e077e8c.md) · *world*
 - [An FT podcast pick: Try The Rachman Review](591afbc5-2a73-4175-80fc-08d90ab82a61.md) · *world*
@@ -18,6 +28,7 @@
 - [Europe struggles to secure place at talks on Russia-Ukraine war](d119bced-b325-4cf8-be99-5f53151d0abd.md) · *home*
 - [What will you be drinking in 2027?](b5b01857-c13d-464b-b349-e8e319f2cb59.md) · *world*
 - [How A7 became the Kremlin’s favourite money launderer](70e3d1df-0d74-40a1-848f-1680c4747a46.md) · *home*
+- [What to read in 2027](69ac5872-84d9-4483-90d6-7b8e3a11c6f6.md) · *ft*
 - [Big Tech’s thirst for water](2deac32a-b12d-4577-84ec-f5a3d7fa9c9e.md) · *companies*
 - [German electricity grid faces hostile attacks ‘every day’](b4bb85ad-e255-4aa7-978e-79908f454471.md) · *world*
 - [Tariff fears drive record traffic at critical US port for Asian imports](618538c1-015b-42b5-af32-dd4cd960082d.md) · *world*
@@ -32,9 +43,14 @@
 - [The intellectual property ladder](963cfcc6-bd41-41a8-ae9c-55a7f26013ba.md) · *opinion*
 - [How software groups are gearing up for the AI era](813bacd6-d390-4201-bb1a-be5ca6a34d8b.md) · *world*
 - [Dog days for the pet health market](b45dadd4-3830-44a9-9be7-10f61fcddcd0.md) · *world*
+- [The problem with the multiverse theory of art collecting](9c8150c5-ae4e-48c2-b58a-1c70ef14e238.md) · *ft*
 - [Marco Rubio and the political perils of Trump’s Cuba offensive](6bab2bed-ee8f-43be-a235-b0e08339aef5.md) · *home*
 - [Donald Trump is ravaging the Cuban economy — and making it more reliant on the US](7b119ea3-322b-4245-82ff-5978c5077f46.md) · *home*
 - [Bitcoin heads for worst year since FTX collapse over encryption fears](d0437e9e-4a48-422f-8aa9-c0b269c902b7.md) · *markets*
+- [Transcript: The monopoly behind Monopoly — with Tim Harford](65e8d0ff-5c98-4e3f-92ae-f2a038be6471.md) · *gillian-tett*
+- [The wonderful world of dumplings — a recipe special](174150c3-fcaf-45a8-a461-7f83ec330de6.md) · *ft*
+- [Transcript: Why did the US really attack Cuba?](d83d2c54-cfed-43e1-a327-dda9596b32a0.md) · *ft*
+- [Transcript: What next for tech in 2027?](92b0fae4-0ca5-4f06-bf1d-ee6f04539828.md) · *ft*
 - [North Korea’s Kim Jong Un avows ‘good feelings’ for Donald Trump](423e79a3-53aa-46c4-bd8a-68420f36de39.md) · *world*
 - [UK house prices fell this year for first time since 2023, says Nationwide](f74a379d-8591-478a-a71c-1516867e243e.md) · *world*
 - [Russia hits Ukraine’s power and water supply hours before two-day ceasefire](dbae4c55-6e23-4605-9f81-a8155e555f5e.md) · *home*
