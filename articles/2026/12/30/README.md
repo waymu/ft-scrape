@@ -1,6 +1,6 @@
 # 2026-12-30
 
-49 articles · [December 2026](../README.md)
+51 articles · [December 2026](../README.md)
 
 - [Chinese companies expand R&D despite ‘involution’ crackdown](140fafa8-09cf-4947-909d-e0c228be55a0.md) · *world*
 - [North Korea turns to fences, mines and blockades to fortify border with South](86add59d-c1e9-4d06-bcee-7629b4e07011.md) · *world*
@@ -51,3 +51,5 @@
 - [Reckitt settles majority of baby formula claims for $425mn](cbaea65d-0888-4ee0-a5b6-5f30a07244d9.md) · *companies*
 - [Wall Street’s elite investment banks leave rivals in the dust](bd04fe55-0173-41f9-b2aa-ca587ab2e596.md) · *companies*
 - [George Soros gives Open Society Foundations control of family office](d48689bc-896b-49d0-af7d-1a6423838a2e.md) · *companies*
+- [Documentaries in 2026: you can see everything and still learn nothing](cb8ee4e3-2adb-4422-a483-51e46065acb3.md) · *opinion*
+- [UAE to try Flydubai co-pilot for terrorism](47c1b68c-7286-4cff-a08e-fda5ed9de386.md) · *world*

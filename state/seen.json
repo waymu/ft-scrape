@@ -6779,5 +6779,21 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "47c1b68c-7286-4cff-a08e-fda5ed9de386": {
+    "firstSeen": "2026-12-30T15:02:25.748Z",
+    "feed": "world",
+    "title": "UAE to try Flydubai co-pilot for terrorism",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "cb8ee4e3-2adb-4422-a483-51e46065acb3": {
+    "firstSeen": "2026-12-30T15:02:25.748Z",
+    "feed": "opinion",
+    "title": "Documentaries in 2026: you can see everything and still learn nothing",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
