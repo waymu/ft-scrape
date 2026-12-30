@@ -6411,5 +6411,13 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "028b0142-28f4-4926-862e-090b3958622e": {
+    "firstSeen": "2026-12-30T03:02:05.556Z",
+    "feed": "home",
+    "title": "Trump says US in ‘extremely good talks’ with Cuba",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
