@@ -1,6 +1,6 @@
 # 2026-12-30
 
-34 articles · [December 2026](../README.md)
+36 articles · [December 2026](../README.md)
 
 - [Chinese companies expand R&D despite ‘involution’ crackdown](140fafa8-09cf-4947-909d-e0c228be55a0.md) · *world*
 - [North Korea turns to fences, mines and blockades to fortify border with South](86add59d-c1e9-4d06-bcee-7629b4e07011.md) · *world*
@@ -36,3 +36,5 @@
 - [Donald Trump is ravaging the Cuban economy — and making it more reliant on the US](7b119ea3-322b-4245-82ff-5978c5077f46.md) · *home*
 - [Bitcoin heads for worst year since FTX collapse over encryption fears](d0437e9e-4a48-422f-8aa9-c0b269c902b7.md) · *markets*
 - [North Korea’s Kim Jong Un avows ‘good feelings’ for Donald Trump](423e79a3-53aa-46c4-bd8a-68420f36de39.md) · *world*
+- [UK house prices fell this year for first time since 2023, says Nationwide](f74a379d-8591-478a-a71c-1516867e243e.md) · *world*
+- [Russia hits Ukraine’s power and water supply hours before two-day ceasefire](dbae4c55-6e23-4605-9f81-a8155e555f5e.md) · *home*

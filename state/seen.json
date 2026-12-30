@@ -6659,5 +6659,21 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "dbae4c55-6e23-4605-9f81-a8155e555f5e": {
+    "firstSeen": "2026-12-30T10:02:21.017Z",
+    "feed": "home",
+    "title": "Russia hits Ukraine’s power and water supply hours before two-day ceasefire",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "f74a379d-8591-478a-a71c-1516867e243e": {
+    "firstSeen": "2026-12-30T10:02:21.017Z",
+    "feed": "world",
+    "title": "UK house prices fell this year for first time since 2023, says Nationwide",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
