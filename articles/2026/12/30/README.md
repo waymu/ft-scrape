@@ -1,6 +1,6 @@
 # 2026-12-30
 
-77 articles · [December 2026](../README.md)
+79 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,572](e822b67c-fa87-40e5-9df1-93e74f69089e.md) · *ft*
 - [Chinese companies expand R&D despite ‘involution’ crackdown](140fafa8-09cf-4947-909d-e0c228be55a0.md) · *world*
@@ -58,9 +58,11 @@
 - [US solar industry fights back against Trump’s renewables crackdown](088b64d3-0010-493e-9626-eecb4b45d060.md) · *world*
 - [How to thrive in volatile markets](6a94a2ee-cba9-410a-ad85-e7d09ef7e2d9.md) · *opinion* (equities, ft-view)
 - [US debt crisis may be only way to force fiscal reform, warns senator](85182ddc-ec1a-43df-a5f3-0d7d9291bbe5.md) · *home*
+- [Two chess games against the all-time greats Bobby Fischer and Mikhail Botvinnik](5d71741f-587f-4d0b-bb90-feaf19c4d5cc.md) · *ft*
 - [Denise Coates payout rises to £275mn even as Bet365 growth stalls](a6081b4c-8b71-4a38-b1d6-4525a47da41d.md) · *companies*
 - [Germany blames Russia for foiled arson attack on key defence supplier](057767b7-7e3d-4bc8-ad5b-579c58d4658d.md) · *home*
 - [British indie films miss out on £1bn cinema revival](e2ae6b2b-227f-4280-964f-a90ed652b7c6.md) · *world*
+- [Murmurs from the Hills by Scholastique Mukasonga — tales from Rwanda’s rich past](38139f5c-8520-4792-972b-06fc17c04632.md) · *ft*
 - [Japan’s SMFG to take control of India’s Yes Bank in $5.7bn deal](6cd08a58-e98e-4795-9ab3-cc37560d3ef0.md) · *world*
 - [Cuba’s president says he will not ‘kneel before the empire’ after US strikes](aa5e67e8-2f99-41c6-a0a2-dbecb10d1413.md) · *home*
 - [Turkey removes Russian missiles in bid to secure US F-35 jets](dbfcb8c8-cc6e-4e2b-8559-e4dfa7d7841e.md) · *world*

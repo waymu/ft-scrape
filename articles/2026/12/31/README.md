@@ -1,16 +1,25 @@
 # 2026-12-31
 
-45 articles · [December 2026](../README.md)
+56 articles · [December 2026](../README.md)
 
+- [FT Crossword: Number 18,573](178db776-9d00-4c1a-9219-afcb67e09039.md) · *ft*
 - [Top nickel producer Indonesia facing ‘difficult’ choice over output curbs](74505bc9-c973-489b-803c-5b6fa9fcb57a.md) · *world*
 - [What next for India’s ‘cockroach’ youth movement](b5c1d1d2-7450-458d-aa72-41bcde38517c.md) · *world*
+- [Letter: BBC household levy feels like Alexander at Gordium](87fca1e0-5fba-40d8-9452-bfe3ec8ae097.md) · *ft*
+- [Letter: Here’s a question for pension trustees](de540ad8-930e-46b5-affa-cb86956494df.md) · *ft*
+- [Letter: A ‘museum state’ has some appeal. Pauperism has none](73dace85-564b-483b-893f-e3fb1eb89d45.md) · *ft*
+- [Letter: Good data is how miners win the trust of lenders](40cfb072-0f87-4fb0-9f66-3968f41ba303.md) · *ft*
+- [Letter: Companies must better track AI chip sales](7ec973f5-bdd5-4768-94bf-a8ab9c6fd284.md) · *ft*
 - [Copper jumps after Trump imposes new tariff](3550cf7d-9542-4ab7-ad07-83766778366b.md) · *home*
 - [Oil rises on fears of fresh Iran attack](8926a9f4-670c-436a-afd2-c8eab8d94893.md) · *home*
 - [An FT podcast pick: try The Story of Money](0dd9fe1f-6c0c-4161-a581-32fd214a5be9.md) · *markets* (gillian-tett)
+- [An FT podcast pick: Try The Story of Money](669be57a-1586-470d-84c5-7186261af819.md) · *gillian-tett*
 - [Political Fix: The year ahead – how much of 2027 can Andy Burnham control?](8af1fbbc-f2d1-4eeb-b428-7a39a5aa02d2.md) · *world*
 - [Trump-backed UN food aid chief seeks $520mn for Sudan](7a78373b-ab0c-4146-b450-160561c27de9.md) · *world*
+- [New year, new pan: the best ‘non-toxic’ cookware](b62d699e-f38a-4748-a9e9-e720763fe170.md) · *ft*
 - [UK property groups celebrate an unhappy anniversary](7f6ec274-5339-4dac-a9d2-b18561ffae03.md) · *opinion*
 - [Dating apps bet on group events to help users find love](b6a70e80-7f39-4a6f-84c4-db2ce6c8425c.md) · *technology*
+- [Pop albums’ dominant theme in 2026? How hard it is to be a pop star](acfe5c92-36d0-416d-b2b8-b3e6fbd78f0f.md) · *ft*
 - [UK betting exchanges mimic US prediction markets to revive demand](316860dc-c76c-4c66-bb42-0fe147d7abae.md) · *companies*
 - [Inside Hizbollah’s fight to keep its financial empire alive](ff3c6fb1-4cae-418a-aba7-2813f9fe72e7.md) · *world*
 - [Activist short sellers enjoy revival as AI trade unravels](54b703a2-39d9-42c5-94cc-7222caf99e3a.md) · *home* (equities, technology)
@@ -18,6 +27,7 @@
 - [European consumers turn away from Chinese smartphones](13b6b0ec-b710-4040-9116-434d3a7fc440.md) · *world*
 - [Fines from UK financial watchdog fall to lowest since 2007](a4e98f4c-c260-48ee-afb4-e0282dca9de1.md) · *companies*
 - [‘Fortress Europe’ creates hostile trading conditions for UK business](7dd7223a-8755-4724-9b99-b2f9f89ebdbe.md) · *world*
+- [The joy of snogging](47fb6d65-d3a8-45fe-a3ed-ba7cf20ef052.md) · *ft*
 - [Predictions for the world in 2027](04c9176e-7659-44b5-a141-0862b6129a28.md) · *markets* (technology)
 - [Should we marry for tax and legal reasons?](318680fc-f961-4d73-8f5f-d63a8b19a0d7.md) · *world*
 - [Data centre developers pay up to win support from locals](84b9f1f5-aef7-4928-aee5-cdf6ecde97e5.md) · *world*
@@ -37,6 +47,7 @@
 - [Sixth Street and Bayview frontrunners for Aldermore acquisition](bdc7ea55-daa6-40e7-9bc5-787de51f641d.md) · *companies*
 - [Year in a word: hawkish](2aaffb47-efd1-45f4-ba46-36ed8a76c866.md) · *world*
 - [Australia’s biggest retailer takes $650mn Christmas sales hit after hacks](0ca29f2d-4e5d-4edb-8482-a0557559afbf.md) · *world*
+- [Bridge: Preventing opponents from signalling maintains darkness](73c87fbe-e89f-49f6-944e-b68f56298936.md) · *ft*
 - [Q&A: What happens next if you’re in line for car finance compensation?](11cff6c9-36ff-41e1-82c3-6b03ef95089b.md) · *companies*
 - [Channel this dinosaur if you want to compete with China and the US](43aac8aa-5227-409d-9124-b66bc454865e.md) · *world*
 - [Missing the cut: how Wall Street’s bid to revive LIV Golf unravelled](e127fbc7-1ce8-4d12-86cf-592f4e77b16e.md) · *companies*
