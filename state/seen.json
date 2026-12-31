@@ -6891,5 +6891,21 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "8926a9f4-670c-436a-afd2-c8eab8d94893": {
+    "firstSeen": "2026-12-31T05:02:35.667Z",
+    "feed": "home",
+    "title": "Oil rises on fears of fresh Iran attack",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "3550cf7d-9542-4ab7-ad07-83766778366b": {
+    "firstSeen": "2026-12-31T05:02:35.667Z",
+    "feed": "home",
+    "title": "Copper jumps after Trump imposes new tariff",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
