@@ -6907,5 +6907,141 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "a7465965-48c5-4b97-9a77-049198f990a1": {
+    "firstSeen": "2026-12-31T06:02:46.490Z",
+    "feed": "home",
+    "title": "The Democrats’ class warriors coming for Washington",
+    "ok": false,
+    "barrier": null,
+    "attempts": 1
+  },
+  "b5eccd91-de6c-4454-9084-1755a6db3487": {
+    "firstSeen": "2026-12-31T06:02:46.490Z",
+    "feed": "home",
+    "title": "Communist Cuba isolated as Latin allies turn rightwing",
+    "ok": false,
+    "barrier": null,
+    "attempts": 1
+  },
+  "c9b89682-58d8-47b9-90e5-efe8c043aca5": {
+    "firstSeen": "2026-12-31T06:02:46.490Z",
+    "feed": "home",
+    "title": "Companies quiz of the year",
+    "ok": false,
+    "barrier": null,
+    "attempts": 1
+  },
+  "54b703a2-39d9-42c5-94cc-7222caf99e3a": {
+    "firstSeen": "2026-12-31T06:02:46.490Z",
+    "feed": "home",
+    "title": "Activist short sellers enjoy revival as AI trade unravels",
+    "ok": false,
+    "barrier": null,
+    "attempts": 1
+  },
+  "90747535-c5b4-4a80-871f-792f4df55066": {
+    "firstSeen": "2026-12-31T06:02:46.490Z",
+    "feed": "home",
+    "title": "‘Beaten and exhausted’: hedge funds suffer in AI rout",
+    "ok": false,
+    "barrier": null,
+    "attempts": 1
+  },
+  "59741e49-37ce-4e22-8287-28c6b276aa04": {
+    "firstSeen": "2026-12-31T06:02:46.490Z",
+    "feed": "home",
+    "title": "Offshore wind developers threaten to cancel or delay European projects",
+    "ok": false,
+    "barrier": null,
+    "attempts": 1
+  },
+  "cdfd67d5-3ecd-47f8-9827-5bf367d0e473": {
+    "firstSeen": "2026-12-31T06:02:46.490Z",
+    "feed": "markets",
+    "title": "UK stocks’ biggest winners and losers of 2026",
+    "ok": false,
+    "barrier": null,
+    "attempts": 1
+  },
+  "f82cbd14-56ca-46f8-8f42-024631de187a": {
+    "firstSeen": "2026-12-31T06:02:46.490Z",
+    "feed": "markets",
+    "title": "Humans are still needed as AI credit analysis accelerates",
+    "ok": false,
+    "barrier": null,
+    "attempts": 1
+  },
+  "04c9176e-7659-44b5-a141-0862b6129a28": {
+    "firstSeen": "2026-12-31T06:02:46.490Z",
+    "feed": "markets",
+    "title": "Predictions for the world in 2027",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "a4e98f4c-c260-48ee-afb4-e0282dca9de1": {
+    "firstSeen": "2026-12-31T06:02:46.490Z",
+    "feed": "markets",
+    "title": "Fines from UK financial watchdog fall to lowest since 2007",
+    "ok": false,
+    "barrier": null,
+    "attempts": 1
+  },
+  "0dd9fe1f-6c0c-4161-a581-32fd214a5be9": {
+    "firstSeen": "2026-12-31T06:02:46.490Z",
+    "feed": "markets",
+    "title": "An FT podcast pick: try The Story of Money",
+    "ok": false,
+    "barrier": null,
+    "attempts": 1
+  },
+  "02eb1468-3784-48ae-b550-7b6cfb2f1f18": {
+    "firstSeen": "2026-12-31T06:02:46.490Z",
+    "feed": "opinion",
+    "title": "It’s time to give maverick climate technologies a chance",
+    "ok": false,
+    "barrier": null,
+    "attempts": 1
+  },
+  "3a2fe47d-1662-4c3e-a2c6-97a6c820728c": {
+    "firstSeen": "2026-12-31T06:02:46.490Z",
+    "feed": "opinion",
+    "title": "Best of Banx 2026",
+    "ok": false,
+    "barrier": null,
+    "attempts": 1
+  },
+  "9873a0b8-9610-4ceb-8933-0149cd9b2108": {
+    "firstSeen": "2026-12-31T06:02:46.490Z",
+    "feed": "opinion",
+    "title": "Nigella Lawson: Why January is no time for self-denial",
+    "ok": false,
+    "barrier": null,
+    "attempts": 1
+  },
+  "192edf9f-9911-4572-b393-0d09c65fb3ae": {
+    "firstSeen": "2026-12-31T06:02:46.490Z",
+    "feed": "opinion",
+    "title": "Year in a word: Middle power",
+    "ok": false,
+    "barrier": null,
+    "attempts": 1
+  },
+  "318680fc-f961-4d73-8f5f-d63a8b19a0d7": {
+    "firstSeen": "2026-12-31T06:02:46.490Z",
+    "feed": "opinion",
+    "title": "Should we marry for tax and legal reasons?",
+    "ok": false,
+    "barrier": null,
+    "attempts": 1
+  },
+  "7f6ec274-5339-4dac-a9d2-b18561ffae03": {
+    "firstSeen": "2026-12-31T06:02:46.490Z",
+    "feed": "opinion",
+    "title": "UK property groups celebrate an unhappy anniversary",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
