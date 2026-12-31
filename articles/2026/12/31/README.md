@@ -1,6 +1,6 @@
 # 2026-12-31
 
-56 articles · [December 2026](../README.md)
+57 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,573](178db776-9d00-4c1a-9219-afcb67e09039.md) · *ft*
 - [Top nickel producer Indonesia facing ‘difficult’ choice over output curbs](74505bc9-c973-489b-803c-5b6fa9fcb57a.md) · *world*
@@ -58,3 +58,4 @@
 - [The AI Shift: Our predictions for impact on jobs and work in 2027](aacdf003-92ee-4454-9690-84b275501411.md) · *technology*
 - [Groq seeks to dismiss employee lawsuit over $20bn Nvidia licensing deal](bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d.md) · *home*
 - [Canada faces looming Trump tariff deadline](84a0eb67-c37c-427c-9ffa-6889de124063.md) · *world*
+- [US stocks post slim gains in worst year since 2022](7c30454e-41ca-47d1-a855-e5093e6a6459.md) · *home* (equities, technology)
