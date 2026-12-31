@@ -1,6 +1,6 @@
 # 2026-12-31
 
-42 articles · [December 2026](../README.md)
+43 articles · [December 2026](../README.md)
 
 - [Top nickel producer Indonesia facing ‘difficult’ choice over output curbs](74505bc9-c973-489b-803c-5b6fa9fcb57a.md) · *world*
 - [What next for India’s ‘cockroach’ youth movement](b5c1d1d2-7450-458d-aa72-41bcde38517c.md) · *world*
@@ -44,3 +44,4 @@
 - [UK energy bills forecast to drop by just 1% in spring after big rise in January](66437e5a-4221-4de6-90e6-cfa28ef09c80.md) · *world*
 - [What horses, rubber and engineers taught China about supply chains](83cc0cec-54c9-4a33-9252-f51cd641ca6d.md) · *world*
 - [My top 10 investing ‘duhs’ of 2026](10bbd699-4882-493e-ab41-cad1e4869f1c.md) · *home*
+- [The AI Shift: Our predictions for impact on jobs and work in 2027](aacdf003-92ee-4454-9690-84b275501411.md) · *technology*
