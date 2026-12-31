@@ -7227,5 +7227,13 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "84a0eb67-c37c-427c-9ffa-6889de124063": {
+    "firstSeen": "2026-12-31T19:02:53.778Z",
+    "feed": "world",
+    "title": "Canada faces looming Trump tariff deadline",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }

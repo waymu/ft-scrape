@@ -1,6 +1,6 @@
 # 2026-12-31
 
-44 articles · [December 2026](../README.md)
+45 articles · [December 2026](../README.md)
 
 - [Top nickel producer Indonesia facing ‘difficult’ choice over output curbs](74505bc9-c973-489b-803c-5b6fa9fcb57a.md) · *world*
 - [What next for India’s ‘cockroach’ youth movement](b5c1d1d2-7450-458d-aa72-41bcde38517c.md) · *world*
@@ -46,3 +46,4 @@
 - [My top 10 investing ‘duhs’ of 2026](10bbd699-4882-493e-ab41-cad1e4869f1c.md) · *home*
 - [The AI Shift: Our predictions for impact on jobs and work in 2027](aacdf003-92ee-4454-9690-84b275501411.md) · *technology*
 - [Groq seeks to dismiss employee lawsuit over $20bn Nvidia licensing deal](bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d.md) · *home*
+- [Canada faces looming Trump tariff deadline](84a0eb67-c37c-427c-9ffa-6889de124063.md) · *world*
