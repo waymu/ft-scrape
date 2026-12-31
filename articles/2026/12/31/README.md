@@ -1,6 +1,6 @@
 # 2026-12-31
 
-40 articles · [December 2026](../README.md)
+42 articles · [December 2026](../README.md)
 
 - [Top nickel producer Indonesia facing ‘difficult’ choice over output curbs](74505bc9-c973-489b-803c-5b6fa9fcb57a.md) · *world*
 - [What next for India’s ‘cockroach’ youth movement](b5c1d1d2-7450-458d-aa72-41bcde38517c.md) · *world*
@@ -42,3 +42,5 @@
 - [Missing the cut: how Wall Street’s bid to revive LIV Golf unravelled](e127fbc7-1ce8-4d12-86cf-592f4e77b16e.md) · *companies*
 - [Happy families make better businesses](2840aa14-640a-4c9d-9028-76968946d2e7.md) · *home*
 - [UK energy bills forecast to drop by just 1% in spring after big rise in January](66437e5a-4221-4de6-90e6-cfa28ef09c80.md) · *world*
+- [What horses, rubber and engineers taught China about supply chains](83cc0cec-54c9-4a33-9252-f51cd641ca6d.md) · *world*
+- [My top 10 investing ‘duhs’ of 2026](10bbd699-4882-493e-ab41-cad1e4869f1c.md) · *home*

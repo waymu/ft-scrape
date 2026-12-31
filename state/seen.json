@@ -7195,5 +7195,21 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "10bbd699-4882-493e-ab41-cad1e4869f1c": {
+    "firstSeen": "2026-12-31T14:02:42.766Z",
+    "feed": "home",
+    "title": "My top 10 investing ‘duhs’ of 2026",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "83cc0cec-54c9-4a33-9252-f51cd641ca6d": {
+    "firstSeen": "2026-12-31T14:02:42.766Z",
+    "feed": "world",
+    "title": "What horses, rubber and engineers taught China about supply chains",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
