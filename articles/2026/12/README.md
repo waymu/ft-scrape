@@ -1,9 +1,10 @@
 # December 2026
 
-2345 articles · [2026](../README.md) · [manifest.jsonl](manifest.jsonl)
+2347 articles · [2026](../README.md) · [manifest.jsonl](manifest.jsonl)
 
 | Day | Articles |
 |---|---|
+| [2026-12-31](31/) | 2 |
 | [2026-12-30](30/) | 77 |
 | [2026-12-29](29/) | 53 |
 | [2026-12-28](28/) | 55 |
@@ -35,6 +36,6 @@
 | [2026-12-02](02/) | 103 |
 | [2026-12-01](01/) | 129 |
 
-**By section** (an article can be in several): (none) 1894 · technology 175 · markets 174 · alphaville 31 · equities 24 · ft-view 14 · lex 13 · martin-wolf 13 · unhedged 11 · gillian-tett 10
+**By section** (an article can be in several): (none) 1895 · markets 175 · technology 175 · alphaville 31 · equities 24 · ft-view 14 · lex 13 · martin-wolf 13 · unhedged 11 · gillian-tett 10
 
-**By source**: sweep 1116 · poll 855 · listing 373 · (unknown) 1
+**By source**: sweep 1116 · poll 857 · listing 373 · (unknown) 1

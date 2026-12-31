@@ -6875,5 +6875,21 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "b5c1d1d2-7450-458d-aa72-41bcde38517c": {
+    "firstSeen": "2026-12-31T01:02:36.436Z",
+    "feed": "world",
+    "title": "What next for India’s ‘cockroach’ youth movement",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "74505bc9-c973-489b-803c-5b6fa9fcb57a": {
+    "firstSeen": "2026-12-31T01:02:36.436Z",
+    "feed": "world",
+    "title": "Top nickel producer Indonesia facing ‘difficult’ choice over output curbs",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
