@@ -7491,5 +7491,21 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "9d9681ef-65b3-48aa-8d2e-a9081c545b38": {
+    "firstSeen": "2027-01-01T16:03:17.818Z",
+    "feed": "home",
+    "title": "Hakeem Jeffries calls for pause of advanced AI models",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "6a555636-8e3b-464d-ba1b-f69d06aa766b": {
+    "firstSeen": "2027-01-01T16:03:17.818Z",
+    "feed": "world",
+    "title": "Farage and Badenoch back away from predictions of 2027 election",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
