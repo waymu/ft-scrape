@@ -7435,5 +7435,45 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "470ddea8-5ff0-41c5-9807-4b1a2f30723d": {
+    "firstSeen": "2027-01-01T12:03:09.466Z",
+    "feed": "home",
+    "title": "AI giants must rapidly report safety breaches under US states’ new laws",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "906eddb5-fccb-4c3d-a3a9-3d966c316a1d": {
+    "firstSeen": "2027-01-01T12:03:09.466Z",
+    "feed": "home",
+    "title": "10 wonderful walks around the world",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "a39a715b-f113-4e21-9c59-83eb1c817cea": {
+    "firstSeen": "2027-01-01T12:03:09.466Z",
+    "feed": "home",
+    "title": "US auto suppliers seek a future beyond the car industry as Trump tariffs bite",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "0c87c9c2-6633-4614-bc2b-a369e2859e49": {
+    "firstSeen": "2027-01-01T12:03:09.466Z",
+    "feed": "opinion",
+    "title": "Do I need a 10-year plan?",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "5e1d8142-226a-4f84-bcd9-d4bc7c91a498": {
+    "firstSeen": "2027-01-01T12:03:09.466Z",
+    "feed": "opinion",
+    "title": "The promise of AI in 2027",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
