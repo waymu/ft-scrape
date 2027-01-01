@@ -1,6 +1,6 @@
 # 2027-01-01
 
-33 articles · [January 2027](../README.md)
+36 articles · [January 2027](../README.md)
 
 - [Lighter beer hits the spot as Australians cut back on booze](c6202b73-e23b-44e2-831e-3607ac971c2f.md) · *world*
 - [Why China is worried about AI’s encryption threat](62a58427-9b1d-4b9e-b87a-68a6b61a485e.md) · *home*
@@ -32,6 +32,9 @@
 - [US auto suppliers seek a future beyond the car industry as Trump tariffs bite](a39a715b-f113-4e21-9c59-83eb1c817cea.md) · *home*
 - [Fiji to turn cemeteries into solar farms](aa8f8209-6896-411e-b60c-175417ec71b2.md) · *companies*
 - [AI giants must rapidly report safety breaches under US states’ new laws](470ddea8-5ff0-41c5-9807-4b1a2f30723d.md) · *home*
+- [Actor Lesley Manville: ‘I don’t want to tiptoe into a role’](cad27cdd-30f8-4877-898c-bdc356647ca9.md) · *home*
 - [Farage and Badenoch back away from predictions of 2027 election](6a555636-8e3b-464d-ba1b-f69d06aa766b.md) · *world*
 - [Trump, Cuba and a recipe for global conflict](065c1514-0498-46a5-a3df-0e6c93dc016a.md) · *home*
 - [Hakeem Jeffries calls for pause of advanced AI models](9d9681ef-65b3-48aa-8d2e-a9081c545b38.md) · *home*
+- [UK withdraws diplomats from Iran as fears rise of new US military strikes](fa0f9e88-429f-482d-9386-7221529e1506.md) · *home*
+- [US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes](7473531f-33d5-4d9e-a89d-22665fa9ad0d.md) · *home*
