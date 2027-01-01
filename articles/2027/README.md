@@ -1,7 +1,7 @@
 # 2027
 
-1 articles · [all years](../README.md)
+2 articles · [all years](../README.md)
 
 | Month | Articles |
 |---|---|
-| [January](01/) | 1 |
+| [January](01/) | 2 |
