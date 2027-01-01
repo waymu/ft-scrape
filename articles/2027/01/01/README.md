@@ -1,6 +1,6 @@
 # 2027-01-01
 
-22 articles · [January 2027](../README.md)
+23 articles · [January 2027](../README.md)
 
 - [Lighter beer hits the spot as Australians cut back on booze](c6202b73-e23b-44e2-831e-3607ac971c2f.md) · *world*
 - [Why China is worried about AI’s encryption threat](62a58427-9b1d-4b9e-b87a-68a6b61a485e.md) · *home*
@@ -24,3 +24,4 @@
 - [Farage is down but he is not yet out](6cb19c28-254b-48a2-b46b-c063d8bae547.md) · *world*
 - [Trump rekindles a decades-old dream for Miami’s Cuban exiles](bb1cc352-1e00-4351-9a54-f9c8a5e05555.md) · *world*
 - [Did we misread the youth mental health crisis?](c5fcd454-3558-4c20-998f-03db45ed1fd8.md) · *home*
+- [Chinese court declares Evergrande onshore unit bankrupt](5f54d767-743f-487e-995e-a39dcabebdfc.md) · *world*
