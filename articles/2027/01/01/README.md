@@ -1,6 +1,6 @@
 # 2027-01-01
 
-29 articles · [January 2027](../README.md)
+30 articles · [January 2027](../README.md)
 
 - [Lighter beer hits the spot as Australians cut back on booze](c6202b73-e23b-44e2-831e-3607ac971c2f.md) · *world*
 - [Why China is worried about AI’s encryption threat](62a58427-9b1d-4b9e-b87a-68a6b61a485e.md) · *home*
@@ -30,4 +30,5 @@
 - [The promise of AI in 2027](5e1d8142-226a-4f84-bcd9-d4bc7c91a498.md) · *opinion* (technology)
 - [Do I need a 10-year plan?](0c87c9c2-6633-4614-bc2b-a369e2859e49.md) · *opinion*
 - [US auto suppliers seek a future beyond the car industry as Trump tariffs bite](a39a715b-f113-4e21-9c59-83eb1c817cea.md) · *home*
+- [Fiji to turn cemeteries into solar farms](aa8f8209-6896-411e-b60c-175417ec71b2.md) · *companies*
 - [AI giants must rapidly report safety breaches under US states’ new laws](470ddea8-5ff0-41c5-9807-4b1a2f30723d.md) · *home*
