@@ -1,6 +1,6 @@
 # 2026-12-31
 
-57 articles · [December 2026](../README.md)
+63 articles · [December 2026](../README.md)
 
 - [FT Crossword: Number 18,573](178db776-9d00-4c1a-9219-afcb67e09039.md) · *ft*
 - [Top nickel producer Indonesia facing ‘difficult’ choice over output curbs](74505bc9-c973-489b-803c-5b6fa9fcb57a.md) · *world*
@@ -51,11 +51,17 @@
 - [Q&A: What happens next if you’re in line for car finance compensation?](11cff6c9-36ff-41e1-82c3-6b03ef95089b.md) · *companies*
 - [Channel this dinosaur if you want to compete with China and the US](43aac8aa-5227-409d-9124-b66bc454865e.md) · *world*
 - [Missing the cut: how Wall Street’s bid to revive LIV Golf unravelled](e127fbc7-1ce8-4d12-86cf-592f4e77b16e.md) · *companies*
+- [La Gradiva film review — low-key coming-of-age marvel may already be the film of the year](b985adce-cc49-4382-aa41-f1189da3a196.md) · *ft*
 - [Happy families make better businesses](2840aa14-640a-4c9d-9028-76968946d2e7.md) · *home*
+- [Make your splashback a work of art](438b0b25-8fb6-42d9-9b65-40f86852afeb.md) · *ft*
+- [My Eliot by Donald Antrim — of possums and psychoactive parsnips](a3583a42-3434-49d8-be48-3bb607407b79.md) · *ft*
 - [UK energy bills forecast to drop by just 1% in spring after big rise in January](66437e5a-4221-4de6-90e6-cfa28ef09c80.md) · *world*
+- [Coward film review — private passions among soldiers on the Belgian front](7f9cd0d4-0be4-4e9c-aba5-d03be7533348.md) · *ft*
 - [What horses, rubber and engineers taught China about supply chains](83cc0cec-54c9-4a33-9252-f51cd641ca6d.md) · *world*
+- [Paper Tiger film review — 1980s New Yorkers make a perilous Russian connection](b4ee2579-b464-44d5-bea2-ace9c25b2f74.md) · *ft*
 - [My top 10 investing ‘duhs’ of 2026](10bbd699-4882-493e-ab41-cad1e4869f1c.md) · *home*
 - [The AI Shift: Our predictions for impact on jobs and work in 2027](aacdf003-92ee-4454-9690-84b275501411.md) · *technology*
 - [Groq seeks to dismiss employee lawsuit over $20bn Nvidia licensing deal](bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d.md) · *home*
 - [Canada faces looming Trump tariff deadline](84a0eb67-c37c-427c-9ffa-6889de124063.md) · *world*
+- [Transcript: Brace yourselves for 2027](75bc9668-e493-4626-a6c9-0fdea8c75be2.md) · *ft*
 - [US stocks post slim gains in worst year since 2022](7c30454e-41ca-47d1-a855-e5093e6a6459.md) · *home* (equities, technology)

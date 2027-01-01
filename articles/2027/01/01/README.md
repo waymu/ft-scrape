@@ -1,7 +1,8 @@
 # 2027-01-01
 
-36 articles · [January 2027](../README.md)
+42 articles · [January 2027](../README.md)
 
+- [FT Crossword: Number 18,574](e1cded3f-e23b-48c1-aa70-6a4d5e53004f.md) · *ft*
 - [Lighter beer hits the spot as Australians cut back on booze](c6202b73-e23b-44e2-831e-3607ac971c2f.md) · *world*
 - [Why China is worried about AI’s encryption threat](62a58427-9b1d-4b9e-b87a-68a6b61a485e.md) · *home*
 - [Trump says ‘nothing imminent’ on Iran](5f3fc329-58a8-4fd6-bba2-ca1a603dd800.md) · *home*
@@ -14,6 +15,7 @@
 - [UN tax chief pushes for global deal on digital services](805e6188-5f3a-4556-a073-e886557c3410.md) · *world*
 - [Switzerland’s surplus bankers: unemployment in sector hits record high](51a1277d-bdf7-4604-a83d-5680abcfea41.md) · *home*
 - [What’s next in fashion in 2027?](74521407-4af8-4424-a1e5-5a9f74e3291c.md) · *companies*
+- [In a troubled market, artists are going back to the table](29c27753-8b58-477b-bf4f-aa16013485f2.md) · *ft*
 - [Major economies set to withstand AI jobs disruption in 2027, FT poll finds](be786d1e-2ac9-4f7f-a899-f5fbe545ae13.md) · *home*
 - [Burnham must raise taxes in 2027 to achieve policy goals, warn economists](60998354-3d75-49d8-a71e-baab61a1eea9.md) · *world*
 - [Robotaxis to arrive in London in 2027 after UK misses 2026 deadline](db1fcb3c-c373-4a75-8dc1-585df36610e9.md) · *world*
@@ -24,13 +26,17 @@
 - [Farage is down but he is not yet out](6cb19c28-254b-48a2-b46b-c063d8bae547.md) · *world*
 - [Trump rekindles a decades-old dream for Miami’s Cuban exiles](bb1cc352-1e00-4351-9a54-f9c8a5e05555.md) · *world*
 - [Did we misread the youth mental health crisis?](c5fcd454-3558-4c20-998f-03db45ed1fd8.md) · *home*
+- [The Twin review — preposterous Netflix show needs twice as much Jamie Dornan to get by](0bb78019-0d14-4387-9068-c7c82453ca9d.md) · *ft*
 - [Chinese court declares Evergrande onshore unit bankrupt](5f54d767-743f-487e-995e-a39dcabebdfc.md) · *world*
 - [China calls on AI developers to ‘control extreme risks’](7d4760de-a28f-4aba-804f-4adae6beb946.md) · *technology*
 - [10 wonderful walks around the world](906eddb5-fccb-4c3d-a3a9-3d966c316a1d.md) · *home*
+- [Word Circle Number 141](2177287f-7d2b-4d4f-b7cb-8773cbde3dbb.md) · *ft*
 - [The promise of AI in 2027](5e1d8142-226a-4f84-bcd9-d4bc7c91a498.md) · *opinion* (technology)
 - [Do I need a 10-year plan?](0c87c9c2-6633-4614-bc2b-a369e2859e49.md) · *opinion*
 - [US auto suppliers seek a future beyond the car industry as Trump tariffs bite](a39a715b-f113-4e21-9c59-83eb1c817cea.md) · *home*
+- [Binary Puzzle Number 141](59ee1646-0e19-4ea4-8436-d99bb9c29c7c.md) · *ft*
 - [Fiji to turn cemeteries into solar farms](aa8f8209-6896-411e-b60c-175417ec71b2.md) · *companies*
+- [Mini Crossword Number 141](53746e9d-e6ae-484c-a80c-449356285b40.md) · *ft*
 - [AI giants must rapidly report safety breaches under US states’ new laws](470ddea8-5ff0-41c5-9807-4b1a2f30723d.md) · *home*
 - [Actor Lesley Manville: ‘I don’t want to tiptoe into a role’](cad27cdd-30f8-4877-898c-bdc356647ca9.md) · *home*
 - [Farage and Badenoch back away from predictions of 2027 election](6a555636-8e3b-464d-ba1b-f69d06aa766b.md) · *world*
