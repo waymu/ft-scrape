@@ -1,6 +1,6 @@
 # 2027-01-01
 
-42 articles · [January 2027](../README.md)
+44 articles · [January 2027](../README.md)
 
 - [FT Crossword: Number 18,574](e1cded3f-e23b-48c1-aa70-6a4d5e53004f.md) · *ft*
 - [Lighter beer hits the spot as Australians cut back on booze](c6202b73-e23b-44e2-831e-3607ac971c2f.md) · *world*
@@ -44,3 +44,5 @@
 - [Hakeem Jeffries calls for pause of advanced AI models](9d9681ef-65b3-48aa-8d2e-a9081c545b38.md) · *home*
 - [UK withdraws diplomats from Iran as fears rise of new US military strikes](fa0f9e88-429f-482d-9386-7221529e1506.md) · *home*
 - [US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes](7473531f-33d5-4d9e-a89d-22665fa9ad0d.md) · *home*
+- [Explosions rock Tehran and other Iranian cities](35958543-a1cf-46c5-8b5b-dd7d15cee158.md) · *world*
+- [US launches new strikes on Iran](374f9b50-d1ec-422e-ad4b-47c06352010b.md) · *home*

@@ -7531,5 +7531,21 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "374f9b50-d1ec-422e-ad4b-47c06352010b": {
+    "firstSeen": "2027-01-02T00:03:43.610Z",
+    "feed": "home",
+    "title": "US launches new strikes on Iran",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "35958543-a1cf-46c5-8b5b-dd7d15cee158": {
+    "firstSeen": "2027-01-02T00:03:43.610Z",
+    "feed": "world",
+    "title": "Explosions rock Tehran and other Iranian cities",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
