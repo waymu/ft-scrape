@@ -1,6 +1,6 @@
 # 2027-01-02
 
-29 articles · [January 2027](../README.md)
+30 articles · [January 2027](../README.md)
 
 - [Congress vs Trump](6bc16f2a-7ec0-4594-aae4-815ec422362e.md) · *home*
 - [Donald Trump doubles down on the war that cost him Congress](b7d2e8a5-a02a-42ac-a1dd-1584455cd311.md) · *home*
@@ -31,3 +31,4 @@
 - [UK high earners could pay employers’ legal costs if they reject settlement offer](a93f6584-9387-4088-99b6-119d9f7d8ece.md) · *world*
 - [What happened to our memory?](1a173842-e38a-42ac-8dc4-76f4a97f2420.md) · *technology*
 - [Donald Trump gambles with new offensive against a hardened Iran](01183fa8-c6a2-4106-98cb-d3b879bd9219.md) · *home*
+- [Attacks severely disrupt Gulf air travel](479ba59a-bc23-4b32-9f00-530fb9ad3e40.md) · *home*

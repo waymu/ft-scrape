@@ -7779,5 +7779,13 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "479ba59a-bc23-4b32-9f00-530fb9ad3e40": {
+    "firstSeen": "2027-01-02T11:03:30.483Z",
+    "feed": "home",
+    "title": "Attacks severely disrupt Gulf air travel",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
